@@ -1,0 +1,226 @@
+{
+  "scope": "Symmetry-averaged voxel occupancy intersection over union. This is a population distribution proxy, not per-tree or seed-paired similarity. BDS split uses half-sized samples. Block axes and decoration states are merged.",
+  "salt": "growth-v14-a",
+  "results": {
+    "birch:1:natural": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.90079,
+          "bds_split": 0.98837
+        },
+        "wood_roots": {
+          "bds_plugin": 0.97651,
+          "bds_split": 1.0
+        },
+        "canopy": {
+          "bds_plugin": 0.90079,
+          "bds_split": 0.98837
+        },
+        "decorations": {
+          "bds_plugin": 1.0,
+          "bds_split": 1.0
+        }
+      }
+    },
+    "birch:1:meal": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.96027,
+          "bds_split": 0.97211
+        },
+        "wood_roots": {
+          "bds_plugin": 0.99204,
+          "bds_split": 0.99656
+        },
+        "canopy": {
+          "bds_plugin": 0.96027,
+          "bds_split": 0.97211
+        },
+        "decorations": {
+          "bds_plugin": 1.0,
+          "bds_split": 1.0
+        }
+      }
+    },
+    "jungle:2:natural": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.85072,
+          "bds_split": 0.68672
+        },
+        "wood_roots": {
+          "bds_plugin": 0.94356,
+          "bds_split": 0.89748
+        },
+        "canopy": {
+          "bds_plugin": 0.85072,
+          "bds_split": 0.68672
+        },
+        "decorations": {
+          "bds_plugin": 0.93638,
+          "bds_split": 0.90123
+        }
+      }
+    },
+    "jungle:2:meal": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.7895,
+          "bds_split": 0.68598
+        },
+        "wood_roots": {
+          "bds_plugin": 0.93735,
+          "bds_split": 0.88589
+        },
+        "canopy": {
+          "bds_plugin": 0.7895,
+          "bds_split": 0.68598
+        },
+        "decorations": {
+          "bds_plugin": 0.94036,
+          "bds_split": 0.87428
+        }
+      }
+    },
+    "oak:1:natural": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.82539,
+          "bds_split": 0.67186
+        },
+        "wood_roots": {
+          "bds_plugin": 0.88344,
+          "bds_split": 0.8179
+        },
+        "canopy": {
+          "bds_plugin": 0.82539,
+          "bds_split": 0.67186
+        },
+        "decorations": {
+          "bds_plugin": 0.17877,
+          "bds_split": 0.0
+        }
+      }
+    },
+    "oak:1:meal": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.88201,
+          "bds_split": 0.79739
+        },
+        "wood_roots": {
+          "bds_plugin": 0.8983,
+          "bds_split": 0.84142
+        },
+        "canopy": {
+          "bds_plugin": 0.88201,
+          "bds_split": 0.79739
+        },
+        "decorations": {
+          "bds_plugin": 0.5959,
+          "bds_split": 0.42857
+        }
+      }
+    },
+    "spruce:1:natural": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.90434,
+          "bds_split": 0.80718
+        },
+        "wood_roots": {
+          "bds_plugin": 0.97738,
+          "bds_split": 0.97214
+        },
+        "canopy": {
+          "bds_plugin": 0.90434,
+          "bds_split": 0.80718
+        },
+        "decorations": {
+          "bds_plugin": 0.68946,
+          "bds_split": 0.3
+        }
+      }
+    },
+    "spruce:1:meal": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.91492,
+          "bds_split": 0.81454
+        },
+        "wood_roots": {
+          "bds_plugin": 0.98571,
+          "bds_split": 0.9462
+        },
+        "canopy": {
+          "bds_plugin": 0.91492,
+          "bds_split": 0.81454
+        },
+        "decorations": {
+          "bds_plugin": 0.59827,
+          "bds_split": 0.72727
+        }
+      }
+    },
+    "spruce:2:natural": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.90329,
+          "bds_split": 0.82456
+        },
+        "wood_roots": {
+          "bds_plugin": 0.97488,
+          "bds_split": 0.93476
+        },
+        "canopy": {
+          "bds_plugin": 0.90329,
+          "bds_split": 0.82456
+        },
+        "decorations": {
+          "bds_plugin": 1.0,
+          "bds_split": 1.0
+        }
+      }
+    },
+    "spruce:2:meal": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.90334,
+          "bds_split": 0.78357
+        },
+        "wood_roots": {
+          "bds_plugin": 0.98443,
+          "bds_split": 0.94711
+        },
+        "canopy": {
+          "bds_plugin": 0.90334,
+          "bds_split": 0.78357
+        },
+        "decorations": {
+          "bds_plugin": 1.0,
+          "bds_split": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,881 @@
+{
+  "scope": "Controlled native features with random ticks disabled. Not actual sapling or worldgen parity.",
+  "results": {
+    "oak": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 1,
+        "exact_geometry": 480,
+        "full": 1,
+        "exact_full": 480,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "spruce": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 1,
+        "exact_geometry": 480,
+        "full": 1,
+        "exact_full": 480,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "spruce2": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 1,
+        "exact_geometry": 480,
+        "full": 1,
+        "exact_full": 480,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "birch": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 1,
+        "exact_geometry": 480,
+        "full": 1,
+        "exact_full": 480,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "jungle": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 1,
+        "exact_geometry": 480,
+        "full": 1,
+        "exact_full": 480,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "jungle2": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 1,
+        "exact_geometry": 480,
+        "full": 1,
+        "exact_full": 480,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "acacia": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 1,
+        "exact_geometry": 480,
+        "full": 1,
+        "exact_full": 480,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "dark_oak": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 1,
+        "exact_geometry": 480,
+        "full": 1,
+        "exact_full": 480,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "cherry": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 1,
+        "exact_geometry": 480,
+        "full": 1,
+        "exact_full": 480,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "pale_oak": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 1,
+        "exact_geometry": 480,
+        "full": 1,
+        "exact_full": 480,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "poplar": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 1,
+        "exact_geometry": 480,
+        "full": 1,
+        "exact_full": 480,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "mangrove": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 0.83347,
+        "exact_geometry": 3,
+        "full": 0.83347,
+        "exact_full": 3,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 0.97658,
+        "exact_geometry": 402,
+        "full": 0.97658,
+        "exact_full": 402,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": {
+          "v:-1:10": 1043,
+          "v:-3:10": 748,
+          "v:-2:10": 981,
+          "v:21:13": 25,
+          "v:22:13": 39,
+          "v:23:13": 37,
+          "v:22:6": 202,
+          "v:30:13": 19,
+          "v:31:13": 13,
+          "v:22:7": 21,
+          "v:21:12": 20,
+          "v:22:12": 27,
+          "v:23:12": 29,
+          "v:6:3": 40,
+          "v:21:10": 73,
+          "v:23:6": 196,
+          "v:22:10": 93,
+          "v:23:10": 94,
+          "v:35:12": 21,
+          "v:34:10": 25,
+          "v:35:10": 23,
+          "v:23:11": 32,
+          "v:0:2": 41,
+          "v:3:2": 28,
+          "v:10:6": 117,
+          "v:5:3": 38,
+          "v:10:12": 50,
+          "v:0:3": 30,
+          "v:1:3": 28,
+          "v:2:3": 27,
+          "v:0:4": 25,
+          "v:1:4": 25,
+          "v:2:4": 17,
+          "v:21:6": 155,
+          "v:21:7": 15,
+          "v:11:6": 111,
+          "v:23:7": 22,
+          "v:9:13": 42,
+          "v:10:13": 54,
+          "v:11:13": 56,
+          "v:11:12": 54,
+          "v:21:11": 31,
+          "v:22:11": 36,
+          "v:40:13": 1,
+          "v:29:13": 15,
+          "v:9:12": 38,
+          "v:11:9": 34,
+          "v:10:10": 104,
+          "v:11:10": 100,
+          "v:21:9": 14,
+          "v:16:13": 19,
+          "v:-7:13": 17,
+          "v:9:9": 23,
+          "v:10:9": 32,
+          "v:9:7": 34,
+          "v:11:11": 46,
+          "v:23:8": 13,
+          "v:9:11": 34,
+          "v:10:11": 47,
+          "v:10:8": 25,
+          "v:11:8": 29,
+          "v:10:7": 40,
+          "v:11:7": 37,
+          "v:22:9": 16,
+          "v:22:8": 10,
+          "v:28:12": 6,
+          "v:3:3": 30,
+          "v:33:13": 16,
+          "v:34:13": 22,
+          "v:35:13": 22,
+          "v:9:6": 74,
+          "v:9:10": 87,
+          "v:26:12": 3,
+          "v:33:11": 20,
+          "v:34:11": 30,
+          "v:33:7": 10,
+          "v:33:9": 10,
+          "v:34:9": 16,
+          "v:35:9": 13,
+          "v:35:8": 14,
+          "v:3:1": 11,
+          "v:34:12": 30,
+          "v:33:12": 22,
+          "v:0:0": 8,
+          "v:1:0": 5,
+          "v:4:3": 39,
+          "v:34:7": 13,
+          "v:34:8": 14,
+          "v:35:7": 10,
+          "v:35:11": 24,
+          "v:14:13": 7,
+          "v:0:1": 29,
+          "v:2:1": 26,
+          "v:1:1": 29,
+          "v:-6:13": 18,
+          "v:-8:13": 11,
+          "v:9:8": 19,
+          "v:7:3": 42,
+          "v:-5:12": 4,
+          "v:-7:11": 8,
+          "v:-3:13": 4,
+          "v:-6:11": 7,
+          "v:23:9": 13,
+          "v:9:1": 2,
+          "v:7:5": 12,
+          "v:6:5": 12,
+          "v:30:11": 1,
+          "v:32:11": 1,
+          "v:33:10": 22,
+          "v:19:13": 10,
+          "v:1:2": 38,
+          "v:5:5": 17,
+          "v:8:5": 7,
+          "v:9:3": 13,
+          "v:7:4": 9,
+          "v:27:13": 13,
+          "v:28:13": 11,
+          "v:5:2": 17,
+          "v:17:13": 16,
+          "v:18:13": 10,
+          "v:15:13": 13,
+          "v:4:5": 9,
+          "v:4:4": 10,
+          "v:2:2": 35,
+          "v:8:3": 26,
+          "v:1:5": 10,
+          "v:0:5": 10,
+          "v:6:4": 13,
+          "v:5:4": 10,
+          "v:6:2": 10,
+          "v:18:12": 3,
+          "v:16:11": 2,
+          "v:16:12": 1,
+          "v:17:12": 2,
+          "v:19:12": 1,
+          "v:4:2": 17,
+          "v:3:4": 13,
+          "v:33:8": 10,
+          "v:24:13": 9,
+          "v:25:13": 14,
+          "v:28:11": 4,
+          "v:7:2": 7,
+          "v:-8:12": 3,
+          "v:29:11": 3,
+          "v:13:12": 6,
+          "v:32:13": 8,
+          "v:24:12": 7,
+          "v:25:12": 9,
+          "v:12:12": 7,
+          "v:24:11": 4,
+          "v:24:9": 1,
+          "v:25:11": 4,
+          "v:3:5": 6,
+          "v:26:13": 7,
+          "v:13:13": 8,
+          "v:0:7": 1,
+          "v:12:13": 6,
+          "v:12:11": 3,
+          "v:-4:13": 11,
+          "v:0:6": 8,
+          "v:-8:11": 2,
+          "v:21:8": 8,
+          "v:5:6": 8,
+          "v:4:6": 4,
+          "v:6:6": 6,
+          "v:3:6": 1,
+          "v:9:2": 2,
+          "v:-5:11": 3,
+          "v:27:12": 5,
+          "v:-5:13": 17,
+          "v:26:11": 1,
+          "v:8:2": 3,
+          "v:24:10": 2,
+          "v:14:12": 3,
+          "v:15:11": 1,
+          "v:8:6": 6,
+          "v:-8:10": 1,
+          "v:-7:12": 4,
+          "v:-6:10": 1,
+          "v:15:12": 1,
+          "v:1:6": 3,
+          "v:4:1": 2,
+          "v:5:1": 1,
+          "v:12:10": 1,
+          "v:13:10": 1,
+          "v:2:5": 3,
+          "v:10:3": 8,
+          "v:19:11": 1,
+          "v:8:4": 5,
+          "v:31:11": 2,
+          "v:13:11": 2,
+          "v:14:11": 2,
+          "v:8:0": 1,
+          "v:9:0": 1,
+          "v:-6:12": 2,
+          "v:-4:12": 3,
+          "v:-4:11": 2,
+          "v:2:6": 1,
+          "v:30:12": 4,
+          "v:29:12": 2,
+          "v:20:13": 2,
+          "v:28:10": 1,
+          "v:31:10": 1,
+          "v:29:10": 1,
+          "v:30:10": 1,
+          "v:7:6": 1,
+          "v:10:2": 1
+        },
+        "extra": [],
+        "changed": [],
+        "examples": [
+          {
+            "chunk": [
+              128,
+              128
+            ],
+            "missing": {
+              "-10:-1:-9": "v:_",
+              "-10:-3:-9": "v:_",
+              "-10:-2:-9": "v:_",
+              "-13:21:-10": "v:_",
+              "-13:22:-10": "v:_",
+              "-13:23:-10": "v:_",
+              "-10:-3:-4": "v:_",
+              "-6:22:2": "v:_",
+              "-10:-2:-4": "v:_",
+              "-10:-1:-4": "v:_",
+              "-13:30:-2": "v:_",
+              "-13:31:-2": "v:_",
+              "-6:22:7": "v:_",
+              "-4:-3:-10": "v:_",
+              "-13:30:2": "v:_",
+              "-13:21:10": "v:_",
+              "-12:21:10": "v:_",
+              "-13:22:10": "v:_",
+              "-13:23:10": "v:_",
+              "10:-2:-4": "v:_"
+            },
+            "extra": [],
+            "changed": []
+          },
+          {
+            "chunk": [
+              128,
+              129
+            ],
+            "missing": {
+              "-13:9:-6": "v:_",
+              "-13:9:6": "v:_",
+              "-12:9:-6": "v:_",
+              "-13:10:-6": "v:_",
+              "-13:11:-6": "v:_",
+              "-6:11:9": "v:_",
+              "-13:10:6": "v:_",
+              "-13:11:6": "v:_",
+              "-6:11:13": "v:_",
+              "-12:10:-6": "v:_",
+              "-12:11:-6": "v:_",
+              "-10:10:6": "v:_",
+              "-10:11:6": "v:_",
+              "10:-3:9": "v:_",
+              "-6:21:9": "v:_",
+              "11:21:10": "v:_",
+              "-13:21:10": "v:_",
+              "-13:22:10": "v:_",
+              "9:11:6": "v:_",
+              "-12:16:13": "v:_"
+            },
+            "extra": [],
+            "changed": []
+          },
+          {
+            "chunk": [
+              128,
+              130
+            ],
+            "missing": {
+              "3:-2:10": "v:_",
+              "-13:21:-10": "v:_",
+              "1:3:3": "v:_",
+              "-13:22:-10": "v:_",
+              "1:6:3": "v:_",
+              "-13:23:-10": "v:_",
+              "0:-2:10": "v:_",
+              "-10:22:-10": "v:_",
+              "-10:23:-10": "v:_",
+              "10:10:-12": "v:_",
+              "-6:-1:10": "v:_",
+              "-10:-1:-4": "v:_",
+              "-10:-3:-2": "v:_",
+              "8:-3:-10": "v:_",
+              "-10:-2:-2": "v:_",
+              "-10:-1:-2": "v:_",
+              "10:-1:-8": "v:_",
+              "-10:-3:-1": "v:_",
+              "-10:-2:-1": "v:_",
+              "10:10:-11": "v:_"
+            },
+            "extra": [],
+            "changed": []
+          },
+          {
+            "chunk": [
+              128,
+              131
+            ],
+            "missing": {
+              "10:-2:-1": "v:_",
+              "-12:14:-13": "v:_",
+              "-12:16:-13": "v:_",
+              "11:23:10": "v:_",
+              "12:11:6": "v:_",
+              "-6:21:9": "v:_",
+              "11:21:10": "v:_",
+              "10:-1:-1": "v:_",
+              "1:0:-1": "v:_",
+              "-12:10:6": "v:_",
+              "-12:11:6": "v:_",
+              "-11:10:-6": "v:_",
+              "-10:22:10": "v:_",
+              "-10:21:10": "v:_",
+              "-11:11:-6": "v:_",
+              "-10:11:6": "v:_",
+              "1:2:-1": "v:_",
+              "1:1:-1": "v:_",
+              "1:-6:-13": "v:_",
+              "7:11:6": "v:_"
+            },
+            "extra": [],
+            "changed": []
+          },
+          {
+            "chunk": [
+              128,
+              132
+            ],
+            "missing": {
+              "11:33:-6": "v:_",
+              "-12:22:-10": "v:_",
+              "-12:23:-10": "v:_",
+              "-10:23:-10": "v:_",
+              "7:23:-10": "v:_",
+              "-10:-3:-5": "v:_",
+              "-10:-2:-5": "v:_",
+              "-10:-1:-5": "v:_",
+              "-6:23:2": "v:_",
+              "-6:22:2": "v:_",
+              "-10:-2:-4": "v:_",
+              "-10:-1:-4": "v:_",
+              "12:22:-10": "v:_",
+              "-10:-3:-2": "v:_",
+              "-10:-2:-2": "v:_",
+              "-1:9:0": "v:_",
+              "-10:-1:-2": "v:_",
+              "-10:-3:1": "v:_",
+              "-6:23:-7": "v:_",
+              "-10:-2:1": "v:_"
+            },
+            "extra": [],
+            "changed": []
+          },
+          {
+            "chunk": [
+              128,
+              134
+            ],
+            "missing": {
+              "0:-2:10": "v:_",
+              "0:-1:10": "v:_",
+              "0:-3:10": "v:_"
+            },
+            "extra": [],
+            "changed": []
+          }
+        ]
+      }
+    },
+    "azalea": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 1,
+        "exact_geometry": 480,
+        "full": 1,
+        "exact_full": 480,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "flowering_azalea": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 480,
+        "presence": {
+          "both_grow": 480
+        },
+        "geometry": 1,
+        "exact_geometry": 480,
+        "full": 1,
+        "exact_full": 480,
+        "wood": 1,
+        "exact_wood": 480,
+        "canopy": 1,
+        "exact_canopy": 480
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    }
+  }
+}

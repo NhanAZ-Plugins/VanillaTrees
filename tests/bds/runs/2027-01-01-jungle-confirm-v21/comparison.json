@@ -1,0 +1,2458 @@
+{
+  "scope": "Independent actual 2x2 jungle growth. Standard errors are descriptive. No seed pairing.",
+  "capture_sha256": "ebd838058e51ba49ff29e4ef0b228078e693dfad1ce1e37f62d75f66a319b9ca",
+  "results": {
+    "meal": {
+      "outcomes": {
+        "tree": 512
+      },
+      "bds_n": 512,
+      "plugin_n": 8192,
+      "bds_heights": {
+        "10": 6,
+        "11": 17,
+        "12": 29,
+        "13": 29,
+        "14": 26,
+        "15": 18,
+        "16": 31,
+        "17": 20,
+        "18": 20,
+        "19": 32,
+        "20": 24,
+        "21": 31,
+        "22": 20,
+        "23": 27,
+        "24": 20,
+        "25": 28,
+        "26": 22,
+        "27": 27,
+        "28": 23,
+        "29": 30,
+        "30": 19,
+        "31": 13
+      },
+      "plugin_heights": {
+        "10": 135,
+        "11": 280,
+        "12": 391,
+        "13": 399,
+        "14": 439,
+        "15": 438,
+        "16": 399,
+        "17": 427,
+        "18": 404,
+        "19": 437,
+        "20": 387,
+        "21": 425,
+        "22": 381,
+        "23": 387,
+        "24": 396,
+        "25": 414,
+        "26": 417,
+        "27": 432,
+        "28": 435,
+        "29": 381,
+        "30": 243,
+        "31": 145
+      },
+      "metrics": {
+        "wood_height": {
+          "bds": 20.6445,
+          "plugin": 20.4547,
+          "difference_se": -0.701
+        },
+        "wood_count": {
+          "bds": 87.2246,
+          "plugin": 86.3688,
+          "difference_se": -0.707
+        },
+        "leaf_count": {
+          "bds": 280.6621,
+          "plugin": 280.5668,
+          "difference_se": -0.058
+        },
+        "horizontal_logs": {
+          "bds": 0,
+          "plugin": 0,
+          "difference_se": null
+        },
+        "wood_radius": {
+          "bds": 3.8828,
+          "plugin": 3.8339,
+          "difference_se": -1.264
+        },
+        "leaf_radius": {
+          "bds": 6.5684,
+          "plugin": 6.5341,
+          "difference_se": -0.947
+        },
+        "leaf_top": {
+          "bds": 20.6445,
+          "plugin": 20.4547,
+          "difference_se": -0.701
+        },
+        "vines": {
+          "bds": 42.4531,
+          "plugin": 41.7627,
+          "difference_se": -0.943
+        },
+        "leaf_mean_y": {
+          "bds": 17.892,
+          "plugin": 17.7056,
+          "difference_se": -0.778
+        }
+      },
+      "conditional_by_height": {
+        "10": {
+          "bds_n": 6,
+          "plugin_n": 135,
+          "metrics": {
+            "wood_height": {
+              "bds": 10,
+              "plugin": 10,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 39.1667,
+              "plugin": 39.2815,
+              "difference_se": 0.266
+            },
+            "leaf_count": {
+              "bds": 241.8333,
+              "plugin": 231.9556,
+              "difference_se": -1.799
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 2.3333,
+              "plugin": 2.3889,
+              "difference_se": 0.265
+            },
+            "leaf_radius": {
+              "bds": 5.5,
+              "plugin": 5.9,
+              "difference_se": 6.811
+            },
+            "leaf_top": {
+              "bds": 10,
+              "plugin": 10,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 15.1667,
+              "plugin": 16.5037,
+              "difference_se": 1.197
+            },
+            "leaf_mean_y": {
+              "bds": 8.3064,
+              "plugin": 8.4631,
+              "difference_se": 1.595
+            }
+          }
+        },
+        "11": {
+          "bds_n": 17,
+          "plugin_n": 280,
+          "metrics": {
+            "wood_height": {
+              "bds": 11,
+              "plugin": 11,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 45.5882,
+              "plugin": 44.7929,
+              "difference_se": -1.497
+            },
+            "leaf_count": {
+              "bds": 261.7059,
+              "plugin": 245,
+              "difference_se": -3.317
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.4412,
+              "plugin": 3.3571,
+              "difference_se": -0.296
+            },
+            "leaf_radius": {
+              "bds": 6.3235,
+              "plugin": 6.1536,
+              "difference_se": -0.776
+            },
+            "leaf_top": {
+              "bds": 11,
+              "plugin": 11,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 18.8824,
+              "plugin": 19.1179,
+              "difference_se": 0.213
+            },
+            "leaf_mean_y": {
+              "bds": 9.0389,
+              "plugin": 9.2294,
+              "difference_se": 2.686
+            }
+          }
+        },
+        "12": {
+          "bds_n": 29,
+          "plugin_n": 391,
+          "metrics": {
+            "wood_height": {
+              "bds": 12,
+              "plugin": 12,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 48.9655,
+              "plugin": 48.6522,
+              "difference_se": -0.953
+            },
+            "leaf_count": {
+              "bds": 244.2414,
+              "plugin": 243.8645,
+              "difference_se": -0.11
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.6034,
+              "plugin": 3.3517,
+              "difference_se": -1.254
+            },
+            "leaf_radius": {
+              "bds": 6.2931,
+              "plugin": 6.1368,
+              "difference_se": -1.112
+            },
+            "leaf_top": {
+              "bds": 12,
+              "plugin": 12,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 20.9655,
+              "plugin": 21.6982,
+              "difference_se": 0.892
+            },
+            "leaf_mean_y": {
+              "bds": 10.2246,
+              "plugin": 10.2362,
+              "difference_se": 0.219
+            }
+          }
+        },
+        "13": {
+          "bds_n": 29,
+          "plugin_n": 399,
+          "metrics": {
+            "wood_height": {
+              "bds": 13,
+              "plugin": 13,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 53.3448,
+              "plugin": 53.3258,
+              "difference_se": -0.049
+            },
+            "leaf_count": {
+              "bds": 249.7241,
+              "plugin": 250.6642,
+              "difference_se": 0.234
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.431,
+              "plugin": 3.5251,
+              "difference_se": 0.507
+            },
+            "leaf_radius": {
+              "bds": 6.1552,
+              "plugin": 6.297,
+              "difference_se": 0.908
+            },
+            "leaf_top": {
+              "bds": 13,
+              "plugin": 13,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 23.6552,
+              "plugin": 24.2105,
+              "difference_se": 0.662
+            },
+            "leaf_mean_y": {
+              "bds": 11.1115,
+              "plugin": 11.1058,
+              "difference_se": -0.089
+            }
+          }
+        },
+        "14": {
+          "bds_n": 26,
+          "plugin_n": 439,
+          "metrics": {
+            "wood_height": {
+              "bds": 14,
+              "plugin": 14,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 57.4615,
+              "plugin": 57.2574,
+              "difference_se": -0.482
+            },
+            "leaf_count": {
+              "bds": 248.5769,
+              "plugin": 249.492,
+              "difference_se": 0.236
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.5385,
+              "plugin": 3.4658,
+              "difference_se": -0.391
+            },
+            "leaf_radius": {
+              "bds": 6.2692,
+              "plugin": 6.2312,
+              "difference_se": -0.231
+            },
+            "leaf_top": {
+              "bds": 14,
+              "plugin": 14,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 25.3846,
+              "plugin": 26.6128,
+              "difference_se": 1.199
+            },
+            "leaf_mean_y": {
+              "bds": 12.1145,
+              "plugin": 12.1256,
+              "difference_se": 0.148
+            }
+          }
+        },
+        "15": {
+          "bds_n": 18,
+          "plugin_n": 438,
+          "metrics": {
+            "wood_height": {
+              "bds": 15,
+              "plugin": 15,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 62.2222,
+              "plugin": 62.258,
+              "difference_se": 0.08
+            },
+            "leaf_count": {
+              "bds": 258.1667,
+              "plugin": 258.5502,
+              "difference_se": 0.077
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.7778,
+              "plugin": 3.6073,
+              "difference_se": -0.791
+            },
+            "leaf_radius": {
+              "bds": 6.3889,
+              "plugin": 6.3037,
+              "difference_se": -0.427
+            },
+            "leaf_top": {
+              "bds": 15,
+              "plugin": 15,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 30.1667,
+              "plugin": 28.9543,
+              "difference_se": -1.115
+            },
+            "leaf_mean_y": {
+              "bds": 12.9526,
+              "plugin": 12.9151,
+              "difference_se": -0.4
+            }
+          }
+        },
+        "16": {
+          "bds_n": 31,
+          "plugin_n": 399,
+          "metrics": {
+            "wood_height": {
+              "bds": 16,
+              "plugin": 16,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 67.0645,
+              "plugin": 66.4812,
+              "difference_se": -1.258
+            },
+            "leaf_count": {
+              "bds": 261.6774,
+              "plugin": 260.0777,
+              "difference_se": -0.35
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.5968,
+              "plugin": 3.6955,
+              "difference_se": 0.582
+            },
+            "leaf_radius": {
+              "bds": 6.2742,
+              "plugin": 6.3822,
+              "difference_se": 0.803
+            },
+            "leaf_top": {
+              "bds": 16,
+              "plugin": 16,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 29.2581,
+              "plugin": 31.797,
+              "difference_se": 2.705
+            },
+            "leaf_mean_y": {
+              "bds": 13.8283,
+              "plugin": 13.8987,
+              "difference_se": 0.877
+            }
+          }
+        },
+        "17": {
+          "bds_n": 20,
+          "plugin_n": 427,
+          "metrics": {
+            "wood_height": {
+              "bds": 17,
+              "plugin": 17,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 70.4,
+              "plugin": 71.2014,
+              "difference_se": 1.751
+            },
+            "leaf_count": {
+              "bds": 262.25,
+              "plugin": 266.3162,
+              "difference_se": 0.728
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.55,
+              "plugin": 3.7529,
+              "difference_se": 1.0
+            },
+            "leaf_radius": {
+              "bds": 6.25,
+              "plugin": 6.4157,
+              "difference_se": 0.92
+            },
+            "leaf_top": {
+              "bds": 17,
+              "plugin": 17,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 33.55,
+              "plugin": 33.5621,
+              "difference_se": 0.011
+            },
+            "leaf_mean_y": {
+              "bds": 14.7731,
+              "plugin": 14.7032,
+              "difference_se": -0.644
+            }
+          }
+        },
+        "18": {
+          "bds_n": 20,
+          "plugin_n": 404,
+          "metrics": {
+            "wood_height": {
+              "bds": 18,
+              "plugin": 18,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 74.35,
+              "plugin": 75.2896,
+              "difference_se": 1.66
+            },
+            "leaf_count": {
+              "bds": 267.6,
+              "plugin": 267.6807,
+              "difference_se": 0.014
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.65,
+              "plugin": 3.75,
+              "difference_se": 0.469
+            },
+            "leaf_radius": {
+              "bds": 6.45,
+              "plugin": 6.4653,
+              "difference_se": 0.081
+            },
+            "leaf_top": {
+              "bds": 18,
+              "plugin": 18,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 37.1,
+              "plugin": 36.1238,
+              "difference_se": -0.603
+            },
+            "leaf_mean_y": {
+              "bds": 15.7029,
+              "plugin": 15.6852,
+              "difference_se": -0.173
+            }
+          }
+        },
+        "19": {
+          "bds_n": 32,
+          "plugin_n": 437,
+          "metrics": {
+            "wood_height": {
+              "bds": 19,
+              "plugin": 19,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 79.5938,
+              "plugin": 80.1465,
+              "difference_se": 1.426
+            },
+            "leaf_count": {
+              "bds": 275.2188,
+              "plugin": 275.5103,
+              "difference_se": 0.058
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.0938,
+              "plugin": 3.9005,
+              "difference_se": -1.56
+            },
+            "leaf_radius": {
+              "bds": 6.6875,
+              "plugin": 6.587,
+              "difference_se": -0.741
+            },
+            "leaf_top": {
+              "bds": 19,
+              "plugin": 19,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 38.2812,
+              "plugin": 38.2609,
+              "difference_se": -0.019
+            },
+            "leaf_mean_y": {
+              "bds": 16.4488,
+              "plugin": 16.4704,
+              "difference_se": 0.204
+            }
+          }
+        },
+        "20": {
+          "bds_n": 24,
+          "plugin_n": 387,
+          "metrics": {
+            "wood_height": {
+              "bds": 20,
+              "plugin": 20,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 83.5833,
+              "plugin": 84.0465,
+              "difference_se": 1.451
+            },
+            "leaf_count": {
+              "bds": 272.875,
+              "plugin": 276.8682,
+              "difference_se": 0.784
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.9167,
+              "plugin": 3.8307,
+              "difference_se": -0.493
+            },
+            "leaf_radius": {
+              "bds": 6.5833,
+              "plugin": 6.5103,
+              "difference_se": -0.446
+            },
+            "leaf_top": {
+              "bds": 20,
+              "plugin": 20,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 40.5,
+              "plugin": 40.832,
+              "difference_se": 0.3
+            },
+            "leaf_mean_y": {
+              "bds": 17.4323,
+              "plugin": 17.4163,
+              "difference_se": -0.16
+            }
+          }
+        },
+        "21": {
+          "bds_n": 31,
+          "plugin_n": 425,
+          "metrics": {
+            "wood_height": {
+              "bds": 21,
+              "plugin": 21,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 88.6129,
+              "plugin": 89.2094,
+              "difference_se": 1.329
+            },
+            "leaf_count": {
+              "bds": 279.6452,
+              "plugin": 287.3671,
+              "difference_se": 1.729
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.9194,
+              "plugin": 4.0365,
+              "difference_se": 0.749
+            },
+            "leaf_radius": {
+              "bds": 6.5323,
+              "plugin": 6.6953,
+              "difference_se": 1.107
+            },
+            "leaf_top": {
+              "bds": 21,
+              "plugin": 21,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 42.871,
+              "plugin": 42.6965,
+              "difference_se": -0.156
+            },
+            "leaf_mean_y": {
+              "bds": 18.3446,
+              "plugin": 18.1236,
+              "difference_se": -2.559
+            }
+          }
+        },
+        "22": {
+          "bds_n": 20,
+          "plugin_n": 381,
+          "metrics": {
+            "wood_height": {
+              "bds": 22,
+              "plugin": 22,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 92.8,
+              "plugin": 93.0262,
+              "difference_se": 0.408
+            },
+            "leaf_count": {
+              "bds": 277.8,
+              "plugin": 286.4147,
+              "difference_se": 1.721
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.0,
+              "plugin": 3.9147,
+              "difference_se": -0.489
+            },
+            "leaf_radius": {
+              "bds": 6.6,
+              "plugin": 6.5682,
+              "difference_se": -0.192
+            },
+            "leaf_top": {
+              "bds": 22,
+              "plugin": 22,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 45.1,
+              "plugin": 45.79,
+              "difference_se": 0.499
+            },
+            "leaf_mean_y": {
+              "bds": 19.3614,
+              "plugin": 19.1095,
+              "difference_se": -2.321
+            }
+          }
+        },
+        "23": {
+          "bds_n": 27,
+          "plugin_n": 387,
+          "metrics": {
+            "wood_height": {
+              "bds": 23,
+              "plugin": 23,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 98,
+              "plugin": 97.8114,
+              "difference_se": -0.34
+            },
+            "leaf_count": {
+              "bds": 294.9259,
+              "plugin": 292.8269,
+              "difference_se": -0.326
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.9815,
+              "plugin": 4.0142,
+              "difference_se": 0.218
+            },
+            "leaf_radius": {
+              "bds": 6.6481,
+              "plugin": 6.6757,
+              "difference_se": 0.17
+            },
+            "leaf_top": {
+              "bds": 23,
+              "plugin": 23,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 46.963,
+              "plugin": 48.1964,
+              "difference_se": 1.307
+            },
+            "leaf_mean_y": {
+              "bds": 19.8996,
+              "plugin": 19.9463,
+              "difference_se": 0.314
+            }
+          }
+        },
+        "24": {
+          "bds_n": 20,
+          "plugin_n": 396,
+          "metrics": {
+            "wood_height": {
+              "bds": 24,
+              "plugin": 24,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 101,
+              "plugin": 101.7803,
+              "difference_se": 1.358
+            },
+            "leaf_count": {
+              "bds": 287.95,
+              "plugin": 293.6389,
+              "difference_se": 0.716
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.8,
+              "plugin": 4.0808,
+              "difference_se": 1.43
+            },
+            "leaf_radius": {
+              "bds": 6.45,
+              "plugin": 6.6995,
+              "difference_se": 1.325
+            },
+            "leaf_top": {
+              "bds": 24,
+              "plugin": 24,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 50.85,
+              "plugin": 50.0682,
+              "difference_se": -0.485
+            },
+            "leaf_mean_y": {
+              "bds": 21.0918,
+              "plugin": 20.909,
+              "difference_se": -1.143
+            }
+          }
+        },
+        "25": {
+          "bds_n": 28,
+          "plugin_n": 414,
+          "metrics": {
+            "wood_height": {
+              "bds": 25,
+              "plugin": 25,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 107.5714,
+              "plugin": 106.8671,
+              "difference_se": -1.355
+            },
+            "leaf_count": {
+              "bds": 312.1071,
+              "plugin": 303.3357,
+              "difference_se": -1.199
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.25,
+              "plugin": 4.0942,
+              "difference_se": -1.735
+            },
+            "leaf_radius": {
+              "bds": 6.8929,
+              "plugin": 6.7343,
+              "difference_se": -1.178
+            },
+            "leaf_top": {
+              "bds": 25,
+              "plugin": 25,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 53.9286,
+              "plugin": 52.4783,
+              "difference_se": -1.146
+            },
+            "leaf_mean_y": {
+              "bds": 21.4729,
+              "plugin": 21.6141,
+              "difference_se": 1.086
+            }
+          }
+        },
+        "26": {
+          "bds_n": 22,
+          "plugin_n": 417,
+          "metrics": {
+            "wood_height": {
+              "bds": 26,
+              "plugin": 26,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 110.9545,
+              "plugin": 110.9376,
+              "difference_se": -0.03
+            },
+            "leaf_count": {
+              "bds": 299.8636,
+              "plugin": 304.3501,
+              "difference_se": 0.577
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.2273,
+              "plugin": 4.0923,
+              "difference_se": -1.106
+            },
+            "leaf_radius": {
+              "bds": 6.8636,
+              "plugin": 6.7926,
+              "difference_se": -0.491
+            },
+            "leaf_top": {
+              "bds": 26,
+              "plugin": 26,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 56.8182,
+              "plugin": 55.0887,
+              "difference_se": -1.043
+            },
+            "leaf_mean_y": {
+              "bds": 22.7732,
+              "plugin": 22.6023,
+              "difference_se": -1.143
+            }
+          }
+        },
+        "27": {
+          "bds_n": 27,
+          "plugin_n": 432,
+          "metrics": {
+            "wood_height": {
+              "bds": 27,
+              "plugin": 27,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 116.2963,
+              "plugin": 115.6736,
+              "difference_se": -1.138
+            },
+            "leaf_count": {
+              "bds": 315.4444,
+              "plugin": 309.8333,
+              "difference_se": -0.883
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.2778,
+              "plugin": 4.1019,
+              "difference_se": -1.716
+            },
+            "leaf_radius": {
+              "bds": 7.0185,
+              "plugin": 6.7315,
+              "difference_se": -2.452
+            },
+            "leaf_top": {
+              "bds": 27,
+              "plugin": 27,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 57.6667,
+              "plugin": 56.7593,
+              "difference_se": -0.599
+            },
+            "leaf_mean_y": {
+              "bds": 23.219,
+              "plugin": 23.3588,
+              "difference_se": 0.946
+            }
+          }
+        },
+        "28": {
+          "bds_n": 23,
+          "plugin_n": 435,
+          "metrics": {
+            "wood_height": {
+              "bds": 28,
+              "plugin": 28,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 119.4348,
+              "plugin": 119.6667,
+              "difference_se": 0.485
+            },
+            "leaf_count": {
+              "bds": 298.9565,
+              "plugin": 309.4713,
+              "difference_se": 1.636
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.2826,
+              "plugin": 4.1276,
+              "difference_se": -1.204
+            },
+            "leaf_radius": {
+              "bds": 6.8478,
+              "plugin": 6.7736,
+              "difference_se": -0.533
+            },
+            "leaf_top": {
+              "bds": 28,
+              "plugin": 28,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 61.8696,
+              "plugin": 59.669,
+              "difference_se": -1.279
+            },
+            "leaf_mean_y": {
+              "bds": 24.5666,
+              "plugin": 24.3649,
+              "difference_se": -1.459
+            }
+          }
+        },
+        "29": {
+          "bds_n": 30,
+          "plugin_n": 381,
+          "metrics": {
+            "wood_height": {
+              "bds": 29,
+              "plugin": 29,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 124.7,
+              "plugin": 124.6247,
+              "difference_se": -0.124
+            },
+            "leaf_count": {
+              "bds": 322.1,
+              "plugin": 317.685,
+              "difference_se": -0.708
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.1667,
+              "plugin": 4.1877,
+              "difference_se": 0.168
+            },
+            "leaf_radius": {
+              "bds": 6.9,
+              "plugin": 6.8333,
+              "difference_se": -0.459
+            },
+            "leaf_top": {
+              "bds": 29,
+              "plugin": 29,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 63.4,
+              "plugin": 61.5538,
+              "difference_se": -1.155
+            },
+            "leaf_mean_y": {
+              "bds": 24.9572,
+              "plugin": 25.0648,
+              "difference_se": 0.82
+            }
+          }
+        },
+        "30": {
+          "bds_n": 19,
+          "plugin_n": 243,
+          "metrics": {
+            "wood_height": {
+              "bds": 30,
+              "plugin": 30,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 128.8421,
+              "plugin": 128.4444,
+              "difference_se": -0.492
+            },
+            "leaf_count": {
+              "bds": 309.5789,
+              "plugin": 317.0576,
+              "difference_se": 1.216
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.1842,
+              "plugin": 4.1296,
+              "difference_se": -0.344
+            },
+            "leaf_radius": {
+              "bds": 6.9737,
+              "plugin": 6.7675,
+              "difference_se": -1.125
+            },
+            "leaf_top": {
+              "bds": 30,
+              "plugin": 30,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 65.3684,
+              "plugin": 64.0288,
+              "difference_se": -0.716
+            },
+            "leaf_mean_y": {
+              "bds": 26.2925,
+              "plugin": 26.0503,
+              "difference_se": -1.751
+            }
+          }
+        },
+        "31": {
+          "bds_n": 13,
+          "plugin_n": 145,
+          "metrics": {
+            "wood_height": {
+              "bds": 31,
+              "plugin": 31,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 134.0769,
+              "plugin": 133.4345,
+              "difference_se": -0.966
+            },
+            "leaf_count": {
+              "bds": 313.6923,
+              "plugin": 325.9862,
+              "difference_se": 1.647
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.2692,
+              "plugin": 4.1552,
+              "difference_se": -0.86
+            },
+            "leaf_radius": {
+              "bds": 6.8846,
+              "plugin": 6.8655,
+              "difference_se": -0.086
+            },
+            "leaf_top": {
+              "bds": 31,
+              "plugin": 31,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 70,
+              "plugin": 66.4828,
+              "difference_se": -1.591
+            },
+            "leaf_mean_y": {
+              "bds": 26.9153,
+              "plugin": 26.7604,
+              "difference_se": -0.91
+            }
+          }
+        }
+      }
+    },
+    "natural": {
+      "outcomes": {
+        "tree": 512
+      },
+      "bds_n": 512,
+      "plugin_n": 8192,
+      "bds_heights": {
+        "10": 4,
+        "11": 21,
+        "12": 25,
+        "13": 26,
+        "14": 27,
+        "15": 23,
+        "16": 33,
+        "17": 29,
+        "18": 26,
+        "19": 22,
+        "20": 32,
+        "21": 25,
+        "22": 27,
+        "23": 26,
+        "24": 37,
+        "25": 25,
+        "26": 19,
+        "27": 25,
+        "28": 21,
+        "29": 18,
+        "30": 12,
+        "31": 9
+      },
+      "plugin_heights": {
+        "10": 135,
+        "11": 280,
+        "12": 391,
+        "13": 399,
+        "14": 439,
+        "15": 438,
+        "16": 399,
+        "17": 427,
+        "18": 404,
+        "19": 437,
+        "20": 387,
+        "21": 425,
+        "22": 381,
+        "23": 387,
+        "24": 396,
+        "25": 414,
+        "26": 417,
+        "27": 432,
+        "28": 435,
+        "29": 381,
+        "30": 243,
+        "31": 145
+      },
+      "metrics": {
+        "wood_height": {
+          "bds": 20.1699,
+          "plugin": 20.4547,
+          "difference_se": 1.114
+        },
+        "wood_count": {
+          "bds": 85.041,
+          "plugin": 86.3688,
+          "difference_se": 1.156
+        },
+        "leaf_count": {
+          "bds": 278.623,
+          "plugin": 280.5668,
+          "difference_se": 1.181
+        },
+        "horizontal_logs": {
+          "bds": 0,
+          "plugin": 0,
+          "difference_se": null
+        },
+        "wood_radius": {
+          "bds": 3.8008,
+          "plugin": 3.8339,
+          "difference_se": 0.815
+        },
+        "leaf_radius": {
+          "bds": 6.5098,
+          "plugin": 6.5341,
+          "difference_se": 0.673
+        },
+        "leaf_top": {
+          "bds": 20.1699,
+          "plugin": 20.4547,
+          "difference_se": 1.114
+        },
+        "vines": {
+          "bds": 40.9395,
+          "plugin": 41.7627,
+          "difference_se": 1.255
+        },
+        "leaf_mean_y": {
+          "bds": 17.4841,
+          "plugin": 17.7056,
+          "difference_se": 0.989
+        }
+      },
+      "conditional_by_height": {
+        "10": {
+          "bds_n": 4,
+          "plugin_n": 135,
+          "metrics": {
+            "wood_height": {
+              "bds": 10,
+              "plugin": 10,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 40,
+              "plugin": 39.2815,
+              "difference_se": -0.71
+            },
+            "leaf_count": {
+              "bds": 224.25,
+              "plugin": 231.9556,
+              "difference_se": 1.456
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.0,
+              "plugin": 2.3889,
+              "difference_se": -0.633
+            },
+            "leaf_radius": {
+              "bds": 6.0,
+              "plugin": 5.9,
+              "difference_se": -0.339
+            },
+            "leaf_top": {
+              "bds": 10,
+              "plugin": 10,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 17.5,
+              "plugin": 16.5037,
+              "difference_se": -1.403
+            },
+            "leaf_mean_y": {
+              "bds": 8.5752,
+              "plugin": 8.4631,
+              "difference_se": -1.563
+            }
+          }
+        },
+        "11": {
+          "bds_n": 21,
+          "plugin_n": 280,
+          "metrics": {
+            "wood_height": {
+              "bds": 11,
+              "plugin": 11,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 44.381,
+              "plugin": 44.7929,
+              "difference_se": 1.015
+            },
+            "leaf_count": {
+              "bds": 246.1429,
+              "plugin": 245,
+              "difference_se": -0.29
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 2.881,
+              "plugin": 3.3571,
+              "difference_se": 2.272
+            },
+            "leaf_radius": {
+              "bds": 5.7857,
+              "plugin": 6.1536,
+              "difference_se": 3.311
+            },
+            "leaf_top": {
+              "bds": 11,
+              "plugin": 11,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 18.9048,
+              "plugin": 19.1179,
+              "difference_se": 0.254
+            },
+            "leaf_mean_y": {
+              "bds": 9.2093,
+              "plugin": 9.2294,
+              "difference_se": 0.331
+            }
+          }
+        },
+        "12": {
+          "bds_n": 25,
+          "plugin_n": 391,
+          "metrics": {
+            "wood_height": {
+              "bds": 12,
+              "plugin": 12,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 48.28,
+              "plugin": 48.6522,
+              "difference_se": 1.506
+            },
+            "leaf_count": {
+              "bds": 236.52,
+              "plugin": 243.8645,
+              "difference_se": 2.672
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.34,
+              "plugin": 3.3517,
+              "difference_se": 0.057
+            },
+            "leaf_radius": {
+              "bds": 6.06,
+              "plugin": 6.1368,
+              "difference_se": 0.52
+            },
+            "leaf_top": {
+              "bds": 12,
+              "plugin": 12,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 20.72,
+              "plugin": 21.6982,
+              "difference_se": 1.143
+            },
+            "leaf_mean_y": {
+              "bds": 10.3621,
+              "plugin": 10.2362,
+              "difference_se": -2.544
+            }
+          }
+        },
+        "13": {
+          "bds_n": 26,
+          "plugin_n": 399,
+          "metrics": {
+            "wood_height": {
+              "bds": 13,
+              "plugin": 13,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 53.2308,
+              "plugin": 53.3258,
+              "difference_se": 0.203
+            },
+            "leaf_count": {
+              "bds": 251.2308,
+              "plugin": 250.6642,
+              "difference_se": -0.204
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.3462,
+              "plugin": 3.5251,
+              "difference_se": 0.877
+            },
+            "leaf_radius": {
+              "bds": 6.1154,
+              "plugin": 6.297,
+              "difference_se": 1.277
+            },
+            "leaf_top": {
+              "bds": 13,
+              "plugin": 13,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 23.9231,
+              "plugin": 24.2105,
+              "difference_se": 0.324
+            },
+            "leaf_mean_y": {
+              "bds": 11.1182,
+              "plugin": 11.1058,
+              "difference_se": -0.248
+            }
+          }
+        },
+        "14": {
+          "bds_n": 27,
+          "plugin_n": 439,
+          "metrics": {
+            "wood_height": {
+              "bds": 14,
+              "plugin": 14,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 57.6667,
+              "plugin": 57.2574,
+              "difference_se": -0.971
+            },
+            "leaf_count": {
+              "bds": 253.5556,
+              "plugin": 249.492,
+              "difference_se": -0.943
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.6111,
+              "plugin": 3.4658,
+              "difference_se": -0.751
+            },
+            "leaf_radius": {
+              "bds": 6.5,
+              "plugin": 6.2312,
+              "difference_se": -1.554
+            },
+            "leaf_top": {
+              "bds": 14,
+              "plugin": 14,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 27.1852,
+              "plugin": 26.6128,
+              "difference_se": -0.697
+            },
+            "leaf_mean_y": {
+              "bds": 12.0856,
+              "plugin": 12.1256,
+              "difference_se": 0.564
+            }
+          }
+        },
+        "15": {
+          "bds_n": 23,
+          "plugin_n": 438,
+          "metrics": {
+            "wood_height": {
+              "bds": 15,
+              "plugin": 15,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 61.913,
+              "plugin": 62.258,
+              "difference_se": 0.709
+            },
+            "leaf_count": {
+              "bds": 257.3913,
+              "plugin": 258.5502,
+              "difference_se": 0.236
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.6304,
+              "plugin": 3.6073,
+              "difference_se": -0.107
+            },
+            "leaf_radius": {
+              "bds": 6.4565,
+              "plugin": 6.3037,
+              "difference_se": -0.869
+            },
+            "leaf_top": {
+              "bds": 15,
+              "plugin": 15,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 26.9565,
+              "plugin": 28.9543,
+              "difference_se": 2.231
+            },
+            "leaf_mean_y": {
+              "bds": 12.9402,
+              "plugin": 12.9151,
+              "difference_se": -0.271
+            }
+          }
+        },
+        "16": {
+          "bds_n": 33,
+          "plugin_n": 399,
+          "metrics": {
+            "wood_height": {
+              "bds": 16,
+              "plugin": 16,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 66.4545,
+              "plugin": 66.4812,
+              "difference_se": 0.073
+            },
+            "leaf_count": {
+              "bds": 261.303,
+              "plugin": 260.0777,
+              "difference_se": -0.302
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.7121,
+              "plugin": 3.6955,
+              "difference_se": -0.106
+            },
+            "leaf_radius": {
+              "bds": 6.4394,
+              "plugin": 6.3822,
+              "difference_se": -0.383
+            },
+            "leaf_top": {
+              "bds": 16,
+              "plugin": 16,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 30.6667,
+              "plugin": 31.797,
+              "difference_se": 1.076
+            },
+            "leaf_mean_y": {
+              "bds": 13.9091,
+              "plugin": 13.8987,
+              "difference_se": -0.146
+            }
+          }
+        },
+        "17": {
+          "bds_n": 29,
+          "plugin_n": 427,
+          "metrics": {
+            "wood_height": {
+              "bds": 17,
+              "plugin": 17,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 70.931,
+              "plugin": 71.2014,
+              "difference_se": 0.587
+            },
+            "leaf_count": {
+              "bds": 263.3448,
+              "plugin": 266.3162,
+              "difference_se": 0.576
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.569,
+              "plugin": 3.7529,
+              "difference_se": 1.084
+            },
+            "leaf_radius": {
+              "bds": 6.3276,
+              "plugin": 6.4157,
+              "difference_se": 0.57
+            },
+            "leaf_top": {
+              "bds": 17,
+              "plugin": 17,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 34.7241,
+              "plugin": 33.5621,
+              "difference_se": -1.206
+            },
+            "leaf_mean_y": {
+              "bds": 14.7894,
+              "plugin": 14.7032,
+              "difference_se": -1.024
+            }
+          }
+        },
+        "18": {
+          "bds_n": 26,
+          "plugin_n": 404,
+          "metrics": {
+            "wood_height": {
+              "bds": 18,
+              "plugin": 18,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 74,
+              "plugin": 75.2896,
+              "difference_se": 3.212
+            },
+            "leaf_count": {
+              "bds": 256.1538,
+              "plugin": 267.6807,
+              "difference_se": 2.472
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.4615,
+              "plugin": 3.75,
+              "difference_se": 1.494
+            },
+            "leaf_radius": {
+              "bds": 6.2308,
+              "plugin": 6.4653,
+              "difference_se": 1.488
+            },
+            "leaf_top": {
+              "bds": 18,
+              "plugin": 18,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 35.3077,
+              "plugin": 36.1238,
+              "difference_se": 0.783
+            },
+            "leaf_mean_y": {
+              "bds": 15.9343,
+              "plugin": 15.6852,
+              "difference_se": -3.077
+            }
+          }
+        },
+        "19": {
+          "bds_n": 22,
+          "plugin_n": 437,
+          "metrics": {
+            "wood_height": {
+              "bds": 19,
+              "plugin": 19,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 80.0909,
+              "plugin": 80.1465,
+              "difference_se": 0.132
+            },
+            "leaf_count": {
+              "bds": 272.3636,
+              "plugin": 275.5103,
+              "difference_se": 0.666
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.8636,
+              "plugin": 3.9005,
+              "difference_se": 0.199
+            },
+            "leaf_radius": {
+              "bds": 6.5455,
+              "plugin": 6.587,
+              "difference_se": 0.226
+            },
+            "leaf_top": {
+              "bds": 19,
+              "plugin": 19,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 39.6818,
+              "plugin": 38.2609,
+              "difference_se": -0.977
+            },
+            "leaf_mean_y": {
+              "bds": 16.5652,
+              "plugin": 16.4704,
+              "difference_se": -0.988
+            }
+          }
+        },
+        "20": {
+          "bds_n": 32,
+          "plugin_n": 387,
+          "metrics": {
+            "wood_height": {
+              "bds": 20,
+              "plugin": 20,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 84.125,
+              "plugin": 84.0465,
+              "difference_se": -0.183
+            },
+            "leaf_count": {
+              "bds": 280.4062,
+              "plugin": 276.8682,
+              "difference_se": -0.653
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.9688,
+              "plugin": 3.8307,
+              "difference_se": -0.933
+            },
+            "leaf_radius": {
+              "bds": 6.6562,
+              "plugin": 6.5103,
+              "difference_se": -0.94
+            },
+            "leaf_top": {
+              "bds": 20,
+              "plugin": 20,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 40.5938,
+              "plugin": 40.832,
+              "difference_se": 0.219
+            },
+            "leaf_mean_y": {
+              "bds": 17.3633,
+              "plugin": 17.4163,
+              "difference_se": 0.533
+            }
+          }
+        },
+        "21": {
+          "bds_n": 25,
+          "plugin_n": 425,
+          "metrics": {
+            "wood_height": {
+              "bds": 21,
+              "plugin": 21,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 89.16,
+              "plugin": 89.2094,
+              "difference_se": 0.115
+            },
+            "leaf_count": {
+              "bds": 279.68,
+              "plugin": 287.3671,
+              "difference_se": 1.463
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.98,
+              "plugin": 4.0365,
+              "difference_se": 0.335
+            },
+            "leaf_radius": {
+              "bds": 6.7,
+              "plugin": 6.6953,
+              "difference_se": -0.03
+            },
+            "leaf_top": {
+              "bds": 21,
+              "plugin": 21,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 43.8,
+              "plugin": 42.6965,
+              "difference_se": -0.923
+            },
+            "leaf_mean_y": {
+              "bds": 18.2215,
+              "plugin": 18.1236,
+              "difference_se": -0.803
+            }
+          }
+        },
+        "22": {
+          "bds_n": 27,
+          "plugin_n": 381,
+          "metrics": {
+            "wood_height": {
+              "bds": 22,
+              "plugin": 22,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 93,
+              "plugin": 93.0262,
+              "difference_se": 0.058
+            },
+            "leaf_count": {
+              "bds": 283.963,
+              "plugin": 286.4147,
+              "difference_se": 0.531
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.0185,
+              "plugin": 3.9147,
+              "difference_se": -0.692
+            },
+            "leaf_radius": {
+              "bds": 6.7222,
+              "plugin": 6.5682,
+              "difference_se": -0.916
+            },
+            "leaf_top": {
+              "bds": 22,
+              "plugin": 22,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 46.5556,
+              "plugin": 45.79,
+              "difference_se": -0.735
+            },
+            "leaf_mean_y": {
+              "bds": 19.1942,
+              "plugin": 19.1095,
+              "difference_se": -0.848
+            }
+          }
+        },
+        "23": {
+          "bds_n": 26,
+          "plugin_n": 387,
+          "metrics": {
+            "wood_height": {
+              "bds": 23,
+              "plugin": 23,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 97.3077,
+              "plugin": 97.8114,
+              "difference_se": 1.042
+            },
+            "leaf_count": {
+              "bds": 294.5385,
+              "plugin": 292.8269,
+              "difference_se": -0.328
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 3.8846,
+              "plugin": 4.0142,
+              "difference_se": 0.756
+            },
+            "leaf_radius": {
+              "bds": 6.4231,
+              "plugin": 6.6757,
+              "difference_se": 1.571
+            },
+            "leaf_top": {
+              "bds": 23,
+              "plugin": 23,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 45.5385,
+              "plugin": 48.1964,
+              "difference_se": 1.917
+            },
+            "leaf_mean_y": {
+              "bds": 19.8225,
+              "plugin": 19.9463,
+              "difference_se": 1.048
+            }
+          }
+        },
+        "24": {
+          "bds_n": 37,
+          "plugin_n": 396,
+          "metrics": {
+            "wood_height": {
+              "bds": 24,
+              "plugin": 24,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 102.2432,
+              "plugin": 101.7803,
+              "difference_se": -0.786
+            },
+            "leaf_count": {
+              "bds": 295.4054,
+              "plugin": 293.6389,
+              "difference_se": -0.335
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.0135,
+              "plugin": 4.0808,
+              "difference_se": 0.514
+            },
+            "leaf_radius": {
+              "bds": 6.6622,
+              "plugin": 6.6995,
+              "difference_se": 0.273
+            },
+            "leaf_top": {
+              "bds": 24,
+              "plugin": 24,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 50.1081,
+              "plugin": 50.0682,
+              "difference_se": -0.039
+            },
+            "leaf_mean_y": {
+              "bds": 20.9662,
+              "plugin": 20.909,
+              "difference_se": -0.523
+            }
+          }
+        },
+        "25": {
+          "bds_n": 25,
+          "plugin_n": 414,
+          "metrics": {
+            "wood_height": {
+              "bds": 25,
+              "plugin": 25,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 107.6,
+              "plugin": 106.8671,
+              "difference_se": -1.368
+            },
+            "leaf_count": {
+              "bds": 312.2,
+              "plugin": 303.3357,
+              "difference_se": -1.319
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.1,
+              "plugin": 4.0942,
+              "difference_se": -0.04
+            },
+            "leaf_radius": {
+              "bds": 6.7,
+              "plugin": 6.7343,
+              "difference_se": 0.235
+            },
+            "leaf_top": {
+              "bds": 25,
+              "plugin": 25,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 52.48,
+              "plugin": 52.4783,
+              "difference_se": -0.002
+            },
+            "leaf_mean_y": {
+              "bds": 21.5382,
+              "plugin": 21.6141,
+              "difference_se": 0.569
+            }
+          }
+        },
+        "26": {
+          "bds_n": 19,
+          "plugin_n": 417,
+          "metrics": {
+            "wood_height": {
+              "bds": 26,
+              "plugin": 26,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 111.3684,
+              "plugin": 110.9376,
+              "difference_se": -0.606
+            },
+            "leaf_count": {
+              "bds": 310.7895,
+              "plugin": 304.3501,
+              "difference_se": -0.854
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.1842,
+              "plugin": 4.0923,
+              "difference_se": -0.667
+            },
+            "leaf_radius": {
+              "bds": 7.0263,
+              "plugin": 6.7926,
+              "difference_se": -1.613
+            },
+            "leaf_top": {
+              "bds": 26,
+              "plugin": 26,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 55.3158,
+              "plugin": 55.0887,
+              "difference_se": -0.105
+            },
+            "leaf_mean_y": {
+              "bds": 22.4503,
+              "plugin": 22.6023,
+              "difference_se": 1.005
+            }
+          }
+        },
+        "27": {
+          "bds_n": 25,
+          "plugin_n": 432,
+          "metrics": {
+            "wood_height": {
+              "bds": 27,
+              "plugin": 27,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 115.24,
+              "plugin": 115.6736,
+              "difference_se": 0.72
+            },
+            "leaf_count": {
+              "bds": 307.4,
+              "plugin": 309.8333,
+              "difference_se": 0.347
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.14,
+              "plugin": 4.1019,
+              "difference_se": -0.29
+            },
+            "leaf_radius": {
+              "bds": 6.7,
+              "plugin": 6.7315,
+              "difference_se": 0.261
+            },
+            "leaf_top": {
+              "bds": 27,
+              "plugin": 27,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 57.84,
+              "plugin": 56.7593,
+              "difference_se": -0.738
+            },
+            "leaf_mean_y": {
+              "bds": 23.3675,
+              "plugin": 23.3588,
+              "difference_se": -0.057
+            }
+          }
+        },
+        "28": {
+          "bds_n": 21,
+          "plugin_n": 435,
+          "metrics": {
+            "wood_height": {
+              "bds": 28,
+              "plugin": 28,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 119.0952,
+              "plugin": 119.6667,
+              "difference_se": 1.293
+            },
+            "leaf_count": {
+              "bds": 304.5714,
+              "plugin": 309.4713,
+              "difference_se": 0.733
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.0714,
+              "plugin": 4.1276,
+              "difference_se": 0.339
+            },
+            "leaf_radius": {
+              "bds": 6.7381,
+              "plugin": 6.7736,
+              "difference_se": 0.207
+            },
+            "leaf_top": {
+              "bds": 28,
+              "plugin": 28,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 58.3333,
+              "plugin": 59.669,
+              "difference_se": 1.157
+            },
+            "leaf_mean_y": {
+              "bds": 24.4536,
+              "plugin": 24.3649,
+              "difference_se": -0.552
+            }
+          }
+        },
+        "29": {
+          "bds_n": 18,
+          "plugin_n": 381,
+          "metrics": {
+            "wood_height": {
+              "bds": 29,
+              "plugin": 29,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 124.7778,
+              "plugin": 124.6247,
+              "difference_se": -0.196
+            },
+            "leaf_count": {
+              "bds": 313.7222,
+              "plugin": 317.685,
+              "difference_se": 0.485
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.2778,
+              "plugin": 4.1877,
+              "difference_se": -0.853
+            },
+            "leaf_radius": {
+              "bds": 6.8333,
+              "plugin": 6.8333,
+              "difference_se": 0.0
+            },
+            "leaf_top": {
+              "bds": 29,
+              "plugin": 29,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 63.5,
+              "plugin": 61.5538,
+              "difference_se": -1.581
+            },
+            "leaf_mean_y": {
+              "bds": 25.0718,
+              "plugin": 25.0648,
+              "difference_se": -0.034
+            }
+          }
+        },
+        "30": {
+          "bds_n": 12,
+          "plugin_n": 243,
+          "metrics": {
+            "wood_height": {
+              "bds": 30,
+              "plugin": 30,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 129.1667,
+              "plugin": 128.4444,
+              "difference_se": -0.617
+            },
+            "leaf_count": {
+              "bds": 312.5833,
+              "plugin": 317.0576,
+              "difference_se": 0.417
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.0833,
+              "plugin": 4.1296,
+              "difference_se": 0.235
+            },
+            "leaf_radius": {
+              "bds": 6.5,
+              "plugin": 6.7675,
+              "difference_se": 1.484
+            },
+            "leaf_top": {
+              "bds": 30,
+              "plugin": 30,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 63.5,
+              "plugin": 64.0288,
+              "difference_se": 0.317
+            },
+            "leaf_mean_y": {
+              "bds": 25.9017,
+              "plugin": 26.0503,
+              "difference_se": 0.586
+            }
+          }
+        },
+        "31": {
+          "bds_n": 9,
+          "plugin_n": 145,
+          "metrics": {
+            "wood_height": {
+              "bds": 31,
+              "plugin": 31,
+              "difference_se": null
+            },
+            "wood_count": {
+              "bds": 134.6667,
+              "plugin": 133.4345,
+              "difference_se": -1.157
+            },
+            "leaf_count": {
+              "bds": 339.6667,
+              "plugin": 325.9862,
+              "difference_se": -1.09
+            },
+            "horizontal_logs": {
+              "bds": 0,
+              "plugin": 0,
+              "difference_se": null
+            },
+            "wood_radius": {
+              "bds": 4.3889,
+              "plugin": 4.1552,
+              "difference_se": -1.898
+            },
+            "leaf_radius": {
+              "bds": 7.1667,
+              "plugin": 6.8655,
+              "difference_se": -1.705
+            },
+            "leaf_top": {
+              "bds": 31,
+              "plugin": 31,
+              "difference_se": null
+            },
+            "vines": {
+              "bds": 62.4444,
+              "plugin": 66.4828,
+              "difference_se": 1.938
+            },
+            "leaf_mean_y": {
+              "bds": 26.6803,
+              "plugin": 26.7604,
+              "difference_se": 0.397
+            }
+          }
+        }
+      }
+    }
+  }
+}

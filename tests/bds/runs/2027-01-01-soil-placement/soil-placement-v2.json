@@ -1,0 +1,876 @@
+{
+  "source": "BDS bone-meal growth and obstruction probe",
+  "rows": [
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "dirt_with_roots",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "dirt_with_roots",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "grass_path",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "grass_path",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "dirt_with_roots",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "dirt_with_roots",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "grass_path",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "grass_path",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "dirt_with_roots",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "dirt_with_roots",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "grass_path",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "grass_path",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "dirt_with_roots",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "dirt_with_roots",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "grass_path",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "grass_path",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "dirt_with_roots",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "dirt_with_roots",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 8,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "grass_path",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "grass_path",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "dirt_with_roots",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "dirt_with_roots",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "grass_path",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "grass_path",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "dirt_with_roots",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "dirt_with_roots",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "grass_path",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "grass_path",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "dirt_with_roots",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "dirt_with_roots",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "grass_path",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "grass_path",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "dirt_with_roots",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "dirt_with_roots",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "grass_path",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "grass_path",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "dirt_with_roots",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "dirt_with_roots",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "grass_path",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "grass_path",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "dirt_with_roots",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "dirt_with_roots",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "grass_path",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "grass_path",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "dirt_with_roots",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "dirt_with_roots",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:dirt_with_roots",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "grass_path",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "grass_path",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:grass_path",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:grass_path"
+      }
+    ],
+    [
+      "DONE",
+      {
+        "jobs": 48
+      }
+    ]
+  ],
+  "script_sha256": "c16995b0ef377ce8b47c06d0740a22edc7d9dcd00983cac31f882edb6d2c34c5"
+}

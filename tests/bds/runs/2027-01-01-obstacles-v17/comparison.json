@@ -1,0 +1,161 @@
+{
+  "scope": "Independent direct tree-feature placements. This does not measure the sapling's choice or growth timing.",
+  "results": {
+    "acacia:branch3": {
+      "bds": {
+        "n": 32,
+        "grown": 32,
+        "mean_logs": 7.688
+      },
+      "plugin": {
+        "n": 4096,
+        "grown": 4096,
+        "mean_logs": 8.33740234375,
+        "clipped_wood": 142
+      }
+    },
+    "acacia:branch4": {
+      "bds": {
+        "n": 32,
+        "grown": 32,
+        "mean_logs": 8.25
+      },
+      "plugin": {
+        "n": 4096,
+        "grown": 4096,
+        "mean_logs": 8.426025390625,
+        "clipped_wood": 0
+      }
+    },
+    "acacia:center": {
+      "bds": {
+        "n": 32,
+        "grown": 0,
+        "mean_logs": 0
+      },
+      "plugin": {
+        "n": 4096,
+        "grown": 0,
+        "mean_logs": 0,
+        "clipped_wood": 0
+      }
+    },
+    "acacia:flat": {
+      "bds": {
+        "n": 32,
+        "grown": 32,
+        "mean_logs": 8.75
+      },
+      "plugin": {
+        "n": 4096,
+        "grown": 4096,
+        "mean_logs": 8.4013671875,
+        "clipped_wood": 0
+      }
+    },
+    "acacia:near": {
+      "bds": {
+        "n": 32,
+        "grown": 0,
+        "mean_logs": 0
+      },
+      "plugin": {
+        "n": 4096,
+        "grown": 0,
+        "mean_logs": 0,
+        "clipped_wood": 0
+      }
+    },
+    "acacia:outer": {
+      "bds": {
+        "n": 32,
+        "grown": 32,
+        "mean_logs": 8.469
+      },
+      "plugin": {
+        "n": 4096,
+        "grown": 4096,
+        "mean_logs": 8.383544921875,
+        "clipped_wood": 24
+      }
+    },
+    "cherry:branch3": {
+      "bds": {
+        "n": 32,
+        "grown": 32,
+        "mean_logs": 16.062
+      },
+      "plugin": {
+        "n": 4096,
+        "grown": 4096,
+        "mean_logs": 16.069580078125,
+        "clipped_wood": 813
+      }
+    },
+    "cherry:branch4": {
+      "bds": {
+        "n": 32,
+        "grown": 32,
+        "mean_logs": 15.531
+      },
+      "plugin": {
+        "n": 4096,
+        "grown": 4096,
+        "mean_logs": 16.18798828125,
+        "clipped_wood": 500
+      }
+    },
+    "cherry:center": {
+      "bds": {
+        "n": 32,
+        "grown": 0,
+        "mean_logs": 0
+      },
+      "plugin": {
+        "n": 4096,
+        "grown": 0,
+        "mean_logs": 0,
+        "clipped_wood": 0
+      }
+    },
+    "cherry:flat": {
+      "bds": {
+        "n": 32,
+        "grown": 32,
+        "mean_logs": 18.219
+      },
+      "plugin": {
+        "n": 4096,
+        "grown": 4096,
+        "mean_logs": 16.412841796875,
+        "clipped_wood": 0
+      }
+    },
+    "cherry:near": {
+      "bds": {
+        "n": 32,
+        "grown": 0,
+        "mean_logs": 0
+      },
+      "plugin": {
+        "n": 4096,
+        "grown": 0,
+        "mean_logs": 0,
+        "clipped_wood": 0
+      }
+    },
+    "cherry:outer": {
+      "bds": {
+        "n": 32,
+        "grown": 32,
+        "mean_logs": 15.344
+      },
+      "plugin": {
+        "n": 4096,
+        "grown": 4096,
+        "mean_logs": 16.359130859375,
+        "clipped_wood": 0
+      }
+    }
+  }
+}

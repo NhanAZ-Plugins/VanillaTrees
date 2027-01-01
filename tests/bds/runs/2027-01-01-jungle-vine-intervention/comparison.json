@@ -1,0 +1,113 @@
+{
+  "seed": "162387491503305608",
+  "scope": "BDS 1.26.71.1, controlled native features; same seed and positions.",
+  "sha256": {
+    "surface-default.json.gz": "e8da80c9f98ef728ee5e1b5603bc2394c7939b03e5d67abe7957ecd908499873",
+    "surface-no-jungle-vines.json.gz": "cf14bc266ae1453079ee5adf8f39bf276b75a931df80ecd20629e6b6e8106ec8",
+    "final-default.json.gz": "228a1625180ba08c471c1d0d71f9910ede3d8a53ff6fee1d763fa40e311e8982"
+  },
+  "intervention": {
+    "poplar": {
+      "identical_chunks": 64,
+      "changes": {}
+    },
+    "mangrove": {
+      "identical_chunks": 3,
+      "changes": {
+        "removed_v": 4473
+      }
+    }
+  },
+  "plugin_comparison": {
+    "surface-default.json.gz": {
+      "poplar": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "mangrove": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 0.82619,
+        "exact_geometry": 0,
+        "full": 0.82619,
+        "exact_full": 0,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "surface-no-jungle-vines.json.gz": {
+      "poplar": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "mangrove": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "final-default.json.gz": {
+      "poplar": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "mangrove": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 0.89633,
+        "exact_geometry": 0,
+        "full": 0.89633,
+        "exact_full": 0,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    }
+  }
+}

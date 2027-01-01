@@ -1,0 +1,66 @@
+{
+    "scope": "Sapling selector versus direct native feature, fixed-seed comparison with the eight neighboring predicted features included. Overlapping placement order and other feature types are not simulated. Bounds are clipped to the captured volume.",
+    "offset": "native",
+    "results": {
+        "cherry": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 480,
+                "presence": {
+                    "both_grow": 480
+                },
+                "geometry": 1,
+                "exact_geometry": 480,
+                "full": 1,
+                "exact_full": 480,
+                "wood": 1,
+                "exact_wood": 480,
+                "canopy": 1,
+                "exact_canopy": 480
+            }
+        },
+        "pale_oak": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 480,
+                "presence": {
+                    "both_grow": 480
+                },
+                "geometry": 1,
+                "exact_geometry": 480,
+                "full": 1,
+                "exact_full": 480,
+                "wood": 1,
+                "exact_wood": 480,
+                "canopy": 1,
+                "exact_canopy": 480
+            }
+        }
+    }
+}

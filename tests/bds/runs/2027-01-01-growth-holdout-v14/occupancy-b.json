@@ -1,0 +1,182 @@
+{
+  "scope": "Symmetry-averaged voxel occupancy intersection over union. This is a population distribution proxy, not per-tree or seed-paired similarity. BDS split uses half-sized samples. Block axes and decoration states are merged.",
+  "salt": "growth-v14-b",
+  "results": {
+    "acacia:1:natural": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.88753,
+          "bds_split": 0.71474
+        },
+        "wood_roots": {
+          "bds_plugin": 0.89191,
+          "bds_split": 0.86682
+        },
+        "canopy": {
+          "bds_plugin": 0.88753,
+          "bds_split": 0.71474
+        },
+        "decorations": {
+          "bds_plugin": 1.0,
+          "bds_split": 1.0
+        }
+      }
+    },
+    "acacia:1:meal": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.85872,
+          "bds_split": 0.78377
+        },
+        "wood_roots": {
+          "bds_plugin": 0.91507,
+          "bds_split": 0.84787
+        },
+        "canopy": {
+          "bds_plugin": 0.85872,
+          "bds_split": 0.78377
+        },
+        "decorations": {
+          "bds_plugin": 1.0,
+          "bds_split": 1.0
+        }
+      }
+    },
+    "azalea:1:meal": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.95678,
+          "bds_split": 0.87172
+        },
+        "wood_roots": {
+          "bds_plugin": 0.98109,
+          "bds_split": 0.87273
+        },
+        "canopy": {
+          "bds_plugin": 0.95609,
+          "bds_split": 0.86977
+        },
+        "decorations": {
+          "bds_plugin": 1.0,
+          "bds_split": 1.0
+        }
+      }
+    },
+    "cherry:1:natural": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.92297,
+          "bds_split": 0.85917
+        },
+        "wood_roots": {
+          "bds_plugin": 0.92021,
+          "bds_split": 0.87962
+        },
+        "canopy": {
+          "bds_plugin": 0.92297,
+          "bds_split": 0.85917
+        },
+        "decorations": {
+          "bds_plugin": 1.0,
+          "bds_split": 1.0
+        }
+      }
+    },
+    "cherry:1:meal": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.95113,
+          "bds_split": 0.92988
+        },
+        "wood_roots": {
+          "bds_plugin": 0.94897,
+          "bds_split": 0.90191
+        },
+        "canopy": {
+          "bds_plugin": 0.95113,
+          "bds_split": 0.92988
+        },
+        "decorations": {
+          "bds_plugin": 1.0,
+          "bds_split": 1.0
+        }
+      }
+    },
+    "flowering_azalea:1:meal": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.90846,
+          "bds_split": 0.92795
+        },
+        "wood_roots": {
+          "bds_plugin": 0.90603,
+          "bds_split": 1.0
+        },
+        "canopy": {
+          "bds_plugin": 0.90708,
+          "bds_split": 0.92687
+        },
+        "decorations": {
+          "bds_plugin": 1.0,
+          "bds_split": 1.0
+        }
+      }
+    },
+    "poplar:1:natural": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.9161,
+          "bds_split": 0.85815
+        },
+        "wood_roots": {
+          "bds_plugin": 0.92415,
+          "bds_split": 0.85282
+        },
+        "canopy": {
+          "bds_plugin": 0.9161,
+          "bds_split": 0.85815
+        },
+        "decorations": {
+          "bds_plugin": 1.0,
+          "bds_split": 1.0
+        }
+      }
+    },
+    "poplar:1:meal": {
+      "bds_n": 96,
+      "plugin_n": 1024,
+      "metrics": {
+        "geometry": {
+          "bds_plugin": 0.87536,
+          "bds_split": 0.89617
+        },
+        "wood_roots": {
+          "bds_plugin": 0.89775,
+          "bds_split": 0.8536
+        },
+        "canopy": {
+          "bds_plugin": 0.87536,
+          "bds_split": 0.89617
+        },
+        "decorations": {
+          "bds_plugin": 1.0,
+          "bds_split": 1.0
+        }
+      }
+    }
+  }
+}

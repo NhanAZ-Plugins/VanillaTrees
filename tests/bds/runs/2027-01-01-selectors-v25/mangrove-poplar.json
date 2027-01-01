@@ -1,0 +1,80 @@
+{
+    "scope": "Controlled native selector comparison with eight neighboring predicted features. This does not test actual sapling interactions. Overlapping placement order and other features are not simulated.",
+    "offset": "native",
+    "results": {
+        "mangrove": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 25,
+                    "both_fail": 7
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 480,
+                "presence": {
+                    "both_grow": 408,
+                    "both_fail": 72
+                },
+                "geometry": 1,
+                "exact_geometry": 480,
+                "full": 1,
+                "exact_full": 480,
+                "wood": 1,
+                "exact_wood": 480,
+                "canopy": 1,
+                "exact_canopy": 480
+            },
+            "differences": {
+                "missing": [],
+                "extra": [],
+                "changed": [],
+                "examples": []
+            }
+        },
+        "poplar": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 480,
+                "presence": {
+                    "both_grow": 480
+                },
+                "geometry": 1,
+                "exact_geometry": 480,
+                "full": 1,
+                "exact_full": 480,
+                "wood": 1,
+                "exact_wood": 480,
+                "canopy": 1,
+                "exact_canopy": 480
+            },
+            "differences": {
+                "missing": [],
+                "extra": [],
+                "changed": [],
+                "examples": []
+            }
+        }
+    }
+}

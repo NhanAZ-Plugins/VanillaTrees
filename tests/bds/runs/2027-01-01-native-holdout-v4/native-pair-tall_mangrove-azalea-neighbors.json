@@ -1,0 +1,68 @@
+{
+    "scope": "Direct fixed-seed comparison with the eight neighboring predicted features included. Overlapping placement order and other feature types are not simulated. Bounds are clipped to the captured volume.",
+    "offset": "native",
+    "results": {
+        "tall_mangrove": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 30,
+                    "both_fail": 2
+                },
+                "geometry": 0.99945,
+                "exact_geometry": 20,
+                "full": 0.99945,
+                "exact_full": 20,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 28,
+                    "both_fail": 4
+                },
+                "geometry": 0.99951,
+                "exact_geometry": 19,
+                "full": 0.99951,
+                "exact_full": 19,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            }
+        },
+        "azalea": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            }
+        }
+    }
+}

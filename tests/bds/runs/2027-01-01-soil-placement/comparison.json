@@ -1,0 +1,1520 @@
+{
+  "scope": "BDS simulated-player placement vs Axolotl canBePlacedAt. Growth counts use up to 12 bone-meal attempts and are descriptive.",
+  "compared_cases": 216,
+  "matching_cases": 216,
+  "mismatches": [],
+  "cases": {
+    "soil_place:acacia:clay": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:acacia:coarse_dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:acacia:crimson_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:acacia:dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:acacia:dirt_with_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:acacia:farmland": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:acacia:grass_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:acacia:grass_path": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:acacia:gravel": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:acacia:moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:acacia:mud": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:acacia:muddy_mangrove_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:acacia:mycelium": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:acacia:pale_moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:acacia:podzol": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:acacia:sand": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:acacia:stone": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:acacia:warped_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:azalea:clay": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:azalea:coarse_dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:azalea:crimson_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:azalea:dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:azalea:dirt_with_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:azalea:farmland": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:azalea:grass_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:azalea:grass_path": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:azalea:gravel": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:azalea:moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:azalea:mud": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:azalea:muddy_mangrove_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:azalea:mycelium": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:azalea:pale_moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:azalea:podzol": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:azalea:sand": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:azalea:stone": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:azalea:warped_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:birch:clay": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:birch:coarse_dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:birch:crimson_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:birch:dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:birch:dirt_with_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:birch:farmland": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:birch:grass_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:birch:grass_path": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:birch:gravel": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:birch:moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:birch:mud": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:birch:muddy_mangrove_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:birch:mycelium": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:birch:pale_moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:birch:podzol": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:birch:sand": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:birch:stone": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:birch:warped_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:cherry:clay": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:cherry:coarse_dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:cherry:crimson_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:cherry:dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:cherry:dirt_with_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:cherry:farmland": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:cherry:grass_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:cherry:grass_path": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:cherry:gravel": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:cherry:moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:cherry:mud": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:cherry:muddy_mangrove_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:cherry:mycelium": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:cherry:pale_moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:cherry:podzol": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:cherry:sand": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:cherry:stone": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:cherry:warped_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:dark_oak:clay": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:dark_oak:coarse_dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:dark_oak:crimson_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:dark_oak:dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:dark_oak:dirt_with_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:dark_oak:farmland": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:dark_oak:grass_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:dark_oak:grass_path": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:dark_oak:gravel": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:dark_oak:moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:dark_oak:mud": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:dark_oak:muddy_mangrove_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:dark_oak:mycelium": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:dark_oak:pale_moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:dark_oak:podzol": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:dark_oak:sand": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:dark_oak:stone": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:dark_oak:warped_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:flowering_azalea:clay": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:flowering_azalea:coarse_dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:flowering_azalea:crimson_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:flowering_azalea:dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:flowering_azalea:dirt_with_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:flowering_azalea:farmland": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:flowering_azalea:grass_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:flowering_azalea:grass_path": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:flowering_azalea:gravel": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:flowering_azalea:moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:flowering_azalea:mud": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:flowering_azalea:muddy_mangrove_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:flowering_azalea:mycelium": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:flowering_azalea:pale_moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:flowering_azalea:podzol": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:flowering_azalea:sand": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:flowering_azalea:stone": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:flowering_azalea:warped_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:jungle:clay": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:jungle:coarse_dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:jungle:crimson_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:jungle:dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:jungle:dirt_with_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:jungle:farmland": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:jungle:grass_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:jungle:grass_path": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:jungle:gravel": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:jungle:moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:jungle:mud": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:jungle:muddy_mangrove_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:jungle:mycelium": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:jungle:pale_moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:jungle:podzol": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:jungle:sand": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:jungle:stone": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:jungle:warped_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:mangrove:clay": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:mangrove:coarse_dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:mangrove:crimson_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:mangrove:dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:mangrove:dirt_with_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:mangrove:farmland": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:mangrove:grass_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:mangrove:grass_path": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:mangrove:gravel": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:mangrove:moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:mangrove:mud": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:mangrove:muddy_mangrove_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:mangrove:mycelium": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:mangrove:pale_moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:mangrove:podzol": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:mangrove:sand": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:mangrove:stone": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:mangrove:warped_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:oak:clay": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:oak:coarse_dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:oak:crimson_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:oak:dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:oak:dirt_with_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:oak:farmland": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:oak:grass_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:oak:grass_path": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:oak:gravel": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:oak:moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:oak:mud": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:oak:muddy_mangrove_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:oak:mycelium": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:oak:pale_moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:oak:podzol": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:oak:sand": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:oak:stone": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:oak:warped_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:pale_oak:clay": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:pale_oak:coarse_dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:pale_oak:crimson_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:pale_oak:dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:pale_oak:dirt_with_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:pale_oak:farmland": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:pale_oak:grass_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:pale_oak:grass_path": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:pale_oak:gravel": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:pale_oak:moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:pale_oak:mud": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:pale_oak:muddy_mangrove_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:pale_oak:mycelium": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:pale_oak:pale_moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:pale_oak:podzol": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:pale_oak:sand": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:pale_oak:stone": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:pale_oak:warped_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:poplar:clay": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:poplar:coarse_dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:poplar:crimson_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:poplar:dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:poplar:dirt_with_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:poplar:farmland": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:poplar:grass_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:poplar:grass_path": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:poplar:gravel": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:poplar:moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:poplar:mud": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:poplar:muddy_mangrove_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:poplar:mycelium": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 1,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:poplar:pale_moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:poplar:podzol": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:poplar:sand": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:poplar:stone": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:poplar:warped_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:spruce:clay": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:spruce:coarse_dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:spruce:crimson_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:spruce:dirt": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:spruce:dirt_with_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:spruce:farmland": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:spruce:grass_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:spruce:grass_path": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:spruce:gravel": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:spruce:moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:spruce:mud": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:spruce:muddy_mangrove_roots": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:spruce:mycelium": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 1,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:spruce:pale_moss_block": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:spruce:podzol": {
+      "bds_placed": 2,
+      "bds_trials": 2,
+      "bds_grown": 2,
+      "axolotl_allowed": true,
+      "match": true
+    },
+    "soil_place:spruce:sand": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:spruce:stone": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    },
+    "soil_place:spruce:warped_nylium": {
+      "bds_placed": 0,
+      "bds_trials": 2,
+      "bds_grown": 0,
+      "axolotl_allowed": false,
+      "match": true
+    }
+  }
+}

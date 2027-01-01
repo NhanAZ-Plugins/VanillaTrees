@@ -1,0 +1,29 @@
+{
+  "scope": "Same BDS seeds and custom feature rules, different random tick speed.",
+  "results": {
+    "jungle": {
+      "added_after_disabling_ticks": {},
+      "removed": {},
+      "changed": {}
+    },
+    "jungle2": {
+      "added_after_disabling_ticks": {},
+      "removed": {
+        "v": 9
+      },
+      "changed": {}
+    },
+    "poplar": {
+      "added_after_disabling_ticks": {},
+      "removed": {},
+      "changed": {}
+    },
+    "mangrove": {
+      "added_after_disabling_ticks": {},
+      "removed": {
+        "v": 3
+      },
+      "changed": {}
+    }
+  }
+}

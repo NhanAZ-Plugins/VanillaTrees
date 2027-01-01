@@ -1,0 +1,40 @@
+Deleted stale phar cache at C:\Users\NhanAZ\AppData\Local\Temp/PocketMine-MP-phar-cache.0/PMMDA98.tmp
+Preparing PocketMine-MP.phar decompressed cache...
+Cache ready at C:\Users\NhanAZ\AppData\Local\Temp\PocketMine-MP-phar-cache.0\PMM9532.tmp.tar in 0.63s
+[01:35:06.457] [Server thread/INFO]: Loading server configuration
+[01:35:07.292] [Server thread/INFO]: Selected English (eng) as the base language
+[01:35:07.294] [Server thread/INFO]: Starting Minecraft: Bedrock Edition server version v26.70
+[01:35:07.314] [Server thread/INFO]: Online mode is enabled. The server will verify that players are authenticated to Xbox Live.
+[01:35:07.484] [Server thread/INFO]: This server is running Axolotl-PM version 5.53.0
+[01:35:07.484] [Server thread/INFO]: Axolotl-PM is distributed under the LGPL License
+[01:35:08.003] [Server thread/INFO]: Loading resource packs...
+[01:35:08.161] [Server thread/INFO]: Loading VanillaTrees v2.2.0
+[01:35:08.166] [Server thread/INFO]: Loading VanillaTreesRuntimeProbe v1.0.0
+[01:35:08.169] [Server thread/INFO]: Enabling VanillaTrees v2.2.0
+[01:35:08.752] [Server thread/INFO]: Preparing world "world"
+[01:35:08.763] [Server thread/INFO]: Enabling VanillaTreesRuntimeProbe v1.0.0
+[01:35:08.779] [Server thread/NOTICE]: NetherNet signaling is being served over plain HTTP. Consider configuring TLS certificate and key files.
+[01:35:08.803] [NetherNet thread/INFO]: Started HTTP signaling on 127.0.0.1:49571
+[01:35:08.804] [NetherNet thread/INFO]: Started LAN signaling on 0.0.0.0:7551
+[01:35:08.804] [NetherNet thread/INFO]: Started NetherNet IPC signaling
+[01:35:08.806] [Server thread/WARNING]: RakNet is deprecated and will be removed in a future release. Please use NetherNet instead.
+[01:35:08.823] [Server thread/INFO]: Minecraft network interface running on 127.0.0.1:49571
+[01:35:08.824] [Server thread/INFO]: Default game type: Survival Mode
+[01:35:08.824] [Server thread/INFO]: 
+
+- Chat on Discord: https://discord.axolotl-pm.org
+- Documentation: https://axolotl-pm.org/docs
+- Source code: https://github.com/axolotl-pm/PocketMine-MP
+- Free plugins: https://poggit.pmmp.io/plugins
+- Donations: https://patreon.com/pocketminemp
+- Translate: https://translate.axolotl-pm.org
+- Bug reporting: https://github.com/axolotl-pm/PocketMine-MP/issues
+
+[01:35:08.824] [Server thread/INFO]: Done (2.369s)! For help, type "help" or "?"
+[01:35:08.942] [Server thread/INFO]: [Memory Manager] [Cyclic Garbage Collector] Run #1 took 109.61 ms (155261 -> 265 roots, 64 cycles collected) - cumulative GC time: 109.61 ms
+[01:35:30.884] [Server thread/INFO]: [Memory Manager] [Cyclic Garbage Collector] Run #2 took 83.04 ms (34170 -> 0 roots, 0 cycles collected) - cumulative GC time: 192.65 ms
+[01:35:30.886] [Server thread/INFO]: Disabling VanillaTreesRuntimeProbe v1.0.0
+[01:35:30.886] [Server thread/INFO]: Disabling VanillaTrees v2.2.0
+[01:35:30.886] [Server thread/INFO]: Unloading world "world"
+[01:35:30.972] [Server thread/INFO]: Stopping other threads
+

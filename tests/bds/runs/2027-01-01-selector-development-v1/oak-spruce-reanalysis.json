@@ -1,0 +1,66 @@
+{
+    "scope": "Controlled native selector comparison with eight neighboring predicted features. This does not test actual sapling interactions. Overlapping placement order and other features are not simulated.",
+    "offset": "native",
+    "results": {
+        "oak": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            }
+        },
+        "spruce": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            }
+        }
+    }
+}

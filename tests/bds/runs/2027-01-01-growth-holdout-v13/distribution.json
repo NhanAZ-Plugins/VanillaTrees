@@ -1,0 +1,584 @@
+{
+  "scope": "Exploratory distribution test on successful trees. Independent samples, no seed pairing. Permutation p-values are unadjusted and do not establish equivalence.",
+  "archive": "C:\\Users\\NhanAZ\\Downloads\\axolotl-pm\\plugins\\VanillaTrees\\tests\\bds\\runs\\2027-01-01-growth-holdout-v13\\saplings.json.gz",
+  "salt": "independent-growth-v13",
+  "permutations": 999,
+  "results": {
+    "dark_oak:2:meal": {
+      "outcomes": {
+        "tree": 128
+      },
+      "per_group": 64,
+      "bds_vs_bds": {
+        "energy": 0.11858,
+        "permutation_p": 0.427
+      },
+      "bds_vs_plugin": {
+        "energy": 0.08191,
+        "permutation_p": 0.811
+      },
+      "means": {
+        "wood_height": {
+          "bds": 7.555,
+          "plugin": 7.625
+        },
+        "wood_count": {
+          "bds": 41.742,
+          "plugin": 42.25
+        },
+        "leaf_count": {
+          "bds": 115.906,
+          "plugin": 115.969
+        },
+        "horizontal_logs": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "wood_radius": {
+          "bds": 1.5,
+          "plugin": 1.484
+        },
+        "leaf_radius": {
+          "bds": 4.5,
+          "plugin": 4.5
+        },
+        "leaf_top": {
+          "bds": 8.047,
+          "plugin": 8.125
+        },
+        "wood_mean_y": {
+          "bds": 3.586,
+          "plugin": 3.62
+        },
+        "leaf_mean_y": {
+          "bds": 6.454,
+          "plugin": 6.523
+        },
+        "leaf_top_0_2": {
+          "bds": 96.703,
+          "plugin": 96.156
+        },
+        "leaf_top_3_5": {
+          "bds": 19.203,
+          "plugin": 19.812
+        },
+        "leaf_top_6_plus": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "roots": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "vines": {
+          "bds": 6.258,
+          "plugin": 8.375
+        }
+      }
+    },
+    "dark_oak:2:natural": {
+      "outcomes": {
+        "tree": 128
+      },
+      "per_group": 64,
+      "bds_vs_bds": {
+        "energy": 0.16961,
+        "permutation_p": 0.19
+      },
+      "bds_vs_plugin": {
+        "energy": 0.06638,
+        "permutation_p": 0.941
+      },
+      "means": {
+        "wood_height": {
+          "bds": 7.555,
+          "plugin": 7.625
+        },
+        "wood_count": {
+          "bds": 42.031,
+          "plugin": 42.25
+        },
+        "leaf_count": {
+          "bds": 115.773,
+          "plugin": 115.969
+        },
+        "horizontal_logs": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "wood_radius": {
+          "bds": 1.484,
+          "plugin": 1.484
+        },
+        "leaf_radius": {
+          "bds": 4.5,
+          "plugin": 4.5
+        },
+        "leaf_top": {
+          "bds": 8.109,
+          "plugin": 8.125
+        },
+        "wood_mean_y": {
+          "bds": 3.6,
+          "plugin": 3.62
+        },
+        "leaf_mean_y": {
+          "bds": 6.459,
+          "plugin": 6.523
+        },
+        "leaf_top_0_2": {
+          "bds": 94.031,
+          "plugin": 96.156
+        },
+        "leaf_top_3_5": {
+          "bds": 21.742,
+          "plugin": 19.812
+        },
+        "leaf_top_6_plus": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "roots": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "vines": {
+          "bds": 9.141,
+          "plugin": 8.375
+        }
+      }
+    },
+    "jungle:1:meal": {
+      "outcomes": {
+        "tree": 128
+      },
+      "per_group": 64,
+      "bds_vs_bds": {
+        "energy": 0.17497,
+        "permutation_p": 0.174
+      },
+      "bds_vs_plugin": {
+        "energy": 0.09719,
+        "permutation_p": 0.582
+      },
+      "means": {
+        "wood_height": {
+          "bds": 6.898,
+          "plugin": 7.422
+        },
+        "wood_count": {
+          "bds": 6.898,
+          "plugin": 7.422
+        },
+        "leaf_count": {
+          "bds": 54.914,
+          "plugin": 55.031
+        },
+        "horizontal_logs": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "wood_radius": {
+          "bds": 0.0,
+          "plugin": 0.0
+        },
+        "leaf_radius": {
+          "bds": 2.0,
+          "plugin": 2.0
+        },
+        "leaf_top": {
+          "bds": 6.898,
+          "plugin": 7.422
+        },
+        "wood_mean_y": {
+          "bds": 2.949,
+          "plugin": 3.211
+        },
+        "leaf_mean_y": {
+          "bds": 4.79,
+          "plugin": 5.312
+        },
+        "leaf_top_0_2": {
+          "bds": 33.07,
+          "plugin": 33.047
+        },
+        "leaf_top_3_5": {
+          "bds": 21.844,
+          "plugin": 21.984
+        },
+        "leaf_top_6_plus": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "roots": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "vines": {
+          "bds": 1.344,
+          "plugin": 2.562
+        }
+      }
+    },
+    "jungle:1:natural": {
+      "outcomes": {
+        "tree": 128
+      },
+      "per_group": 64,
+      "bds_vs_bds": {
+        "energy": 0.20117,
+        "permutation_p": 0.092
+      },
+      "bds_vs_plugin": {
+        "energy": 0.20329,
+        "permutation_p": 0.097
+      },
+      "means": {
+        "wood_height": {
+          "bds": 6.977,
+          "plugin": 7.422
+        },
+        "wood_count": {
+          "bds": 6.977,
+          "plugin": 7.422
+        },
+        "leaf_count": {
+          "bds": 54.938,
+          "plugin": 55.031
+        },
+        "horizontal_logs": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "wood_radius": {
+          "bds": 0.0,
+          "plugin": 0.0
+        },
+        "leaf_radius": {
+          "bds": 2.0,
+          "plugin": 2.0
+        },
+        "leaf_top": {
+          "bds": 6.977,
+          "plugin": 7.422
+        },
+        "wood_mean_y": {
+          "bds": 2.988,
+          "plugin": 3.211
+        },
+        "leaf_mean_y": {
+          "bds": 4.871,
+          "plugin": 5.312
+        },
+        "leaf_top_0_2": {
+          "bds": 33.094,
+          "plugin": 33.047
+        },
+        "leaf_top_3_5": {
+          "bds": 21.844,
+          "plugin": 21.984
+        },
+        "leaf_top_6_plus": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "roots": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "vines": {
+          "bds": 1.344,
+          "plugin": 2.562
+        }
+      }
+    },
+    "mangrove:1:meal": {
+      "outcomes": {
+        "tree": 128
+      },
+      "per_group": 64,
+      "bds_vs_bds": {
+        "energy": 0.0929,
+        "permutation_p": 0.745
+      },
+      "bds_vs_plugin": {
+        "energy": 0.09248,
+        "permutation_p": 0.775
+      },
+      "means": {
+        "wood_height": {
+          "bds": 14,
+          "plugin": 14.344
+        },
+        "wood_count": {
+          "bds": 16.164,
+          "plugin": 15.484
+        },
+        "leaf_count": {
+          "bds": 283.016,
+          "plugin": 270.594
+        },
+        "horizontal_logs": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "wood_radius": {
+          "bds": 3.266,
+          "plugin": 3.219
+        },
+        "leaf_radius": {
+          "bds": 5.266,
+          "plugin": 5.219
+        },
+        "leaf_top": {
+          "bds": 15,
+          "plugin": 15.344
+        },
+        "wood_mean_y": {
+          "bds": 9.171,
+          "plugin": 9.609
+        },
+        "leaf_mean_y": {
+          "bds": 10.798,
+          "plugin": 11.248
+        },
+        "leaf_top_0_2": {
+          "bds": 70.734,
+          "plugin": 71.016
+        },
+        "leaf_top_3_5": {
+          "bds": 97.586,
+          "plugin": 92.344
+        },
+        "leaf_top_6_plus": {
+          "bds": 114.695,
+          "plugin": 107.234
+        },
+        "roots": {
+          "bds": 35.188,
+          "plugin": 38.062
+        },
+        "vines": {
+          "bds": 209.719,
+          "plugin": 208.641
+        }
+      }
+    },
+    "mangrove:1:natural": {
+      "outcomes": {
+        "tree": 128
+      },
+      "per_group": 64,
+      "bds_vs_bds": {
+        "energy": 0.05906,
+        "permutation_p": 0.989
+      },
+      "bds_vs_plugin": {
+        "energy": 0.1024,
+        "permutation_p": 0.682
+      },
+      "means": {
+        "wood_height": {
+          "bds": 13.977,
+          "plugin": 14.344
+        },
+        "wood_count": {
+          "bds": 15.547,
+          "plugin": 15.484
+        },
+        "leaf_count": {
+          "bds": 271.625,
+          "plugin": 270.594
+        },
+        "horizontal_logs": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "wood_radius": {
+          "bds": 3.25,
+          "plugin": 3.219
+        },
+        "leaf_radius": {
+          "bds": 5.25,
+          "plugin": 5.219
+        },
+        "leaf_top": {
+          "bds": 14.977,
+          "plugin": 15.344
+        },
+        "wood_mean_y": {
+          "bds": 9.139,
+          "plugin": 9.609
+        },
+        "leaf_mean_y": {
+          "bds": 10.657,
+          "plugin": 11.248
+        },
+        "leaf_top_0_2": {
+          "bds": 67.023,
+          "plugin": 71.016
+        },
+        "leaf_top_3_5": {
+          "bds": 90.078,
+          "plugin": 92.344
+        },
+        "leaf_top_6_plus": {
+          "bds": 114.523,
+          "plugin": 107.234
+        },
+        "roots": {
+          "bds": 35.953,
+          "plugin": 38.062
+        },
+        "vines": {
+          "bds": 198.742,
+          "plugin": 208.641
+        }
+      }
+    },
+    "pale_oak:2:meal": {
+      "outcomes": {
+        "tree": 128
+      },
+      "per_group": 64,
+      "bds_vs_bds": {
+        "energy": 0.06031,
+        "permutation_p": 0.868
+      },
+      "bds_vs_plugin": {
+        "energy": 0.06082,
+        "permutation_p": 0.881
+      },
+      "means": {
+        "wood_height": {
+          "bds": 7.422,
+          "plugin": 7.594
+        },
+        "wood_count": {
+          "bds": 42.031,
+          "plugin": 41.609
+        },
+        "leaf_count": {
+          "bds": 118.414,
+          "plugin": 118.109
+        },
+        "horizontal_logs": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "wood_radius": {
+          "bds": 1.5,
+          "plugin": 1.5
+        },
+        "leaf_radius": {
+          "bds": 4.5,
+          "plugin": 4.5
+        },
+        "leaf_top": {
+          "bds": 7.984,
+          "plugin": 8.109
+        },
+        "wood_mean_y": {
+          "bds": 3.499,
+          "plugin": 3.603
+        },
+        "leaf_mean_y": {
+          "bds": 6.318,
+          "plugin": 6.487
+        },
+        "leaf_top_0_2": {
+          "bds": 95.227,
+          "plugin": 97.109
+        },
+        "leaf_top_3_5": {
+          "bds": 23.188,
+          "plugin": 21
+        },
+        "leaf_top_6_plus": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "roots": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "vines": {
+          "bds": 0,
+          "plugin": 0
+        }
+      }
+    },
+    "pale_oak:2:natural": {
+      "outcomes": {
+        "tree": 128
+      },
+      "per_group": 64,
+      "bds_vs_bds": {
+        "energy": 0.08258,
+        "permutation_p": 0.75
+      },
+      "bds_vs_plugin": {
+        "energy": 0.0809,
+        "permutation_p": 0.677
+      },
+      "means": {
+        "wood_height": {
+          "bds": 7.586,
+          "plugin": 7.594
+        },
+        "wood_count": {
+          "bds": 42.688,
+          "plugin": 41.609
+        },
+        "leaf_count": {
+          "bds": 118.164,
+          "plugin": 118.109
+        },
+        "horizontal_logs": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "wood_radius": {
+          "bds": 1.484,
+          "plugin": 1.5
+        },
+        "leaf_radius": {
+          "bds": 4.5,
+          "plugin": 4.5
+        },
+        "leaf_top": {
+          "bds": 8.117,
+          "plugin": 8.109
+        },
+        "wood_mean_y": {
+          "bds": 3.611,
+          "plugin": 3.603
+        },
+        "leaf_mean_y": {
+          "bds": 6.481,
+          "plugin": 6.487
+        },
+        "leaf_top_0_2": {
+          "bds": 96.547,
+          "plugin": 97.109
+        },
+        "leaf_top_3_5": {
+          "bds": 21.617,
+          "plugin": 21
+        },
+        "leaf_top_6_plus": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "roots": {
+          "bds": 0,
+          "plugin": 0
+        },
+        "vines": {
+          "bds": 0,
+          "plugin": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5459 @@
+{
+  "source": "BDS bone-meal growth and obstruction probe",
+  "rows": [
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "method": "placed",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "method": "setType",
+        "repeat": 0,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "method": "placed",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": false,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          }
+        ],
+        "final": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "method": "setType",
+        "repeat": 0,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          }
+        ],
+        "final": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "method": "placed",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": false,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "method": "setType",
+        "repeat": 0,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "dirt_with_roots",
+        "method": "placed",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "dirt_with_roots",
+        "method": "setType",
+        "repeat": 0,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "method": "placed",
+        "repeat": 1,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "method": "setType",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "method": "placed",
+        "repeat": 1,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          }
+        ],
+        "final": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "method": "setType",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          }
+        ],
+        "final": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "method": "placed",
+        "repeat": 1,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "method": "setType",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_roots",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:mangrove_roots",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "dirt_with_roots",
+        "method": "placed",
+        "repeat": 1,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "dirt_with_roots",
+        "method": "setType",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "method": "placed",
+        "repeat": 2,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "method": "setType",
+        "repeat": 2,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "method": "placed",
+        "repeat": 2,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": false,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          }
+        ],
+        "final": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "method": "setType",
+        "repeat": 2,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          }
+        ],
+        "final": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "method": "placed",
+        "repeat": 2,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": false,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "method": "setType",
+        "repeat": 2,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "dirt_with_roots",
+        "method": "placed",
+        "repeat": 2,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "dirt_with_roots",
+        "method": "setType",
+        "repeat": 2,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "method": "placed",
+        "repeat": 3,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "method": "setType",
+        "repeat": 3,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "method": "placed",
+        "repeat": 3,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "initial": {
+          "type": "minecraft:air",
+          "states": {}
+        },
+        "actions": [],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "method": "setType",
+        "repeat": 3,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          }
+        ],
+        "final": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "method": "placed",
+        "repeat": 3,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "method": "setType",
+        "repeat": 3,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "dirt_with_roots",
+        "method": "placed",
+        "repeat": 3,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "dirt_with_roots",
+        "method": "setType",
+        "repeat": 3,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "initial": {
+          "type": "minecraft:mangrove_propagule",
+          "states": {
+            "hanging": false,
+            "propagule_stage": 0
+          }
+        },
+        "actions": [
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            }
+          },
+          {
+            "before": {
+              "type": "minecraft:mangrove_propagule",
+              "states": {
+                "hanging": false,
+                "propagule_stage": 0
+              }
+            },
+            "used": true,
+            "after": {
+              "type": "minecraft:air",
+              "states": {}
+            }
+          }
+        ],
+        "done": true,
+        "final": {
+          "type": "minecraft:air",
+          "states": {}
+        }
+      }
+    ],
+    [
+      "DONE",
+      {
+        "jobs": 32
+      }
+    ]
+  ],
+  "script_sha256": "b13188d8459ae8245ca53b1e0866b1b0b64ee57ab10bac4a56dd06394514c9ae"
+}

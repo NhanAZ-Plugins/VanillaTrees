@@ -1,0 +1,2346 @@
+{
+  "scope": "Independent successful trees. Marginal distances do not establish equivalence or seed parity.",
+  "salt": "growth-marginals-v1",
+  "results": {
+    "acacia:1:natural": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.10742,
+          "wasserstein": 0.31055,
+          "bds_mean": 6.7812,
+          "plugin_mean": 7.0254
+        },
+        "wood_count": {
+          "ks": 0.06836,
+          "wasserstein": 0.19336,
+          "bds_mean": 8.5312,
+          "plugin_mean": 8.377
+        },
+        "leaf_count": {
+          "ks": 0.1875,
+          "wasserstein": 4.70703,
+          "bds_mean": 78.6562,
+          "plugin_mean": 73.9492
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.11719,
+          "wasserstein": 0.21875,
+          "bds_mean": 2.25,
+          "plugin_mean": 2.0312
+        },
+        "leaf_radius": {
+          "ks": 0.0918,
+          "wasserstein": 0.10547,
+          "bds_mean": 4.8125,
+          "plugin_mean": 4.7344
+        },
+        "leaf_top": {
+          "ks": 0.10742,
+          "wasserstein": 0.31055,
+          "bds_mean": 6.7812,
+          "plugin_mean": 7.0254
+        },
+        "wood_mean_y": {
+          "ks": 0.10352,
+          "wasserstein": 0.12657,
+          "bds_mean": 3.0023,
+          "plugin_mean": 3.1091
+        },
+        "leaf_mean_y": {
+          "ks": 0.16992,
+          "wasserstein": 0.32977,
+          "bds_mean": 5.5209,
+          "plugin_mean": 5.8283
+        },
+        "leaf_top_0_2": {
+          "ks": 0.19727,
+          "wasserstein": 2.53516,
+          "bds_mean": 66,
+          "plugin_mean": 63.4648
+        },
+        "leaf_top_3_5": {
+          "ks": 0.14453,
+          "wasserstein": 2.82227,
+          "bds_mean": 12.6562,
+          "plugin_mean": 10.0762
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.02148,
+          "wasserstein": 0.4082,
+          "bds_mean": 0,
+          "plugin_mean": 0.4082
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    },
+    "acacia:1:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.06445,
+          "wasserstein": 0.19336,
+          "bds_mean": 7.1875,
+          "plugin_mean": 7.0254
+        },
+        "wood_count": {
+          "ks": 0.12305,
+          "wasserstein": 0.43555,
+          "bds_mean": 8.75,
+          "plugin_mean": 8.377
+        },
+        "leaf_count": {
+          "ks": 0.09375,
+          "wasserstein": 1.27344,
+          "bds_mean": 73.9062,
+          "plugin_mean": 73.9492
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.05469,
+          "wasserstein": 0.07812,
+          "bds_mean": 2.0,
+          "plugin_mean": 2.0312
+        },
+        "leaf_radius": {
+          "ks": 0.06445,
+          "wasserstein": 0.10938,
+          "bds_mean": 4.625,
+          "plugin_mean": 4.7344
+        },
+        "leaf_top": {
+          "ks": 0.06445,
+          "wasserstein": 0.19336,
+          "bds_mean": 7.1875,
+          "plugin_mean": 7.0254
+        },
+        "wood_mean_y": {
+          "ks": 0.13281,
+          "wasserstein": 0.15198,
+          "bds_mean": 3.2517,
+          "plugin_mean": 3.1091
+        },
+        "leaf_mean_y": {
+          "ks": 0.12891,
+          "wasserstein": 0.20776,
+          "bds_mean": 6.0296,
+          "plugin_mean": 5.8283
+        },
+        "leaf_top_0_2": {
+          "ks": 0.13477,
+          "wasserstein": 1.83203,
+          "bds_mean": 65.0938,
+          "plugin_mean": 63.4648
+        },
+        "leaf_top_3_5": {
+          "ks": 0.06445,
+          "wasserstein": 1.26367,
+          "bds_mean": 8.8125,
+          "plugin_mean": 10.0762
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.02148,
+          "wasserstein": 0.4082,
+          "bds_mean": 0,
+          "plugin_mean": 0.4082
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    },
+    "azalea:1:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.09766,
+          "wasserstein": 0.09766,
+          "bds_mean": 4.5938,
+          "plugin_mean": 4.4961
+        },
+        "wood_count": {
+          "ks": 0.09766,
+          "wasserstein": 0.09766,
+          "bds_mean": 5.5938,
+          "plugin_mean": 5.4961
+        },
+        "leaf_count": {
+          "ks": 0.18164,
+          "wasserstein": 2.5918,
+          "bds_mean": 59.6562,
+          "plugin_mean": 57.2871
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 3.0,
+          "plugin_mean": 3.0
+        },
+        "leaf_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 5.0,
+          "plugin_mean": 5.0
+        },
+        "leaf_top": {
+          "ks": 0.09766,
+          "wasserstein": 0.09766,
+          "bds_mean": 4.5938,
+          "plugin_mean": 4.4961
+        },
+        "wood_mean_y": {
+          "ks": 0.09766,
+          "wasserstein": 0.05208,
+          "bds_mean": 2.1167,
+          "plugin_mean": 2.0646
+        },
+        "leaf_mean_y": {
+          "ks": 0.14062,
+          "wasserstein": 0.07364,
+          "bds_mean": 3.3868,
+          "plugin_mean": 3.3288
+        },
+        "leaf_top_0_2": {
+          "ks": 0.21094,
+          "wasserstein": 1.72461,
+          "bds_mean": 54.625,
+          "plugin_mean": 53.0176
+        },
+        "leaf_top_3_5": {
+          "ks": 0.12695,
+          "wasserstein": 0.83203,
+          "bds_mean": 5.0312,
+          "plugin_mean": 4.2695
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 1,
+          "plugin_mean": 1
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    },
+    "birch:1:natural": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.14258,
+          "wasserstein": 0.18359,
+          "bds_mean": 6.0938,
+          "plugin_mean": 5.9922
+        },
+        "wood_count": {
+          "ks": 0.14258,
+          "wasserstein": 0.18359,
+          "bds_mean": 6.0938,
+          "plugin_mean": 5.9922
+        },
+        "leaf_count": {
+          "ks": 0.10352,
+          "wasserstein": 0.26172,
+          "bds_mean": 55.2812,
+          "plugin_mean": 55.0508
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0.0,
+          "plugin_mean": 0.0
+        },
+        "leaf_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 2.0,
+          "plugin_mean": 2.0
+        },
+        "leaf_top": {
+          "ks": 0.14258,
+          "wasserstein": 0.18359,
+          "bds_mean": 6.0938,
+          "plugin_mean": 5.9922
+        },
+        "wood_mean_y": {
+          "ks": 0.14258,
+          "wasserstein": 0.0918,
+          "bds_mean": 2.5469,
+          "plugin_mean": 2.4961
+        },
+        "leaf_mean_y": {
+          "ks": 0.16016,
+          "wasserstein": 0.18294,
+          "bds_mean": 3.9859,
+          "plugin_mean": 3.8841
+        },
+        "leaf_top_0_2": {
+          "ks": 0.11133,
+          "wasserstein": 0.32617,
+          "bds_mean": 33.2812,
+          "plugin_mean": 33.0684
+        },
+        "leaf_top_3_5": {
+          "ks": 0.0625,
+          "wasserstein": 0.12695,
+          "bds_mean": 22,
+          "plugin_mean": 21.9824
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    },
+    "birch:1:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.08008,
+          "wasserstein": 0.08984,
+          "bds_mean": 6.0625,
+          "plugin_mean": 5.9922
+        },
+        "wood_count": {
+          "ks": 0.08008,
+          "wasserstein": 0.08984,
+          "bds_mean": 6.0625,
+          "plugin_mean": 5.9922
+        },
+        "leaf_count": {
+          "ks": 0.14453,
+          "wasserstein": 0.33984,
+          "bds_mean": 55.3438,
+          "plugin_mean": 55.0508
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0.0,
+          "plugin_mean": 0.0
+        },
+        "leaf_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 2.0,
+          "plugin_mean": 2.0
+        },
+        "leaf_top": {
+          "ks": 0.08008,
+          "wasserstein": 0.08984,
+          "bds_mean": 6.0625,
+          "plugin_mean": 5.9922
+        },
+        "wood_mean_y": {
+          "ks": 0.08008,
+          "wasserstein": 0.04492,
+          "bds_mean": 2.5312,
+          "plugin_mean": 2.4961
+        },
+        "leaf_mean_y": {
+          "ks": 0.12305,
+          "wasserstein": 0.09533,
+          "bds_mean": 3.9558,
+          "plugin_mean": 3.8841
+        },
+        "leaf_top_0_2": {
+          "ks": 0.23633,
+          "wasserstein": 0.42383,
+          "bds_mean": 33.4062,
+          "plugin_mean": 33.0684
+        },
+        "leaf_top_3_5": {
+          "ks": 0.04688,
+          "wasserstein": 0.0918,
+          "bds_mean": 21.9375,
+          "plugin_mean": 21.9824
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    },
+    "cherry:1:natural": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.06445,
+          "wasserstein": 0.11328,
+          "bds_mean": 7.3438,
+          "plugin_mean": 7.2305
+        },
+        "wood_count": {
+          "ks": 0.11523,
+          "wasserstein": 0.9375,
+          "bds_mean": 17.0625,
+          "plugin_mean": 16.125
+        },
+        "leaf_count": {
+          "ks": 0.13281,
+          "wasserstein": 11.87695,
+          "bds_mean": 254.5312,
+          "plugin_mean": 242.9902
+        },
+        "horizontal_logs": {
+          "ks": 0.10742,
+          "wasserstein": 0.4707,
+          "bds_mean": 6.375,
+          "plugin_mean": 5.9043
+        },
+        "wood_radius": {
+          "ks": 0.10742,
+          "wasserstein": 0.22461,
+          "bds_mean": 4.0625,
+          "plugin_mean": 3.8379
+        },
+        "leaf_radius": {
+          "ks": 0.10742,
+          "wasserstein": 0.22461,
+          "bds_mean": 7.0625,
+          "plugin_mean": 6.8379
+        },
+        "leaf_top": {
+          "ks": 0.06445,
+          "wasserstein": 0.11328,
+          "bds_mean": 9.3438,
+          "plugin_mean": 9.2305
+        },
+        "wood_mean_y": {
+          "ks": 0.17773,
+          "wasserstein": 0.10565,
+          "bds_mean": 3.6933,
+          "plugin_mean": 3.5916
+        },
+        "leaf_mean_y": {
+          "ks": 0.14062,
+          "wasserstein": 0.10655,
+          "bds_mean": 6.712,
+          "plugin_mean": 6.6074
+        },
+        "leaf_top_0_2": {
+          "ks": 0.0957,
+          "wasserstein": 4.78906,
+          "bds_mean": 115.7188,
+          "plugin_mean": 111.1172
+        },
+        "leaf_top_3_5": {
+          "ks": 0.08984,
+          "wasserstein": 7.26758,
+          "bds_mean": 135.75,
+          "plugin_mean": 129.0215
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.07812,
+          "wasserstein": 0.48828,
+          "bds_mean": 3.0625,
+          "plugin_mean": 2.8516
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    },
+    "cherry:1:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.06055,
+          "wasserstein": 0.07812,
+          "bds_mean": 7.1875,
+          "plugin_mean": 7.2305
+        },
+        "wood_count": {
+          "ks": 0.10938,
+          "wasserstein": 0.79297,
+          "bds_mean": 15.375,
+          "plugin_mean": 16.125
+        },
+        "leaf_count": {
+          "ks": 0.14453,
+          "wasserstein": 14.89648,
+          "bds_mean": 228.125,
+          "plugin_mean": 242.9902
+        },
+        "horizontal_logs": {
+          "ks": 0.0918,
+          "wasserstein": 0.43555,
+          "bds_mean": 5.5625,
+          "plugin_mean": 5.9043
+        },
+        "wood_radius": {
+          "ks": 0.08008,
+          "wasserstein": 0.11914,
+          "bds_mean": 3.7188,
+          "plugin_mean": 3.8379
+        },
+        "leaf_radius": {
+          "ks": 0.08008,
+          "wasserstein": 0.11914,
+          "bds_mean": 6.7188,
+          "plugin_mean": 6.8379
+        },
+        "leaf_top": {
+          "ks": 0.06055,
+          "wasserstein": 0.07812,
+          "bds_mean": 9.1875,
+          "plugin_mean": 9.2305
+        },
+        "wood_mean_y": {
+          "ks": 0.12305,
+          "wasserstein": 0.06904,
+          "bds_mean": 3.5524,
+          "plugin_mean": 3.5916
+        },
+        "leaf_mean_y": {
+          "ks": 0.11328,
+          "wasserstein": 0.0788,
+          "bds_mean": 6.582,
+          "plugin_mean": 6.6074
+        },
+        "leaf_top_0_2": {
+          "ks": 0.12695,
+          "wasserstein": 6.11328,
+          "bds_mean": 105.0625,
+          "plugin_mean": 111.1172
+        },
+        "leaf_top_3_5": {
+          "ks": 0.10938,
+          "wasserstein": 8.32227,
+          "bds_mean": 120.8125,
+          "plugin_mean": 129.0215
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.14062,
+          "wasserstein": 0.62109,
+          "bds_mean": 2.25,
+          "plugin_mean": 2.8516
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    },
+    "dark_oak:2:natural": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.02539,
+          "wasserstein": 0.06055,
+          "bds_mean": 7.5,
+          "plugin_mean": 7.5098
+        },
+        "wood_count": {
+          "ks": 0.14453,
+          "wasserstein": 1.42773,
+          "bds_mean": 41.3125,
+          "plugin_mean": 41.8105
+        },
+        "leaf_count": {
+          "ks": 0.15234,
+          "wasserstein": 1.58203,
+          "bds_mean": 115,
+          "plugin_mean": 115.9258
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.02539,
+          "wasserstein": 0.02539,
+          "bds_mean": 1.4688,
+          "plugin_mean": 1.4941
+        },
+        "leaf_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 4.5,
+          "plugin_mean": 4.5
+        },
+        "leaf_top": {
+          "ks": 0.08594,
+          "wasserstein": 0.21094,
+          "bds_mean": 8.0938,
+          "plugin_mean": 7.9727
+        },
+        "wood_mean_y": {
+          "ks": 0.08984,
+          "wasserstein": 0.04955,
+          "bds_mean": 3.5393,
+          "plugin_mean": 3.5583
+        },
+        "leaf_mean_y": {
+          "ks": 0.12109,
+          "wasserstein": 0.08118,
+          "bds_mean": 6.4124,
+          "plugin_mean": 6.4054
+        },
+        "leaf_top_0_2": {
+          "ks": 0.23242,
+          "wasserstein": 6.05859,
+          "bds_mean": 91.5,
+          "plugin_mean": 97.4922
+        },
+        "leaf_top_3_5": {
+          "ks": 0.13281,
+          "wasserstein": 5.09766,
+          "bds_mean": 23.5,
+          "plugin_mean": 18.4336
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.08008,
+          "wasserstein": 3.26172,
+          "bds_mean": 10,
+          "plugin_mean": 7.6953
+        }
+      }
+    },
+    "dark_oak:2:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.13086,
+          "wasserstein": 0.24023,
+          "bds_mean": 7.4375,
+          "plugin_mean": 7.5098
+        },
+        "wood_count": {
+          "ks": 0.10547,
+          "wasserstein": 0.9668,
+          "bds_mean": 42.1875,
+          "plugin_mean": 41.8105
+        },
+        "leaf_count": {
+          "ks": 0.16016,
+          "wasserstein": 1.45312,
+          "bds_mean": 117.2812,
+          "plugin_mean": 115.9258
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.00586,
+          "wasserstein": 0.00586,
+          "bds_mean": 1.5,
+          "plugin_mean": 1.4941
+        },
+        "leaf_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 4.5,
+          "plugin_mean": 4.5
+        },
+        "leaf_top": {
+          "ks": 0.06055,
+          "wasserstein": 0.14844,
+          "bds_mean": 7.9688,
+          "plugin_mean": 7.9727
+        },
+        "wood_mean_y": {
+          "ks": 0.1543,
+          "wasserstein": 0.14028,
+          "bds_mean": 3.5179,
+          "plugin_mean": 3.5583
+        },
+        "leaf_mean_y": {
+          "ks": 0.15039,
+          "wasserstein": 0.23716,
+          "bds_mean": 6.3324,
+          "plugin_mean": 6.4054
+        },
+        "leaf_top_0_2": {
+          "ks": 0.10547,
+          "wasserstein": 3.28516,
+          "bds_mean": 95.25,
+          "plugin_mean": 97.4922
+        },
+        "leaf_top_3_5": {
+          "ks": 0.14258,
+          "wasserstein": 3.62891,
+          "bds_mean": 22.0312,
+          "plugin_mean": 18.4336
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.09766,
+          "wasserstein": 3.78906,
+          "bds_mean": 3.9062,
+          "plugin_mean": 7.6953
+        }
+      }
+    },
+    "flowering_azalea:1:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.05469,
+          "wasserstein": 0.05469,
+          "bds_mean": 4.4375,
+          "plugin_mean": 4.4922
+        },
+        "wood_count": {
+          "ks": 0.05469,
+          "wasserstein": 0.05469,
+          "bds_mean": 5.4375,
+          "plugin_mean": 5.4922
+        },
+        "leaf_count": {
+          "ks": 0.09766,
+          "wasserstein": 1.01953,
+          "bds_mean": 56.4062,
+          "plugin_mean": 56.957
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 3.0,
+          "plugin_mean": 3.0
+        },
+        "leaf_radius": {
+          "ks": 0.00586,
+          "wasserstein": 0.00586,
+          "bds_mean": 5.0,
+          "plugin_mean": 4.9941
+        },
+        "leaf_top": {
+          "ks": 0.05469,
+          "wasserstein": 0.05469,
+          "bds_mean": 4.4375,
+          "plugin_mean": 4.4922
+        },
+        "wood_mean_y": {
+          "ks": 0.05469,
+          "wasserstein": 0.02917,
+          "bds_mean": 2.0333,
+          "plugin_mean": 2.0625
+        },
+        "leaf_mean_y": {
+          "ks": 0.12891,
+          "wasserstein": 0.04049,
+          "bds_mean": 3.3017,
+          "plugin_mean": 3.3254
+        },
+        "leaf_top_0_2": {
+          "ks": 0.10742,
+          "wasserstein": 0.64648,
+          "bds_mean": 52.6562,
+          "plugin_mean": 52.6934
+        },
+        "leaf_top_3_5": {
+          "ks": 0.08008,
+          "wasserstein": 0.58398,
+          "bds_mean": 3.75,
+          "plugin_mean": 4.2637
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 1,
+          "plugin_mean": 1
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    },
+    "jungle:1:natural": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.04492,
+          "wasserstein": 0.14648,
+          "bds_mean": 6.9688,
+          "plugin_mean": 7.0684
+        },
+        "wood_count": {
+          "ks": 0.04492,
+          "wasserstein": 0.14648,
+          "bds_mean": 6.9688,
+          "plugin_mean": 7.0684
+        },
+        "leaf_count": {
+          "ks": 0.0957,
+          "wasserstein": 0.24414,
+          "bds_mean": 54.875,
+          "plugin_mean": 55.1191
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0.0,
+          "plugin_mean": 0.0
+        },
+        "leaf_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 2.0,
+          "plugin_mean": 2.0
+        },
+        "leaf_top": {
+          "ks": 0.04492,
+          "wasserstein": 0.14648,
+          "bds_mean": 6.9688,
+          "plugin_mean": 7.0684
+        },
+        "wood_mean_y": {
+          "ks": 0.04492,
+          "wasserstein": 0.07324,
+          "bds_mean": 2.9844,
+          "plugin_mean": 3.0342
+        },
+        "leaf_mean_y": {
+          "ks": 0.08008,
+          "wasserstein": 0.15313,
+          "bds_mean": 4.8525,
+          "plugin_mean": 4.9587
+        },
+        "leaf_top_0_2": {
+          "ks": 0.14258,
+          "wasserstein": 0.36719,
+          "bds_mean": 32.7188,
+          "plugin_mean": 33.082
+        },
+        "leaf_top_3_5": {
+          "ks": 0.13086,
+          "wasserstein": 0.20508,
+          "bds_mean": 22.1562,
+          "plugin_mean": 22.0371
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.07812,
+          "wasserstein": 1.4375,
+          "bds_mean": 0.5,
+          "plugin_mean": 1.9375
+        }
+      }
+    },
+    "jungle:1:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.11133,
+          "wasserstein": 0.37695,
+          "bds_mean": 7.375,
+          "plugin_mean": 7.0684
+        },
+        "wood_count": {
+          "ks": 0.11133,
+          "wasserstein": 0.37695,
+          "bds_mean": 7.375,
+          "plugin_mean": 7.0684
+        },
+        "leaf_count": {
+          "ks": 0.18945,
+          "wasserstein": 0.61914,
+          "bds_mean": 54.5312,
+          "plugin_mean": 55.1191
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0.0,
+          "plugin_mean": 0.0
+        },
+        "leaf_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 2.0,
+          "plugin_mean": 2.0
+        },
+        "leaf_top": {
+          "ks": 0.11133,
+          "wasserstein": 0.37695,
+          "bds_mean": 7.375,
+          "plugin_mean": 7.0684
+        },
+        "wood_mean_y": {
+          "ks": 0.11133,
+          "wasserstein": 0.18848,
+          "bds_mean": 3.1875,
+          "plugin_mean": 3.0342
+        },
+        "leaf_mean_y": {
+          "ks": 0.14258,
+          "wasserstein": 0.3739,
+          "bds_mean": 5.2637,
+          "plugin_mean": 4.9587
+        },
+        "leaf_top_0_2": {
+          "ks": 0.17383,
+          "wasserstein": 0.42969,
+          "bds_mean": 32.6562,
+          "plugin_mean": 33.082
+        },
+        "leaf_top_3_5": {
+          "ks": 0.15039,
+          "wasserstein": 0.19336,
+          "bds_mean": 21.875,
+          "plugin_mean": 22.0371
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0625,
+          "wasserstein": 1.0625,
+          "bds_mean": 0.875,
+          "plugin_mean": 1.9375
+        }
+      }
+    },
+    "jungle:2:natural": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.24609,
+          "wasserstein": 1.97461,
+          "bds_mean": 22.6562,
+          "plugin_mean": 20.6816
+        },
+        "wood_count": {
+          "ks": 0.24805,
+          "wasserstein": 8.62305,
+          "bds_mean": 95.875,
+          "plugin_mean": 87.4473
+        },
+        "leaf_count": {
+          "ks": 0.14648,
+          "wasserstein": 10.4668,
+          "bds_mean": 288.4688,
+          "plugin_mean": 282.1387
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.01953,
+          "wasserstein": 0.0332,
+          "bds_mean": 3.8125,
+          "plugin_mean": 3.8301
+        },
+        "leaf_radius": {
+          "ks": 0.0918,
+          "wasserstein": 0.125,
+          "bds_mean": 6.625,
+          "plugin_mean": 6.5
+        },
+        "leaf_top": {
+          "ks": 0.24609,
+          "wasserstein": 1.97461,
+          "bds_mean": 22.6562,
+          "plugin_mean": 20.6816
+        },
+        "wood_mean_y": {
+          "ks": 0.25781,
+          "wasserstein": 1.05953,
+          "bds_mean": 10.8372,
+          "plugin_mean": 9.7836
+        },
+        "leaf_mean_y": {
+          "ks": 0.24219,
+          "wasserstein": 1.8424,
+          "bds_mean": 19.7486,
+          "plugin_mean": 17.9106
+        },
+        "leaf_top_0_2": {
+          "ks": 0.00195,
+          "wasserstein": 0.00195,
+          "bds_mean": 211.0312,
+          "plugin_mean": 211.0293
+        },
+        "leaf_top_3_5": {
+          "ks": 0.14844,
+          "wasserstein": 3.98242,
+          "bds_mean": 25.125,
+          "plugin_mean": 21.1465
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.15234,
+          "wasserstein": 7.81055,
+          "bds_mean": 52.3125,
+          "plugin_mean": 49.9629
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.18359,
+          "wasserstein": 4.25,
+          "bds_mean": 46.0312,
+          "plugin_mean": 42.0742
+        }
+      }
+    },
+    "jungle:2:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.12109,
+          "wasserstein": 0.86133,
+          "bds_mean": 20.875,
+          "plugin_mean": 20.6816
+        },
+        "wood_count": {
+          "ks": 0.0957,
+          "wasserstein": 3.61914,
+          "bds_mean": 88.5,
+          "plugin_mean": 87.4473
+        },
+        "leaf_count": {
+          "ks": 0.11914,
+          "wasserstein": 6.31055,
+          "bds_mean": 278.8438,
+          "plugin_mean": 282.1387
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.0625,
+          "wasserstein": 0.15039,
+          "bds_mean": 3.9062,
+          "plugin_mean": 3.8301
+        },
+        "leaf_radius": {
+          "ks": 0.0918,
+          "wasserstein": 0.15625,
+          "bds_mean": 6.6562,
+          "plugin_mean": 6.5
+        },
+        "leaf_top": {
+          "ks": 0.12109,
+          "wasserstein": 0.86133,
+          "bds_mean": 20.875,
+          "plugin_mean": 20.6816
+        },
+        "wood_mean_y": {
+          "ks": 0.13477,
+          "wasserstein": 0.47268,
+          "bds_mean": 9.9172,
+          "plugin_mean": 9.7836
+        },
+        "leaf_mean_y": {
+          "ks": 0.12695,
+          "wasserstein": 0.81753,
+          "bds_mean": 18.133,
+          "plugin_mean": 17.9106
+        },
+        "leaf_top_0_2": {
+          "ks": 0.00195,
+          "wasserstein": 0.00195,
+          "bds_mean": 211.0312,
+          "plugin_mean": 211.0293
+        },
+        "leaf_top_3_5": {
+          "ks": 0.14453,
+          "wasserstein": 3.37305,
+          "bds_mean": 20.2188,
+          "plugin_mean": 21.1465
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.0918,
+          "wasserstein": 5.16992,
+          "bds_mean": 47.5938,
+          "plugin_mean": 49.9629
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.14062,
+          "wasserstein": 3.41797,
+          "bds_mean": 43.6562,
+          "plugin_mean": 42.0742
+        }
+      }
+    },
+    "mangrove:1:natural": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.09766,
+          "wasserstein": 0.87305,
+          "bds_mean": 14.5312,
+          "plugin_mean": 14.7598
+        },
+        "wood_count": {
+          "ks": 0.08789,
+          "wasserstein": 1.11328,
+          "bds_mean": 16.5,
+          "plugin_mean": 17.2734
+        },
+        "leaf_count": {
+          "ks": 0.12695,
+          "wasserstein": 25.93945,
+          "bds_mean": 293.5312,
+          "plugin_mean": 304.3418
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.05664,
+          "wasserstein": 0.20508,
+          "bds_mean": 3.5938,
+          "plugin_mean": 3.5879
+        },
+        "leaf_radius": {
+          "ks": 0.05664,
+          "wasserstein": 0.20508,
+          "bds_mean": 5.5938,
+          "plugin_mean": 5.5879
+        },
+        "leaf_top": {
+          "ks": 0.09766,
+          "wasserstein": 0.87305,
+          "bds_mean": 15.5312,
+          "plugin_mean": 15.7598
+        },
+        "wood_mean_y": {
+          "ks": 0.13672,
+          "wasserstein": 0.56408,
+          "bds_mean": 9.2833,
+          "plugin_mean": 9.6346
+        },
+        "leaf_mean_y": {
+          "ks": 0.12305,
+          "wasserstein": 0.63188,
+          "bds_mean": 10.716,
+          "plugin_mean": 11.168
+        },
+        "leaf_top_0_2": {
+          "ks": 0.13867,
+          "wasserstein": 4.37305,
+          "bds_mean": 69.2812,
+          "plugin_mean": 70.4824
+        },
+        "leaf_top_3_5": {
+          "ks": 0.25195,
+          "wasserstein": 14.66992,
+          "bds_mean": 91.1875,
+          "plugin_mean": 98.6309
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.08789,
+          "wasserstein": 11.8418,
+          "bds_mean": 133.0625,
+          "plugin_mean": 135.2285
+        },
+        "roots": {
+          "ks": 0.18359,
+          "wasserstein": 2.75781,
+          "bds_mean": 33.5625,
+          "plugin_mean": 36.2656
+        },
+        "vines": {
+          "ks": 0.08984,
+          "wasserstein": 15.14258,
+          "bds_mean": 214.4375,
+          "plugin_mean": 221.5098
+        }
+      }
+    },
+    "mangrove:1:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.20117,
+          "wasserstein": 1.65039,
+          "bds_mean": 16.3438,
+          "plugin_mean": 14.7598
+        },
+        "wood_count": {
+          "ks": 0.24805,
+          "wasserstein": 3.32422,
+          "bds_mean": 20.4062,
+          "plugin_mean": 17.2734
+        },
+        "leaf_count": {
+          "ks": 0.20703,
+          "wasserstein": 55.33008,
+          "bds_mean": 355.9062,
+          "plugin_mean": 304.3418
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.19922,
+          "wasserstein": 0.49023,
+          "bds_mean": 4.0312,
+          "plugin_mean": 3.5879
+        },
+        "leaf_radius": {
+          "ks": 0.19922,
+          "wasserstein": 0.49023,
+          "bds_mean": 6.0312,
+          "plugin_mean": 5.5879
+        },
+        "leaf_top": {
+          "ks": 0.20117,
+          "wasserstein": 1.65039,
+          "bds_mean": 17.3438,
+          "plugin_mean": 15.7598
+        },
+        "wood_mean_y": {
+          "ks": 0.18945,
+          "wasserstein": 0.97095,
+          "bds_mean": 10.5423,
+          "plugin_mean": 9.6346
+        },
+        "leaf_mean_y": {
+          "ks": 0.17773,
+          "wasserstein": 1.07236,
+          "bds_mean": 12.2308,
+          "plugin_mean": 11.168
+        },
+        "leaf_top_0_2": {
+          "ks": 0.08398,
+          "wasserstein": 3.27539,
+          "bds_mean": 69.4375,
+          "plugin_mean": 70.4824
+        },
+        "leaf_top_3_5": {
+          "ks": 0.13867,
+          "wasserstein": 8.93555,
+          "bds_mean": 105.2812,
+          "plugin_mean": 98.6309
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.25195,
+          "wasserstein": 46.78711,
+          "bds_mean": 181.1875,
+          "plugin_mean": 135.2285
+        },
+        "roots": {
+          "ks": 0.11328,
+          "wasserstein": 1.28516,
+          "bds_mean": 36.5938,
+          "plugin_mean": 36.2656
+        },
+        "vines": {
+          "ks": 0.19141,
+          "wasserstein": 31.31836,
+          "bds_mean": 250.5,
+          "plugin_mean": 221.5098
+        }
+      }
+    },
+    "oak:1:natural": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.0957,
+          "wasserstein": 0.29883,
+          "bds_mean": 4.9688,
+          "plugin_mean": 5.1855
+        },
+        "wood_count": {
+          "ks": 0.06445,
+          "wasserstein": 0.87305,
+          "bds_mean": 5.0938,
+          "plugin_mean": 5.8848
+        },
+        "leaf_count": {
+          "ks": 0.0918,
+          "wasserstein": 9.97266,
+          "bds_mean": 60.4688,
+          "plugin_mean": 69.5781
+        },
+        "horizontal_logs": {
+          "ks": 0.04492,
+          "wasserstein": 0.59375,
+          "bds_mean": 0.125,
+          "plugin_mean": 0.6992
+        },
+        "wood_radius": {
+          "ks": 0.0332,
+          "wasserstein": 0.08203,
+          "bds_mean": 0.0938,
+          "plugin_mean": 0.1562
+        },
+        "leaf_radius": {
+          "ks": 0.04102,
+          "wasserstein": 0.09961,
+          "bds_mean": 2.0938,
+          "plugin_mean": 2.1934
+        },
+        "leaf_top": {
+          "ks": 0.07422,
+          "wasserstein": 0.30078,
+          "bds_mean": 5.0938,
+          "plugin_mean": 5.3086
+        },
+        "wood_mean_y": {
+          "ks": 0.0957,
+          "wasserstein": 0.1708,
+          "bds_mean": 2.0052,
+          "plugin_mean": 2.135
+        },
+        "leaf_mean_y": {
+          "ks": 0.0957,
+          "wasserstein": 0.21527,
+          "bds_mean": 2.9346,
+          "plugin_mean": 3.0927
+        },
+        "leaf_top_0_2": {
+          "ks": 0.11523,
+          "wasserstein": 0.9707,
+          "bds_mean": 34.3438,
+          "plugin_mean": 35.1895
+        },
+        "leaf_top_3_5": {
+          "ks": 0.07812,
+          "wasserstein": 3.97656,
+          "bds_mean": 25.3438,
+          "plugin_mean": 28.0625
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.04102,
+          "wasserstein": 5.54492,
+          "bds_mean": 0.7812,
+          "plugin_mean": 6.3262
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.04297,
+          "wasserstein": 0.46875,
+          "bds_mean": 1.125,
+          "plugin_mean": 0.6562
+        }
+      }
+    },
+    "oak:1:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.06055,
+          "wasserstein": 0.2168,
+          "bds_mean": 5.3438,
+          "plugin_mean": 5.1855
+        },
+        "wood_count": {
+          "ks": 0.06055,
+          "wasserstein": 0.73242,
+          "bds_mean": 6.4688,
+          "plugin_mean": 5.8848
+        },
+        "leaf_count": {
+          "ks": 0.11133,
+          "wasserstein": 11.64062,
+          "bds_mean": 76.875,
+          "plugin_mean": 69.5781
+        },
+        "horizontal_logs": {
+          "ks": 0.04102,
+          "wasserstein": 0.52734,
+          "bds_mean": 1.125,
+          "plugin_mean": 0.6992
+        },
+        "wood_radius": {
+          "ks": 0.04102,
+          "wasserstein": 0.09766,
+          "bds_mean": 0.25,
+          "plugin_mean": 0.1562
+        },
+        "leaf_radius": {
+          "ks": 0.02734,
+          "wasserstein": 0.06445,
+          "bds_mean": 2.25,
+          "plugin_mean": 2.1934
+        },
+        "leaf_top": {
+          "ks": 0.05078,
+          "wasserstein": 0.28125,
+          "bds_mean": 5.5312,
+          "plugin_mean": 5.3086
+        },
+        "wood_mean_y": {
+          "ks": 0.06055,
+          "wasserstein": 0.14047,
+          "bds_mean": 2.2269,
+          "plugin_mean": 2.135
+        },
+        "leaf_mean_y": {
+          "ks": 0.11523,
+          "wasserstein": 0.19171,
+          "bds_mean": 3.2103,
+          "plugin_mean": 3.0927
+        },
+        "leaf_top_0_2": {
+          "ks": 0.17773,
+          "wasserstein": 1.6543,
+          "bds_mean": 35.2812,
+          "plugin_mean": 35.1895
+        },
+        "leaf_top_3_5": {
+          "ks": 0.07812,
+          "wasserstein": 4.17578,
+          "bds_mean": 31.25,
+          "plugin_mean": 28.0625
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.04297,
+          "wasserstein": 6.56836,
+          "bds_mean": 10.3438,
+          "plugin_mean": 6.3262
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0332,
+          "wasserstein": 0.25,
+          "bds_mean": 0.75,
+          "plugin_mean": 0.6562
+        }
+      }
+    },
+    "pale_oak:2:natural": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.07227,
+          "wasserstein": 0.20117,
+          "bds_mean": 7.625,
+          "plugin_mean": 7.5488
+        },
+        "wood_count": {
+          "ks": 0.25781,
+          "wasserstein": 3.06055,
+          "bds_mean": 45.125,
+          "plugin_mean": 42.3965
+        },
+        "leaf_count": {
+          "ks": 0.23633,
+          "wasserstein": 1.78125,
+          "bds_mean": 119.9062,
+          "plugin_mean": 118.1406
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.00586,
+          "wasserstein": 0.00586,
+          "bds_mean": 1.5,
+          "plugin_mean": 1.4941
+        },
+        "leaf_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 4.5,
+          "plugin_mean": 4.5
+        },
+        "leaf_top": {
+          "ks": 0.07422,
+          "wasserstein": 0.20117,
+          "bds_mean": 8.125,
+          "plugin_mean": 8.0645
+        },
+        "wood_mean_y": {
+          "ks": 0.17773,
+          "wasserstein": 0.15243,
+          "bds_mean": 3.7056,
+          "plugin_mean": 3.5934
+        },
+        "leaf_mean_y": {
+          "ks": 0.10938,
+          "wasserstein": 0.19407,
+          "bds_mean": 6.5047,
+          "plugin_mean": 6.442
+        },
+        "leaf_top_0_2": {
+          "ks": 0.19727,
+          "wasserstein": 1.82422,
+          "bds_mean": 98.875,
+          "plugin_mean": 97.082
+        },
+        "leaf_top_3_5": {
+          "ks": 0.0957,
+          "wasserstein": 1.03906,
+          "bds_mean": 21.0312,
+          "plugin_mean": 21.0586
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    },
+    "pale_oak:2:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.125,
+          "wasserstein": 0.18164,
+          "bds_mean": 7.375,
+          "plugin_mean": 7.5488
+        },
+        "wood_count": {
+          "ks": 0.07422,
+          "wasserstein": 0.90039,
+          "bds_mean": 42.5312,
+          "plugin_mean": 42.3965
+        },
+        "leaf_count": {
+          "ks": 0.09375,
+          "wasserstein": 0.76562,
+          "bds_mean": 118.5625,
+          "plugin_mean": 118.1406
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.00586,
+          "wasserstein": 0.00586,
+          "bds_mean": 1.5,
+          "plugin_mean": 1.4941
+        },
+        "leaf_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 4.5,
+          "plugin_mean": 4.5
+        },
+        "leaf_top": {
+          "ks": 0.07031,
+          "wasserstein": 0.2207,
+          "bds_mean": 7.8438,
+          "plugin_mean": 8.0645
+        },
+        "wood_mean_y": {
+          "ks": 0.15234,
+          "wasserstein": 0.12646,
+          "bds_mean": 3.497,
+          "plugin_mean": 3.5934
+        },
+        "leaf_mean_y": {
+          "ks": 0.14648,
+          "wasserstein": 0.1889,
+          "bds_mean": 6.2613,
+          "plugin_mean": 6.442
+        },
+        "leaf_top_0_2": {
+          "ks": 0.11523,
+          "wasserstein": 2.17969,
+          "bds_mean": 99.2188,
+          "plugin_mean": 97.082
+        },
+        "leaf_top_3_5": {
+          "ks": 0.07422,
+          "wasserstein": 2.03516,
+          "bds_mean": 19.3438,
+          "plugin_mean": 21.0586
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    },
+    "poplar:1:natural": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.05469,
+          "wasserstein": 0.10742,
+          "bds_mean": 8.5625,
+          "plugin_mean": 8.5605
+        },
+        "wood_count": {
+          "ks": 0.13867,
+          "wasserstein": 0.71875,
+          "bds_mean": 14.0312,
+          "plugin_mean": 14.4805
+        },
+        "leaf_count": {
+          "ks": 0.15039,
+          "wasserstein": 19.62305,
+          "bds_mean": 224.8125,
+          "plugin_mean": 244.252
+        },
+        "horizontal_logs": {
+          "ks": 0.09961,
+          "wasserstein": 0.55664,
+          "bds_mean": 5.4688,
+          "plugin_mean": 5.9199
+        },
+        "wood_radius": {
+          "ks": 0.07031,
+          "wasserstein": 0.08008,
+          "bds_mean": 1.1562,
+          "plugin_mean": 1.2363
+        },
+        "leaf_radius": {
+          "ks": 0.07031,
+          "wasserstein": 0.13086,
+          "bds_mean": 4.7188,
+          "plugin_mean": 4.8496
+        },
+        "leaf_top": {
+          "ks": 0.09375,
+          "wasserstein": 0.20117,
+          "bds_mean": 9.0312,
+          "plugin_mean": 9.0957
+        },
+        "wood_mean_y": {
+          "ks": 0.10547,
+          "wasserstein": 0.10236,
+          "bds_mean": 4.0936,
+          "plugin_mean": 4.177
+        },
+        "leaf_mean_y": {
+          "ks": 0.12109,
+          "wasserstein": 0.13047,
+          "bds_mean": 6.137,
+          "plugin_mean": 6.1905
+        },
+        "leaf_top_0_2": {
+          "ks": 0.10938,
+          "wasserstein": 7.33789,
+          "bds_mean": 85.7812,
+          "plugin_mean": 92.7988
+        },
+        "leaf_top_3_5": {
+          "ks": 0.12695,
+          "wasserstein": 11.80078,
+          "bds_mean": 133.6562,
+          "plugin_mean": 145.0117
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.1582,
+          "wasserstein": 1.06641,
+          "bds_mean": 5.375,
+          "plugin_mean": 6.4414
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    },
+    "poplar:1:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.08594,
+          "wasserstein": 0.12305,
+          "bds_mean": 8.625,
+          "plugin_mean": 8.5605
+        },
+        "wood_count": {
+          "ks": 0.19141,
+          "wasserstein": 1.22266,
+          "bds_mean": 13.3125,
+          "plugin_mean": 14.4805
+        },
+        "leaf_count": {
+          "ks": 0.2168,
+          "wasserstein": 36.63086,
+          "bds_mean": 207.9062,
+          "plugin_mean": 244.252
+        },
+        "horizontal_logs": {
+          "ks": 0.17969,
+          "wasserstein": 1.23242,
+          "bds_mean": 4.6875,
+          "plugin_mean": 5.9199
+        },
+        "wood_radius": {
+          "ks": 0.10156,
+          "wasserstein": 0.11133,
+          "bds_mean": 1.125,
+          "plugin_mean": 1.2363
+        },
+        "leaf_radius": {
+          "ks": 0.14453,
+          "wasserstein": 0.25586,
+          "bds_mean": 4.5938,
+          "plugin_mean": 4.8496
+        },
+        "leaf_top": {
+          "ks": 0.09375,
+          "wasserstein": 0.16992,
+          "bds_mean": 9,
+          "plugin_mean": 9.0957
+        },
+        "wood_mean_y": {
+          "ks": 0.14844,
+          "wasserstein": 0.226,
+          "bds_mean": 4.0592,
+          "plugin_mean": 4.177
+        },
+        "leaf_mean_y": {
+          "ks": 0.125,
+          "wasserstein": 0.1895,
+          "bds_mean": 6.1321,
+          "plugin_mean": 6.1905
+        },
+        "leaf_top_0_2": {
+          "ks": 0.16797,
+          "wasserstein": 12.66211,
+          "bds_mean": 80.2188,
+          "plugin_mean": 92.7988
+        },
+        "leaf_top_3_5": {
+          "ks": 0.24805,
+          "wasserstein": 22.15234,
+          "bds_mean": 123.0312,
+          "plugin_mean": 145.0117
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.16016,
+          "wasserstein": 1.85156,
+          "bds_mean": 4.6562,
+          "plugin_mean": 6.4414
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    },
+    "spruce:1:natural": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.20117,
+          "wasserstein": 0.55859,
+          "bds_mean": 5.9688,
+          "plugin_mean": 6.5273
+        },
+        "wood_count": {
+          "ks": 0.20117,
+          "wasserstein": 0.55859,
+          "bds_mean": 5.9688,
+          "plugin_mean": 6.5273
+        },
+        "leaf_count": {
+          "ks": 0.18555,
+          "wasserstein": 8.14453,
+          "bds_mean": 59.75,
+          "plugin_mean": 65.7969
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0.0,
+          "plugin_mean": 0.0
+        },
+        "leaf_radius": {
+          "ks": 0.07422,
+          "wasserstein": 0.11914,
+          "bds_mean": 2.1875,
+          "plugin_mean": 2.2168
+        },
+        "leaf_top": {
+          "ks": 0.14844,
+          "wasserstein": 0.46484,
+          "bds_mean": 7.2188,
+          "plugin_mean": 7.5195
+        },
+        "wood_mean_y": {
+          "ks": 0.20117,
+          "wasserstein": 0.2793,
+          "bds_mean": 2.4844,
+          "plugin_mean": 2.7637
+        },
+        "leaf_mean_y": {
+          "ks": 0.20312,
+          "wasserstein": 0.17783,
+          "bds_mean": 3.2876,
+          "plugin_mean": 3.3821
+        },
+        "leaf_top_0_2": {
+          "ks": 0.14062,
+          "wasserstein": 0.42188,
+          "bds_mean": 8.375,
+          "plugin_mean": 7.9531
+        },
+        "leaf_top_3_5": {
+          "ks": 0.04492,
+          "wasserstein": 1.35938,
+          "bds_mean": 32.875,
+          "plugin_mean": 32.6875
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.14453,
+          "wasserstein": 6.65625,
+          "bds_mean": 18.5,
+          "plugin_mean": 25.1562
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0332,
+          "wasserstein": 0.23438,
+          "bds_mean": 0.75,
+          "plugin_mean": 0.8594
+        }
+      }
+    },
+    "spruce:1:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.07617,
+          "wasserstein": 0.23828,
+          "bds_mean": 6.3125,
+          "plugin_mean": 6.5273
+        },
+        "wood_count": {
+          "ks": 0.07617,
+          "wasserstein": 0.23828,
+          "bds_mean": 6.3125,
+          "plugin_mean": 6.5273
+        },
+        "leaf_count": {
+          "ks": 0.12305,
+          "wasserstein": 6.59375,
+          "bds_mean": 62.2812,
+          "plugin_mean": 65.7969
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0.0,
+          "plugin_mean": 0.0
+        },
+        "leaf_radius": {
+          "ks": 0.04297,
+          "wasserstein": 0.05664,
+          "bds_mean": 2.1875,
+          "plugin_mean": 2.2168
+        },
+        "leaf_top": {
+          "ks": 0.08594,
+          "wasserstein": 0.27344,
+          "bds_mean": 7.4688,
+          "plugin_mean": 7.5195
+        },
+        "wood_mean_y": {
+          "ks": 0.07617,
+          "wasserstein": 0.11914,
+          "bds_mean": 2.6562,
+          "plugin_mean": 2.7637
+        },
+        "leaf_mean_y": {
+          "ks": 0.12109,
+          "wasserstein": 0.09695,
+          "bds_mean": 3.3184,
+          "plugin_mean": 3.3821
+        },
+        "leaf_top_0_2": {
+          "ks": 0.11523,
+          "wasserstein": 0.36328,
+          "bds_mean": 7.6562,
+          "plugin_mean": 7.9531
+        },
+        "leaf_top_3_5": {
+          "ks": 0.05859,
+          "wasserstein": 1.5625,
+          "bds_mean": 32.375,
+          "plugin_mean": 32.6875
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.13281,
+          "wasserstein": 4.15625,
+          "bds_mean": 22.25,
+          "plugin_mean": 25.1562
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.07812,
+          "wasserstein": 0.48438,
+          "bds_mean": 0.375,
+          "plugin_mean": 0.8594
+        }
+      }
+    },
+    "spruce:2:natural": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.0918,
+          "wasserstein": 0.56641,
+          "bds_mean": 21.0938,
+          "plugin_mean": 21.1875
+        },
+        "wood_count": {
+          "ks": 0.0918,
+          "wasserstein": 2.26562,
+          "bds_mean": 81.375,
+          "plugin_mean": 81.75
+        },
+        "leaf_count": {
+          "ks": 0.0957,
+          "wasserstein": 6.22656,
+          "bds_mean": 321,
+          "plugin_mean": 316.6172
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0.5,
+          "plugin_mean": 0.5
+        },
+        "leaf_radius": {
+          "ks": 0.02539,
+          "wasserstein": 0.02539,
+          "bds_mean": 4.4062,
+          "plugin_mean": 4.3809
+        },
+        "leaf_top": {
+          "ks": 0.0918,
+          "wasserstein": 0.56641,
+          "bds_mean": 21.0938,
+          "plugin_mean": 21.1875
+        },
+        "wood_mean_y": {
+          "ks": 0.0918,
+          "wasserstein": 0.28306,
+          "bds_mean": 9.6767,
+          "plugin_mean": 9.7236
+        },
+        "leaf_mean_y": {
+          "ks": 0.08789,
+          "wasserstein": 0.51129,
+          "bds_mean": 10.1559,
+          "plugin_mean": 10.5995
+        },
+        "leaf_top_0_2": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 15,
+          "plugin_mean": 15
+        },
+        "leaf_top_3_5": {
+          "ks": 0.11914,
+          "wasserstein": 2.38281,
+          "bds_mean": 19.25,
+          "plugin_mean": 21.6328
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.15039,
+          "wasserstein": 7.25,
+          "bds_mean": 286.75,
+          "plugin_mean": 279.9844
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    },
+    "spruce:2:meal": {
+      "bds_n": 32,
+      "plugin_n": 512,
+      "metrics": {
+        "wood_height": {
+          "ks": 0.08984,
+          "wasserstein": 0.62109,
+          "bds_mean": 21.1562,
+          "plugin_mean": 21.1875
+        },
+        "wood_count": {
+          "ks": 0.08984,
+          "wasserstein": 2.48438,
+          "bds_mean": 81.625,
+          "plugin_mean": 81.75
+        },
+        "leaf_count": {
+          "ks": 0.125,
+          "wasserstein": 6.00781,
+          "bds_mean": 316.5,
+          "plugin_mean": 316.6172
+        },
+        "horizontal_logs": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "wood_radius": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0.5,
+          "plugin_mean": 0.5
+        },
+        "leaf_radius": {
+          "ks": 0.02539,
+          "wasserstein": 0.02539,
+          "bds_mean": 4.4062,
+          "plugin_mean": 4.3809
+        },
+        "leaf_top": {
+          "ks": 0.08984,
+          "wasserstein": 0.62109,
+          "bds_mean": 21.1562,
+          "plugin_mean": 21.1875
+        },
+        "wood_mean_y": {
+          "ks": 0.08984,
+          "wasserstein": 0.31036,
+          "bds_mean": 9.708,
+          "plugin_mean": 9.7236
+        },
+        "leaf_mean_y": {
+          "ks": 0.09375,
+          "wasserstein": 0.52133,
+          "bds_mean": 10.6986,
+          "plugin_mean": 10.5995
+        },
+        "leaf_top_0_2": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 15,
+          "plugin_mean": 15
+        },
+        "leaf_top_3_5": {
+          "ks": 0.03711,
+          "wasserstein": 0.74219,
+          "bds_mean": 22.375,
+          "plugin_mean": 21.6328
+        },
+        "leaf_top_6_plus": {
+          "ks": 0.12305,
+          "wasserstein": 5.42188,
+          "bds_mean": 279.125,
+          "plugin_mean": 279.9844
+        },
+        "roots": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        },
+        "vines": {
+          "ks": 0.0,
+          "wasserstein": 0.0,
+          "bds_mean": 0,
+          "plugin_mean": 0
+        }
+      }
+    }
+  }
+}

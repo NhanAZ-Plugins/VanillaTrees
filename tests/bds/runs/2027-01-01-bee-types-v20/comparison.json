@@ -1,0 +1,165 @@
+{
+  "scope": "BDS birch grown by player bone meal. Flower at horizontal offset (2,2). Only trees with the intended flower still present are counted. Confidence intervals are descriptive.",
+  "results": {
+    "cactus_flower": {
+      "attempts": 102,
+      "valid_trees": 102,
+      "nests": 0,
+      "rate": 0.0,
+      "wilson_95": [
+        0.0,
+        0.03629
+      ],
+      "outcomes": {
+        "tree": 102
+      },
+      "flower_at_growth": {
+        "minecraft:cactus_flower": 102
+      }
+    },
+    "cherry_leaves": {
+      "attempts": 102,
+      "valid_trees": 102,
+      "nests": 3,
+      "rate": 0.02941,
+      "wilson_95": [
+        0.01005,
+        0.08293
+      ],
+      "outcomes": {
+        "tree": 102
+      },
+      "flower_at_growth": {
+        "minecraft:cherry_leaves": 102
+      }
+    },
+    "chorus_flower": {
+      "attempts": 102,
+      "valid_trees": 102,
+      "nests": 3,
+      "rate": 0.02941,
+      "wilson_95": [
+        0.01005,
+        0.08293
+      ],
+      "outcomes": {
+        "tree": 102
+      },
+      "flower_at_growth": {
+        "minecraft:chorus_flower": 102
+      }
+    },
+    "dandelion": {
+      "attempts": 104,
+      "valid_trees": 104,
+      "nests": 5,
+      "rate": 0.04808,
+      "wilson_95": [
+        0.02071,
+        0.10764
+      ],
+      "outcomes": {
+        "tree": 104
+      },
+      "flower_at_growth": {
+        "minecraft:dandelion": 104
+      }
+    },
+    "flowering_azalea": {
+      "attempts": 102,
+      "valid_trees": 102,
+      "nests": 0,
+      "rate": 0.0,
+      "wilson_95": [
+        0.0,
+        0.03629
+      ],
+      "outcomes": {
+        "tree": 102
+      },
+      "flower_at_growth": {
+        "minecraft:flowering_azalea": 102
+      }
+    },
+    "mangrove_propagule": {
+      "attempts": 102,
+      "valid_trees": 102,
+      "nests": 0,
+      "rate": 0.0,
+      "wilson_95": [
+        0.0,
+        0.03629
+      ],
+      "outcomes": {
+        "tree": 102
+      },
+      "flower_at_growth": {
+        "minecraft:mangrove_propagule": 102
+      }
+    },
+    "none": {
+      "attempts": 104,
+      "valid_trees": 104,
+      "nests": 0,
+      "rate": 0.0,
+      "wilson_95": [
+        0,
+        0.03562
+      ],
+      "outcomes": {
+        "tree": 104
+      },
+      "flower_at_growth": {
+        "none": 104
+      }
+    },
+    "pink_petals": {
+      "attempts": 102,
+      "valid_trees": 102,
+      "nests": 6,
+      "rate": 0.05882,
+      "wilson_95": [
+        0.02724,
+        0.12244
+      ],
+      "outcomes": {
+        "tree": 102
+      },
+      "flower_at_growth": {
+        "minecraft:pink_petals": 102
+      }
+    },
+    "spore_blossom": {
+      "attempts": 102,
+      "valid_trees": 102,
+      "nests": 6,
+      "rate": 0.05882,
+      "wilson_95": [
+        0.02724,
+        0.12244
+      ],
+      "outcomes": {
+        "tree": 102
+      },
+      "flower_at_growth": {
+        "minecraft:spore_blossom": 102
+      }
+    },
+    "wildflowers": {
+      "attempts": 102,
+      "valid_trees": 102,
+      "nests": 0,
+      "rate": 0.0,
+      "wilson_95": [
+        0.0,
+        0.03629
+      ],
+      "outcomes": {
+        "tree": 102
+      },
+      "flower_at_growth": {
+        "minecraft:wildflowers": 102
+      }
+    }
+  }
+}

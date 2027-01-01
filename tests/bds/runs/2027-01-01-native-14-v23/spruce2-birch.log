@@ -1,0 +1,8 @@
+Probe directory: C:\Users\NhanAZ\AppData\Local\Temp\vt-rule-probe-n9oti420
+Traceback (most recent call last):
+  File "C:\Users\NhanAZ\Downloads\axolotl-pm\plugins\VanillaTrees\tests\bds\instrumentation\run-rule-probe-v3.py", line 133, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\NhanAZ\Downloads\axolotl-pm\plugins\VanillaTrees\tests\bds\instrumentation\run-rule-probe-v3.py", line 115, in main
+    raise RuntimeError('Incomplete marker capture: '+str(log))
+RuntimeError: Incomplete marker capture: C:\Users\NhanAZ\AppData\Local\Temp\vt-rule-probe-n9oti420\console.log

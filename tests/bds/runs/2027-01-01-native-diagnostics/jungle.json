@@ -1,0 +1,156 @@
+{
+    "scope": "Direct fixed-seed comparison with the eight neighboring predicted features included. Overlapping placement order and other feature types are not simulated. Bounds are clipped to the captured volume.",
+    "offset": "native",
+    "results": {
+        "jungle": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "differences": {
+                "missing": [],
+                "extra": [],
+                "changed": [],
+                "examples": []
+            }
+        },
+        "jungle2": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 0.99983,
+                "exact_geometry": 28,
+                "full": 0.99983,
+                "exact_full": 28,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 0.99964,
+                "exact_geometry": 25,
+                "full": 0.99964,
+                "exact_full": 25,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "differences": {
+                "missing": {
+                    "v:3:1": 1,
+                    "v:22:1": 1,
+                    "v:12:1": 1,
+                    "v:14:1": 1,
+                    "v:25:2": 1,
+                    "v:1:1": 2,
+                    "v:23:2": 1,
+                    "v:17:1": 1,
+                    "v:4:1": 1,
+                    "v:5:1": 2
+                },
+                "extra": [],
+                "changed": [],
+                "examples": [
+                    {
+                        "chunk": [
+                            128,
+                            130
+                        ],
+                        "missing": {
+                            "0:3:-1": "v:_"
+                        },
+                        "extra": [],
+                        "changed": []
+                    },
+                    {
+                        "chunk": [
+                            129,
+                            133
+                        ],
+                        "missing": {
+                            "-1:22:-1": "v:_"
+                        },
+                        "extra": [],
+                        "changed": []
+                    },
+                    {
+                        "chunk": [
+                            130,
+                            131
+                        ],
+                        "missing": {
+                            "1:12:-1": "v:_"
+                        },
+                        "extra": [],
+                        "changed": []
+                    },
+                    {
+                        "chunk": [
+                            131,
+                            131
+                        ],
+                        "missing": {
+                            "1:14:-1": "v:_"
+                        },
+                        "extra": [],
+                        "changed": []
+                    },
+                    {
+                        "chunk": [
+                            132,
+                            128
+                        ],
+                        "missing": {
+                            "2:25:0": "v:_"
+                        },
+                        "extra": [],
+                        "changed": []
+                    },
+                    {
+                        "chunk": [
+                            132,
+                            134
+                        ],
+                        "missing": {
+                            "-1:1:0": "v:_"
+                        },
+                        "extra": [],
+                        "changed": []
+                    }
+                ]
+            }
+        }
+    }
+}

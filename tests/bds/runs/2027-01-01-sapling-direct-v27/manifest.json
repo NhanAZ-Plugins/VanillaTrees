@@ -1,0 +1,17 @@
+{
+  "scope": "Post-hoc replay of the production sapling selector against frozen native-feature captures. Eight direct feature variants; no actual player seed pairing.",
+  "files": {
+    "tests\\bds\\instrumentation\\compare-sapling-direct-features.php": "bcb77ca4c69f919159274b7e524b24f1ff4e40586905c67275c4158c053d55fb",
+    "src\\VanillaTrees\\SaplingFeatureSelector.php": "482a1ac5f446fabbc284120056cbf94172ec075c2ae124628093abff070c6e60",
+    "tests\\bds\\runs\\2027-01-01-sapling-direct-v27\\acacia-dark_oak.json": "923e0046ca6c70e45c93b2b4b95ae535633fc199123dd094e25e341959096898",
+    "tests\\bds\\runs\\2027-01-01-sapling-direct-v27\\azalea-flowering_azalea.json": "b57d155a621d9271db3828c37fad10328a237eaaec173b1bb90b33f8f764114e",
+    "tests\\bds\\runs\\2027-01-01-sapling-direct-v27\\cherry-pale_oak.json": "0f0882b7f5c9c4b6e81f99ad599eed0e875541f537246c2435f8c6f37ac9dbeb",
+    "tests\\bds\\runs\\2027-01-01-sapling-direct-v27\\jungle-jungle2.json": "eed6ecf32c51f195ac771c5e78e90db67854a133b06a984d34bf15612c406d90",
+    "tests\\bds\\runs\\2027-01-01-sapling-direct-v27\\spruce2-birch.json": "119dfaea298b1b258567fc2a180f92d5176f79f58047b99a664da26dd36e148d",
+    "tests\\bds\\runs\\2027-01-01-native-14-v26\\spruce2-birch.json.gz": "e7e480578c13075e587410a85553bc971c9c6f587237e58056bef05e578eb41c",
+    "tests\\bds\\runs\\2027-01-01-native-14-v26\\jungle-jungle2.json.gz": "d127e7c0cd8ff4a2a3fb59fe2468410406a5b3e502cd213bb90bdd5c8b858b23",
+    "tests\\bds\\runs\\2027-01-01-native-14-v26\\acacia-dark_oak.json.gz": "0640df626433523d9c206b11cdd7688045a7d168a02a98078360e9758d91007c",
+    "tests\\bds\\runs\\2027-01-01-native-14-v26\\cherry-pale_oak.json.gz": "de27163a70f9a05b23463e63367217842247b15156b99b6d0ace3a04899e10a8",
+    "tests\\bds\\runs\\2027-01-01-native-14-v26\\azalea-flowering_azalea.json.gz": "e1e53ebf9e051494549879fd93004f0bb346a6b0659573189d1ba30e37d4091f"
+  }
+}

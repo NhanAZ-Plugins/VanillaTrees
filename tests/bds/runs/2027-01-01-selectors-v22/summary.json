@@ -1,0 +1,223 @@
+{
+  "scope": "Controlled native selector features with random ticks disabled. Not actual sapling or worldgen parity.",
+  "results": {
+    "oak": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "spruce": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "jungle": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "dark_oak": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "mangrove": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 27,
+          "both_fail": 5
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 24,
+          "both_fail": 8
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    },
+    "poplar": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "differences": {
+        "missing": [],
+        "extra": [],
+        "changed": [],
+        "examples": []
+      }
+    }
+  }
+}

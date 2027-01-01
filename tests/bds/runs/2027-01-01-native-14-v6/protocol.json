@@ -1,0 +1,33 @@
+{
+  "pairs": [
+    [
+      "oak",
+      "spruce"
+    ],
+    [
+      "spruce2",
+      "birch"
+    ],
+    [
+      "jungle",
+      "jungle2"
+    ],
+    [
+      "acacia",
+      "dark_oak"
+    ],
+    [
+      "cherry",
+      "pale_oak"
+    ],
+    [
+      "poplar",
+      "mangrove"
+    ],
+    [
+      "azalea",
+      "flowering_azalea"
+    ]
+  ],
+  "wrapper_sha256": "b79482cf0e8da730c64742cadb6e85f8140361dab7955d7293763392e3516029"
+}

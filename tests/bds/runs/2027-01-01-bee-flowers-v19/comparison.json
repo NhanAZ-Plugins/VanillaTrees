@@ -1,0 +1,165 @@
+{
+  "scope": "BDS birch grown by player bone meal. Flower at horizontal offset (2,2). Only trees with the intended flower still present are counted. Confidence intervals are descriptive.",
+  "results": {
+    "flower_y0": {
+      "attempts": 309,
+      "valid_trees": 309,
+      "nests": 11,
+      "rate": 0.0356,
+      "wilson_95": [
+        0.01999,
+        0.06261
+      ],
+      "outcomes": {
+        "tree": 309
+      },
+      "flower_at_growth": {
+        "minecraft:dandelion": 309
+      }
+    },
+    "flower_y1": {
+      "attempts": 306,
+      "valid_trees": 306,
+      "nests": 0,
+      "rate": 0.0,
+      "wilson_95": [
+        0,
+        0.0124
+      ],
+      "outcomes": {
+        "tree": 306
+      },
+      "flower_at_growth": {
+        "minecraft:dandelion": 306
+      }
+    },
+    "flower_y2": {
+      "attempts": 306,
+      "valid_trees": 306,
+      "nests": 0,
+      "rate": 0.0,
+      "wilson_95": [
+        0,
+        0.0124
+      ],
+      "outcomes": {
+        "tree": 306
+      },
+      "flower_at_growth": {
+        "minecraft:dandelion": 306
+      }
+    },
+    "flower_y_minus1": {
+      "attempts": 309,
+      "valid_trees": 309,
+      "nests": 0,
+      "rate": 0.0,
+      "wilson_95": [
+        0,
+        0.01228
+      ],
+      "outcomes": {
+        "tree": 309
+      },
+      "flower_at_growth": {
+        "minecraft:dandelion": 309
+      }
+    },
+    "flower_y_minus2": {
+      "attempts": 309,
+      "valid_trees": 309,
+      "nests": 0,
+      "rate": 0.0,
+      "wilson_95": [
+        0,
+        0.01228
+      ],
+      "outcomes": {
+        "tree": 309
+      },
+      "flower_at_growth": {
+        "minecraft:dandelion": 309
+      }
+    },
+    "flowered_leaves": {
+      "attempts": 306,
+      "valid_trees": 306,
+      "nests": 0,
+      "rate": 0.0,
+      "wilson_95": [
+        0,
+        0.0124
+      ],
+      "outcomes": {
+        "tree": 306
+      },
+      "flower_at_growth": {
+        "minecraft:azalea_leaves_flowered": 306
+      }
+    },
+    "flowering_azalea": {
+      "attempts": 306,
+      "valid_trees": 306,
+      "nests": 0,
+      "rate": 0.0,
+      "wilson_95": [
+        0,
+        0.0124
+      ],
+      "outcomes": {
+        "tree": 306
+      },
+      "flower_at_growth": {
+        "minecraft:flowering_azalea": 306
+      }
+    },
+    "none": {
+      "attempts": 309,
+      "valid_trees": 309,
+      "nests": 0,
+      "rate": 0.0,
+      "wilson_95": [
+        0,
+        0.01228
+      ],
+      "outcomes": {
+        "tree": 309
+      },
+      "flower_at_growth": {
+        "none": 309
+      }
+    },
+    "pink_petals": {
+      "attempts": 306,
+      "valid_trees": 306,
+      "nests": 18,
+      "rate": 0.05882,
+      "wilson_95": [
+        0.03753,
+        0.09106
+      ],
+      "outcomes": {
+        "tree": 306
+      },
+      "flower_at_growth": {
+        "minecraft:pink_petals": 306
+      }
+    },
+    "wildflowers": {
+      "attempts": 306,
+      "valid_trees": 306,
+      "nests": 0,
+      "rate": 0.0,
+      "wilson_95": [
+        0,
+        0.0124
+      ],
+      "outcomes": {
+        "tree": 306
+      },
+      "flower_at_growth": {
+        "minecraft:wildflowers": 306
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "scope": "BDS player bone meal on birch saplings. A flower is placed two blocks away on both horizontal axes. Counts are observations, and zero hits do not prove impossibility.",
+  "results": {
+    "flower_y0": {
+      "outcomes": {
+        "tree": 64
+      },
+      "nests": 3,
+      "trees": 64,
+      "rate": 0.04688,
+      "standard_error": 0.02642
+    },
+    "flower_y1": {
+      "outcomes": {
+        "tree": 64
+      },
+      "nests": 0,
+      "trees": 64,
+      "rate": 0.0,
+      "standard_error": 0.0
+    },
+    "flower_y2": {
+      "outcomes": {
+        "tree": 64
+      },
+      "nests": 0,
+      "trees": 64,
+      "rate": 0.0,
+      "standard_error": 0.0
+    },
+    "flower_y3": {
+      "outcomes": {
+        "tree": 64
+      },
+      "nests": 0,
+      "trees": 64,
+      "rate": 0.0,
+      "standard_error": 0.0
+    },
+    "flowered_leaves": {
+      "outcomes": {
+        "tree": 64
+      },
+      "nests": 0,
+      "trees": 64,
+      "rate": 0.0,
+      "standard_error": 0.0
+    },
+    "flowering_azalea": {
+      "outcomes": {
+        "tree": 64
+      },
+      "nests": 0,
+      "trees": 64,
+      "rate": 0.0,
+      "standard_error": 0.0
+    },
+    "none": {
+      "outcomes": {
+        "tree": 64
+      },
+      "nests": 0,
+      "trees": 64,
+      "rate": 0.0,
+      "standard_error": 0.0
+    },
+    "wildflowers": {
+      "outcomes": {
+        "tree": 64
+      },
+      "nests": 0,
+      "trees": 64,
+      "rate": 0.0,
+      "standard_error": 0.0
+    }
+  }
+}

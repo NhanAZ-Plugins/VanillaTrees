@@ -1,0 +1,7356 @@
+{
+  "source": "BDS bone-meal growth and obstruction probe",
+  "rows": [
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "rooted_dirt",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \"-14 99 18 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "rooted_dirt",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \"-14 99 50 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "grass_block",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 8,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "grass_block",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "dirt",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "dirt",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "coarse_dirt",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "coarse_dirt",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 9,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "podzol",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "podzol",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "mycelium",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "mycelium",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "mud",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "mud",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "moss_block",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "moss_block",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "dirt_path",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"18 99 -46 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "dirt_path",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"18 99 -14 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "pale_moss_block",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "pale_moss_block",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "farmland",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 10,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "farmland",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "clay",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "clay",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "sand",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "sand",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "stone",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "stone",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "gravel",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "gravel",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "rooted_dirt",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \" 18 99 18 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "rooted_dirt",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \" 18 99 50 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "crimson_nylium",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "crimson_nylium",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "warped_nylium",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "soil": "warped_nylium",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "grass_block",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "grass_block",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "dirt",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "dirt",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "coarse_dirt",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "coarse_dirt",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "podzol",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "podzol",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 11,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "mycelium",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "mycelium",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:mycelium",
+        "grown": false,
+        "final": "minecraft:spruce_sapling",
+        "soilAfter": "minecraft:mycelium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "dirt_path",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"50 99 -46 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "dirt_path",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"50 99 -14 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "mud",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "mud",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "moss_block",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "moss_block",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "pale_moss_block",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "pale_moss_block",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "farmland",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "farmland",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "clay",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "clay",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:spruce_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "sand",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "sand",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "rooted_dirt",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \" 50 99 18 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "rooted_dirt",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \" 50 99 50 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "stone",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "stone",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "gravel",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "gravel",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "crimson_nylium",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "crimson_nylium",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "warped_nylium",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "soil": "warped_nylium",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "grass_block",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "grass_block",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "dirt",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "dirt",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "coarse_dirt",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "coarse_dirt",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "podzol",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "podzol",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "mycelium",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "mycelium",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "mud",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "mud",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "moss_block",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "moss_block",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "pale_moss_block",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "pale_moss_block",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "farmland",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "farmland",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "clay",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "clay",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:birch_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "dirt_path",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"46 99 -46 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "dirt_path",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"46 99 -14 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "sand",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "sand",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "stone",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "stone",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "gravel",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "gravel",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "crimson_nylium",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "crimson_nylium",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "warped_nylium",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "soil": "warped_nylium",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "grass_block",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 10,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "grass_block",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 8,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "dirt",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 8,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "dirt",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "rooted_dirt",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \"-46 99 18 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "rooted_dirt",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \"-46 99 50 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "coarse_dirt",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "coarse_dirt",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "podzol",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "podzol",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "mycelium",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "mycelium",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "mud",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "mud",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "moss_block",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "moss_block",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "pale_moss_block",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "pale_moss_block",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "farmland",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "farmland",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "dirt_path",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"14 99 -46 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "dirt_path",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"14 99 -14 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "clay",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "clay",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:jungle_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "sand",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "sand",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "stone",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "stone",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "gravel",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "gravel",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "crimson_nylium",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "crimson_nylium",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "warped_nylium",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "soil": "warped_nylium",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "rooted_dirt",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \"-14 99 18 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "rooted_dirt",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \"-14 99 50 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "grass_block",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "grass_block",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "dirt",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 8,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "dirt",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "coarse_dirt",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "coarse_dirt",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "podzol",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "podzol",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "mycelium",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "mycelium",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 8,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "mud",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "mud",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 10,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "moss_block",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "moss_block",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "dirt_path",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"18 99 -46 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "dirt_path",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"18 99 -14 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "pale_moss_block",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "pale_moss_block",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "farmland",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "farmland",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "clay",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "clay",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:acacia_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "sand",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "sand",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "stone",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "stone",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "gravel",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "gravel",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "rooted_dirt",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \" 18 99 18 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "rooted_dirt",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \" 18 99 50 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "crimson_nylium",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "crimson_nylium",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "warped_nylium",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "soil": "warped_nylium",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "grass_block",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "grass_block",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 10,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "dirt",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "dirt",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "coarse_dirt",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "coarse_dirt",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "podzol",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "podzol",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 9,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "mycelium",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "mycelium",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "dirt_path",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"50 99 -46 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "dirt_path",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"50 99 -14 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "mud",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "mud",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "moss_block",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 10,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "moss_block",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "pale_moss_block",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "pale_moss_block",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 11,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "farmland",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "farmland",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "clay",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "clay",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 9,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 9,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:dark_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "sand",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "sand",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "rooted_dirt",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \" 50 99 18 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "rooted_dirt",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \" 50 99 50 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "stone",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": false,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "stone",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "gravel",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "gravel",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "crimson_nylium",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "crimson_nylium",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "warped_nylium",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "soil": "warped_nylium",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "grass_block",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "grass_block",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "dirt",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "dirt",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "coarse_dirt",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "coarse_dirt",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "podzol",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 8,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "podzol",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "mycelium",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "mycelium",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "mud",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "mud",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "moss_block",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "moss_block",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 8,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "pale_moss_block",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "pale_moss_block",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "farmland",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "farmland",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "clay",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "clay",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:cherry_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "dirt_path",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"46 99 -46 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "dirt_path",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"46 99 -14 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "sand",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "sand",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "stone",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "stone",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "gravel",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "gravel",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "crimson_nylium",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "crimson_nylium",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "warped_nylium",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "soil": "warped_nylium",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "grass_block",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "grass_block",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "dirt",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "dirt",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "rooted_dirt",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \"-46 99 18 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "rooted_dirt",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \"-46 99 50 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "coarse_dirt",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "coarse_dirt",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "podzol",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "podzol",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "mycelium",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "mycelium",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "mud",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "mud",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 6,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "moss_block",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "moss_block",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "pale_moss_block",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "pale_moss_block",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "farmland",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "farmland",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "dirt_path",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"14 99 -46 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "dirt_path",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"14 99 -14 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "clay",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "clay",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:pale_oak_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "sand",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "sand",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "stone",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "stone",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "gravel",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "gravel",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "crimson_nylium",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "crimson_nylium",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "warped_nylium",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "soil": "warped_nylium",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "rooted_dirt",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \"-14 99 18 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "rooted_dirt",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \"-14 99 50 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "grass_block",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "grass_block",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "dirt",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 8,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "dirt",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "coarse_dirt",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "coarse_dirt",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "podzol",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "podzol",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "mycelium",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "mycelium",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:mycelium",
+        "grown": false,
+        "final": "minecraft:poplar_sapling",
+        "soilAfter": "minecraft:mycelium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "mud",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "mud",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "moss_block",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "moss_block",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "dirt_path",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"18 99 -46 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "dirt_path",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"18 99 -14 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "pale_moss_block",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "pale_moss_block",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "farmland",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 8,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "farmland",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "clay",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "clay",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:poplar_log",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "sand",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "sand",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "stone",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "stone",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "gravel",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "gravel",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "rooted_dirt",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \" 18 99 18 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "rooted_dirt",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \" 18 99 50 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "crimson_nylium",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "crimson_nylium",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "warped_nylium",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "soil": "warped_nylium",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "grass_block",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:grass_block",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:grass_block"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "grass_block",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:grass_block",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:grass_block"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "dirt",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:dirt",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "dirt",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:dirt",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "coarse_dirt",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "coarse_dirt",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:coarse_dirt"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "podzol",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:podzol",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:podzol"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "podzol",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:podzol",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:podzol"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "mycelium",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:mycelium",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:mycelium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "mycelium",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:mycelium",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:mycelium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "dirt_path",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"50 99 -46 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "dirt_path",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"50 99 -14 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "mud",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:mud",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:mud"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "mud",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:mud",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:mud"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "moss_block",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:moss_block",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:moss_block"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "moss_block",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:moss_block",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:moss_block"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "pale_moss_block",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:pale_moss_block"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "pale_moss_block",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:pale_moss_block"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "farmland",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:farmland",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:farmland"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "farmland",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:farmland",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:farmland"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "clay",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "clay",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:clay",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:clay"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:muddy_mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 12,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": false,
+        "final": "minecraft:mangrove_propagule",
+        "soilAfter": "minecraft:muddy_mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "sand",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "sand",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "rooted_dirt",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \" 50 99 18 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "rooted_dirt",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \" 50 99 50 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "stone",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": false,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "stone",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "gravel",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "gravel",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "crimson_nylium",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "crimson_nylium",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "warped_nylium",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "soil": "warped_nylium",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "grass_block",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "grass_block",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "dirt",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "dirt",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "coarse_dirt",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "coarse_dirt",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "podzol",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 7,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "podzol",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "mycelium",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "mycelium",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "mud",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "mud",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "moss_block",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "moss_block",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "pale_moss_block",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "pale_moss_block",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "farmland",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "farmland",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "clay",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:clay",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "clay",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:clay",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "dirt_path",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"46 99 -46 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "dirt_path",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"46 99 -14 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "sand",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "sand",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "stone",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "stone",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "gravel",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "gravel",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "crimson_nylium",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "crimson_nylium",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "warped_nylium",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "soil": "warped_nylium",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "grass_block",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "grass_block",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:grass_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "dirt",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "dirt",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:dirt",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "rooted_dirt",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \"-46 99 18 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "rooted_dirt",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:rooted_dirt\": at \"-46 99 50 >>minecraft:rooted_dirt<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "coarse_dirt",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 4,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "coarse_dirt",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:coarse_dirt",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "podzol",
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "podzol",
+        "repeat": 1,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:podzol",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "mycelium",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "mycelium",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:mycelium",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "mud",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "mud",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:mud",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "moss_block",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "moss_block",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:moss_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "pale_moss_block",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": true,
+        "attempts": 3,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "pale_moss_block",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:pale_moss_block",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "farmland",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "farmland",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:farmland",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "dirt_path",
+        "repeat": 0,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"14 99 -46 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "dirt_path",
+        "repeat": 1,
+        "error": "CommandError: Error occurred with parsing command params: Syntax error: Unexpected \"minecraft:dirt_path\": at \"14 99 -14 >>minecraft:dirt_path<<\"\n"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "clay",
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "used": true,
+        "placed": true,
+        "attempts": 1,
+        "soilBefore": "minecraft:clay",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "clay",
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:clay",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "used": true,
+        "placed": true,
+        "attempts": 5,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "muddy_mangrove_roots",
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "used": true,
+        "placed": true,
+        "attempts": 2,
+        "soilBefore": "minecraft:muddy_mangrove_roots",
+        "grown": true,
+        "final": "minecraft:oak_log",
+        "soilAfter": "minecraft:dirt_with_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "sand",
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "sand",
+        "repeat": 1,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:sand",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "stone",
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "stone",
+        "repeat": 1,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:stone",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:stone"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "gravel",
+        "repeat": 0,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "gravel",
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:gravel",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "crimson_nylium",
+        "repeat": 0,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "crimson_nylium",
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:crimson_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:crimson_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "warped_nylium",
+        "repeat": 0,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "soil": "warped_nylium",
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "used": true,
+        "placed": false,
+        "attempts": 0,
+        "soilBefore": "minecraft:warped_nylium",
+        "grown": false,
+        "final": "minecraft:air",
+        "soilAfter": "minecraft:warped_nylium"
+      }
+    ],
+    [
+      "DONE",
+      {
+        "jobs": 432
+      }
+    ]
+  ],
+  "script_sha256": "f66099ea5c212adac459c3dff767927eec7e75dac4bfd84400a1dff705f04007"
+}

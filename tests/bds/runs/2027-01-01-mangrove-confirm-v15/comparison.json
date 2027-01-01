@@ -1,0 +1,463 @@
+{
+  "scope": "Independent successful growth samples, conditional on first center log height. Standard errors are descriptive and do not account for multiple comparisons.",
+  "results": {
+    "meal": {
+      "outcomes": {
+        "tree": 512
+      },
+      "bds": {
+        "n": 512,
+        "lifts": {
+          "1": 36,
+          "2": 31,
+          "3": 28,
+          "5": 149,
+          "6": 134,
+          "7": 134
+        },
+        "means": {
+          "center_height": 8.152,
+          "wood": 16.611,
+          "leaves": 291.918,
+          "roots": 36.488,
+          "vines": 214.797
+        }
+      },
+      "plugin": {
+        "n": 7146,
+        "lifts": {
+          "1": 419,
+          "2": 382,
+          "3": 391,
+          "5": 2278,
+          "6": 2088,
+          "7": 1588
+        },
+        "means": {
+          "center_height": 8.26,
+          "wood": 17.013,
+          "leaves": 300.691,
+          "roots": 36.57,
+          "vines": 220.186
+        }
+      },
+      "conditional": {
+        "1": {
+          "bds_n": 36,
+          "plugin_n": 419,
+          "metrics": {
+            "center_height": {
+              "bds": 4.167,
+              "plugin": 4.532,
+              "difference_se": 1.556
+            },
+            "wood": {
+              "bds": 6.833,
+              "plugin": 7.026,
+              "difference_se": 0.352
+            },
+            "leaves": {
+              "bds": 129.083,
+              "plugin": 129.718,
+              "difference_se": 0.053
+            },
+            "roots": {
+              "bds": 14.389,
+              "plugin": 14.1,
+              "difference_se": -0.639
+            },
+            "vines": {
+              "bds": 96.611,
+              "plugin": 96.232,
+              "difference_se": -0.049
+            }
+          }
+        },
+        "2": {
+          "bds_n": 31,
+          "plugin_n": 382,
+          "metrics": {
+            "center_height": {
+              "bds": 4.71,
+              "plugin": 4.516,
+              "difference_se": -0.662
+            },
+            "wood": {
+              "bds": 7.097,
+              "plugin": 7.034,
+              "difference_se": -0.101
+            },
+            "leaves": {
+              "bds": 121.935,
+              "plugin": 127.652,
+              "difference_se": 0.455
+            },
+            "roots": {
+              "bds": 20.323,
+              "plugin": 20.008,
+              "difference_se": -0.548
+            },
+            "vines": {
+              "bds": 104.258,
+              "plugin": 104.141,
+              "difference_se": -0.013
+            }
+          }
+        },
+        "3": {
+          "bds_n": 28,
+          "plugin_n": 391,
+          "metrics": {
+            "center_height": {
+              "bds": 5.036,
+              "plugin": 4.46,
+              "difference_se": -1.984
+            },
+            "wood": {
+              "bds": 7.607,
+              "plugin": 7,
+              "difference_se": -0.961
+            },
+            "leaves": {
+              "bds": 126.643,
+              "plugin": 128.596,
+              "difference_se": 0.135
+            },
+            "roots": {
+              "bds": 25.286,
+              "plugin": 25.187,
+              "difference_se": -0.202
+            },
+            "vines": {
+              "bds": 112.536,
+              "plugin": 107.78,
+              "difference_se": -0.483
+            }
+          }
+        },
+        "5": {
+          "bds_n": 149,
+          "plugin_n": 2278,
+          "metrics": {
+            "center_height": {
+              "bds": 8.94,
+              "plugin": 9.118,
+              "difference_se": 0.714
+            },
+            "wood": {
+              "bds": 19.054,
+              "plugin": 19.245,
+              "difference_se": 0.282
+            },
+            "leaves": {
+              "bds": 338.537,
+              "plugin": 339.051,
+              "difference_se": 0.04
+            },
+            "roots": {
+              "bds": 35.309,
+              "plugin": 35.47,
+              "difference_se": 0.518
+            },
+            "vines": {
+              "bds": 247.591,
+              "plugin": 245.792,
+              "difference_se": -0.224
+            }
+          }
+        },
+        "6": {
+          "bds_n": 134,
+          "plugin_n": 2088,
+          "metrics": {
+            "center_height": {
+              "bds": 9,
+              "plugin": 8.969,
+              "difference_se": -0.115
+            },
+            "wood": {
+              "bds": 18.716,
+              "plugin": 18.926,
+              "difference_se": 0.283
+            },
+            "leaves": {
+              "bds": 323.724,
+              "plugin": 333.593,
+              "difference_se": 0.714
+            },
+            "roots": {
+              "bds": 40.56,
+              "plugin": 40.727,
+              "difference_se": 0.435
+            },
+            "vines": {
+              "bds": 237.545,
+              "plugin": 243.302,
+              "difference_se": 0.701
+            }
+          }
+        },
+        "7": {
+          "bds_n": 134,
+          "plugin_n": 1588,
+          "metrics": {
+            "center_height": {
+              "bds": 8.948,
+              "plugin": 8.914,
+              "difference_se": -0.136
+            },
+            "wood": {
+              "bds": 18.5,
+              "plugin": 18.797,
+              "difference_se": 0.413
+            },
+            "leaves": {
+              "bds": 325.881,
+              "plugin": 331.512,
+              "difference_se": 0.394
+            },
+            "roots": {
+              "bds": 45.746,
+              "plugin": 45.397,
+              "difference_se": -1.08
+            },
+            "vines": {
+              "bds": 234.276,
+              "plugin": 241.358,
+              "difference_se": 0.832
+            }
+          }
+        }
+      }
+    },
+    "natural": {
+      "outcomes": {
+        "tree": 512
+      },
+      "bds": {
+        "n": 512,
+        "lifts": {
+          "1": 24,
+          "2": 28,
+          "3": 25,
+          "5": 159,
+          "6": 147,
+          "7": 129
+        },
+        "means": {
+          "center_height": 8.512,
+          "wood": 17.477,
+          "leaves": 307.168,
+          "roots": 37.166,
+          "vines": 224.395
+        }
+      },
+      "plugin": {
+        "n": 7146,
+        "lifts": {
+          "1": 419,
+          "2": 382,
+          "3": 391,
+          "5": 2278,
+          "6": 2088,
+          "7": 1588
+        },
+        "means": {
+          "center_height": 8.26,
+          "wood": 17.013,
+          "leaves": 300.691,
+          "roots": 36.57,
+          "vines": 220.186
+        }
+      },
+      "conditional": {
+        "1": {
+          "bds_n": 24,
+          "plugin_n": 419,
+          "metrics": {
+            "center_height": {
+              "bds": 4.458,
+              "plugin": 4.532,
+              "difference_se": 0.219
+            },
+            "wood": {
+              "bds": 6.5,
+              "plugin": 7.026,
+              "difference_se": 0.763
+            },
+            "leaves": {
+              "bds": 115.417,
+              "plugin": 129.718,
+              "difference_se": 1.061
+            },
+            "roots": {
+              "bds": 13.833,
+              "plugin": 14.1,
+              "difference_se": 0.43
+            },
+            "vines": {
+              "bds": 89.417,
+              "plugin": 96.232,
+              "difference_se": 0.867
+            }
+          }
+        },
+        "2": {
+          "bds_n": 28,
+          "plugin_n": 382,
+          "metrics": {
+            "center_height": {
+              "bds": 4.536,
+              "plugin": 4.516,
+              "difference_se": -0.069
+            },
+            "wood": {
+              "bds": 7.286,
+              "plugin": 7.034,
+              "difference_se": -0.359
+            },
+            "leaves": {
+              "bds": 138.357,
+              "plugin": 127.652,
+              "difference_se": -0.705
+            },
+            "roots": {
+              "bds": 19.75,
+              "plugin": 20.008,
+              "difference_se": 0.622
+            },
+            "vines": {
+              "bds": 116.214,
+              "plugin": 104.141,
+              "difference_se": -1.247
+            }
+          }
+        },
+        "3": {
+          "bds_n": 25,
+          "plugin_n": 391,
+          "metrics": {
+            "center_height": {
+              "bds": 4.68,
+              "plugin": 4.46,
+              "difference_se": -0.725
+            },
+            "wood": {
+              "bds": 6.6,
+              "plugin": 7,
+              "difference_se": 0.737
+            },
+            "leaves": {
+              "bds": 114.04,
+              "plugin": 128.596,
+              "difference_se": 1.233
+            },
+            "roots": {
+              "bds": 25,
+              "plugin": 25.187,
+              "difference_se": 0.359
+            },
+            "vines": {
+              "bds": 97.68,
+              "plugin": 107.78,
+              "difference_se": 1.32
+            }
+          }
+        },
+        "5": {
+          "bds_n": 159,
+          "plugin_n": 2278,
+          "metrics": {
+            "center_height": {
+              "bds": 9.384,
+              "plugin": 9.118,
+              "difference_se": -1.121
+            },
+            "wood": {
+              "bds": 19.849,
+              "plugin": 19.245,
+              "difference_se": -0.874
+            },
+            "leaves": {
+              "bds": 344.044,
+              "plugin": 339.051,
+              "difference_se": -0.379
+            },
+            "roots": {
+              "bds": 35.308,
+              "plugin": 35.47,
+              "difference_se": 0.507
+            },
+            "vines": {
+              "bds": 247.346,
+              "plugin": 245.792,
+              "difference_se": -0.203
+            }
+          }
+        },
+        "6": {
+          "bds_n": 147,
+          "plugin_n": 2088,
+          "metrics": {
+            "center_height": {
+              "bds": 9.272,
+              "plugin": 8.969,
+              "difference_se": -1.269
+            },
+            "wood": {
+              "bds": 19.252,
+              "plugin": 18.926,
+              "difference_se": -0.473
+            },
+            "leaves": {
+              "bds": 339.34,
+              "plugin": 333.593,
+              "difference_se": -0.416
+            },
+            "roots": {
+              "bds": 40.68,
+              "plugin": 40.727,
+              "difference_se": 0.143
+            },
+            "vines": {
+              "bds": 247.816,
+              "plugin": 243.302,
+              "difference_se": -0.532
+            }
+          }
+        },
+        "7": {
+          "bds_n": 129,
+          "plugin_n": 1588,
+          "metrics": {
+            "center_height": {
+              "bds": 8.93,
+              "plugin": 8.914,
+              "difference_se": -0.057
+            },
+            "wood": {
+              "bds": 18.891,
+              "plugin": 18.797,
+              "difference_se": -0.129
+            },
+            "leaves": {
+              "bds": 334.798,
+              "plugin": 331.512,
+              "difference_se": -0.24
+            },
+            "roots": {
+              "bds": 45.93,
+              "plugin": 45.397,
+              "difference_se": -1.359
+            },
+            "vines": {
+              "bds": 242.566,
+              "plugin": 241.358,
+              "difference_se": -0.146
+            }
+          }
+        }
+      }
+    }
+  }
+}

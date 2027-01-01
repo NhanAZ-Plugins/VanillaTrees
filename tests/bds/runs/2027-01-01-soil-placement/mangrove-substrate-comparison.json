@@ -1,0 +1,145 @@
+{
+    "scope": "Flat layered terrain; BDS counts actual bone-meal growth. Plugin probabilities are simulated conditional feature success. Meal estimate assumes independent 45% advances.",
+    "results": {
+        "grass_block:1": {
+            "bds_plots": 4,
+            "bds_grown": 4,
+            "bds_attempts": [
+                2,
+                2,
+                2,
+                1
+            ],
+            "plugin_features": 1024,
+            "plugin_success": 889,
+            "plugin_success_per_feature": 0.8681640625,
+            "estimated_24_meals": 0.9999931388647906
+        },
+        "mud:1": {
+            "bds_plots": 4,
+            "bds_grown": 4,
+            "bds_attempts": [
+                4,
+                1,
+                2,
+                8
+            ],
+            "plugin_features": 1024,
+            "plugin_success": 725,
+            "plugin_success_per_feature": 0.7080078125,
+            "estimated_24_meals": 0.9998996315252364
+        },
+        "mud:4": {
+            "bds_plots": 4,
+            "bds_grown": 2,
+            "bds_attempts": [
+                12,
+                5,
+                24,
+                24
+            ],
+            "plugin_features": 1024,
+            "plugin_success": 262,
+            "plugin_success_per_feature": 0.255859375,
+            "estimated_24_meals": 0.9469081119016959
+        },
+        "mud:16": {
+            "bds_plots": 4,
+            "bds_grown": 0,
+            "bds_attempts": [
+                24,
+                24,
+                24,
+                24
+            ],
+            "plugin_features": 1024,
+            "plugin_success": 0,
+            "plugin_success_per_feature": 0,
+            "estimated_24_meals": 0
+        },
+        "clay:1": {
+            "bds_plots": 4,
+            "bds_grown": 4,
+            "bds_attempts": [
+                3,
+                1,
+                1,
+                4
+            ],
+            "plugin_features": 1024,
+            "plugin_success": 892,
+            "plugin_success_per_feature": 0.87109375,
+            "estimated_24_meals": 0.9999934864187787
+        },
+        "clay:4": {
+            "bds_plots": 4,
+            "bds_grown": 4,
+            "bds_attempts": [
+                1,
+                3,
+                1,
+                4
+            ],
+            "plugin_features": 1024,
+            "plugin_success": 911,
+            "plugin_success_per_feature": 0.8896484375,
+            "estimated_24_meals": 0.9999953259785892
+        },
+        "clay:16": {
+            "bds_plots": 4,
+            "bds_grown": 4,
+            "bds_attempts": [
+                3,
+                2,
+                3,
+                1
+            ],
+            "plugin_features": 1024,
+            "plugin_success": 913,
+            "plugin_success_per_feature": 0.8916015625,
+            "estimated_24_meals": 0.9999954876516134
+        },
+        "moss_block:1": {
+            "bds_plots": 4,
+            "bds_grown": 4,
+            "bds_attempts": [
+                3,
+                1,
+                3,
+                1
+            ],
+            "plugin_features": 1024,
+            "plugin_success": 898,
+            "plugin_success_per_feature": 0.876953125,
+            "estimated_24_meals": 0.9999941315918295
+        },
+        "moss_block:4": {
+            "bds_plots": 4,
+            "bds_grown": 4,
+            "bds_attempts": [
+                5,
+                3,
+                3,
+                1
+            ],
+            "plugin_features": 1024,
+            "plugin_success": 904,
+            "plugin_success_per_feature": 0.8828125,
+            "estimated_24_meals": 0.999994715266907
+        },
+        "moss_block:16": {
+            "bds_plots": 4,
+            "bds_grown": 4,
+            "bds_attempts": [
+                1,
+                1,
+                1,
+                1
+            ],
+            "plugin_features": 1024,
+            "plugin_success": 894,
+            "plugin_success_per_feature": 0.873046875,
+            "estimated_24_meals": 0.9999937086788137
+        }
+    }
+}

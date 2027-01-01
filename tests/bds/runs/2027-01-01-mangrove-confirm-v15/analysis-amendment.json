@@ -1,0 +1,7 @@
+{
+  "reason": "The original post-capture analysis iterated over Popen instead of its stdout. Capture and frozen source verification succeeded before the analysis error. The v2 analysis only fixes the output stream iteration.",
+  "analysis_sha256": {
+    "tests/bds/confirm-mangrove.py": "ba49581d23f7c01ff5b46deab0c64524c1ed389c7840c2d5e989cc37a4a71895",
+    "tests/bds/confirm-mangrove-v2.py": "e0f284b64503631f3cc8cd363293e9ddf6f6936adcd7ce72edaffb6c728b556b"
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "scope": "Controlled native features only. These scores do not measure actual sapling interactions or world generation.",
+  "results": {
+    "oak": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "spruce": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "spruce2": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "birch": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "jungle": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "jungle2": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 0.99983,
+        "exact_geometry": 28,
+        "full": 0.99983,
+        "exact_full": 28,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 0.99964,
+        "exact_geometry": 25,
+        "full": 0.99964,
+        "exact_full": 25,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "acacia": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "dark_oak": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "cherry": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "pale_oak": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "poplar": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "mangrove": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 0.99968,
+        "exact_geometry": 28,
+        "full": 0.99968,
+        "exact_full": 28,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 0.99972,
+        "exact_geometry": 29,
+        "full": 0.99972,
+        "exact_full": 29,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "azalea": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "flowering_azalea": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    }
+  }
+}

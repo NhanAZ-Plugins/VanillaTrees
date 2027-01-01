@@ -1,0 +1,68 @@
+{
+    "scope": "Controlled native selector comparison with eight neighboring predicted features. This does not test actual sapling interactions. Overlapping placement order and other features are not simulated.",
+    "offset": "native",
+    "results": {
+        "mangrove": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 31,
+                    "both_fail": 1
+                },
+                "geometry": 0.99973,
+                "exact_geometry": 28,
+                "full": 0.99973,
+                "exact_full": 28,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 30,
+                    "both_fail": 2
+                },
+                "geometry": 0.99954,
+                "exact_geometry": 22,
+                "full": 0.99954,
+                "exact_full": 22,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            }
+        },
+        "poplar": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            }
+        }
+    }
+}

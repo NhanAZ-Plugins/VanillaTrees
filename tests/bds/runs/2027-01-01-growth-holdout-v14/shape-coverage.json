@@ -1,0 +1,192 @@
+{
+  "scope": "Post-hoc nearest Jaccard of geometry with eight horizontal symmetries. Equal reference pools. No seed pairing; scores depend on pool size.",
+  "captures_sha256": {
+    "tests\\bds\\runs\\2027-01-01-growth-holdout-v13\\saplings.json.gz": "5eef34576f3e0d3277a2f74ee5ba2d634a3234d7e9b91955d8e975dce7e9e182",
+    "tests\\bds\\runs\\2027-01-01-growth-holdout-v14\\saplings-a.json.gz": "8ee12c27ccdb3305551d9271cc6758f8ddabcc6b15e7bb8b22e60af22b8c11a8",
+    "tests\\bds\\runs\\2027-01-01-growth-holdout-v14\\saplings-b.json.gz": "a5dc36a14496cb64d2937be29b67bbc6e07738361369b323615b466bf50cdfdb"
+  },
+  "results": {
+    "acacia:1:natural": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.72255,
+      "plugin_mean": 0.76519,
+      "mean_paired_difference": 0.04264
+    },
+    "acacia:1:meal": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.77327,
+      "plugin_mean": 0.73373,
+      "mean_paired_difference": -0.03953
+    },
+    "azalea:1:meal": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.63411,
+      "plugin_mean": 0.63935,
+      "mean_paired_difference": 0.00524
+    },
+    "birch:1:natural": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.96603,
+      "plugin_mean": 0.97114,
+      "mean_paired_difference": 0.00511
+    },
+    "birch:1:meal": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.97046,
+      "plugin_mean": 0.97229,
+      "mean_paired_difference": 0.00183
+    },
+    "cherry:1:natural": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.73152,
+      "plugin_mean": 0.72752,
+      "mean_paired_difference": -0.004
+    },
+    "cherry:1:meal": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.74625,
+      "plugin_mean": 0.74448,
+      "mean_paired_difference": -0.00178
+    },
+    "dark_oak:2:natural": {
+      "targets": 64,
+      "pool_each": 64,
+      "bds_mean": 0.89487,
+      "plugin_mean": 0.87818,
+      "mean_paired_difference": -0.01669
+    },
+    "dark_oak:2:meal": {
+      "targets": 64,
+      "pool_each": 64,
+      "bds_mean": 0.888,
+      "plugin_mean": 0.89266,
+      "mean_paired_difference": 0.00466
+    },
+    "flowering_azalea:1:meal": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.64996,
+      "plugin_mean": 0.64395,
+      "mean_paired_difference": -0.00601
+    },
+    "jungle:1:natural": {
+      "targets": 64,
+      "pool_each": 64,
+      "bds_mean": 0.965,
+      "plugin_mean": 0.96247,
+      "mean_paired_difference": -0.00253
+    },
+    "jungle:1:meal": {
+      "targets": 64,
+      "pool_each": 64,
+      "bds_mean": 0.96585,
+      "plugin_mean": 0.96189,
+      "mean_paired_difference": -0.00397
+    },
+    "jungle:2:natural": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.66634,
+      "plugin_mean": 0.70396,
+      "mean_paired_difference": 0.03762
+    },
+    "jungle:2:meal": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.72847,
+      "plugin_mean": 0.67752,
+      "mean_paired_difference": -0.05095
+    },
+    "mangrove:1:natural": {
+      "targets": 64,
+      "pool_each": 64,
+      "bds_mean": 0.45557,
+      "plugin_mean": 0.45057,
+      "mean_paired_difference": -0.005
+    },
+    "mangrove:1:meal": {
+      "targets": 64,
+      "pool_each": 64,
+      "bds_mean": 0.44487,
+      "plugin_mean": 0.43741,
+      "mean_paired_difference": -0.00746
+    },
+    "oak:1:natural": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.8973,
+      "plugin_mean": 0.87891,
+      "mean_paired_difference": -0.0184
+    },
+    "oak:1:meal": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.94545,
+      "plugin_mean": 0.94878,
+      "mean_paired_difference": 0.00332
+    },
+    "pale_oak:2:natural": {
+      "targets": 64,
+      "pool_each": 64,
+      "bds_mean": 0.90329,
+      "plugin_mean": 0.90441,
+      "mean_paired_difference": 0.00111
+    },
+    "pale_oak:2:meal": {
+      "targets": 64,
+      "pool_each": 64,
+      "bds_mean": 0.90098,
+      "plugin_mean": 0.89976,
+      "mean_paired_difference": -0.00122
+    },
+    "poplar:1:natural": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.88771,
+      "plugin_mean": 0.87997,
+      "mean_paired_difference": -0.00774
+    },
+    "poplar:1:meal": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.82692,
+      "plugin_mean": 0.85565,
+      "mean_paired_difference": 0.02873
+    },
+    "spruce:1:natural": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.96104,
+      "plugin_mean": 0.97616,
+      "mean_paired_difference": 0.01512
+    },
+    "spruce:1:meal": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.94798,
+      "plugin_mean": 0.9457,
+      "mean_paired_difference": -0.00228
+    },
+    "spruce:2:natural": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.91976,
+      "plugin_mean": 0.92911,
+      "mean_paired_difference": 0.00936
+    },
+    "spruce:2:meal": {
+      "targets": 48,
+      "pool_each": 48,
+      "bds_mean": 0.93087,
+      "plugin_mean": 0.91235,
+      "mean_paired_difference": -0.01852
+    }
+  }
+}

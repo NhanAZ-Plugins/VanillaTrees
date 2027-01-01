@@ -1,0 +1,123 @@
+{
+  "scope": "Independent successful growth samples. Radius is observed maximum leaf distance on either horizontal axis.",
+  "plugin": {
+    "n": 8192,
+    "radius": {
+      "4": 3442,
+      "5": 3355,
+      "6": 700,
+      "7": 695
+    },
+    "color": {
+      "c": 2761,
+      "o": 2741,
+      "y": 2690
+    },
+    "means": {
+      "leaves": 241.946,
+      "height": 8.502
+    },
+    "by_radius": {
+      "4": {
+        "n": 3442,
+        "leaves": 159.438
+      },
+      "5": {
+        "n": 3355,
+        "leaves": 249.559
+      },
+      "6": {
+        "n": 700,
+        "leaves": 359.04
+      },
+      "7": {
+        "n": 695,
+        "leaves": 495.886
+      }
+    }
+  },
+  "results": {
+    "meal": {
+      "outcomes": {
+        "tree": 512
+      },
+      "bds": {
+        "n": 512,
+        "radius": {
+          "4": 212,
+          "5": 207,
+          "6": 39,
+          "7": 54
+        },
+        "color": {
+          "c": 167,
+          "o": 162,
+          "y": 183
+        },
+        "means": {
+          "leaves": 247.512,
+          "height": 8.512
+        },
+        "by_radius": {
+          "4": {
+            "n": 212,
+            "leaves": 160.165
+          },
+          "5": {
+            "n": 207,
+            "leaves": 251.826
+          },
+          "6": {
+            "n": 39,
+            "leaves": 369.359
+          },
+          "7": {
+            "n": 54,
+            "leaves": 485.889
+          }
+        }
+      }
+    },
+    "natural": {
+      "outcomes": {
+        "tree": 512
+      },
+      "bds": {
+        "n": 512,
+        "radius": {
+          "4": 215,
+          "5": 209,
+          "6": 53,
+          "7": 35
+        },
+        "color": {
+          "c": 159,
+          "o": 173,
+          "y": 180
+        },
+        "means": {
+          "leaves": 239.248,
+          "height": 8.445
+        },
+        "by_radius": {
+          "4": {
+            "n": 215,
+            "leaves": 156.149
+          },
+          "5": {
+            "n": 209,
+            "leaves": 249.517
+          },
+          "6": {
+            "n": 53,
+            "leaves": 361.83
+          },
+          "7": {
+            "n": 35,
+            "leaves": 502.771
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2395 @@
+{
+  "source": "BDS bone-meal growth and obstruction probe",
+  "rows": [
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 0,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "attempts": 2,
+        "done": true,
+        "logs": 17,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 0,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "attempts": 4,
+        "done": true,
+        "logs": 27,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 0,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "attempts": 12,
+        "done": true,
+        "logs": 4,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 0,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 0,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "attempts": 3,
+        "done": true,
+        "logs": 23,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 0,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "attempts": 1,
+        "done": true,
+        "logs": 9,
+        "final": "minecraft:mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 0,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "attempts": 3,
+        "done": true,
+        "logs": 34,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 0,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "attempts": 3,
+        "done": true,
+        "logs": 31,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 0,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "attempts": 5,
+        "done": true,
+        "logs": 19,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 0,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "attempts": 1,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 1,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "attempts": 2,
+        "done": true,
+        "logs": 16,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 1,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "attempts": 1,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 1,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "attempts": 5,
+        "done": true,
+        "logs": 5,
+        "final": "minecraft:mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 1,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 1,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "attempts": 1,
+        "done": true,
+        "logs": 24,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 1,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "attempts": 3,
+        "done": true,
+        "logs": 2,
+        "final": "minecraft:mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 1,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "attempts": 2,
+        "done": true,
+        "logs": 14,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 1,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "attempts": 1,
+        "done": true,
+        "logs": 15,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 1,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "attempts": 3,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 1,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "attempts": 1,
+        "done": true,
+        "logs": 37,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 2,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "attempts": 2,
+        "done": true,
+        "logs": 10,
+        "final": "minecraft:mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 2,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "attempts": 2,
+        "done": true,
+        "logs": 5,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 2,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "attempts": 20,
+        "done": true,
+        "logs": 10,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 2,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 2,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "attempts": 1,
+        "done": true,
+        "logs": 15,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 2,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "attempts": 1,
+        "done": true,
+        "logs": 20,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 2,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "attempts": 3,
+        "done": true,
+        "logs": 24,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 2,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "attempts": 3,
+        "done": true,
+        "logs": 22,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 2,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "attempts": 3,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 2,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "attempts": 1,
+        "done": true,
+        "logs": 21,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 3,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "attempts": 1,
+        "done": true,
+        "logs": 10,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 3,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "attempts": 8,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 3,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "attempts": 20,
+        "done": true,
+        "logs": 28,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 3,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 3,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "attempts": 3,
+        "done": true,
+        "logs": 15,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 3,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "attempts": 4,
+        "done": true,
+        "logs": 21,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 3,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "attempts": 3,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 3,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "attempts": 4,
+        "done": true,
+        "logs": 10,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 3,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "attempts": 1,
+        "done": true,
+        "logs": 30,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 3,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "attempts": 3,
+        "done": true,
+        "logs": 15,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 4,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "attempts": 6,
+        "done": true,
+        "logs": 12,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 4,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "attempts": 1,
+        "done": true,
+        "logs": 21,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 4,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "attempts": 12,
+        "done": true,
+        "logs": 9,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 4,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 4,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "attempts": 1,
+        "done": true,
+        "logs": 14,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 4,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "attempts": 4,
+        "done": true,
+        "logs": 33,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 4,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "attempts": 1,
+        "done": true,
+        "logs": 19,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 4,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "attempts": 5,
+        "done": true,
+        "logs": 32,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 4,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "attempts": 3,
+        "done": true,
+        "logs": 25,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 4,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "attempts": 2,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 5,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "attempts": 4,
+        "done": true,
+        "logs": 25,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 5,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "attempts": 5,
+        "done": true,
+        "logs": 28,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 5,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "attempts": 8,
+        "done": true,
+        "logs": 8,
+        "final": "minecraft:mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 5,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 5,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "attempts": 4,
+        "done": true,
+        "logs": 9,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 5,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "attempts": 3,
+        "done": true,
+        "logs": 23,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 5,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "attempts": 1,
+        "done": true,
+        "logs": 9,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 5,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "attempts": 1,
+        "done": true,
+        "logs": 9,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 5,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "attempts": 1,
+        "done": true,
+        "logs": 15,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 5,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "attempts": 3,
+        "done": true,
+        "logs": 6,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 6,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "attempts": 7,
+        "done": true,
+        "logs": 24,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 6,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "attempts": 5,
+        "done": true,
+        "logs": 29,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 6,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "attempts": 10,
+        "done": true,
+        "logs": 4,
+        "final": "minecraft:mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 6,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 6,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "attempts": 1,
+        "done": true,
+        "logs": 23,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 6,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "attempts": 3,
+        "done": true,
+        "logs": 14,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 6,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "attempts": 11,
+        "done": true,
+        "logs": 3,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 6,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "attempts": 1,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 6,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "attempts": 3,
+        "done": true,
+        "logs": 9,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 6,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "attempts": 4,
+        "done": true,
+        "logs": 10,
+        "final": "minecraft:mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 7,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "attempts": 2,
+        "done": true,
+        "logs": 17,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 7,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "attempts": 1,
+        "done": true,
+        "logs": 31,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 7,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "attempts": 2,
+        "done": true,
+        "logs": 9,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 7,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 7,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "attempts": 1,
+        "done": true,
+        "logs": 35,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 7,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "attempts": 2,
+        "done": true,
+        "logs": 11,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 7,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "attempts": 4,
+        "done": true,
+        "logs": 16,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 7,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "attempts": 7,
+        "done": true,
+        "logs": 41,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 7,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "attempts": 3,
+        "done": true,
+        "logs": 20,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 7,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "attempts": 4,
+        "done": true,
+        "logs": 10,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 8,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "attempts": 4,
+        "done": true,
+        "logs": 21,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 8,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "attempts": 9,
+        "done": true,
+        "logs": 14,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 8,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "attempts": 16,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 8,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 8,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "attempts": 1,
+        "done": true,
+        "logs": 16,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 8,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "attempts": 3,
+        "done": true,
+        "logs": 4,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 8,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "attempts": 2,
+        "done": true,
+        "logs": 5,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 8,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "attempts": 3,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 8,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "attempts": 2,
+        "done": true,
+        "logs": 26,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 8,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "attempts": 2,
+        "done": true,
+        "logs": 22,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 9,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "attempts": 3,
+        "done": true,
+        "logs": 16,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 9,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "attempts": 3,
+        "done": true,
+        "logs": 23,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 9,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "attempts": 1,
+        "done": true,
+        "logs": 8,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 9,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 9,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "attempts": 1,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 9,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "attempts": 1,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 9,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "attempts": 1,
+        "done": true,
+        "logs": 11,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 9,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "attempts": 7,
+        "done": true,
+        "logs": 22,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 9,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "attempts": 4,
+        "done": true,
+        "logs": 5,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 9,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "attempts": 2,
+        "done": true,
+        "logs": 15,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 10,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "attempts": 3,
+        "done": true,
+        "logs": 10,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 10,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "attempts": 2,
+        "done": true,
+        "logs": 5,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 10,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "attempts": 6,
+        "done": true,
+        "logs": 30,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 10,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 10,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "attempts": 1,
+        "done": true,
+        "logs": 10,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 10,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "attempts": 6,
+        "done": true,
+        "logs": 2,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 10,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "attempts": 1,
+        "done": true,
+        "logs": 21,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 10,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "attempts": 1,
+        "done": true,
+        "logs": 35,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 10,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "attempts": 6,
+        "done": true,
+        "logs": 29,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 10,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "attempts": 1,
+        "done": true,
+        "logs": 12,
+        "final": "minecraft:mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 11,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "attempts": 1,
+        "done": true,
+        "logs": 32,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 11,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "attempts": 3,
+        "done": true,
+        "logs": 6,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 11,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "attempts": 2,
+        "done": true,
+        "logs": 23,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 11,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 11,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "attempts": 4,
+        "done": true,
+        "logs": 8,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 11,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "attempts": 6,
+        "done": true,
+        "logs": 13,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 11,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "attempts": 1,
+        "done": true,
+        "logs": 5,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 11,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "attempts": 3,
+        "done": true,
+        "logs": 19,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 11,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "attempts": 2,
+        "done": true,
+        "logs": 2,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 11,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "attempts": 3,
+        "done": true,
+        "logs": 27,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 12,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "attempts": 3,
+        "done": true,
+        "logs": 28,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 12,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "attempts": 4,
+        "done": true,
+        "logs": 2,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 12,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "attempts": 1,
+        "done": true,
+        "logs": 11,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 12,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 12,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "attempts": 2,
+        "done": true,
+        "logs": 9,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 12,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "attempts": 2,
+        "done": true,
+        "logs": 19,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 12,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "attempts": 1,
+        "done": true,
+        "logs": 2,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 12,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "attempts": 1,
+        "done": true,
+        "logs": 21,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 12,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "attempts": 4,
+        "done": true,
+        "logs": 14,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 12,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "attempts": 2,
+        "done": true,
+        "logs": 25,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 13,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "attempts": 3,
+        "done": true,
+        "logs": 10,
+        "final": "minecraft:mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 13,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "attempts": 5,
+        "done": true,
+        "logs": 11,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 13,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "attempts": 24,
+        "done": true,
+        "logs": 8,
+        "final": "minecraft:mangrove_roots"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 13,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 13,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "attempts": 1,
+        "done": true,
+        "logs": 39,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 13,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "attempts": 2,
+        "done": true,
+        "logs": 12,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 13,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "attempts": 2,
+        "done": true,
+        "logs": 4,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 13,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "attempts": 5,
+        "done": true,
+        "logs": 15,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 13,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "attempts": 7,
+        "done": true,
+        "logs": 35,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 13,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "attempts": 2,
+        "done": true,
+        "logs": 19,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 14,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "attempts": 2,
+        "done": true,
+        "logs": 13,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 14,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "attempts": 2,
+        "done": true,
+        "logs": 26,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 14,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 14,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 14,
+        "x": -48,
+        "z": -48,
+        "slot": 0,
+        "attempts": 1,
+        "done": true,
+        "logs": 9,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 14,
+        "x": -48,
+        "z": -16,
+        "slot": 1,
+        "attempts": 5,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 14,
+        "x": -48,
+        "z": 16,
+        "slot": 2,
+        "attempts": 1,
+        "done": true,
+        "logs": 5,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 14,
+        "x": -48,
+        "z": 48,
+        "slot": 3,
+        "attempts": 3,
+        "done": true,
+        "logs": 8,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 14,
+        "x": -16,
+        "z": -48,
+        "slot": 4,
+        "attempts": 5,
+        "done": true,
+        "logs": 18,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 14,
+        "x": -16,
+        "z": -16,
+        "slot": 5,
+        "attempts": 1,
+        "done": true,
+        "logs": 15,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "grass_block",
+        "depth": 1,
+        "repeat": 15,
+        "x": -16,
+        "z": 16,
+        "slot": 6,
+        "attempts": 5,
+        "done": true,
+        "logs": 5,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 1,
+        "repeat": 15,
+        "x": -16,
+        "z": 48,
+        "slot": 7,
+        "attempts": 3,
+        "done": true,
+        "logs": 32,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 4,
+        "repeat": 15,
+        "x": 16,
+        "z": -48,
+        "slot": 8,
+        "attempts": 1,
+        "done": true,
+        "logs": 7,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "mud",
+        "depth": 16,
+        "repeat": 15,
+        "x": 16,
+        "z": -16,
+        "slot": 9,
+        "attempts": 24,
+        "logs": 0,
+        "final": "minecraft:mangrove_propagule"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 1,
+        "repeat": 15,
+        "x": 16,
+        "z": 16,
+        "slot": 10,
+        "attempts": 1,
+        "done": true,
+        "logs": 17,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 4,
+        "repeat": 15,
+        "x": 16,
+        "z": 48,
+        "slot": 11,
+        "attempts": 6,
+        "done": true,
+        "logs": 12,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "clay",
+        "depth": 16,
+        "repeat": 15,
+        "x": 48,
+        "z": -48,
+        "slot": 12,
+        "attempts": 2,
+        "done": true,
+        "logs": 21,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 1,
+        "repeat": 15,
+        "x": 48,
+        "z": -16,
+        "slot": 13,
+        "attempts": 2,
+        "done": true,
+        "logs": 29,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 4,
+        "repeat": 15,
+        "x": 48,
+        "z": 16,
+        "slot": 14,
+        "attempts": 2,
+        "done": true,
+        "logs": 16,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "CASE",
+      {
+        "soil": "moss_block",
+        "depth": 16,
+        "repeat": 15,
+        "x": 48,
+        "z": 48,
+        "slot": 15,
+        "attempts": 1,
+        "done": true,
+        "logs": 32,
+        "final": "minecraft:air"
+      }
+    ],
+    [
+      "DONE",
+      {
+        "jobs": 160
+      }
+    ]
+  ],
+  "script_sha256": "d19690189ed30ec745209ec687afd567c1556c02843f4360311d3b2fbf0fe125"
+}

@@ -1,0 +1,187 @@
+{
+  "scope": "Controlled BDS native selector features, not actual sapling interactions or worldgen parity.",
+  "results": {
+    "oak": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "spruce": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "jungle": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "dark_oak": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 0.99987,
+        "exact_geometry": 31,
+        "full": 0.99987,
+        "exact_full": 31,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "mangrove": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 29,
+          "both_fail": 3
+        },
+        "geometry": 0.99959,
+        "exact_geometry": 25,
+        "full": 0.99959,
+        "exact_full": 25,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_fail": 4,
+          "both_grow": 28
+        },
+        "geometry": 0.99961,
+        "exact_geometry": 21,
+        "full": 0.99961,
+        "exact_full": 21,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    },
+    "poplar": {
+      "development": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      },
+      "holdout": {
+        "n": 32,
+        "presence": {
+          "both_grow": 32
+        },
+        "geometry": 1,
+        "exact_geometry": 32,
+        "full": 1,
+        "exact_full": 32,
+        "wood": 1,
+        "exact_wood": 32,
+        "canopy": 1,
+        "exact_canopy": 32
+      }
+    }
+  }
+}
