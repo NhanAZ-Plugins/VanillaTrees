@@ -86,7 +86,7 @@ Natural growth depends on random ticks, light, loaded areas and successful place
 
 The [placement comparison](../tests/bds/runs/2027-01-01-soil-placement/comparison.json) records 216/216 matching cases for its tested BDS simulated-player placement and Axolotl canBePlacedAt checks. Recompare with the current runtime readback when changing placement. This is separate from the bone-meal growth counts above.
 
-The private `canBeSupportedAt()` method in `TreeSapling` has no current call sites. Do not assume it enforces player placement. The [runtime readback](../tests/bds/runs/2027-01-01-runtime-layout-v29/readback.json) records placement and growth-support checks separately. Compare it with actual BDS player placement before changing block support rules.
+`TreeSapling::canBeSupportedAt()` is called by Axolotl-PM's `StaticSupportTrait` during placement and neighboring block updates. The [runtime readback](../tests/bds/runs/2027-01-01-runtime-layout-v29/readback.json) records placement and growth-support checks separately. Compare it with actual BDS player placement before changing block support rules. Support removal still needs a dedicated behavioral comparison.
 
 The [sapling selector](../src/VanillaTrees/Growth/SaplingFeatureSelector.php) currently selects fancy oak on one of ten draws for the single-oak selector. That is the implemented selector rule. The controlled holdout checks feature output with a supplied stream and does not independently establish an unconditional 10% natural-growth frequency.
 
@@ -116,7 +116,7 @@ Chorus flowers can grow from end stone and branch through random ticks. Bone mea
 
 A planted tree and a world feature are separate contexts. Biomes, terrain, feature order, neighboring features and random streams can change world placement. The plugin exposes placement methods and does not replace the complete world generator. Waterlogging and underwater growth remain incomplete in the plugin. The controlled feature results do not establish whole-world parity.
 
-Use [Architecture](ARCHITECTURE.md) for the integration API and [Methodology](METHODOLOGY.md) for collection and validation. Use [Maintenance](MAINTENANCE.md) to investigate a mismatch.
+Use [Architecture](ARCHITECTURE.md) for the integration API and [Methodology](METHODOLOGY.md) for collection and validation. Use [Maintenance](MAINTENANCE.md) to investigate a mismatch. Current evidence gaps and development priorities are tracked in [Known limitations](LIMITATIONS.md) and [Roadmap](ROADMAP.md).
 
 ## References
 

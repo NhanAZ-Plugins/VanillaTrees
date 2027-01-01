@@ -18,6 +18,8 @@ php -d phar.readonly=0 tools/build-phar.php
 
 - [Architecture](docs/ARCHITECTURE.md)
 - [Vanilla Bedrock plant behavior](docs/VANILLA_BEHAVIOR.md)
+- [Known limitations](docs/LIMITATIONS.md)
+- [Development roadmap](docs/ROADMAP.md)
 - [Measurement and inference methodology](docs/METHODOLOGY.md)
 - [Maintenance and troubleshooting](docs/MAINTENANCE.md)
 - [Updating and releasing](docs/UPDATING.md)

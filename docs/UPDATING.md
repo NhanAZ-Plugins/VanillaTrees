@@ -34,3 +34,5 @@ Check that `Main.php` loads the intended resources and `tools/build-phar.php` pa
 5. Review the final diff, version and release notes. Publish the verified PHAR with the supported versions, known limitations and links to the new reports. Retain the previous release for rollback.
 
 When only Axolotl-PM changes, prioritize block serialization, registration, random ticks, event hooks and the runtime probe. When only BDS changes, prioritize reference captures and behavior comparisons. Repeat both paths when both platforms change.
+
+Review [Known limitations](LIMITATIONS.md) and the [Roadmap](ROADMAP.md) after each version comparison. Update their evidence links and completion criteria when the supported versions change.

@@ -50,3 +50,5 @@ Compare the result with the stored report, including failures and block-state di
 The [source layout migration record](../tests/bds/source-layout-migration.json) maps historical paths and hashes to the reorganized files. Frozen inputs are deliberately checked against that record. Do not silently change historical manifests or expected scores to make a failing check pass.
 
 Keep the last working PHAR and its matching source revision. If a release fails, stop the server, restore the previous compatible PHAR and configuration, and test on a world backup before reopening it. Back up production worlds before changing plugins that register block states.
+
+Track unresolved behavior differences in [Known limitations](LIMITATIONS.md) and schedule follow-up work in the [Roadmap](ROADMAP.md).
