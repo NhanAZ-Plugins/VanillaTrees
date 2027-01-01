@@ -16,7 +16,7 @@ return static function($agent, array $params) : array{
     if(!$sapling->hasSameTypeId(VanillaBlocks::OAK_SAPLING())){
         throw new RuntimeException('Place the test oak sapling before checking the reference');
     }
-    $resource = $plugin->getResource('helix-sine-table.bin');
+    $resource = $plugin->getResource('tables/helix-sine-table.bin');
     if($resource === null){
         throw new RuntimeException('Missing sine table');
     }

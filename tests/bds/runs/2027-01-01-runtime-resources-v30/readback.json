@@ -1,0 +1,3061 @@
+{
+    "oak:1": {
+        "applied": true,
+        "blocks": 58,
+        "readback_mismatches": 0
+    },
+    "spruce:1": {
+        "applied": true,
+        "blocks": 60,
+        "readback_mismatches": 0
+    },
+    "spruce:2": {
+        "applied": true,
+        "blocks": 487,
+        "readback_mismatches": 0
+    },
+    "birch:1": {
+        "applied": true,
+        "blocks": 65,
+        "readback_mismatches": 0
+    },
+    "jungle:1": {
+        "applied": true,
+        "blocks": 121,
+        "readback_mismatches": 0
+    },
+    "jungle:2": {
+        "applied": true,
+        "blocks": 314,
+        "readback_mismatches": 0
+    },
+    "acacia:1": {
+        "applied": true,
+        "blocks": 65,
+        "readback_mismatches": 0
+    },
+    "dark_oak:2": {
+        "applied": true,
+        "blocks": 157,
+        "readback_mismatches": 0
+    },
+    "cherry:1": {
+        "applied": true,
+        "blocks": 286,
+        "readback_mismatches": 0
+    },
+    "pale_oak:2": {
+        "applied": true,
+        "blocks": 244,
+        "readback_mismatches": 0
+    },
+    "poplar:1": {
+        "applied": true,
+        "blocks": 198,
+        "readback_mismatches": 0
+    },
+    "mangrove:1": {
+        "applied": true,
+        "blocks": 515,
+        "readback_mismatches": 0
+    },
+    "azalea:1": {
+        "applied": true,
+        "blocks": 52,
+        "readback_mismatches": 0
+    },
+    "flowering_azalea:1": {
+        "applied": true,
+        "blocks": 50,
+        "readback_mismatches": 0
+    },
+    "feature_cherry:1": {
+        "applied": true,
+        "blocks": 268,
+        "readback_mismatches": 0
+    },
+    "feature_pale_oak:2": {
+        "applied": true,
+        "blocks": 298,
+        "readback_mismatches": 0
+    },
+    "feature_birch:1": {
+        "applied": true,
+        "blocks": 60,
+        "readback_mismatches": 0
+    },
+    "feature_spruce:1": {
+        "applied": true,
+        "blocks": 39,
+        "readback_mismatches": 0
+    },
+    "feature_jungle:1": {
+        "applied": true,
+        "blocks": 59,
+        "readback_mismatches": 0
+    },
+    "feature_oak:1": {
+        "applied": true,
+        "blocks": 59,
+        "readback_mismatches": 0
+    },
+    "feature_mangrove:1": {
+        "applied": true,
+        "blocks": 126,
+        "readback_mismatches": 0
+    },
+    "feature_pine:1": {
+        "applied": true,
+        "blocks": 41,
+        "readback_mismatches": 0
+    },
+    "feature_acacia:1": {
+        "applied": true,
+        "blocks": 63,
+        "readback_mismatches": 0
+    },
+    "feature_azalea:1": {
+        "applied": true,
+        "blocks": 78,
+        "readback_mismatches": 0
+    },
+    "feature_poplar_red:1": {
+        "applied": true,
+        "blocks": 305,
+        "readback_mismatches": 0
+    },
+    "feature_poplar_orange:1": {
+        "applied": true,
+        "blocks": 305,
+        "readback_mismatches": 0
+    },
+    "feature_poplar_yellow:1": {
+        "applied": true,
+        "blocks": 305,
+        "readback_mismatches": 0
+    },
+    "feature_fancy_oak:1": {
+        "applied": true,
+        "blocks": 74,
+        "readback_mismatches": 0
+    },
+    "mega_jungle:2": {
+        "applied": true,
+        "blocks": 309,
+        "readback_mismatches": 0
+    },
+    "mega_spruce:2": {
+        "applied": true,
+        "blocks": 456,
+        "readback_mismatches": 0
+    },
+    "mega_pine:2": {
+        "applied": true,
+        "blocks": 236,
+        "readback_mismatches": 0
+    },
+    "legacy_oak:1": {
+        "applied": true,
+        "blocks": 59,
+        "readback_mismatches": 0
+    },
+    "legacy_oak_vines:1": {
+        "applied": true,
+        "blocks": 67,
+        "readback_mismatches": 0
+    },
+    "legacy_fancy_oak:1": {
+        "applied": true,
+        "blocks": 74,
+        "readback_mismatches": 0
+    },
+    "legacy_birch:1": {
+        "applied": true,
+        "blocks": 60,
+        "readback_mismatches": 0
+    },
+    "legacy_super_birch:1": {
+        "applied": true,
+        "blocks": 60,
+        "readback_mismatches": 0
+    },
+    "legacy_spruce:1": {
+        "applied": true,
+        "blocks": 39,
+        "readback_mismatches": 0
+    },
+    "legacy_spruce_vines:1": {
+        "applied": true,
+        "blocks": 47,
+        "readback_mismatches": 0
+    },
+    "legacy_pine:1": {
+        "applied": true,
+        "blocks": 41,
+        "readback_mismatches": 0
+    },
+    "legacy_jungle:1": {
+        "applied": true,
+        "blocks": 89,
+        "readback_mismatches": 0
+    },
+    "legacy_mega_jungle:2": {
+        "applied": true,
+        "blocks": 309,
+        "readback_mismatches": 0
+    },
+    "legacy_jungle_bush:1": {
+        "applied": true,
+        "blocks": 29,
+        "readback_mismatches": 0
+    },
+    "world_super_birch:1": {
+        "applied": true,
+        "blocks": 64,
+        "readback_mismatches": 0
+    },
+    "world_jungle_bush:1": {
+        "applied": true,
+        "blocks": 31,
+        "readback_mismatches": 0
+    },
+    "world_tall_mangrove:1": {
+        "applied": true,
+        "blocks": 264,
+        "readback_mismatches": 0
+    },
+    "world_swamp_oak:1": {
+        "applied": true,
+        "blocks": 217,
+        "readback_mismatches": 0
+    },
+    "legacy_cocoa": {
+        "applied": true,
+        "blocks": 3,
+        "readback_mismatches": 0
+    },
+    "bee_nest:sapling": {
+        "seed": 10,
+        "applied": true,
+        "state_matches": true,
+        "tile": true,
+        "save_id": "Beehive"
+    },
+    "bee_flower_height:-2": {
+        "found": false,
+        "expected": false
+    },
+    "bee_flower_height:-1": {
+        "found": false,
+        "expected": false
+    },
+    "bee_flower_height:0": {
+        "found": true,
+        "expected": true
+    },
+    "bee_flower_height:1": {
+        "found": false,
+        "expected": false
+    },
+    "bee_flower_height:2": {
+        "found": false,
+        "expected": false
+    },
+    "bee_flower_azalea": {
+        "found": false,
+        "expected": false
+    },
+    "mangrove_terrain:mud": {
+        "placed": true,
+        "blocks": 548,
+        "muddy_roots": 5,
+        "wood_in_water": 0,
+        "readback_mismatches": 0
+    },
+    "mangrove_terrain:water": {
+        "placed": true,
+        "blocks": 450,
+        "muddy_roots": 5,
+        "wood_in_water": 1,
+        "readback_mismatches": 0
+    },
+    "mangrove_terrain:obstruction": {
+        "placed": false,
+        "blocks": 0,
+        "muddy_roots": 0,
+        "wood_in_water": 0,
+        "readback_mismatches": 0
+    },
+    "feature_clearance:cherry_clearance": {
+        "placed": false,
+        "blocks": 0,
+        "readback_mismatches": 0
+    },
+    "feature_clearance:jungle_clay": {
+        "placed": true,
+        "blocks": 61,
+        "readback_mismatches": 0
+    },
+    "feature_clearance:mega_jungle_clay": {
+        "placed": true,
+        "blocks": 397,
+        "readback_mismatches": 0
+    },
+    "feature_clearance:oak_clay": {
+        "placed": false,
+        "blocks": 0,
+        "readback_mismatches": 0
+    },
+    "feature_clearance:oak_moss": {
+        "placed": true,
+        "blocks": 60,
+        "readback_mismatches": 0
+    },
+    "sapling:oak:1": {
+        "success": 128,
+        "failed_attempts": 0,
+        "blocks_read": 10222,
+        "readback_mismatches": 0
+    },
+    "sapling:spruce:1": {
+        "success": 128,
+        "failed_attempts": 0,
+        "blocks_read": 8952,
+        "readback_mismatches": 0
+    },
+    "sapling:spruce:2": {
+        "success": 128,
+        "failed_attempts": 0,
+        "blocks_read": 61304,
+        "readback_mismatches": 0
+    },
+    "sapling:birch:1": {
+        "success": 128,
+        "failed_attempts": 0,
+        "blocks_read": 7812,
+        "readback_mismatches": 0
+    },
+    "sapling:jungle:1": {
+        "success": 128,
+        "failed_attempts": 0,
+        "blocks_read": 8011,
+        "readback_mismatches": 0
+    },
+    "sapling:jungle:2": {
+        "success": 128,
+        "failed_attempts": 0,
+        "blocks_read": 52693,
+        "readback_mismatches": 0
+    },
+    "sapling:acacia:1": {
+        "success": 128,
+        "failed_attempts": 0,
+        "blocks_read": 10702,
+        "readback_mismatches": 0
+    },
+    "sapling:dark_oak:2": {
+        "success": 128,
+        "failed_attempts": 0,
+        "blocks_read": 21006,
+        "readback_mismatches": 0
+    },
+    "sapling:cherry:1": {
+        "success": 128,
+        "failed_attempts": 0,
+        "blocks_read": 33886,
+        "readback_mismatches": 0
+    },
+    "sapling:pale_oak:2": {
+        "success": 128,
+        "failed_attempts": 0,
+        "blocks_read": 20551,
+        "readback_mismatches": 0
+    },
+    "sapling:poplar:1": {
+        "success": 128,
+        "failed_attempts": 0,
+        "blocks_read": 32129,
+        "readback_mismatches": 0
+    },
+    "sapling:mangrove:1": {
+        "success": 112,
+        "failed_attempts": 16,
+        "blocks_read": 64506,
+        "readback_mismatches": 0
+    },
+    "sapling:azalea:1": {
+        "success": 128,
+        "failed_attempts": 0,
+        "blocks_read": 8242,
+        "readback_mismatches": 0
+    },
+    "sapling:flowering_azalea:1": {
+        "success": 128,
+        "failed_attempts": 0,
+        "blocks_read": 8242,
+        "readback_mismatches": 0
+    },
+    "ground:oak:1:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:oak:1:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:coarse_dirt:COARSE"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:oak:1:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:spruce:1:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:spruce:1:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:coarse_dirt:COARSE"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:spruce:1:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:spruce:2:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:podzol",
+            "minecraft:podzol",
+            "minecraft:podzol",
+            "minecraft:podzol"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:spruce:2:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:podzol",
+            "minecraft:podzol",
+            "minecraft:podzol",
+            "minecraft:podzol"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:spruce:2:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:podzol",
+            "minecraft:podzol",
+            "minecraft:podzol",
+            "minecraft:podzol"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:birch:1:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:birch:1:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:coarse_dirt:COARSE"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:birch:1:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:jungle:1:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:jungle:1:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:coarse_dirt:COARSE"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:jungle:1:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:jungle:2:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:jungle:2:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:coarse_dirt:COARSE",
+            "minecraft:coarse_dirt:COARSE",
+            "minecraft:coarse_dirt:COARSE",
+            "minecraft:coarse_dirt:COARSE"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:jungle:2:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:acacia:1:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:acacia:1:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:coarse_dirt:COARSE"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:acacia:1:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:dark_oak:2:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:dark_oak:2:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:coarse_dirt:COARSE",
+            "minecraft:coarse_dirt:COARSE",
+            "minecraft:coarse_dirt:COARSE",
+            "minecraft:coarse_dirt:COARSE"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:dark_oak:2:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:cherry:1:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:cherry:1:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:coarse_dirt:COARSE"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:cherry:1:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:pale_oak:2:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:pale_oak:2:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:coarse_dirt:COARSE",
+            "minecraft:coarse_dirt:COARSE",
+            "minecraft:coarse_dirt:COARSE",
+            "minecraft:coarse_dirt:COARSE"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:pale_oak:2:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL",
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:poplar:1:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:poplar:1:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:coarse_dirt:COARSE"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:poplar:1:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt:NORMAL"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:mangrove:1:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:grass_block"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:mangrove:1:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:coarse_dirt:COARSE"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:mangrove:1:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:grass_block"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:azalea:1:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt_with_roots:ROOTED"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:azalea:1:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt_with_roots:ROOTED"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:azalea:1:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt_with_roots:ROOTED"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:flowering_azalea:1:grass": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt_with_roots:ROOTED"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:flowering_azalea:1:coarse": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt_with_roots:ROOTED"
+        ],
+        "readback_mismatches": 0
+    },
+    "ground:flowering_azalea:1:other_stone": {
+        "applied": true,
+        "ground": [
+            "minecraft:dirt_with_roots:ROOTED"
+        ],
+        "readback_mismatches": 0
+    },
+    "azalea_terrain:azalea:clay": {
+        "placed": true,
+        "blocks": 50,
+        "readback_mismatches": 0
+    },
+    "azalea_terrain:azalea:water": {
+        "placed": true,
+        "blocks": 50,
+        "readback_mismatches": 0
+    },
+    "azalea_terrain:azalea:stone": {
+        "placed": false,
+        "blocks": 0,
+        "readback_mismatches": 0
+    },
+    "azalea_terrain:flowering_azalea:clay": {
+        "placed": true,
+        "blocks": 50,
+        "readback_mismatches": 0
+    },
+    "azalea_terrain:flowering_azalea:water": {
+        "placed": true,
+        "blocks": 50,
+        "readback_mismatches": 0
+    },
+    "azalea_terrain:flowering_azalea:stone": {
+        "placed": false,
+        "blocks": 0,
+        "readback_mismatches": 0
+    },
+    "behavior:oak:1:none": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:oak:1:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:oak:1:side_stone": {
+        "total": 32,
+        "grown": 6
+    },
+    "behavior:oak:1:center_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:oak:1:side_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:oak:1:side_grass": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:oak:1:side_clay": {
+        "total": 32,
+        "grown": 6
+    },
+    "behavior:oak:1:same": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:oak:1:other": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:oak:1:log": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:oak:1:leaves": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:oak:1:far_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:1:none": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:1:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:spruce:1:side_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:spruce:1:center_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:1:side_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:1:side_grass": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:1:side_clay": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:spruce:1:same": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:1:other": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:1:log": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:1:leaves": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:1:far_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:2:none": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:2:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:spruce:2:side_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:spruce:2:center_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:2:side_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:2:side_grass": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:2:side_clay": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:spruce:2:same": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:2:other": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:2:log": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:2:leaves": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:spruce:2:far_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:birch:1:none": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:birch:1:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:birch:1:side_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:birch:1:center_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:birch:1:side_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:birch:1:side_grass": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:birch:1:side_clay": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:birch:1:same": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:birch:1:other": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:birch:1:log": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:birch:1:leaves": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:birch:1:far_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:1:none": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:1:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:jungle:1:side_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:jungle:1:center_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:1:side_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:1:side_grass": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:1:side_clay": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:jungle:1:same": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:1:other": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:1:log": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:1:leaves": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:1:far_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:2:none": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:2:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:jungle:2:side_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:jungle:2:center_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:2:side_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:2:side_grass": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:2:side_clay": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:jungle:2:same": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:2:other": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:2:log": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:2:leaves": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:jungle:2:far_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:acacia:1:none": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:acacia:1:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:acacia:1:side_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:acacia:1:center_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:acacia:1:side_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:acacia:1:side_grass": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:acacia:1:side_clay": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:acacia:1:same": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:acacia:1:other": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:acacia:1:log": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:acacia:1:leaves": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:acacia:1:far_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:dark_oak:2:none": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:dark_oak:2:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:dark_oak:2:side_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:dark_oak:2:center_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:dark_oak:2:side_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:dark_oak:2:side_grass": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:dark_oak:2:side_clay": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:dark_oak:2:same": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:dark_oak:2:other": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:dark_oak:2:log": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:dark_oak:2:leaves": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:dark_oak:2:far_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:cherry:1:none": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:cherry:1:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:cherry:1:side_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:cherry:1:center_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:cherry:1:side_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:cherry:1:side_grass": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:cherry:1:side_clay": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:cherry:1:same": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:cherry:1:other": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:cherry:1:log": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:cherry:1:leaves": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:cherry:1:far_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:pale_oak:2:none": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:pale_oak:2:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:pale_oak:2:side_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:pale_oak:2:center_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:pale_oak:2:side_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:pale_oak:2:side_grass": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:pale_oak:2:side_clay": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:pale_oak:2:same": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:pale_oak:2:other": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:pale_oak:2:log": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:pale_oak:2:leaves": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:pale_oak:2:far_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:poplar:1:none": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:poplar:1:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:poplar:1:side_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:poplar:1:center_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:poplar:1:side_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:poplar:1:side_grass": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:poplar:1:side_clay": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:poplar:1:same": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:poplar:1:other": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:poplar:1:log": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:poplar:1:leaves": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:poplar:1:far_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:mangrove:1:none": {
+        "total": 32,
+        "grown": 30
+    },
+    "behavior:mangrove:1:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:mangrove:1:side_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:mangrove:1:center_dirt": {
+        "total": 32,
+        "grown": 1
+    },
+    "behavior:mangrove:1:side_dirt": {
+        "total": 32,
+        "grown": 29
+    },
+    "behavior:mangrove:1:side_grass": {
+        "total": 32,
+        "grown": 29
+    },
+    "behavior:mangrove:1:side_clay": {
+        "total": 32,
+        "grown": 29
+    },
+    "behavior:mangrove:1:same": {
+        "total": 32,
+        "grown": 30
+    },
+    "behavior:mangrove:1:other": {
+        "total": 32,
+        "grown": 30
+    },
+    "behavior:mangrove:1:log": {
+        "total": 32,
+        "grown": 30
+    },
+    "behavior:mangrove:1:leaves": {
+        "total": 32,
+        "grown": 30
+    },
+    "behavior:mangrove:1:far_stone": {
+        "total": 32,
+        "grown": 30
+    },
+    "behavior:azalea:1:none": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:azalea:1:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:azalea:1:side_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:azalea:1:center_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:azalea:1:side_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:azalea:1:side_grass": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:azalea:1:side_clay": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:azalea:1:same": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:azalea:1:other": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:azalea:1:log": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:azalea:1:leaves": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:azalea:1:far_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:flowering_azalea:1:none": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:flowering_azalea:1:center_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:flowering_azalea:1:side_stone": {
+        "total": 32,
+        "grown": 0
+    },
+    "behavior:flowering_azalea:1:center_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:flowering_azalea:1:side_dirt": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:flowering_azalea:1:side_grass": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:flowering_azalea:1:side_clay": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:flowering_azalea:1:same": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:flowering_azalea:1:other": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:flowering_azalea:1:log": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:flowering_azalea:1:leaves": {
+        "total": 32,
+        "grown": 32
+    },
+    "behavior:flowering_azalea:1:far_stone": {
+        "total": 32,
+        "grown": 32
+    },
+    "meal_group:dark_oak": {
+        "single_ready": false,
+        "single_consumed": 64,
+        "group_ready": true
+    },
+    "meal_group:pale_oak": {
+        "single_ready": false,
+        "single_consumed": 64,
+        "group_ready": true
+    },
+    "sapling_transaction:oak:1": {
+        "samples": 32,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "sapling_transaction:spruce:1": {
+        "samples": 32,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "sapling_transaction:spruce:2": {
+        "samples": 32,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "sapling_transaction:birch:1": {
+        "samples": 32,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "sapling_transaction:jungle:1": {
+        "samples": 32,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "sapling_transaction:jungle:2": {
+        "samples": 32,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "sapling_transaction:acacia:1": {
+        "samples": 32,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "sapling_transaction:dark_oak:2": {
+        "samples": 32,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "sapling_transaction:cherry:1": {
+        "samples": 32,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "sapling_transaction:pale_oak:2": {
+        "samples": 32,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "sapling_transaction:poplar:1": {
+        "samples": 32,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "sapling_transaction:mangrove:1": {
+        "samples": 26,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "sapling_transaction:azalea:1": {
+        "samples": 32,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "sapling_transaction:flowering_azalea:1": {
+        "samples": 32,
+        "missing": 0,
+        "extra": 0,
+        "null_mismatch": 0,
+        "readback_mismatches": 0,
+        "examples": []
+    },
+    "growth_entry_light": 15,
+    "growth_entry:oak:1:natural": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            32,
+            11,
+            41,
+            13
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:oak:1:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            3,
+            4,
+            2,
+            5
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:spruce:1:natural": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            16,
+            20,
+            33,
+            10
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:spruce:1:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            2,
+            4,
+            3,
+            3
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:spruce:2:natural": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            29,
+            10,
+            11,
+            6
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:spruce:2:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            5,
+            2,
+            4,
+            4
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:birch:1:natural": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            8,
+            10,
+            18,
+            77
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:birch:1:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            6,
+            3,
+            4,
+            3
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:jungle:1:natural": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            13,
+            11,
+            32,
+            10
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:jungle:1:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            3,
+            5,
+            2,
+            5
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:jungle:2:natural": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            16,
+            17,
+            21,
+            18
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:jungle:2:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            5,
+            5,
+            7,
+            7
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:acacia:1:natural": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            26,
+            8,
+            7,
+            8
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:acacia:1:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            3,
+            4,
+            4,
+            2
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:dark_oak:2:natural": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            21,
+            5,
+            5,
+            19
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:dark_oak:2:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            3,
+            5,
+            4,
+            9
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:cherry:1:natural": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            14,
+            13,
+            19,
+            4
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:cherry:1:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            10,
+            6,
+            5,
+            4
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:pale_oak:2:natural": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            10,
+            9,
+            7,
+            7
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:pale_oak:2:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            6,
+            2,
+            3,
+            10
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:poplar:1:natural": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            24,
+            10,
+            16,
+            2
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:poplar:1:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            5,
+            3,
+            2,
+            6
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:mangrove:1:natural": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            5,
+            1,
+            4,
+            13
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:mangrove:1:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            2,
+            1,
+            5,
+            3
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:azalea:1:natural": {
+        "grown": 0,
+        "trials": 4,
+        "calls": [
+            256,
+            256,
+            256,
+            256
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:azalea:1:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            2,
+            2,
+            2,
+            1
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:flowering_azalea:1:natural": {
+        "grown": 0,
+        "trials": 4,
+        "calls": [
+            256,
+            256,
+            256,
+            256
+        ],
+        "readback_mismatches": 0
+    },
+    "growth_entry:flowering_azalea:1:meal": {
+        "grown": 4,
+        "trials": 4,
+        "calls": [
+            1,
+            2,
+            1,
+            2
+        ],
+        "readback_mismatches": 0
+    },
+    "random_tick:oak:22304088": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:oak:22304089": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:spruce:22306074": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:spruce:22306075": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:birch:22307530": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:birch:22307531": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:jungle:22310438": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:jungle:22310439": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:acacia:22312162": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:acacia:22312163": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:dark_oak:22313012": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:dark_oak:22313013": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:cherry:22315911": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:cherry:22315910": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:pale_oak:22318730": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:pale_oak:22318731": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:poplar:22319771": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:poplar:22319770": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:mangrove:22321254": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:mangrove:22321255": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:mangrove:22321252": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:mangrove:22321253": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:mangrove:22321250": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:mangrove:22321251": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:mangrove:22321248": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:mangrove:22321249": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:mangrove:22321262": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:mangrove:22321263": {
+        "expected": true,
+        "registered": true
+    },
+    "random_tick:azalea:22323795": {
+        "expected": false,
+        "registered": false
+    },
+    "random_tick:flowering_azalea:22326997": {
+        "expected": false,
+        "registered": false
+    },
+    "soil_place:oak:grass_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10282
+    },
+    "soil_place:spruce:grass_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10282
+    },
+    "soil_place:birch:grass_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10282
+    },
+    "soil_place:jungle:grass_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10282
+    },
+    "soil_place:acacia:grass_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10282
+    },
+    "soil_place:dark_oak:grass_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10282
+    },
+    "soil_place:cherry:grass_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10282
+    },
+    "soil_place:pale_oak:grass_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10282
+    },
+    "soil_place:poplar:grass_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10282
+    },
+    "soil_place:mangrove:grass_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10282
+    },
+    "soil_place:azalea:grass_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10282
+    },
+    "soil_place:flowering_azalea:grass_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10282
+    },
+    "soil_place:oak:dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:spruce:dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:birch:dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:jungle:dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:acacia:dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:dark_oak:dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:cherry:dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:pale_oak:dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:poplar:dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:mangrove:dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:azalea:dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:flowering_azalea:dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:oak:coarse_dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:spruce:coarse_dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:birch:coarse_dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:jungle:coarse_dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:acacia:coarse_dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:dark_oak:coarse_dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:cherry:coarse_dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:pale_oak:coarse_dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:poplar:coarse_dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:mangrove:coarse_dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:azalea:coarse_dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:flowering_azalea:coarse_dirt": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:oak:dirt_with_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:spruce:dirt_with_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:birch:dirt_with_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:jungle:dirt_with_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:acacia:dirt_with_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:dark_oak:dirt_with_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:cherry:dirt_with_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:pale_oak:dirt_with_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:poplar:dirt_with_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:mangrove:dirt_with_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:azalea:dirt_with_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:flowering_azalea:dirt_with_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10128
+    },
+    "soil_place:oak:podzol": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10395
+    },
+    "soil_place:spruce:podzol": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10395
+    },
+    "soil_place:birch:podzol": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10395
+    },
+    "soil_place:jungle:podzol": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10395
+    },
+    "soil_place:acacia:podzol": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10395
+    },
+    "soil_place:dark_oak:podzol": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10395
+    },
+    "soil_place:cherry:podzol": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10395
+    },
+    "soil_place:pale_oak:podzol": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10395
+    },
+    "soil_place:poplar:podzol": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10395
+    },
+    "soil_place:mangrove:podzol": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10395
+    },
+    "soil_place:azalea:podzol": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10395
+    },
+    "soil_place:flowering_azalea:podzol": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10395
+    },
+    "soil_place:oak:mycelium": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10359
+    },
+    "soil_place:spruce:mycelium": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10359
+    },
+    "soil_place:birch:mycelium": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10359
+    },
+    "soil_place:jungle:mycelium": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10359
+    },
+    "soil_place:acacia:mycelium": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10359
+    },
+    "soil_place:dark_oak:mycelium": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10359
+    },
+    "soil_place:cherry:mycelium": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10359
+    },
+    "soil_place:pale_oak:mycelium": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10359
+    },
+    "soil_place:poplar:mycelium": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10359
+    },
+    "soil_place:mangrove:mycelium": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10359
+    },
+    "soil_place:azalea:mycelium": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10359
+    },
+    "soil_place:flowering_azalea:mycelium": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10359
+    },
+    "soil_place:oak:mud": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10646
+    },
+    "soil_place:spruce:mud": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10646
+    },
+    "soil_place:birch:mud": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10646
+    },
+    "soil_place:jungle:mud": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10646
+    },
+    "soil_place:acacia:mud": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10646
+    },
+    "soil_place:dark_oak:mud": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10646
+    },
+    "soil_place:cherry:mud": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10646
+    },
+    "soil_place:pale_oak:mud": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10646
+    },
+    "soil_place:poplar:mud": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10646
+    },
+    "soil_place:mangrove:mud": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10646
+    },
+    "soil_place:azalea:mud": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10646
+    },
+    "soil_place:flowering_azalea:mud": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10646
+    },
+    "soil_place:oak:moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10878
+    },
+    "soil_place:spruce:moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10878
+    },
+    "soil_place:birch:moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10878
+    },
+    "soil_place:jungle:moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10878
+    },
+    "soil_place:acacia:moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10878
+    },
+    "soil_place:dark_oak:moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10878
+    },
+    "soil_place:cherry:moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10878
+    },
+    "soil_place:pale_oak:moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10878
+    },
+    "soil_place:poplar:moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10878
+    },
+    "soil_place:mangrove:moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10878
+    },
+    "soil_place:azalea:moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10878
+    },
+    "soil_place:flowering_azalea:moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10878
+    },
+    "soil_place:oak:pale_moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10879
+    },
+    "soil_place:spruce:pale_moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10879
+    },
+    "soil_place:birch:pale_moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10879
+    },
+    "soil_place:jungle:pale_moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10879
+    },
+    "soil_place:acacia:pale_moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10879
+    },
+    "soil_place:dark_oak:pale_moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10879
+    },
+    "soil_place:cherry:pale_moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10879
+    },
+    "soil_place:pale_oak:pale_moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10879
+    },
+    "soil_place:poplar:pale_moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10879
+    },
+    "soil_place:mangrove:pale_moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10879
+    },
+    "soil_place:azalea:pale_moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10879
+    },
+    "soil_place:flowering_azalea:pale_moss_block": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10879
+    },
+    "soil_place:oak:farmland": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10265
+    },
+    "soil_place:spruce:farmland": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10265
+    },
+    "soil_place:birch:farmland": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10265
+    },
+    "soil_place:jungle:farmland": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10265
+    },
+    "soil_place:acacia:farmland": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10265
+    },
+    "soil_place:dark_oak:farmland": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10265
+    },
+    "soil_place:cherry:farmland": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10265
+    },
+    "soil_place:pale_oak:farmland": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10265
+    },
+    "soil_place:poplar:farmland": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10265
+    },
+    "soil_place:mangrove:farmland": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10265
+    },
+    "soil_place:azalea:farmland": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10265
+    },
+    "soil_place:flowering_azalea:farmland": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10265
+    },
+    "soil_place:oak:clay": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10077
+    },
+    "soil_place:spruce:clay": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10077
+    },
+    "soil_place:birch:clay": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10077
+    },
+    "soil_place:jungle:clay": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10077
+    },
+    "soil_place:acacia:clay": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10077
+    },
+    "soil_place:dark_oak:clay": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10077
+    },
+    "soil_place:cherry:clay": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10077
+    },
+    "soil_place:pale_oak:clay": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10077
+    },
+    "soil_place:poplar:clay": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10077
+    },
+    "soil_place:mangrove:clay": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10077
+    },
+    "soil_place:azalea:clay": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10077
+    },
+    "soil_place:flowering_azalea:clay": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10077
+    },
+    "soil_place:oak:muddy_mangrove_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10678
+    },
+    "soil_place:spruce:muddy_mangrove_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10678
+    },
+    "soil_place:birch:muddy_mangrove_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10678
+    },
+    "soil_place:jungle:muddy_mangrove_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10678
+    },
+    "soil_place:acacia:muddy_mangrove_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10678
+    },
+    "soil_place:dark_oak:muddy_mangrove_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10678
+    },
+    "soil_place:cherry:muddy_mangrove_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10678
+    },
+    "soil_place:pale_oak:muddy_mangrove_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10678
+    },
+    "soil_place:poplar:muddy_mangrove_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10678
+    },
+    "soil_place:mangrove:muddy_mangrove_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10678
+    },
+    "soil_place:azalea:muddy_mangrove_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10678
+    },
+    "soil_place:flowering_azalea:muddy_mangrove_roots": {
+        "allowed": true,
+        "supports": true,
+        "type_id": 10678
+    },
+    "soil_place:oak:grass_path": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10283
+    },
+    "soil_place:spruce:grass_path": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10283
+    },
+    "soil_place:birch:grass_path": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10283
+    },
+    "soil_place:jungle:grass_path": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10283
+    },
+    "soil_place:acacia:grass_path": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10283
+    },
+    "soil_place:dark_oak:grass_path": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10283
+    },
+    "soil_place:cherry:grass_path": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10283
+    },
+    "soil_place:pale_oak:grass_path": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10283
+    },
+    "soil_place:poplar:grass_path": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10283
+    },
+    "soil_place:mangrove:grass_path": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10283
+    },
+    "soil_place:azalea:grass_path": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10283
+    },
+    "soil_place:flowering_azalea:grass_path": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10283
+    },
+    "soil_place:oak:sand": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10451
+    },
+    "soil_place:spruce:sand": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10451
+    },
+    "soil_place:birch:sand": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10451
+    },
+    "soil_place:jungle:sand": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10451
+    },
+    "soil_place:acacia:sand": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10451
+    },
+    "soil_place:dark_oak:sand": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10451
+    },
+    "soil_place:cherry:sand": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10451
+    },
+    "soil_place:pale_oak:sand": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10451
+    },
+    "soil_place:poplar:sand": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10451
+    },
+    "soil_place:mangrove:sand": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10451
+    },
+    "soil_place:azalea:sand": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10451
+    },
+    "soil_place:flowering_azalea:sand": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10451
+    },
+    "soil_place:oak:stone": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10496
+    },
+    "soil_place:spruce:stone": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10496
+    },
+    "soil_place:birch:stone": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10496
+    },
+    "soil_place:jungle:stone": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10496
+    },
+    "soil_place:acacia:stone": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10496
+    },
+    "soil_place:dark_oak:stone": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10496
+    },
+    "soil_place:cherry:stone": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10496
+    },
+    "soil_place:pale_oak:stone": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10496
+    },
+    "soil_place:poplar:stone": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10496
+    },
+    "soil_place:mangrove:stone": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10496
+    },
+    "soil_place:azalea:stone": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10496
+    },
+    "soil_place:flowering_azalea:stone": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10496
+    },
+    "soil_place:oak:gravel": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10284
+    },
+    "soil_place:spruce:gravel": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10284
+    },
+    "soil_place:birch:gravel": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10284
+    },
+    "soil_place:jungle:gravel": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10284
+    },
+    "soil_place:acacia:gravel": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10284
+    },
+    "soil_place:dark_oak:gravel": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10284
+    },
+    "soil_place:cherry:gravel": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10284
+    },
+    "soil_place:pale_oak:gravel": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10284
+    },
+    "soil_place:poplar:gravel": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10284
+    },
+    "soil_place:mangrove:gravel": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10284
+    },
+    "soil_place:azalea:gravel": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10284
+    },
+    "soil_place:flowering_azalea:gravel": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10284
+    },
+    "soil_place:oak:crimson_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10801
+    },
+    "soil_place:spruce:crimson_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10801
+    },
+    "soil_place:birch:crimson_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10801
+    },
+    "soil_place:jungle:crimson_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10801
+    },
+    "soil_place:acacia:crimson_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10801
+    },
+    "soil_place:dark_oak:crimson_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10801
+    },
+    "soil_place:cherry:crimson_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10801
+    },
+    "soil_place:pale_oak:crimson_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10801
+    },
+    "soil_place:poplar:crimson_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10801
+    },
+    "soil_place:mangrove:crimson_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10801
+    },
+    "soil_place:azalea:crimson_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10801
+    },
+    "soil_place:flowering_azalea:crimson_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10801
+    },
+    "soil_place:oak:warped_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10804
+    },
+    "soil_place:spruce:warped_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10804
+    },
+    "soil_place:birch:warped_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10804
+    },
+    "soil_place:jungle:warped_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10804
+    },
+    "soil_place:acacia:warped_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10804
+    },
+    "soil_place:dark_oak:warped_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10804
+    },
+    "soil_place:cherry:warped_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10804
+    },
+    "soil_place:pale_oak:warped_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10804
+    },
+    "soil_place:poplar:warped_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10804
+    },
+    "soil_place:mangrove:warped_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10804
+    },
+    "soil_place:azalea:warped_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10804
+    },
+    "soil_place:flowering_azalea:warped_nylium": {
+        "allowed": false,
+        "supports": false,
+        "type_id": 10804
+    }
+}

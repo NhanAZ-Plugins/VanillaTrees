@@ -46,6 +46,16 @@ Callers own biome selection, chunk loading, placement order, decoration passes a
 
 ## Resources and packaging
 
-`Main::onEnable()` loads the tree, coherent, feature, world-feature and fungal models from `resources/native-*.json.gz`. Each loader checks its expected schema. The sine table supports the fancy oak feature. Update `tools/build-phar.php` when adding packaged resources, and preserve applicable third-party notices.
+The resource layout separates runtime data from supporting artifacts.
 
-Build with `php -d phar.readonly=0 tools/build-phar.php`. The resulting `build/VanillaTrees.phar` is the artifact tested by the runtime probe. See [Maintenance](MAINTENANCE.md) and [Updating](UPDATING.md) for release checks.
+| Path | Contents |
+| --- | --- |
+| `resources/config.yml` | Default server configuration |
+| `resources/models/` | Compressed tree, feature and fungal models loaded by `Main::onEnable()` |
+| `resources/tables/` | Sine table used by the fancy oak feature |
+| `resources/engine/` | Platform-specific Helix worker archives and their checksums |
+| `resources/third-party/` | Third-party licenses and notices |
+
+Each model loader checks its expected schema. The standard PHAR includes the configuration, models, table and notices. Worker archives remain in the source tree. Update `tools/build-phar.php` when adding packaged resources.
+
+Build with `php -d phar.readonly=0 tools/build-phar.php`. Run the runtime probe on the resulting `build/VanillaTrees.phar` before release. The stored runtime report applies to the PHAR hash in its manifest. See [Maintenance](MAINTENANCE.md) and [Updating](UPDATING.md) for release checks.

@@ -17,10 +17,10 @@ use VanillaTrees\NativeTreeGenerator;
 use VanillaTrees\TreeShapeGenerator;
 
 $root = dirname(__DIR__);
-$trees = new TreeShapeGenerator(file_get_contents("$root/resources/native-tree-model.json.gz"),
-    file_get_contents("$root/resources/native-coherent-model.json.gz"));
-$features = new FeatureShapeGenerator(file_get_contents("$root/resources/native-feature-model.json.gz"),
-    file_get_contents("$root/resources/native-world-feature-model.json.gz"));
+$trees = new TreeShapeGenerator(file_get_contents("$root/resources/models/native-tree-model.json.gz"),
+    file_get_contents("$root/resources/models/native-coherent-model.json.gz"));
+$features = new FeatureShapeGenerator(file_get_contents("$root/resources/models/native-feature-model.json.gz"),
+    file_get_contents("$root/resources/models/native-world-feature-model.json.gz"));
 $generator = new NativeTreeGenerator($trees, $features, static function(string $message) : void{});
 $species = $argv[1] ?? throw new InvalidArgumentException('Species required');
 $width = (int) ($argv[2] ?? 1);

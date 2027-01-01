@@ -1,0 +1,7 @@
+{
+  "phar_sha256": "8d97cd9fa4ee006d97dcc2cef8e7e62bc8440933ca8053bf6a5381a426f9b7e9",
+  "probe_source_sha256": "64ab5523befa871fb434164c7520ee6be726b49dba693a5460fb993cc01ae83a",
+  "readback_sha256": "758a393a16b5332c9020862eb61945a21b0ba7eaa34762853fee04772433f0e0",
+  "server": "Axolotl-PM version 5.53.1",
+  "world_setup": "Disposable copy of the reference world, with the runtime probe running on an isolated server port."
+}

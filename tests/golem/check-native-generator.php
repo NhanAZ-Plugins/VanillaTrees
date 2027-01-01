@@ -12,7 +12,7 @@ return static function($agent, array $params) : Generator{
     $world = $server->getWorldManager()->getDefaultWorld() ?? throw new RuntimeException('No world');
     $plugin = $server->getPluginManager()->getPlugin('VanillaTrees') ?? throw new RuntimeException('No plugin');
     $grower = (new ReflectionProperty($plugin, 'grower'))->getValue($plugin);
-    $stream = $plugin->getResource('native-tree-model.json.gz') ?? throw new RuntimeException('No model');
+    $stream = $plugin->getResource('models/native-tree-model.json.gz') ?? throw new RuntimeException('No model');
     try{ $shapes = new TreeShapeGenerator(stream_get_contents($stream)); }finally{ fclose($stream); }
     for($cx = 15; $cx <= 17; ++$cx){
         for($cz = 15; $cz <= 17; ++$cz){

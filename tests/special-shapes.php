@@ -12,7 +12,7 @@ use Random\Engine\Mt19937;
 use Random\Randomizer;
 use VanillaTrees\ChorusGrower;
 
-$model = json_decode(gzdecode(file_get_contents(__DIR__ . '/../resources/native-fungal-model.json.gz')), true, 512, JSON_THROW_ON_ERROR);
+$model = json_decode(gzdecode(file_get_contents(__DIR__ . '/../resources/models/native-fungal-model.json.gz')), true, 512, JSON_THROW_ON_ERROR);
 foreach(['crimson_fungus', 'warped_fungus'] as $kind){
     for($seed = 0; $seed < 128; ++$seed){
         $random = new Randomizer(new Mt19937($seed));

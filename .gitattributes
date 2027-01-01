@@ -1,4 +1,5 @@
 # Captured reports are hashed as stored, including their line endings.
+tests/bds/runs/2027-01-01-runtime-resources-v30/readback.json -text
 tests/bds/runs/2026-12-31-poplar-jungle-rules/** -text
 tests/bds/runs/2026-12-31-mega-jungle-audit/** -text
 tests/bds/runs/2026-12-31-bds-reference/** -text

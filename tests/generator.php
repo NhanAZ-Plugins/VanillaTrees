@@ -14,10 +14,10 @@ $root = dirname(__DIR__);
 foreach(['CoherentShapeGenerator','TreeShapeGenerator','FeatureShapeGenerator','PaleOakDecorations'] as $class){
     require_once \VanillaTrees\ClassLoader::file($class);
 }
-$trees = new TreeShapeGenerator(file_get_contents("$root/resources/native-tree-model.json.gz"),
-    file_get_contents("$root/resources/native-coherent-model.json.gz"));
-$features = new FeatureShapeGenerator(file_get_contents("$root/resources/native-feature-model.json.gz"),
-    file_get_contents("$root/resources/native-world-feature-model.json.gz"));
+$trees = new TreeShapeGenerator(file_get_contents("$root/resources/models/native-tree-model.json.gz"),
+    file_get_contents("$root/resources/models/native-coherent-model.json.gz"));
+$features = new FeatureShapeGenerator(file_get_contents("$root/resources/models/native-feature-model.json.gz"),
+    file_get_contents("$root/resources/models/native-world-feature-model.json.gz"));
 $check = static function(bool $condition, string $message) : void{
     if(!$condition){ throw new RuntimeException($message); }
 };

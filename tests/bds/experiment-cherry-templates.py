@@ -27,7 +27,7 @@ def main():
     p.add_argument("output", type=Path)
     args = p.parse_args()
     meta = json.loads((HERE / "capacity-report.json").read_text(encoding="utf-8"))["results"]["cherry:1"]
-    with gzip.open(HERE.parents[1] / "resources/native-coherent-model.json.gz", "rt", encoding="utf-8") as f:
+    with gzip.open(HERE.parents[1] / "resources/models/native-coherent-model.json.gz", "rt", encoding="utf-8") as f:
         templates = json.load(f)["variants"]["cherry:1"]["samples"]
     opener = gzip.open if args.readbacks.suffix == ".gz" else open
     with opener(args.readbacks, "rt", encoding="utf-8-sig") as f:

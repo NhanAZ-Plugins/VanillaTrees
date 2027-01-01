@@ -11,8 +11,8 @@ use VanillaTrees\TreeShapeGenerator;
 require_once \VanillaTrees\ClassLoader::file('CoherentShapeGenerator');
 require_once \VanillaTrees\ClassLoader::file('TreeShapeGenerator');
 $root = dirname(__DIR__);
-$generator = new TreeShapeGenerator(file_get_contents("$root/resources/native-tree-model.json.gz"),
-    file_get_contents("$root/resources/native-coherent-model.json.gz"));
+$generator = new TreeShapeGenerator(file_get_contents("$root/resources/models/native-tree-model.json.gz"),
+    file_get_contents("$root/resources/models/native-coherent-model.json.gz"));
 $faces = [1 => [0, 1], 2 => [-1, 0], 4 => [0, -1], 8 => [1, 0]];
 $vineTrees = 0;
 foreach(['dark_oak', 'pale_oak'] as $species){

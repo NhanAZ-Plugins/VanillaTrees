@@ -11,8 +11,8 @@ use VanillaTrees\TreeShapeGenerator;
 $root = dirname(__DIR__);
 require_once \VanillaTrees\ClassLoader::file('CoherentShapeGenerator');
 require_once \VanillaTrees\ClassLoader::file('TreeShapeGenerator');
-$generator = new TreeShapeGenerator(file_get_contents("$root/resources/native-tree-model.json.gz"),
-    file_get_contents("$root/resources/native-coherent-model.json.gz"));
+$generator = new TreeShapeGenerator(file_get_contents("$root/resources/models/native-tree-model.json.gz"),
+    file_get_contents("$root/resources/models/native-coherent-model.json.gz"));
 
 function validAzaleaWood(array $cells) : bool{
     $wood = []; $roots = [];

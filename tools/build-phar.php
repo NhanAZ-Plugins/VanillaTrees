@@ -28,13 +28,23 @@ try{
         $path = "src/VanillaTrees/$relative";
         $phar->addFile("$root/$path", $path);
     }
-    $phar->addFile("$root/resources/helix-sine-table.bin", 'resources/helix-sine-table.bin');
-    $phar->addFile("$root/resources/config.yml", 'resources/config.yml');
-    $phar->addFile("$root/resources/native-tree-model.json.gz", 'resources/native-tree-model.json.gz');
-    $phar->addFile("$root/resources/native-coherent-model.json.gz", 'resources/native-coherent-model.json.gz');
-    $phar->addFile("$root/resources/native-feature-model.json.gz", 'resources/native-feature-model.json.gz');
-    $phar->addFile("$root/resources/native-world-feature-model.json.gz", 'resources/native-world-feature-model.json.gz');
-    $phar->addFile("$root/resources/native-fungal-model.json.gz", 'resources/native-fungal-model.json.gz');
+    $resources = [
+        'config.yml',
+        'tables/helix-sine-table.bin',
+        'models/native-tree-model.json.gz',
+        'models/native-coherent-model.json.gz',
+        'models/native-feature-model.json.gz',
+        'models/native-world-feature-model.json.gz',
+        'models/native-fungal-model.json.gz',
+    ];
+    foreach(['helix-data', 'helix-worldgen'] as $project){
+        foreach(['LICENSE', 'ADDITIONAL-PERMISSIONS.md', 'NOTICE.md'] as $notice){
+            $resources[] = "third-party/$project/$notice";
+        }
+    }
+    foreach($resources as $resource){
+        $phar->addFile("$root/resources/$resource", "resources/$resource");
+    }
     foreach(['LICENSE', 'ADDITIONAL-PERMISSIONS.md', 'NOTICE.md'] as $notice){
         $phar->addFile("$root/licenses/helix/$notice", "licenses/helix/$notice");
     }

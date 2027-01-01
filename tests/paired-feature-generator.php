@@ -13,10 +13,10 @@ use VanillaTrees\TreeShapeGenerator;
 
 $root = dirname(__DIR__);
 
-$trees = new TreeShapeGenerator(file_get_contents("$root/resources/native-tree-model.json.gz"),
-    file_get_contents("$root/resources/native-coherent-model.json.gz"));
-$features = new FeatureShapeGenerator(file_get_contents("$root/resources/native-feature-model.json.gz"),
-    file_get_contents("$root/resources/native-world-feature-model.json.gz"));
+$trees = new TreeShapeGenerator(file_get_contents("$root/resources/models/native-tree-model.json.gz"),
+    file_get_contents("$root/resources/models/native-coherent-model.json.gz"));
+$features = new FeatureShapeGenerator(file_get_contents("$root/resources/models/native-feature-model.json.gz"),
+    file_get_contents("$root/resources/models/native-world-feature-model.json.gz"));
 $generator = new NativeTreeGenerator($trees, $features, static function(string $message) : void{});
 while(($line = fgets(STDIN)) !== false){
     $row = json_decode($line, true, 512, JSON_THROW_ON_ERROR);

@@ -88,7 +88,7 @@ final class Main extends PluginBase implements Listener{
         $this->registerShelfMushroom();
         $this->registerPaleDecorations();
         $this->registerMangroveLeaves();
-        $resource = $this->getResource('native-tree-model.json.gz');
+        $resource = $this->getResource('models/native-tree-model.json.gz');
         if($resource === null){
             throw new RuntimeException('Missing native tree model');
         }
@@ -101,21 +101,21 @@ final class Main extends PluginBase implements Listener{
             throw new RuntimeException('Cannot read native tree model');
         }
         $log = fn(string $message) => $this->getLogger()->warning($message);
-        $features = $this->getResource('native-feature-model.json.gz');
+        $features = $this->getResource('models/native-feature-model.json.gz');
         if($features === null){ throw new RuntimeException('Missing native feature model'); }
         try{ $featureModel = stream_get_contents($features); }finally{ fclose($features); }
         if($featureModel === false){ throw new RuntimeException('Cannot read native feature model'); }
-        $worldFeatures = $this->getResource('native-world-feature-model.json.gz');
+        $worldFeatures = $this->getResource('models/native-world-feature-model.json.gz');
         if($worldFeatures === null){ throw new RuntimeException('Missing world feature model'); }
         try{ $worldModel = stream_get_contents($worldFeatures); }finally{ fclose($worldFeatures); }
         if($worldModel === false){ throw new RuntimeException('Cannot read world feature model'); }
-        $joint = $this->getResource('native-coherent-model.json.gz');
+        $joint = $this->getResource('models/native-coherent-model.json.gz');
         if($joint === null){ throw new RuntimeException('Missing coherent tree model'); }
         try{ $jointModel = stream_get_contents($joint); }finally{ fclose($joint); }
         if($jointModel === false){ throw new RuntimeException('Cannot read coherent tree model'); }
         $generator = new NativeTreeGenerator(new TreeShapeGenerator($model, $jointModel), new FeatureShapeGenerator($featureModel, $worldModel), $log,
             (bool) $this->getConfig()->getNested('tree-decorations.bee-nests',true));
-        $fungalResource = $this->getResource('native-fungal-model.json.gz');
+        $fungalResource = $this->getResource('models/native-fungal-model.json.gz');
         if($fungalResource === null){ throw new RuntimeException('Missing fungal model'); }
         try{ $fungalModel = stream_get_contents($fungalResource); }finally{ fclose($fungalResource); }
         if($fungalModel === false){ throw new RuntimeException('Cannot read fungal model'); }

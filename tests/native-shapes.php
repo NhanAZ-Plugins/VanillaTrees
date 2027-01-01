@@ -11,9 +11,9 @@ require_once \VanillaTrees\ClassLoader::file('TreeShapeGenerator');
 
 use VanillaTrees\TreeShapeGenerator;
 
-$path = $argv[1] ?? __DIR__ . '/../resources/native-tree-model.json.gz';
+$path = $argv[1] ?? __DIR__ . '/../resources/models/native-tree-model.json.gz';
 $compressed = file_get_contents($path) ?: throw new RuntimeException('Cannot read model');
-$joint = file_get_contents(__DIR__ . '/../resources/native-coherent-model.json.gz') ?: throw new RuntimeException('Cannot read joint model');
+$joint = file_get_contents(__DIR__ . '/../resources/models/native-coherent-model.json.gz') ?: throw new RuntimeException('Cannot read joint model');
 $generator = new TreeShapeGenerator($compressed, $joint);
 $variants = [
     ['oak',1], ['spruce',1], ['spruce',2], ['birch',1], ['jungle',1], ['jungle',2],

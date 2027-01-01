@@ -1,0 +1,39 @@
+{
+  "baseline_revision": "c709a0f8d56be0c3fb08fa9872ddc39d7987e63e",
+  "source_paths": {
+    "src/VanillaTrees/Main.php": {
+      "previous_sha256_lf": "858601ea9e654894d97eed90622d688fce2c5e5818c54295b513c14a1653c244",
+      "current_sha256_lf": "f927407092576106b994181104c99cafcbde103b0eee189051a401509227fcaa"
+    },
+    "src/VanillaTrees/Generation/Feature/FancyOakFeatureGenerator.php": {
+      "previous_sha256_lf": "655419a79ea2ba9dd2dea5315af535cf74a2de335703ce3144c06f8f568cb5e8",
+      "current_sha256_lf": "4d220dee77e2bb5703b9aafb39306d1384b94162c36c1903172a3b5cee47ba28"
+    }
+  },
+  "resources": {
+    "resources/native-coherent-model.json.gz": {
+      "path": "resources/models/native-coherent-model.json.gz",
+      "sha256": "03d6b91be91b396eccf0ad421c5100b9ba2af1c689047fa754b162af4a169389"
+    },
+    "resources/native-feature-model.json.gz": {
+      "path": "resources/models/native-feature-model.json.gz",
+      "sha256": "556c829b51b2464e861e5460cd99c3f19708856e4bdd1ba10b7605312bb82d10"
+    },
+    "resources/native-fungal-model.json.gz": {
+      "path": "resources/models/native-fungal-model.json.gz",
+      "sha256": "cb9fe23313585e94f720cfa8fc243520995f1f64f8cb1026d13535a01f8616a2"
+    },
+    "resources/native-tree-model.json.gz": {
+      "path": "resources/models/native-tree-model.json.gz",
+      "sha256": "f64acf1bc232d5df370525dd6a171e79daafd6897017adf643e173b8272209b1"
+    },
+    "resources/native-world-feature-model.json.gz": {
+      "path": "resources/models/native-world-feature-model.json.gz",
+      "sha256": "34f16614b06160c98668133b37700383adcc25c9990edff985d34cd567b45fd3"
+    },
+    "resources/helix-sine-table.bin": {
+      "path": "resources/tables/helix-sine-table.bin",
+      "sha256": "a597475ce6f6ea8b4e1d7c37443373407f273da8422ee62ed0b9509f233ed7a8"
+    }
+  }
+}

@@ -227,7 +227,7 @@ final class Main extends PluginBase{
                         $world->setBlockAt($xx,$yy,$zz,VanillaBlocks::AIR(),false);
                     }
                 }
-                $resource=$this->getServer()->getPluginManager()->getPlugin('VanillaTrees')->getResource('native-fungal-model.json.gz');
+                $resource=$this->getServer()->getPluginManager()->getPlugin('VanillaTrees')->getResource('models/native-fungal-model.json.gz');
                 $compressed=stream_get_contents($resource); fclose($resource);
                 $fungal=new \VanillaTrees\GiantFungalGrower($compressed);
                 $decode=new \ReflectionMethod($fungal,'block');

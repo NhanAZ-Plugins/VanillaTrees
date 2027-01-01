@@ -10,9 +10,9 @@ use VanillaTrees\{FeatureRandom,FeatureShapeGenerator,NativeTreeGenerator,TreeSh
 
 $root=dirname(__DIR__,2);
 
-$trees=new TreeShapeGenerator(file_get_contents("$root/resources/native-tree-model.json.gz"),
-    file_get_contents("$root/resources/native-coherent-model.json.gz"));
-$features=new FeatureShapeGenerator(file_get_contents("$root/resources/native-feature-model.json.gz"));
+$trees=new TreeShapeGenerator(file_get_contents("$root/resources/models/native-tree-model.json.gz"),
+    file_get_contents("$root/resources/models/native-coherent-model.json.gz"));
+$features=new FeatureShapeGenerator(file_get_contents("$root/resources/models/native-feature-model.json.gz"));
 $generator=new NativeTreeGenerator($trees,$features,static function(string $message) : void{});
 $count=(int)($argv[1]??4096);
 if($count<1){ throw new InvalidArgumentException('Count must be positive'); }

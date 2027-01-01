@@ -21,7 +21,7 @@ def main():
     parser.add_argument('--capture-script', default='probe-sapling-holdout.js')
     args = parser.parse_args()
     paths = list((ROOT/'src').rglob('*.php'))
-    paths += [ROOT/'tests/sapling-shapes.php', ROOT/'resources/helix-sine-table.bin']
+    paths += [ROOT/'tests/sapling-shapes.php', ROOT/'resources/tables/helix-sine-table.bin']
     paths += list((ROOT/'tests/bds').glob('*.py'))
     axes = [int(x) for x in args.axes.split(',')]
     if len(axes) != 4 or len(set(axes)) != 4:

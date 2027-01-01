@@ -28,10 +28,10 @@ foreach([
     if($method->invoke(null, $cells) !== $expected){ throw new RuntimeException('Oak crown classification failed'); }
 }
 
-$trees = new TreeShapeGenerator(file_get_contents("$root/resources/native-tree-model.json.gz"),
-    file_get_contents("$root/resources/native-coherent-model.json.gz"));
-$features = new FeatureShapeGenerator(file_get_contents("$root/resources/native-feature-model.json.gz"),
-    file_get_contents("$root/resources/native-world-feature-model.json.gz"));
+$trees = new TreeShapeGenerator(file_get_contents("$root/resources/models/native-tree-model.json.gz"),
+    file_get_contents("$root/resources/models/native-coherent-model.json.gz"));
+$features = new FeatureShapeGenerator(file_get_contents("$root/resources/models/native-feature-model.json.gz"),
+    file_get_contents("$root/resources/models/native-world-feature-model.json.gz"));
 $generator = new NativeTreeGenerator($trees, $features, static function(string $message) : void{});
 $extended = 0;
 for($seed = 0; $seed < 4096; ++$seed){

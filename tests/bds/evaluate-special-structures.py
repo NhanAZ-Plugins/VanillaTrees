@@ -32,7 +32,7 @@ def main():
     generated = collections.defaultdict(list)
     for row in map(json.loads, proc.stdout.splitlines()):
         generated[row["kind"]].append(row["shape"])
-    with gzip.open(root / "resources/native-fungal-model.json.gz", "rt", encoding="utf8") as f:
+    with gzip.open(root / "resources/models/native-fungal-model.json.gz", "rt", encoding="utf8") as f:
         templates = json.load(f)["templates"]
     stored = {k: {geometry(s) for s in templates[k]} for k in ("crimson_fungus", "warped_fungus")}
     native = collections.defaultdict(list)

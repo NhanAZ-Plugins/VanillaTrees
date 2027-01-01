@@ -49,9 +49,9 @@ When a fix changes an upstream-derived rule, record the source revision, affecte
 
 ## Evidence and rollback
 
-`tests/bds/verify-release.py` checks frozen inputs, stored study results, the runtime readback and the exact packaged PHAR. It does not rerun BDS or the runtime probe. Some historical manifests reference the original local BDS executable path. If it is unavailable, verification may fail even when the checked-in files are unchanged.
+`tests/bds/verify-release.py` checks frozen inputs, stored study results, runtime readback and the exact packaged PHAR. It does not rerun BDS or the runtime probe. The current PHAR hash must match the runtime manifest.
 
-The [source layout migration record](../tests/bds/source-layout-migration.json) maps historical paths and hashes to the reorganized files. Frozen inputs are deliberately checked against that record. Do not silently change historical manifests or expected scores to make a failing check pass.
+The [source layout migration record](../tests/bds/source-layout-migration.json) maps historical paths and hashes to the reorganized files. The [resource layout migration record](../tests/bds/resource-layout-migration.json) records subsequent path changes and the unchanged asset hashes. Frozen inputs are checked against these records. Do not silently change historical manifests or expected scores to make a failing check pass.
 
 Keep the last working PHAR and its matching source revision. If a release fails, stop the server, restore the previous compatible PHAR and configuration, and test on a world backup before reopening it. Back up production worlds before changing plugins that register block states.
 

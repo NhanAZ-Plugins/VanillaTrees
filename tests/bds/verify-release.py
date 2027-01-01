@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[2]
 RUNS=ROOT/"tests/bds/runs"
 NATIVE=RUNS/"2027-01-01-native-14-v26"
 DIRECT=RUNS/"2027-01-01-sapling-direct-v27"
-RUNTIME=RUNS/"2027-01-01-runtime-layout-v29"
+RUNTIME=RUNS/"2027-01-01-runtime-resources-v30"
 INTERVENTION=RUNS/"2027-01-01-jungle-vine-intervention"
 SELECTORS=RUNS/"2027-01-01-selectors-v25"
 VARIANTS={"oak","spruce","spruce2","birch","jungle","jungle2","acacia","dark_oak",
@@ -24,6 +24,17 @@ def sha(p):
 
 def read(p):return json.loads(p.read_text(encoding="utf-8-sig"))
 
+def layout_migration():
+    return read(ROOT/"tests/bds/resource-layout-migration.json")
+
+def verify_source_path(target, expected):
+    if not target.is_file():return False
+    actual=hashlib.sha256(target.read_bytes().replace(b"\r\n",b"\n")).hexdigest()
+    if actual==expected:return True
+    path=target.relative_to(ROOT).as_posix()
+    step=layout_migration()["source_paths"].get(path)
+    return bool(step and step["previous_sha256_lf"]==expected and step["current_sha256_lf"]==actual)
+
 def verify_input(name, digest):
     # Frozen manifests retain the paths and hashes used at capture time.
     normalized=name.replace("\\", "/")
@@ -32,7 +43,7 @@ def verify_input(name, digest):
         if normalized==old or normalized.endswith("/"+old):
             if digest!=entry["before_sha256"]:return False
             target=ROOT/entry["path"]
-            return target.is_file() and hashlib.sha256(target.read_bytes().replace(b"\r\n",b"\n")).hexdigest()==entry["after_sha256_lf"]
+            return verify_source_path(target,entry["after_sha256_lf"])
     p=Path(normalized)
     if not p.is_absolute():
         for marker in ("src/VanillaTrees/", "tests/"):
@@ -103,22 +114,41 @@ def main():
         raise RuntimeError("Random tick registration mismatch")
     if any(r["found"]!=r["expected"] for k,r in runtime.items() if k.startswith("bee_flower_")):
         raise RuntimeError("Flower search mismatch")
+    migration=layout_migration()
+    for entry in migration["resources"].values():
+        if sha(ROOT/entry["path"])!=entry["sha256"]:
+            raise RuntimeError("Moved resource changed: "+entry["path"])
     phar=ROOT/"build/VanillaTrees.phar"
-    if sha(phar)!=runtime_manifest["phar_sha256"]:raise RuntimeError("Runtime tested a different PHAR")
+    if sha(phar)!=runtime_manifest["phar_sha256"]:
+        raise RuntimeError("Runtime tested a different PHAR")
     saplings=[r for k,r in runtime.items() if k.startswith("sapling:")]
     if len(saplings)!=14 or any(r["readback_mismatches"] for r in saplings):
         raise RuntimeError("Sapling block readback failure")
     # Compare every packaged file to the corresponding working-tree file.
     code=r"""
 $p=new Phar(realpath($argv[1]));$bad=[];$n=0;
+foreach(json_decode($argv[2],true,512,JSON_THROW_ON_ERROR) as $required){
+ if(!isset($p[$required])){$bad[]=$required;}
+}
 foreach(new RecursiveIteratorIterator($p) as $f){
  $path=substr($f->getPathname(),strlen('phar://'.$p->getPath().'/'));
- if(!is_file($path) || hash('sha256',file_get_contents($f->getPathname()))!==hash_file('sha256',$path)){$bad[]=$path;}
+ if(!is_file($path)){$bad[]=$path;continue;}
+ $packaged=file_get_contents($f->getPathname());$source=file_get_contents($path);
+ if($packaged===false || $source===false){$bad[]=$path;continue;}
+ if($packaged!==$source){
+  $text=in_array(strtolower(pathinfo($path,PATHINFO_EXTENSION)),['php','yml','md'],true) || basename($path)==='LICENSE';
+  if(!$text || str_replace("\r\n","\n",$packaged)!==str_replace("\r\n","\n",$source)){$bad[]=$path;}
+ }
  ++$n;
 }
 echo json_encode(['files'=>$n,'mismatches'=>$bad]); if($bad){exit(1);}
 """
-    proc=subprocess.run(["php","-r",code,str(phar)],cwd=ROOT,capture_output=True,text=True,check=True)
+    required=[entry["path"] for entry in migration["resources"].values()]
+    required += ["resources/config.yml"]
+    required += ["resources/third-party/"+project+"/"+notice
+                 for project in ("helix-data","helix-worldgen")
+                 for notice in ("LICENSE","ADDITIONAL-PERMISSIONS.md","NOTICE.md")]
+    proc=subprocess.run(["php","-r",code,str(phar),json.dumps(required)],cwd=ROOT,capture_output=True,text=True,check=True)
     packaged=json.loads(proc.stdout)
     report={"scope":"Same feature RNG and position, random block ticks disabled. "
         "Actual sapling RNG and complete world generation are not seed-paired.",

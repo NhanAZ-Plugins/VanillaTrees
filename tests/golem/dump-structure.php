@@ -24,7 +24,7 @@ return static function($agent, array $params) : Generator{
     $world->setBlockAt(264, 199, 264, VanillaBlocks::GRASS(), false);
     $world->setBlockAt(264, 200, 264, VanillaBlocks::OAK_SAPLING(), false);
     $sapling = $world->getBlockAt(264, 200, 264);
-    $resource = $plugin->getResource('helix-sine-table.bin');
+    $resource = $plugin->getResource('tables/helix-sine-table.bin');
     if($resource === null){
         throw new RuntimeException('Missing sine table');
     }

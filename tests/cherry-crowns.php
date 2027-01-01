@@ -11,8 +11,8 @@ use VanillaTrees\TreeShapeGenerator;
 require_once \VanillaTrees\ClassLoader::file('CoherentShapeGenerator');
 require_once \VanillaTrees\ClassLoader::file('TreeShapeGenerator');
 $root = dirname(__DIR__);
-$generator = new TreeShapeGenerator(file_get_contents("$root/resources/native-tree-model.json.gz"),
-    file_get_contents("$root/resources/native-coherent-model.json.gz"));
+$generator = new TreeShapeGenerator(file_get_contents("$root/resources/models/native-tree-model.json.gz"),
+    file_get_contents("$root/resources/models/native-coherent-model.json.gz"));
 $tipsSeen = [];
 for($seed = 0; $seed < 256; ++$seed){
     $shape = $generator->generate('cherry', 1, $seed);

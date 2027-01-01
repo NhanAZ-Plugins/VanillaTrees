@@ -13,8 +13,8 @@ use VanillaTrees\TreeShapeGenerator;
 $root = dirname(__DIR__);
 require_once \VanillaTrees\ClassLoader::file('CoherentShapeGenerator');
 require_once \VanillaTrees\ClassLoader::file('TreeShapeGenerator');
-$generator = new TreeShapeGenerator(file_get_contents("$root/resources/native-tree-model.json.gz"),
-    file_get_contents("$root/resources/native-coherent-model.json.gz"));
+$generator = new TreeShapeGenerator(file_get_contents("$root/resources/models/native-tree-model.json.gz"),
+    file_get_contents("$root/resources/models/native-coherent-model.json.gz"));
 $method = new ReflectionMethod(CoherentShapeGenerator::class, 'growMegaSpruceCrown');
 for($seed = 0; $seed < 1024; ++$seed){
     foreach([0, 1] as $baseY){
