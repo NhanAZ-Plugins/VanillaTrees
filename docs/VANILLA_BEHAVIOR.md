@@ -123,3 +123,15 @@ Use [Architecture](ARCHITECTURE.md) for the integration API and [Methodology](ME
 - Local primary observations [growth rules](../tests/bds/growth-rules-report.json), [growth matrix](../tests/bds/growth-matrix-report.json), [fungal rules](../tests/bds/fungi-rules-report.json) and [chorus](../tests/bds/chorus-report.json).
 - [Microsoft Bedrock feature documentation](https://learn.microsoft.com/en-us/minecraft/creator/reference/content/featuresreference/examples/featuresintroduction) explains feature definitions and composition. [Mojang samples](https://github.com/Mojang/bedrock-samples) provide official add-on examples.
 - Community references for further reading include [Tree](https://minecraft.wiki/w/Tree), [Sapling](https://minecraft.wiki/w/Sapling), [Bone Meal](https://minecraft.wiki/w/Bone_Meal), [Mangrove Propagule](https://minecraft.wiki/w/Mangrove_Propagule), [Azalea Tree](https://minecraft.wiki/w/Azalea_tree), [Huge Mushroom](https://minecraft.wiki/w/Huge_mushroom) and [Chorus Flower](https://minecraft.wiki/w/Chorus_flower). Check edition and version notes. These pages are secondary references.
+
+## Leaf support
+
+Axolotl-PM normally checks for wood through face-adjacent leaves with a limited search. A distant or branching crown can therefore lose leaves while the tree still has wood. VanillaTrees records the actual wood and nonpersistent leaves of each successfully placed tree and cancels the server's decay event when support remains.
+
+The check first looks for wood at the tree's recorded positions. If none remains, it searches the loaded leaf network for other wood. When no support is found, the plugin marks the recorded leaves for the server's normal decay checks. It does not make generated leaves permanently persistent. The server still controls the random-tick timing and drops.
+
+The database is scoped by world folder name and survives restarts. Leaves without a recorded owner, including trees that existed before this feature and player-placed leaves, retain server behavior. Huge fungi, mushrooms and chorus do not use this mechanism.
+
+Unloaded chunks and searches exceeding 32,768 examined positions are treated as uncertain. The plugin keeps the leaves and retries pending trees when relevant chunks load. Rechecks after block changes trace at most 4,096 loaded positions within the nearby search area. Very large connected canopies and direct world edits that bypass events may require further investigation. The mechanism is a plugin compatibility behavior and has not been established as an exact BDS leaf-decay algorithm.
+
+The [leaf runtime probe](../tests/leaf-probe/Probe.php) checks a generated oak, distant leaves, external wood, removal of the last support, untracked leaves and persistent leaves on Axolotl-PM. Its [readback](../tests/bds/runs/2027-01-01-runtime-leaf-support-v33/leaf-readback.json) applies to the PHAR in the accompanying manifest.

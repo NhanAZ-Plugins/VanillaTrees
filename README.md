@@ -13,7 +13,7 @@ Growth timing, placement and decorations do not match every Bedrock behavior. Se
 
 ## Requirements and installation
 
-The plugin declares Axolotl-PM API `5.53.0` and targets PHP `8.4` with the `zlib` extension.
+The plugin declares Axolotl-PM API `5.53.0` and targets PHP `8.4` with the `zlib` and `sqlite3` extensions.
 
 1. Copy [`build/VanillaTrees.phar`](build/VanillaTrees.phar) to the server's `plugins/` directory.
 2. Restart the server. The default configuration is created in the plugin data directory.
@@ -56,9 +56,15 @@ Growth depends on the plant, soil, light and available space. A failed attempt l
 
 Bone meal can grow huge fungi on matching nylium and huge mushrooms on suitable soil. Chorus grows through random ticks. See [Vanilla Bedrock plant behavior](docs/VANILLA_BEHAVIOR.md) for detailed rules and evidence.
 
+## Leaf support
+
+Leaves from trees placed by VanillaTrees retain their normal, nonpersistent block state. The plugin tracks each generated canopy and prevents premature decay while its wood remains or connected leaves reach other wood. After support is removed, it rechecks the canopy and allows normal server decay.
+
+The ownership database is stored in the plugin data directory as `tree-leaves.sqlite3`. Back it up with the world while the server is stopped. Existing trees and leaves placed by players keep the server's behavior. See [Leaf support behavior](docs/VANILLA_BEHAVIOR.md#leaf-support) for boundaries.
+
 ## World generation integration
 
-VanillaTrees exposes placement transactions for callers that generate terrain. It does not replace the server's world generator. The caller selects the biome and position, ensures chunks are loaded and applies transactions in the intended order.
+VanillaTrees exposes placement transactions for callers that generate terrain. It does not replace the server's world generator. The caller selects the biome and position, ensures chunks are loaded and applies transactions in the intended order. Apply the returned transaction directly so the plugin can record leaf ownership.
 
 ~~~php
 $transaction = $plugin->getTreeGrower()->generateAt($world, $x, $y, $z, 'oak', 1, 'forest');
@@ -73,7 +79,7 @@ if($transaction !== null){
 
 The [controlled feature study](tests/bds/runs/2027-01-01-native-14-v26/summary.json) matched 480 of 480 held-out cases for each of 14 variants against BDS `1.26.71.1`, using shared feature RNG and positions within the captured volume. The study disabled random block ticks and a separate jungle vine decoration. It does not establish exact parity for independent natural growth or complete worlds.
 
-The [selector study](tests/bds/runs/2027-01-01-selectors-v25/summary.json), [growth comparison](tests/bds/runs/2027-01-01-growth-holdout-v14/confirmation.json) and [runtime verification](tests/bds/runs/2027-01-01-runtime-icon-v32/release-verification.json) cover separate parts of the implementation. The runtime report records the tested PHAR hash in its manifest.
+The [selector study](tests/bds/runs/2027-01-01-selectors-v25/summary.json), [growth comparison](tests/bds/runs/2027-01-01-growth-holdout-v14/confirmation.json) and [runtime verification](tests/bds/runs/2027-01-01-runtime-leaf-support-v33/release-verification.json) cover separate parts of the implementation. The runtime report records the tested PHAR hash in its manifest.
 
 ## Development and maintenance
 

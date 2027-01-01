@@ -44,6 +44,12 @@ if($transaction !== null){
 
 Callers own biome selection, chunk loading, placement order, decoration passes and handling failed transactions. Some legacy features share a random stream. Apply each successful transaction before planning the next feature. See the public methods in `TreeGrower.php` for supported variants and explicit stream offsets.
 
+## Leaf ownership
+
+`TreePlacementTransaction` records successful placements through `TreeLeafController`. Native sapling growth that replaces an existing server transaction is recorded after the growth event completes. `TreeLeafStore` persists positions in SQLite and `LeafSupportSearch` checks the loaded leaf network. The controller listens for decay and block changes and processes pending rechecks in batches.
+
+World-generation callers must apply the returned transaction directly. Copying its blocks into another transaction bypasses the placement hook. Keep the plugin data directory with the corresponding world when backing up or moving a server.
+
 ## Resources and packaging
 
 The resource layout separates runtime data from supporting artifacts.
