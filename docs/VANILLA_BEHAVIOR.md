@@ -4,6 +4,8 @@
 
 This reference covers saplings, propagules, azaleas, giant fungi, mushrooms and chorus. It separates Bedrock observations from the plugin's implementation. The main experimental reference is BDS 1.26.71.1. Results are specific to the tested setup and do not establish behavior for every version or terrain.
 
+See [Vanilla plant behavior by edition](VANILLA_EDITION_COMPARISON.md) for the Java comparison and its evidence boundaries.
+
 Evidence labels used here
 
 - **BDS measured** means a result is recorded in a linked local capture or report.
