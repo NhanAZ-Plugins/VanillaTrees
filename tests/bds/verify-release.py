@@ -1,0 +1,117 @@
+"""Verify frozen BDS studies, Axolotl readback and the release PHAR."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+
+ROOT=Path(__file__).resolve().parents[2]
+RUNS=ROOT/"tests/bds/runs"
+NATIVE=RUNS/"2027-01-01-native-14-v26"
+DIRECT=RUNS/"2027-01-01-sapling-direct-v27"
+RUNTIME=RUNS/"2027-01-01-runtime-release-v28"
+INTERVENTION=RUNS/"2027-01-01-jungle-vine-intervention"
+SELECTORS=RUNS/"2027-01-01-selectors-v25"
+VARIANTS={"oak","spruce","spruce2","birch","jungle","jungle2","acacia","dark_oak",
+          "cherry","pale_oak","poplar","mangrove","azalea","flowering_azalea"}
+SELECTOR_NAMES={"oak","spruce","jungle","dark_oak","mangrove","poplar"}
+
+def sha(p):
+    h=hashlib.sha256()
+    with p.open("rb") as f:
+        for chunk in iter(lambda:f.read(1024*1024),b""):h.update(chunk)
+    return h.hexdigest()
+
+def read(p):return json.loads(p.read_text(encoding="utf-8-sig"))
+
+def verify_frozen(folder):
+    frozen=read(folder/"frozen.json")["files"]
+    def resolve(name):
+        p=Path(name)
+        return p if p.is_absolute() else ROOT/p
+    bad=[name for name,digest in frozen.items() if not resolve(name).is_file() or sha(resolve(name))!=digest]
+    if bad:raise RuntimeError("Frozen inputs changed: "+str(bad))
+    return len(frozen)
+
+def study(folder,names):
+    result=read(folder/"summary.json")["results"]
+    if set(result)!=names:raise RuntimeError("Incomplete study "+str(folder))
+    out={}
+    for name,r in sorted(result.items()):
+        h=r["holdout"]
+        if h["n"]!=480:raise RuntimeError("Unexpected holdout size "+name)
+        out[name]={k:h[k] for k in ("n","presence","geometry","exact_geometry","full","exact_full")}
+    return out
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--output",type=Path,required=True)
+    a=p.parse_args()
+    frozen={str(d.name):verify_frozen(d) for d in (NATIVE,SELECTORS)}
+    native=study(NATIVE,VARIANTS);selectors=study(SELECTORS,SELECTOR_NAMES)
+    for name,row in {**native}.items():
+        paired=sum(row["presence"].get(k,0) for k in ("both_grow","both_fail"))
+        if row["exact_geometry"]!=480 or row["exact_full"]!=480 or paired!=480:
+            raise RuntimeError("Native mismatch "+name)
+    for name,row in selectors.items():
+        paired=sum(row["presence"].get(k,0) for k in ("both_grow","both_fail"))
+        if row["exact_geometry"]!=480 or row["exact_full"]!=480 or paired!=480:
+            raise RuntimeError("Selector mismatch "+name)
+    direct_manifest=read(DIRECT/"manifest.json")["files"]
+    for name,digest in direct_manifest.items():
+        if sha(ROOT/name)!=digest:raise RuntimeError("Direct selector input changed "+name)
+    direct={}
+    for path in DIRECT.glob("*.json"):
+        if path.name=="manifest.json":continue
+        for name,row in read(path)["results"].items():
+            h=row["holdout"]
+            if h["n"]!=480 or h["exact_geometry"]!=480 or h["exact_full"]!=480:
+                raise RuntimeError("Direct selector mismatch "+name)
+            direct[name]=h
+    if set(direct)|set(selectors)!=VARIANTS or set(direct)&set(selectors):
+        raise RuntimeError("Incomplete selector coverage")
+    intervention=read(INTERVENTION/"comparison.json")
+    if intervention["intervention"]["mangrove"]["changes"]!={"removed_v":4473}:
+        raise RuntimeError("Unexpected jungle-vine intervention")
+    runtime_manifest=read(RUNTIME/"manifest.json")
+    if sha(RUNTIME/"readback.json")!=runtime_manifest["readback_sha256"] or sha(ROOT/"tests/runtime-probe/Probe.php")!=runtime_manifest["probe_source_sha256"]:
+        raise RuntimeError("Runtime evidence changed")
+    runtime=read(RUNTIME/"readback.json")
+    if "fatal" in runtime:raise RuntimeError("Runtime probe failed")
+    growth={}
+    for mode in ("natural","meal"):
+        rows=[r for k,r in runtime.items() if k.startswith("growth_entry:") and k.endswith(":"+mode)]
+        if len(rows)!=14 or any(r["readback_mismatches"] for r in rows):raise RuntimeError("Readback failure")
+        growth[mode]={"grown":sum(r["grown"] for r in rows),"trials":sum(r["trials"] for r in rows)}
+    if growth["natural"]["grown"]!=48 or growth["meal"]["grown"]!=56:raise RuntimeError("Unexpected growth")
+    if any(r["expected"]!=r["registered"] for k,r in runtime.items() if k.startswith("random_tick:")):
+        raise RuntimeError("Random tick registration mismatch")
+    if any(r["found"]!=r["expected"] for k,r in runtime.items() if k.startswith("bee_flower_")):
+        raise RuntimeError("Flower search mismatch")
+    phar=ROOT/"build/VanillaTrees.phar"
+    if sha(phar)!=runtime_manifest["phar_sha256"]:raise RuntimeError("Runtime tested a different PHAR")
+    saplings=[r for k,r in runtime.items() if k.startswith("sapling:")]
+    if len(saplings)!=14 or any(r["readback_mismatches"] for r in saplings):
+        raise RuntimeError("Sapling block readback failure")
+    # Compare every packaged file to the corresponding working-tree file.
+    code=r"""
+$p=new Phar(realpath($argv[1]));$bad=[];$n=0;
+foreach(new RecursiveIteratorIterator($p) as $f){
+ $path=substr($f->getPathname(),strlen('phar://'.$p->getPath().'/'));
+ if(!is_file($path) || hash('sha256',file_get_contents($f->getPathname()))!==hash_file('sha256',$path)){$bad[]=$path;}
+ ++$n;
+}
+echo json_encode(['files'=>$n,'mismatches'=>$bad]); if($bad){exit(1);}
+"""
+    proc=subprocess.run(["php","-r",code,str(phar)],cwd=ROOT,capture_output=True,text=True,check=True)
+    packaged=json.loads(proc.stdout)
+    report={"scope":"Same feature RNG and position, random block ticks disabled. "
+        "Actual sapling RNG and complete world generation are not seed-paired.",
+        "phar_sha256":sha(phar),"packaged":packaged,"frozen_files":frozen,
+        "native_holdout":native,"selector_holdout":selectors,"direct_selector_holdout":direct,
+        "runtime_sapling":saplings,"runtime_growth":growth,
+        "runtime_bee_nest":runtime["bee_nest:sapling"]}
+    a.output.write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
+    print("Verified",len(native),"native variants and",len(selectors),"selectors")
+
+if __name__=="__main__":main()
