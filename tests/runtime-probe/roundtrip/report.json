@@ -1,0 +1,121 @@
+{
+    "method": "Immediate world readback of every intended transaction block name and typed state. No tick delay, reload, growth timing or BDS comparison.",
+    "origin": [
+        264,
+        100,
+        264
+    ],
+    "seeds": [
+        0,
+        1,
+        2,
+        3
+    ],
+    "planned": 56,
+    "passed": 56,
+    "compared_blocks": 10506,
+    "mismatched_blocks": 0,
+    "variants": {
+        "oak:1": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 246,
+            "mismatched_blocks": 0
+        },
+        "spruce:1": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 261,
+            "mismatched_blocks": 0
+        },
+        "spruce:2": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 1600,
+            "mismatched_blocks": 0
+        },
+        "birch:1": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 249,
+            "mismatched_blocks": 0
+        },
+        "jungle:1": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 260,
+            "mismatched_blocks": 0
+        },
+        "jungle:2": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 1610,
+            "mismatched_blocks": 0
+        },
+        "acacia:1": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 307,
+            "mismatched_blocks": 0
+        },
+        "dark_oak:2": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 729,
+            "mismatched_blocks": 0
+        },
+        "cherry:1": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 581,
+            "mismatched_blocks": 0
+        },
+        "pale_oak:2": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 651,
+            "mismatched_blocks": 0
+        },
+        "poplar:1": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 959,
+            "mismatched_blocks": 0
+        },
+        "mangrove:1": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 2503,
+            "mismatched_blocks": 0
+        },
+        "azalea:1": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 275,
+            "mismatched_blocks": 0
+        },
+        "flowering_azalea:1": {
+            "planned": 4,
+            "applied": 4,
+            "passed": 4,
+            "compared_blocks": 275,
+            "mismatched_blocks": 0
+        }
+    },
+    "errors": [],
+    "server": "Axolotl-PM 5.53.1",
+    "plugin_sha256": "949915ea63c2ba9958e80229409ef15181d5c9c0ab629bb26dbe3a4a2f026dcf"
+}

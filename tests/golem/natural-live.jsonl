@@ -1,0 +1,11 @@
+{"id":"spawn","op":"spawn","args":{"name":"TreeTest"}}
+{"id":"survival","op":"gamemode","player":"TreeTest","args":{"mode":"survival"}}
+{"id":"setup","op":"script","args":{"file":"tree-check.php","params":{"action":"setup"}}}
+{"id":"position","op":"teleport","player":"TreeTest","args":{"x":262.5,"y":200,"z":264.5}}
+{"id":"settle","op":"wait","args":{"ticks":10}}
+{"id":"hold","op":"hold","player":"TreeTest","args":{"item":"oak_sapling","count":1}}
+{"id":"place","op":"placeBlock","player":"TreeTest","args":{"x":264,"y":199,"z":264,"face":1}}
+{"id":"placed","op":"script","args":{"file":"tree-check.php","params":{"action":"oak-placed"}}}
+{"id":"natural-growth","op":"script","args":{"file":"wait-natural.php"}}
+{"id":"oak-tree","op":"script","args":{"file":"tree-check.php","params":{"action":"oak-grown"}}}
+{"id":"cleanup","op":"reset"}

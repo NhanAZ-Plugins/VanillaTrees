@@ -1,0 +1,2 @@
+{"id":"setup","op":"script","args":{"file":"tree-check.php","params":{"action":"setup"}}}
+{"id":"structure","op":"script","args":{"file":"dump-structure.php"}}

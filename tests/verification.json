@@ -1,0 +1,43 @@
+{
+  "plugin": "VanillaTrees",
+  "version": "2.2.0",
+  "author": "NhanAZ",
+  "axolotlPm": "5.53.0",
+  "bds": "1.26.71.1",
+  "checks": [
+    "PHP syntax",
+    "standalone generator",
+    "native shape checks",
+    "isolated Axolotl-PM runtime probe PASS",
+    "world sample archive hashes and evaluation replay",
+    "BDS fungal samples and growth-rule probes",
+    "BDS chorus comparison",
+    "12 procedural mushroom forms match all archived BDS samples",
+    "all fungal template block states decoded in isolated Axolotl-PM",
+    "native chorus growth and bone-meal behavior in isolated Axolotl-PM",
+    "mushroom spread and clearance in isolated Axolotl-PM",
+    "Bedrock 26.60 solid-face mushroom placement in isolated Axolotl-PM"
+  ],
+  "sha256": {
+    "build/VanillaTrees.phar": "d190e38ce8a00f269c4253257ae8b323ec1796c723ce79e8623875d0e8636d46",
+    "resources/native-tree-model.json.gz": "f64acf1bc232d5df370525dd6a171e79daafd6897017adf643e173b8272209b1",
+    "resources/native-feature-model.json.gz": "556c829b51b2464e861e5460cd99c3f19708856e4bdd1ba10b7605312bb82d10",
+    "resources/native-world-feature-model.json.gz": "34f16614b06160c98668133b37700383adcc25c9990edff985d34cd567b45fd3",
+    "tests/bds/world-feature-samples.json": "d9d94c2e23090f40bb9c533a722800ab1262f925a21644d12c33dfd51de501b5",
+    "resources/native-fungal-model.json.gz": "cb9fe23313585e94f720cfa8fc243520995f1f64f8cb1026d13535a01f8616a2",
+    "tests/bds/fungi-samples.jsonl.gz": "52fd86132cba55836148eaab20d3cc7286d181b0a74834803be70137d911f3bb",
+    "tests/bds/fungi-report.json": "98e095161b78ccf408525e808214e7e1b3d1e358d3af8df07a1585bd98d3ee0b",
+    "tests/bds/fungi-rules-report.json": "a4238d8d75c1644f7e02a4e4a6d308d064369cdc3e16b627b1e072a98c532a00",
+    "tests/bds/mushroom-shape-report.json": "649c0be8d54c3b4a0ecc9c8c251aa30659322edc3563316c7470fb3e8b62183a",
+    "tests/bds/chorus-samples.jsonl.gz": "d183969f45d50e141750222edec95135e69ff8db0810877afa7371daddc29e44",
+    "tests/bds/chorus-report.json": "c721d57090511398f2d30512ab5c2c3cc9a2f06271fd044448bc2f1b3785e4ce"
+  },
+  "limitations": [
+    "Whole-tree saturation remains unresolved.",
+    "World seed parity with BDS is unverified.",
+    "Waterlogging, bees and nests, creaking mob spawning and resin production are not implemented.",
+    "Worldgen placement requires a caller in a loaded world; no automatic terrain generator replacement.",
+    "Crimson and warped fungus local-rule saturation was not reached after about 1,024 samples each. Runtime fungus shapes use 256 sampled templates per species.",
+    "Chorus world generation and small mushroom spread are inferred approximations. Warped fungus hoglin avoidance is not implemented."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "pluginVersion": "1.1.0",
+  "axolotlPm": "5.53.0",
+  "golem": "0.7.0",
+  "pharSha256": "797f15fa3de0d3a05f2bb6d6bea9bb1e5d09c5add3584ed181ff3851617d6afc",
+  "growthScenarios": [
+    "spruce/1x1/meal: 6 logs",
+    "spruce/1x1/natural: 6 logs",
+    "spruce/2x2/meal: 85 logs",
+    "spruce/2x2/natural: 81 logs",
+    "birch/1x1/meal: 5 logs",
+    "birch/1x1/natural: 6 logs",
+    "jungle/1x1/meal: 8 logs",
+    "jungle/1x1/natural: 6 logs",
+    "jungle/2x2/meal: 122 logs",
+    "jungle/2x2/natural: 127 logs",
+    "acacia/1x1/meal: 7 logs",
+    "acacia/1x1/natural: 8 logs",
+    "dark_oak/2x2/meal: 55 logs",
+    "dark_oak/2x2/natural: 36 logs",
+    "cherry/1x1/meal: 10 logs",
+    "cherry/1x1/natural: 16 logs",
+    "pale_oak/2x2/meal: 49 logs",
+    "pale_oak/2x2/natural: 38 logs",
+    "poplar/1x1/meal: 13 logs",
+    "poplar/1x1/natural: 18 logs",
+    "mangrove/1x1/meal: 8 logs",
+    "mangrove/1x1/natural: 32 logs",
+    "azalea/1x1/meal: 5 logs"
+  ],
+  "floweringAzalea": [
+    "flowering_azalea/1x1/meal: 6 logs"
+  ],
+  "liveRandomTickObservedByTicks": {
+    "spruce": 160,
+    "birch": 500,
+    "jungle": 220,
+    "acacia": 980,
+    "dark_oak": 320,
+    "cherry": 360,
+    "pale_oak": 160,
+    "poplar": 400,
+    "mangrove": 980
+  },
+  "saplingStates": {
+    "roundTrip": [
+      "spruce",
+      "birch",
+      "jungle",
+      "acacia",
+      "dark_oak",
+      "cherry",
+      "pale_oak",
+      "poplar",
+      "mangrove"
+    ],
+    "darkOakRequires2x2": true
+  },
+  "helixBlockStates": {
+    "supportedStates": 36
+  },
+  "placedSapling": {
+    "species": "cherry"
+  }
+}

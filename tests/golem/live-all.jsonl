@@ -1,0 +1,5 @@
+{"id":"spawn","op":"spawn","args":{"name":"LiveTreeTest"}}
+{"id":"prepare","op":"script","args":{"file":"live-all.php","params":{"action":"prepare"}}}
+{"id":"position","op":"teleport","player":"LiveTreeTest","args":{"x":263.5,"y":201,"z":263.5}}
+{"id":"natural","op":"script","args":{"file":"live-all.php"}}
+{"id":"cleanup","op":"reset"}

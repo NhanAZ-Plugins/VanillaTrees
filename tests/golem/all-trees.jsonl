@@ -1,0 +1,6 @@
+{"id":"capabilities","op":"capabilities"}
+{"id":"spawn","op":"spawn","args":{"name":"TreeTestFinal"}}
+{"id":"survival","op":"gamemode","player":"TreeTestFinal","args":{"mode":"survival"}}
+{"id":"position","op":"teleport","player":"TreeTestFinal","args":{"x":262.5,"y":200,"z":264.5}}
+{"id":"all-trees","op":"script","args":{"file":"check-all-trees.php"}}
+{"id":"cleanup","op":"reset"}

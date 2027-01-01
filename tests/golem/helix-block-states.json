@@ -1,0 +1,284 @@
+{
+  "{\"name\":\"minecraft:acacia_leaves\",\"props\":{\"persistent_bit\":false,\"update_bit\":false}}": {
+    "name": "minecraft:acacia_leaves",
+    "props": {
+      "persistent_bit": false,
+      "update_bit": false
+    }
+  },
+  "{\"name\":\"minecraft:acacia_log\",\"props\":{\"pillar_axis\":\"y\"}}": {
+    "name": "minecraft:acacia_log",
+    "props": {
+      "pillar_axis": "y"
+    }
+  },
+  "{\"name\":\"minecraft:azalea_leaves\",\"props\":{\"persistent_bit\":false,\"update_bit\":false}}": {
+    "name": "minecraft:azalea_leaves",
+    "props": {
+      "persistent_bit": false,
+      "update_bit": false
+    }
+  },
+  "{\"name\":\"minecraft:azalea_leaves_flowered\",\"props\":{\"persistent_bit\":false,\"update_bit\":false}}": {
+    "name": "minecraft:azalea_leaves_flowered",
+    "props": {
+      "persistent_bit": false,
+      "update_bit": false
+    }
+  },
+  "{\"name\":\"minecraft:birch_leaves\",\"props\":{\"persistent_bit\":false,\"update_bit\":false}}": {
+    "name": "minecraft:birch_leaves",
+    "props": {
+      "persistent_bit": false,
+      "update_bit": false
+    }
+  },
+  "{\"name\":\"minecraft:birch_log\",\"props\":{\"pillar_axis\":\"y\"}}": {
+    "name": "minecraft:birch_log",
+    "props": {
+      "pillar_axis": "y"
+    }
+  },
+  "{\"name\":\"minecraft:cherry_leaves\",\"props\":{\"persistent_bit\":false,\"update_bit\":false}}": {
+    "name": "minecraft:cherry_leaves",
+    "props": {
+      "persistent_bit": false,
+      "update_bit": false
+    }
+  },
+  "{\"name\":\"minecraft:cherry_log\",\"props\":{\"pillar_axis\":\"x\"}}": {
+    "name": "minecraft:cherry_log",
+    "props": {
+      "pillar_axis": "x"
+    }
+  },
+  "{\"name\":\"minecraft:cherry_log\",\"props\":{\"pillar_axis\":\"y\"}}": {
+    "name": "minecraft:cherry_log",
+    "props": {
+      "pillar_axis": "y"
+    }
+  },
+  "{\"name\":\"minecraft:cherry_log\",\"props\":{\"pillar_axis\":\"z\"}}": {
+    "name": "minecraft:cherry_log",
+    "props": {
+      "pillar_axis": "z"
+    }
+  },
+  "{\"name\":\"minecraft:dark_oak_leaves\",\"props\":{\"persistent_bit\":false,\"update_bit\":false}}": {
+    "name": "minecraft:dark_oak_leaves",
+    "props": {
+      "persistent_bit": false,
+      "update_bit": false
+    }
+  },
+  "{\"name\":\"minecraft:dark_oak_log\",\"props\":{\"pillar_axis\":\"y\"}}": {
+    "name": "minecraft:dark_oak_log",
+    "props": {
+      "pillar_axis": "y"
+    }
+  },
+  "{\"name\":\"minecraft:dirt\",\"props\":{}}": {
+    "name": "minecraft:dirt",
+    "props": {}
+  },
+  "{\"name\":\"minecraft:dirt_with_roots\",\"props\":{}}": {
+    "name": "minecraft:dirt_with_roots",
+    "props": {}
+  },
+  "{\"name\":\"minecraft:jungle_leaves\",\"props\":{\"persistent_bit\":false,\"update_bit\":false}}": {
+    "name": "minecraft:jungle_leaves",
+    "props": {
+      "persistent_bit": false,
+      "update_bit": false
+    }
+  },
+  "{\"name\":\"minecraft:jungle_log\",\"props\":{\"pillar_axis\":\"y\"}}": {
+    "name": "minecraft:jungle_log",
+    "props": {
+      "pillar_axis": "y"
+    }
+  },
+  "{\"name\":\"minecraft:mangrove_leaves\",\"props\":{\"persistent_bit\":false,\"update_bit\":false}}": {
+    "name": "minecraft:mangrove_leaves",
+    "props": {
+      "persistent_bit": false,
+      "update_bit": false
+    }
+  },
+  "{\"name\":\"minecraft:mangrove_log\",\"props\":{\"pillar_axis\":\"y\"}}": {
+    "name": "minecraft:mangrove_log",
+    "props": {
+      "pillar_axis": "y"
+    }
+  },
+  "{\"name\":\"minecraft:mangrove_propagule\",\"props\":{\"hanging\":true,\"propagule_stage\":0}}": {
+    "name": "minecraft:mangrove_propagule",
+    "props": {
+      "hanging": true,
+      "propagule_stage": 0
+    }
+  },
+  "{\"name\":\"minecraft:mangrove_roots\",\"props\":{}}": {
+    "name": "minecraft:mangrove_roots",
+    "props": {}
+  },
+  "{\"name\":\"minecraft:moss_carpet\",\"props\":{}}": {
+    "name": "minecraft:moss_carpet",
+    "props": {}
+  },
+  "{\"name\":\"minecraft:oak_log\",\"props\":{\"pillar_axis\":\"y\"}}": {
+    "name": "minecraft:oak_log",
+    "props": {
+      "pillar_axis": "y"
+    }
+  },
+  "{\"name\":\"minecraft:orange_poplar_leaves\",\"props\":{\"persistent_bit\":false,\"update_bit\":false}}": {
+    "name": "minecraft:orange_poplar_leaves",
+    "props": {
+      "persistent_bit": false,
+      "update_bit": false
+    }
+  },
+  "{\"name\":\"minecraft:pale_oak_leaves\",\"props\":{\"persistent_bit\":false,\"update_bit\":false}}": {
+    "name": "minecraft:pale_oak_leaves",
+    "props": {
+      "persistent_bit": false,
+      "update_bit": false
+    }
+  },
+  "{\"name\":\"minecraft:pale_oak_log\",\"props\":{\"pillar_axis\":\"y\"}}": {
+    "name": "minecraft:pale_oak_log",
+    "props": {
+      "pillar_axis": "y"
+    }
+  },
+  "{\"name\":\"minecraft:podzol\",\"props\":{}}": {
+    "name": "minecraft:podzol",
+    "props": {}
+  },
+  "{\"name\":\"minecraft:poplar_log\",\"props\":{\"pillar_axis\":\"x\"}}": {
+    "name": "minecraft:poplar_log",
+    "props": {
+      "pillar_axis": "x"
+    }
+  },
+  "{\"name\":\"minecraft:poplar_log\",\"props\":{\"pillar_axis\":\"y\"}}": {
+    "name": "minecraft:poplar_log",
+    "props": {
+      "pillar_axis": "y"
+    }
+  },
+  "{\"name\":\"minecraft:poplar_log\",\"props\":{\"pillar_axis\":\"z\"}}": {
+    "name": "minecraft:poplar_log",
+    "props": {
+      "pillar_axis": "z"
+    }
+  },
+  "{\"name\":\"minecraft:red_poplar_leaves\",\"props\":{\"persistent_bit\":false,\"update_bit\":false}}": {
+    "name": "minecraft:red_poplar_leaves",
+    "props": {
+      "persistent_bit": false,
+      "update_bit": false
+    }
+  },
+  "{\"name\":\"minecraft:shelf_mushroom\",\"props\":{\"growth\":0,\"minecraft:cardinal_direction\":\"east\"}}": {
+    "name": "minecraft:shelf_mushroom",
+    "props": {
+      "growth": 0,
+      "minecraft:cardinal_direction": "east"
+    }
+  },
+  "{\"name\":\"minecraft:shelf_mushroom\",\"props\":{\"growth\":0,\"minecraft:cardinal_direction\":\"north\"}}": {
+    "name": "minecraft:shelf_mushroom",
+    "props": {
+      "growth": 0,
+      "minecraft:cardinal_direction": "north"
+    }
+  },
+  "{\"name\":\"minecraft:shelf_mushroom\",\"props\":{\"growth\":0,\"minecraft:cardinal_direction\":\"south\"}}": {
+    "name": "minecraft:shelf_mushroom",
+    "props": {
+      "growth": 0,
+      "minecraft:cardinal_direction": "south"
+    }
+  },
+  "{\"name\":\"minecraft:shelf_mushroom\",\"props\":{\"growth\":0,\"minecraft:cardinal_direction\":\"west\"}}": {
+    "name": "minecraft:shelf_mushroom",
+    "props": {
+      "growth": 0,
+      "minecraft:cardinal_direction": "west"
+    }
+  },
+  "{\"name\":\"minecraft:shelf_mushroom\",\"props\":{\"growth\":1,\"minecraft:cardinal_direction\":\"east\"}}": {
+    "name": "minecraft:shelf_mushroom",
+    "props": {
+      "growth": 1,
+      "minecraft:cardinal_direction": "east"
+    }
+  },
+  "{\"name\":\"minecraft:shelf_mushroom\",\"props\":{\"growth\":1,\"minecraft:cardinal_direction\":\"north\"}}": {
+    "name": "minecraft:shelf_mushroom",
+    "props": {
+      "growth": 1,
+      "minecraft:cardinal_direction": "north"
+    }
+  },
+  "{\"name\":\"minecraft:shelf_mushroom\",\"props\":{\"growth\":1,\"minecraft:cardinal_direction\":\"south\"}}": {
+    "name": "minecraft:shelf_mushroom",
+    "props": {
+      "growth": 1,
+      "minecraft:cardinal_direction": "south"
+    }
+  },
+  "{\"name\":\"minecraft:shelf_mushroom\",\"props\":{\"growth\":1,\"minecraft:cardinal_direction\":\"west\"}}": {
+    "name": "minecraft:shelf_mushroom",
+    "props": {
+      "growth": 1,
+      "minecraft:cardinal_direction": "west"
+    }
+  },
+  "{\"name\":\"minecraft:spruce_leaves\",\"props\":{\"persistent_bit\":false,\"update_bit\":false}}": {
+    "name": "minecraft:spruce_leaves",
+    "props": {
+      "persistent_bit": false,
+      "update_bit": false
+    }
+  },
+  "{\"name\":\"minecraft:spruce_log\",\"props\":{\"pillar_axis\":\"y\"}}": {
+    "name": "minecraft:spruce_log",
+    "props": {
+      "pillar_axis": "y"
+    }
+  },
+  "{\"name\":\"minecraft:vine\",\"props\":{\"vine_direction_bits\":1}}": {
+    "name": "minecraft:vine",
+    "props": {
+      "vine_direction_bits": 1
+    }
+  },
+  "{\"name\":\"minecraft:vine\",\"props\":{\"vine_direction_bits\":2}}": {
+    "name": "minecraft:vine",
+    "props": {
+      "vine_direction_bits": 2
+    }
+  },
+  "{\"name\":\"minecraft:vine\",\"props\":{\"vine_direction_bits\":4}}": {
+    "name": "minecraft:vine",
+    "props": {
+      "vine_direction_bits": 4
+    }
+  },
+  "{\"name\":\"minecraft:vine\",\"props\":{\"vine_direction_bits\":8}}": {
+    "name": "minecraft:vine",
+    "props": {
+      "vine_direction_bits": 8
+    }
+  },
+  "{\"name\":\"minecraft:yellow_poplar_leaves\",\"props\":{\"persistent_bit\":false,\"update_bit\":false}}": {
+    "name": "minecraft:yellow_poplar_leaves",
+    "props": {
+      "persistent_bit": false,
+      "update_bit": false
+    }
+  }
+}

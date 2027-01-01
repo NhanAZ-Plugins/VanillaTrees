@@ -1,0 +1,3 @@
+{"id":"capabilities","op":"capabilities"}
+{"id":"native-generator","op":"script","args":{"file":"check-native-generator.php"}}
+{"id":"cleanup","op":"reset"}
