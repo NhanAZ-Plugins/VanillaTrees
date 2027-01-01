@@ -49,3 +49,9 @@ Review [Known limitations](LIMITATIONS.md) and the [Roadmap](ROADMAP.md) after e
 The [leaf support migration record](../tests/bds/leaf-support-migration.json) tracks source changes after static analysis normalization. Update the migration chain when a frozen source changes. Run the separate [leaf probe](../tests/leaf-probe/Probe.php) on the candidate PHAR and update its manifest hashes and verification checks when recording new runtime evidence.
 
 The [network mapping migration record](../tests/bds/network-mapping-migration.json) tracks the worker serialization changes. On each Axolotl-PM update, check the async worker start hooks, block serializer and network translator. Run the [network probe](../tests/network-probe/build.php) with the candidate PHAR on a disposable server with three or more async workers. Record both state comparisons and subchunk hashes in the runtime evidence.
+
+## Bone-meal effect verification
+
+Build the [particle probe](../tests/particle-probe/build.php) and run it with the candidate on separate disposable servers using the default configuration and `effects.bone-meal-particles: false`. The probe checks the emitted event and item consumption, then stops the server. Record the results, probe source hash and candidate PHAR hash in a new evidence directory. Client rendering and audio require a separate in-game check.
+
+The release verifier retains older runtime reports as historical evidence and checks the current PHAR against the latest recorded particle probe. Update the verifier when a new release changes the tested artifact.

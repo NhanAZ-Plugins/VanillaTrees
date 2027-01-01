@@ -10,6 +10,7 @@ RUNS=ROOT/"tests/bds/runs"
 NATIVE=RUNS/"2027-01-01-native-14-v26"
 DIRECT=RUNS/"2027-01-01-sapling-direct-v27"
 RUNTIME=RUNS/"2027-01-01-runtime-network-v34"
+PARTICLES=RUNS/"2027-01-01-runtime-particles-v35"
 INTERVENTION=RUNS/"2027-01-01-jungle-vine-intervention"
 SELECTORS=RUNS/"2027-01-01-selectors-v25"
 VARIANTS={"oak","spruce","spruce2","birch","jungle","jungle2","acacia","dark_oak",
@@ -152,8 +153,20 @@ def main():
         if sha(ROOT/entry["path"])!=entry["sha256"]:
             raise RuntimeError("Moved resource changed: "+entry["path"])
     phar=ROOT/"build/VanillaTrees.phar"
-    if sha(phar)!=runtime_manifest["phar_sha256"]:
-        raise RuntimeError("Runtime tested a different PHAR")
+    particle_manifest=read(PARTICLES/"manifest.json")
+    if sha(phar)!=particle_manifest["phar_sha256"]:
+        raise RuntimeError("Particle runtime tested a different PHAR")
+    if hashlib.sha256((ROOT/"tests/particle-probe/Probe.php").read_bytes().replace(b"\r\n",b"\n")).hexdigest()!=particle_manifest["probe_source_sha256_lf"]:
+        raise RuntimeError("Particle probe source changed")
+    particle_results={}
+    for mode in ("default","disabled"):
+        path=PARTICLES/(mode+".json")
+        if sha(path)!=particle_manifest["files_sha256"][path.name]:
+            raise RuntimeError("Particle evidence changed: "+mode)
+        result=read(path)
+        if result!={"enabled":mode=="default","events":1 if mode=="default" else 0,"valid_packet":True,"consumed":1}:
+            raise RuntimeError("Particle probe failed: "+mode)
+        particle_results[mode]=result
     saplings=[r for k,r in runtime.items() if k.startswith("sapling:")]
     if len(saplings)!=14 or any(r["readback_mismatches"] for r in saplings):
         raise RuntimeError("Sapling block readback failure")
@@ -169,7 +182,7 @@ foreach(new RecursiveIteratorIterator($p) as $f){
  $packaged=file_get_contents($f->getPathname());$source=file_get_contents($path);
  if($packaged===false || $source===false){$bad[]=$path;continue;}
  if($packaged!==$source){
-  $text=in_array(strtolower(pathinfo($path,PATHINFO_EXTENSION)),['php','yml','md'],true) || basename($path)==='LICENSE';
+  $text=in_array(strtolower(pathinfo($path,PATHINFO_EXTENSION)),['php','yml','md'],true) || basename($path)==='LICENSE' || $path==='resources/engine/sha256.json';
   if(!$text || str_replace("\r\n","\n",$packaged)!==str_replace("\r\n","\n",$source)){$bad[]=$path;}
  }
  ++$n;
@@ -188,7 +201,8 @@ echo json_encode(['files'=>$n,'mismatches'=>$bad]); if($bad){exit(1);}
         "phar_sha256":sha(phar),"packaged":packaged,"frozen_files":frozen,
         "native_holdout":native,"selector_holdout":selectors,"direct_selector_holdout":direct,
         "runtime_sapling":saplings,"runtime_growth":growth,"runtime_leaf_support":leaf_runtime,
-        "runtime_bee_nest":runtime["bee_nest:sapling"],"runtime_network":network}
+        "runtime_bee_nest":runtime["bee_nest:sapling"],"runtime_network":network,
+        "runtime_particles":particle_results,"historical_runtime_phar_sha256":runtime_manifest["phar_sha256"]}
     a.output.write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
     print("Verified",len(native),"native variants and",len(selectors),"selectors")
 

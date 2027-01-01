@@ -1,0 +1,14 @@
+{
+  "scope": "Direct sapling bone-meal interaction and emitted LevelEvent packet on a disposable Axolotl-PM server. Client rendering and audio were not observed.",
+  "source_revision": "ff91ca87f1bb3124f3195e1dbbee9b842ee73780",
+  "ci_run": "https://github.com/NhanAZ-Plugins/VanillaTrees/actions/runs/53144655998",
+  "server": "Axolotl-PM 5.53.1",
+  "php": "8.4.28",
+  "devtools": "4.3.0",
+  "phar_sha256": "898a2bed3c39d5c291ab778d36ac557c39462da8f872b217f73807f8470d3f70",
+  "probe_source_sha256_lf": "acce39e9ac231f5b2c278064e28cf0d2da3bcac74f7e47a40fd7573b3be9e785",
+  "files_sha256": {
+    "default.json": "1c19831912e88d9ba49ace93583fdfe8ecfd2601a2ba5c31504bf159d7d98d6a",
+    "disabled.json": "78710106e31ca37b1827740c23c71d9afc156aba7e38edd921a1895b4b8204f5"
+  }
+}

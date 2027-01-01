@@ -87,6 +87,8 @@ The [selector study](tests/bds/runs/2027-01-01-selectors-v25/summary.json), [gro
 
 The [network probe](tests/bds/runs/2027-01-01-runtime-network-v34/network-after.json) checks that chunk workers serialize all registered VanillaTrees block states like the main thread. This prevents plugin blocks from appearing as update placeholders in newly sent chunks.
 
+The [particle probe](tests/bds/runs/2027-01-01-runtime-particles-v35/manifest.json) checks the bone-meal event and item consumption on the 2.3.0 PHAR with effects enabled and disabled. Client rendering and audio were not observed.
+
 ## Development and maintenance
 
 - [Architecture](docs/ARCHITECTURE.md) explains the source layout and integration points.
