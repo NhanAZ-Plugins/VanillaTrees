@@ -34,14 +34,16 @@ See [Maintenance](docs/MAINTENANCE.md) for local PHPStan setup and release check
 
 ## Configuration
 
-The default configuration enables bee nests on eligible trees.
+The default configuration enables bee nests and the bone-meal effect on saplings.
 
 ~~~yaml
 tree-decorations:
   bee-nests: true
+effects:
+  bone-meal-particles: true
 ~~~
 
-Set `bee-nests` to `false` to stop adding new nests. Existing blocks remain in place. Normal growth requires no commands or permissions.
+Set `bee-nests` to `false` to stop adding new nests. Existing blocks remain in place. Set `bone-meal-particles` to `false` to disable the plugin's bone-meal particle and sound event on saplings. The effect also occurs when an accepted use does not grow the tree. Normal growth requires no commands or permissions.
 
 ## Growth behavior
 

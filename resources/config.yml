@@ -1,3 +1,7 @@
 # Tree decorations can be disabled without affecting existing blocks.
 tree-decorations:
   bee-nests: true
+
+# Play the bone-meal particle and sound effect on saplings.
+effects:
+  bone-meal-particles: true

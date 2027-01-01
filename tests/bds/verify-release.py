@@ -35,7 +35,8 @@ def verify_source_path(target, expected):
     steps=[layout_migration()["source_paths"].get(path),
            read(ROOT/"tests/bds/static-analysis-migration.json")["source_paths"].get(path),
            read(ROOT/"tests/bds/leaf-support-migration.json")["source_paths"].get(path),
-           read(ROOT/"tests/bds/network-mapping-migration.json")["source_paths"].get(path)]
+           read(ROOT/"tests/bds/network-mapping-migration.json")["source_paths"].get(path),
+           read(ROOT/"tests/bds/particle-effects-migration.json")["source_paths"].get(path)]
     digest=expected
     for step in steps:
         if step and step["previous_sha256_lf"]==digest:

@@ -1,0 +1,5 @@
+name: VanillaTreesParticleProbe
+main: VanillaTreesParticleProbe\Probe
+version: 1.0.0
+api: 5.53.0
+depend: [VanillaTrees]

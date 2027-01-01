@@ -13,6 +13,7 @@ final class ClassLoader{
         'BeeNest' => 'Block/BeeNest.php',
         'BeeNestDecoration' => 'Decoration/BeeNestDecoration.php',
         'BeeNestTile' => 'Block/BeeNestTile.php',
+        'BoneMealParticle' => 'Effect/BoneMealParticle.php',
         'CherryFeatureGenerator' => 'Generation/Feature/CherryFeatureGenerator.php',
         'CherryGroveRule' => 'Worldgen/CherryGroveRule.php',
         'ChorusGrower' => 'Growth/ChorusGrower.php',

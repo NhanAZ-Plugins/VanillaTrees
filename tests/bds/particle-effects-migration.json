@@ -1,0 +1,17 @@
+{
+  "baseline_revision": "add186e554530f148e3e6c3e0e97bc3d2893bbcf",
+  "source_paths": {
+    "src/VanillaTrees/Block/TreeSapling.php": {
+      "previous_sha256_lf": "bc637083ef78d32de669c58878be84e1103e7ef7e370e51ee8aa52ecf6cf6c4f",
+      "current_sha256_lf": "e810a4f68ccb0d63d1a79d63050f9c14713703381c6292290ac0afeaf2be82fb"
+    },
+    "src/VanillaTrees/ClassLoader.php": {
+      "previous_sha256_lf": "1f7e5c84312f541a1d09ab1829683090cc0eaa5f74dd448de319789ef2f186d3",
+      "current_sha256_lf": "e1bd10a7e5b5956c5a396127c95789d2be1d8eab963af6a45c1d11e63283c152"
+    },
+    "src/VanillaTrees/Main.php": {
+      "previous_sha256_lf": "7735b8beb72d3fed8dd2e04bed8ee02ed8fdf6c56eeb335ba4a399e2a8a25da8",
+      "current_sha256_lf": "36c5da86dd87e5772889322e69acce056ff0e606e5d54f6940b7d6fc7f205196"
+    }
+  }
+}

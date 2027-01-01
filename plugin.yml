@@ -1,6 +1,6 @@
 name: VanillaTrees
 main: VanillaTrees\Main
-version: 2.2.0
+version: 2.3.0
 api: 5.53.0
 load: STARTUP
 author: NhanAZ

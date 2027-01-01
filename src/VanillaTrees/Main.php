@@ -319,13 +319,14 @@ final class Main extends PluginBase implements Listener{
         $serializer = GlobalBlockStateHandlers::getSerializer();
         $deserializer = GlobalBlockStateHandlers::getDeserializer();
         $parser = StringToItemParser::getInstance();
+        $boneMealParticles = (bool) $this->getConfig()->getNested('effects.bone-meal-particles', true);
         foreach(TreeGrower::SPECIES as $species){
             $azalea = in_array($species, ['azalea', 'flowering_azalea'], true);
             $name = $azalea ? $species : ($species === 'mangrove' ? 'mangrove_propagule' : $species . '_sapling');
             $display = ucwords(str_replace('_', ' ', $species)) . ($azalea ? '' : ($species === 'mangrove' ? ' Propagule' : ' Sapling'));
             $block = new TreeSapling(
                 new BlockIdentifier(BlockTypeIds::newId()), $display,
-                new BlockTypeInfo(BlockBreakInfo::instant()), $species, $this->grower
+                new BlockTypeInfo(BlockBreakInfo::instant()), $species, $this->grower, $boneMealParticles
             );
             $registry->register($block);
             $this->saplings[$species] = $block;

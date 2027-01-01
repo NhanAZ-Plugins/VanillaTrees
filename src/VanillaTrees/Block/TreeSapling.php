@@ -30,7 +30,7 @@ final class TreeSapling extends Flowable{
 
     public function __construct(
         BlockIdentifier $id, string $name, BlockTypeInfo $info,
-        private string $treeSpecies, private TreeGrower $grower
+        private string $treeSpecies, private TreeGrower $grower, private bool $boneMealParticles = true
     ){
         parent::__construct($id, $name, $info);
     }
@@ -63,8 +63,11 @@ final class TreeSapling extends Flowable{
 
     public function onInteract(Item $item, int $face, Vector3 $clickVector, ?Player $player = null, array &$returnedItems = []) : bool{
         if(!$item instanceof Fertilizer){ return false; }
+        if($this->treeSpecies === 'mangrove' && $this->hanging && $this->stage >= 4){ return false; }
+        if($this->boneMealParticles){
+            $this->position->getWorld()->addParticle($this->position, new BoneMealParticle());
+        }
         if($this->treeSpecies === 'mangrove' && $this->hanging){
-            if($this->stage >= 4){ return false; }
             ++$this->stage;
             $this->position->getWorld()->setBlock($this->position, $this);
         }elseif(mt_rand(1, 100) <= 45 && $this->grower->canAdvance($this)){
