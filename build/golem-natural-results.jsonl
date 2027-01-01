@@ -1,0 +1,11 @@
+{"schema":"bedrockdebugproxy.golem.v1","boot":"59d9685bbfd6fc6d1bb64052bf850cde","transport_id":"ee1c323d-5f30-4a98-b8ad-c8bb217ee182","id":"spawn","ok":true,"tick":136,"result":{"name":"TreeTest","online":true}}
+{"schema":"bedrockdebugproxy.golem.v1","boot":"59d9685bbfd6fc6d1bb64052bf850cde","transport_id":"79a9309f-4dc5-44d4-9d09-bb709ad2b415","id":"survival","ok":true,"tick":137,"result":{"name":"TreeTest","online":true}}
+{"schema":"bedrockdebugproxy.golem.v1","boot":"59d9685bbfd6fc6d1bb64052bf850cde","transport_id":"fb13526b-81ce-4886-8c80-92676fbe08c3","id":"setup","ok":true,"tick":138,"result":{"setup":true}}
+{"schema":"bedrockdebugproxy.golem.v1","boot":"59d9685bbfd6fc6d1bb64052bf850cde","transport_id":"7596ffd4-42ce-4b5c-bee2-f0b7dd9c08d6","id":"position","ok":true,"tick":140,"result":{"name":"TreeTest","online":true}}
+{"schema":"bedrockdebugproxy.golem.v1","boot":"59d9685bbfd6fc6d1bb64052bf850cde","transport_id":"7cc1c204-b026-4077-a1c0-192ea9751321","id":"settle","ok":true,"tick":151,"result":null}
+{"schema":"bedrockdebugproxy.golem.v1","boot":"59d9685bbfd6fc6d1bb64052bf850cde","transport_id":"d56280b1-bb53-4482-b055-e4d390fcb4cc","id":"hold","ok":true,"tick":152,"result":{"name":"TreeTest","online":true}}
+{"schema":"bedrockdebugproxy.golem.v1","boot":"59d9685bbfd6fc6d1bb64052bf850cde","transport_id":"855611fb-1c19-41e9-86cc-1383680cd4aa","id":"place","ok":true,"tick":153,"result":true}
+{"schema":"bedrockdebugproxy.golem.v1","boot":"59d9685bbfd6fc6d1bb64052bf850cde","transport_id":"ab5a1416-e528-47fd-8991-fafeb097fce7","id":"placed","ok":true,"tick":154,"result":{"action":"oak-placed","block":"Oak Sapling"}}
+{"schema":"bedrockdebugproxy.golem.v1","boot":"59d9685bbfd6fc6d1bb64052bf850cde","transport_id":"0a872bab-3687-4ba9-8717-c20b519cd359","id":"natural-growth","ok":true,"tick":515,"result":{"observedAfterTicks":360}}
+{"schema":"bedrockdebugproxy.golem.v1","boot":"59d9685bbfd6fc6d1bb64052bf850cde","transport_id":"6367f8d3-e0e2-4609-9e5a-151e1b934f7b","id":"oak-tree","ok":true,"tick":516,"result":{"action":"oak-grown","block":"Oak Log"}}
+{"schema":"bedrockdebugproxy.golem.v1","boot":"59d9685bbfd6fc6d1bb64052bf850cde","transport_id":"fda077bd-e2a2-4cee-a3cd-08873d5fef2c","id":"cleanup","ok":true,"tick":517,"result":null}
