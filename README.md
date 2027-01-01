@@ -14,6 +14,14 @@ PHP requires zlib. Build from the project root with
 php -d phar.readonly=0 tools/build-phar.php
 ~~~
 
+## Technical documentation
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Vanilla Bedrock plant behavior](docs/VANILLA_BEHAVIOR.md)
+- [Measurement and inference methodology](docs/METHODOLOGY.md)
+- [Maintenance and troubleshooting](docs/MAINTENANCE.md)
+- [Updating and releasing](docs/UPDATING.md)
+
 ## Source layout
 
 The public PHP namespace remains `VanillaTrees`. The class loader maps these names to the source directories and is registered by `Main.php`.
@@ -120,13 +128,13 @@ The [BedrockEngineeringSuite](https://github.com/NhanAZ/BedrockEngineeringSuite)
 ./tests/bds/setup-native-training.ps1 -SuiteRoot <suite-checkout> -Root <new-install> -Go <go-executable>
 ~~~
 
-The [runtime probe](tests/runtime-probe) clears a fixed test area and shuts down the server after writing its results. Use a disposable Axolotl-PM world with chunks 15–17 generated on both axes.
+The [runtime probe](tests/runtime-probe) clears a fixed test area and shuts down the server after writing its results. Use a disposable Axolotl-PM world with the spawn chunk and its eight neighbors generated. The reference world used chunks 15–17 on both axes.
 
 ~~~powershell
 php -d phar.readonly=0 tests/runtime-probe/build.php <new-probe.phar>
 ~~~
 
-Historical experiment notes are preserved in `tests/bds/historical-documentation.zip` for the original manifest hashes. Current usage and verification guidance are maintained in this README.
+Historical experiment notes are preserved in `tests/bds/historical-documentation.zip` for the original manifest hashes. Current usage and verification guidance are maintained in this README and the linked technical documentation.
 
 ## References and licenses
 
