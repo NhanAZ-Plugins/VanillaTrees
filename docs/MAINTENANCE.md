@@ -75,3 +75,9 @@ Track unresolved behavior differences in [Known limitations](LIMITATIONS.md) and
 Run `php tests/leaf-support.php` with SQLite enabled. For a live check, build the [leaf probe](../tests/leaf-probe/build.php) to a new PHAR and load it alongside VanillaTrees on a disposable Axolotl-PM world. It modifies blocks and shuts down the server. Collect `leaf-probe-results.json` and record the probe source and PHAR hashes.
 
 Back up the world and the plugin data directory together with the server stopped. SQLite may use WAL files while the server runs. Renaming a world changes its ownership key, so preserve the folder name when restoring a backup. Removing the database discards ownership records and leaves revert to normal server decay behavior.
+
+## Chunk block display checks
+
+If a tree displays update placeholders, compare the server's block state with its network state. Check the log for `VanillaTrees could not initialize chunk worker block mappings` and restart the server after installing a replacement PHAR.
+
+Build the [network probe](../tests/network-probe/build.php) with `php -d phar.readonly=0 tests/network-probe/build.php C:\vt-runs\NetworkProbe.phar`. Load it alongside the candidate plugin on a disposable Axolotl-PM server with at least three async workers. It writes `network-probe-results.json` and shuts down the server. Each worker should report no failures and `chunk_matches` set to true. The probe compares state names, properties and serialized subchunks.

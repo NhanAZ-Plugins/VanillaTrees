@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[2]
 RUNS=ROOT/"tests/bds/runs"
 NATIVE=RUNS/"2027-01-01-native-14-v26"
 DIRECT=RUNS/"2027-01-01-sapling-direct-v27"
-RUNTIME=RUNS/"2027-01-01-runtime-leaf-support-v33"
+RUNTIME=RUNS/"2027-01-01-runtime-network-v34"
 INTERVENTION=RUNS/"2027-01-01-jungle-vine-intervention"
 SELECTORS=RUNS/"2027-01-01-selectors-v25"
 VARIANTS={"oak","spruce","spruce2","birch","jungle","jungle2","acacia","dark_oak",
@@ -34,7 +34,8 @@ def verify_source_path(target, expected):
     path=target.relative_to(ROOT).as_posix()
     steps=[layout_migration()["source_paths"].get(path),
            read(ROOT/"tests/bds/static-analysis-migration.json")["source_paths"].get(path),
-           read(ROOT/"tests/bds/leaf-support-migration.json")["source_paths"].get(path)]
+           read(ROOT/"tests/bds/leaf-support-migration.json")["source_paths"].get(path),
+           read(ROOT/"tests/bds/network-mapping-migration.json")["source_paths"].get(path)]
     digest=expected
     for step in steps:
         if step and step["previous_sha256_lf"]==digest:
@@ -115,6 +116,24 @@ def main():
     leaf_runtime=read(RUNTIME/"leaf-readback.json")
     if len(leaf_runtime)!=10 or not all(v is True for v in leaf_runtime.values()):
         raise RuntimeError("Leaf runtime probe failed")
+    for path,digest in runtime_manifest["network_probe_sources_sha256_lf"].items():
+        if hashlib.sha256((ROOT/path).read_bytes().replace(b"\r\n",b"\n")).hexdigest()!=digest:
+            raise RuntimeError("Network probe source changed: "+path)
+    network={}
+    for mode in ("before","after"):
+        path=RUNTIME/("network-"+mode+".json")
+        if sha(path)!=runtime_manifest["network_"+mode+"_sha256"]:
+            raise RuntimeError("Network evidence changed: "+mode)
+        rows=read(path)
+        if len(rows)!=3 or any(r.get("states")!=255 for r in rows):
+            raise RuntimeError("Incomplete network probe: "+mode)
+        if mode=="before" and any(len(r["failures"])!=255 or r["chunk_matches"] for r in rows):
+            raise RuntimeError("Network baseline did not reproduce")
+        if mode=="after" and any(r["failures"] or not r["chunk_matches"] for r in rows):
+            raise RuntimeError("Network mapping failed")
+        network[mode]={"workers":len(rows),"states_per_worker":rows[0]["states"],
+                       "failures_per_worker":[len(r["failures"]) for r in rows],
+                       "chunks_match":all(r["chunk_matches"] for r in rows)}
     runtime=read(RUNTIME/"readback.json")
     if "fatal" in runtime:raise RuntimeError("Runtime probe failed")
     growth={}
@@ -168,7 +187,7 @@ echo json_encode(['files'=>$n,'mismatches'=>$bad]); if($bad){exit(1);}
         "phar_sha256":sha(phar),"packaged":packaged,"frozen_files":frozen,
         "native_holdout":native,"selector_holdout":selectors,"direct_selector_holdout":direct,
         "runtime_sapling":saplings,"runtime_growth":growth,"runtime_leaf_support":leaf_runtime,
-        "runtime_bee_nest":runtime["bee_nest:sapling"]}
+        "runtime_bee_nest":runtime["bee_nest:sapling"],"runtime_network":network}
     a.output.write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
     print("Verified",len(native),"native variants and",len(selectors),"selectors")
 

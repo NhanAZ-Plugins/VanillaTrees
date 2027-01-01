@@ -19,3 +19,7 @@ tests/bds/runs/2027-01-01-runtime-icon-v32/readback.json -text
 
 tests/bds/runs/2027-01-01-runtime-leaf-support-v33/readback.json -text
 tests/bds/runs/2027-01-01-runtime-leaf-support-v33/leaf-readback.json -text
+tests/bds/runs/2027-01-01-runtime-network-v34/readback.json -text
+tests/bds/runs/2027-01-01-runtime-network-v34/leaf-readback.json -text
+tests/bds/runs/2027-01-01-runtime-network-v34/network-before.json -text
+tests/bds/runs/2027-01-01-runtime-network-v34/network-after.json -text

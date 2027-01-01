@@ -41,6 +41,7 @@ final class ClassLoader{
         'MossCarpet' => 'Block/MossCarpet.php',
         'ModelData' => 'Generation/Shape/ModelData.php',
         'NativeTreeGenerator' => 'Growth/NativeTreeGenerator.php',
+        'NetworkBlockMappingTask' => 'NetworkBlockMappingTask.php',
         'OakTreeGenerator' => 'Generation/Shape/OakTreeGenerator.php',
         'PaleHangingMoss' => 'Block/PaleHangingMoss.php',
         'PaleMossCarpet' => 'Block/PaleMossCarpet.php',

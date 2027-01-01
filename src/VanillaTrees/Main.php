@@ -41,6 +41,8 @@ final class Main extends PluginBase implements Listener{
     private TreeGrower $grower;
     private TreeLeafStore $leafStore;
     private TreeLeafController $leafController;
+    /** @var (\Closure(int):void)|null */
+    private ?\Closure $workerStartHook = null;
     private MangroveLeaves $mangroveLeaves;
     /** @var array<string, TreeSapling> */
     private array $saplings = [];
@@ -132,10 +134,20 @@ final class Main extends PluginBase implements Listener{
         $this->grower = new TreeGrower($generator, $log, $fungi, new ChorusGrower());
         $this->registerFungalPlants($fungi);
         $this->registerSaplings();
+        $payload = NetworkBlockMappingTask::capture();
+        $pool = $this->getServer()->getAsyncPool();
+        $this->workerStartHook = static function(int $workerId) use ($pool, $payload) : void{
+            $pool->submitTaskToWorker(new NetworkBlockMappingTask($payload), $workerId);
+        };
+        $pool->addWorkerStartHook($this->workerStartHook);
         $this->getServer()->getPluginManager()->registerEvents($this, $this);
     }
 
     protected function onDisable() : void{
+        if($this->workerStartHook !== null){
+            $this->getServer()->getAsyncPool()->removeWorkerStartHook($this->workerStartHook);
+            $this->workerStartHook = null;
+        }
         if(isset($this->leafStore)){ $this->leafStore->close(); }
     }
 

@@ -1,0 +1,468 @@
+{
+  "scope": "Same feature RNG and position, random block ticks disabled. Actual sapling RNG and complete world generation are not seed-paired.",
+  "phar_sha256": "e9c3e4e378fe1650982cb84bfc72a8f1e9428e3744c8920f5fa0f071111c1e7f",
+  "packaged": {
+    "files": 82,
+    "mismatches": []
+  },
+  "frozen_files": {
+    "2027-01-01-native-14-v26": 66,
+    "2027-01-01-selectors-v25": 67
+  },
+  "native_holdout": {
+    "acacia": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "azalea": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "birch": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "cherry": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "dark_oak": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "flowering_azalea": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "jungle": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "jungle2": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "mangrove": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "oak": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "pale_oak": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "poplar": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "spruce": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "spruce2": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    }
+  },
+  "selector_holdout": {
+    "dark_oak": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "jungle": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "mangrove": {
+      "n": 480,
+      "presence": {
+        "both_grow": 408,
+        "both_fail": 72
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "oak": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "poplar": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    },
+    "spruce": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480
+    }
+  },
+  "direct_selector_holdout": {
+    "acacia": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480,
+      "wood": 1,
+      "exact_wood": 480,
+      "canopy": 1,
+      "exact_canopy": 480
+    },
+    "azalea": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480,
+      "wood": 1,
+      "exact_wood": 480,
+      "canopy": 1,
+      "exact_canopy": 480
+    },
+    "flowering_azalea": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480,
+      "wood": 1,
+      "exact_wood": 480,
+      "canopy": 1,
+      "exact_canopy": 480
+    },
+    "cherry": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480,
+      "wood": 1,
+      "exact_wood": 480,
+      "canopy": 1,
+      "exact_canopy": 480
+    },
+    "pale_oak": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480,
+      "wood": 1,
+      "exact_wood": 480,
+      "canopy": 1,
+      "exact_canopy": 480
+    },
+    "jungle2": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480,
+      "wood": 1,
+      "exact_wood": 480,
+      "canopy": 1,
+      "exact_canopy": 480
+    },
+    "spruce2": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480,
+      "wood": 1,
+      "exact_wood": 480,
+      "canopy": 1,
+      "exact_canopy": 480
+    },
+    "birch": {
+      "n": 480,
+      "presence": {
+        "both_grow": 480
+      },
+      "geometry": 1,
+      "exact_geometry": 480,
+      "full": 1,
+      "exact_full": 480,
+      "wood": 1,
+      "exact_wood": 480,
+      "canopy": 1,
+      "exact_canopy": 480
+    }
+  },
+  "runtime_sapling": [
+    {
+      "success": 128,
+      "failed_attempts": 0,
+      "blocks_read": 10222,
+      "readback_mismatches": 0
+    },
+    {
+      "success": 128,
+      "failed_attempts": 0,
+      "blocks_read": 8952,
+      "readback_mismatches": 0
+    },
+    {
+      "success": 128,
+      "failed_attempts": 0,
+      "blocks_read": 61304,
+      "readback_mismatches": 0
+    },
+    {
+      "success": 128,
+      "failed_attempts": 0,
+      "blocks_read": 7812,
+      "readback_mismatches": 0
+    },
+    {
+      "success": 128,
+      "failed_attempts": 0,
+      "blocks_read": 8011,
+      "readback_mismatches": 0
+    },
+    {
+      "success": 128,
+      "failed_attempts": 0,
+      "blocks_read": 52693,
+      "readback_mismatches": 0
+    },
+    {
+      "success": 128,
+      "failed_attempts": 0,
+      "blocks_read": 10702,
+      "readback_mismatches": 0
+    },
+    {
+      "success": 128,
+      "failed_attempts": 0,
+      "blocks_read": 21006,
+      "readback_mismatches": 0
+    },
+    {
+      "success": 128,
+      "failed_attempts": 0,
+      "blocks_read": 33886,
+      "readback_mismatches": 0
+    },
+    {
+      "success": 128,
+      "failed_attempts": 0,
+      "blocks_read": 20551,
+      "readback_mismatches": 0
+    },
+    {
+      "success": 128,
+      "failed_attempts": 0,
+      "blocks_read": 32129,
+      "readback_mismatches": 0
+    },
+    {
+      "success": 112,
+      "failed_attempts": 16,
+      "blocks_read": 64506,
+      "readback_mismatches": 0
+    },
+    {
+      "success": 128,
+      "failed_attempts": 0,
+      "blocks_read": 8242,
+      "readback_mismatches": 0
+    },
+    {
+      "success": 128,
+      "failed_attempts": 0,
+      "blocks_read": 8242,
+      "readback_mismatches": 0
+    }
+  ],
+  "runtime_growth": {
+    "natural": {
+      "grown": 48,
+      "trials": 56
+    },
+    "meal": {
+      "grown": 56,
+      "trials": 56
+    }
+  },
+  "runtime_leaf_support": {
+    "generated_oak": true,
+    "generated_oak_leaves_recorded": true,
+    "placement": true,
+    "distant_leaf_exists": true,
+    "distant_leaf_retained": true,
+    "untracked_leaf_uses_native_decay": true,
+    "external_wood_supports_canopy": true,
+    "rearmed_after_last_log": true,
+    "unsupported_leaves_decay": true,
+    "persistent_leaf_untouched": true
+  },
+  "runtime_bee_nest": {
+    "seed": 10,
+    "applied": true,
+    "state_matches": true,
+    "tile": true,
+    "save_id": "Beehive"
+  },
+  "runtime_network": {
+    "before": {
+      "workers": 3,
+      "states_per_worker": 255,
+      "failures_per_worker": [
+        255,
+        255,
+        255
+      ],
+      "chunks_match": false
+    },
+    "after": {
+      "workers": 3,
+      "states_per_worker": 255,
+      "failures_per_worker": [
+        0,
+        0,
+        0
+      ],
+      "chunks_match": true
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "phar_sha256": "e9c3e4e378fe1650982cb84bfc72a8f1e9428e3744c8920f5fa0f071111c1e7f",
+  "probe_source_sha256_lf": "f48bd7c15d27d12d74456e09bda2dd35b0a57d011c3641fb37ebe5beac45c3c3",
+  "readback_sha256": "3630a383c95125f1b4fc33f64d4ca6f2ecb6670a32ffa02ccdb6a9c353b1d65d",
+  "leaf_probe_source_sha256_lf": "98dbd782302e993466c84f44585c65c586d6c5b2b27a21d6145dca25f7fa8775",
+  "leaf_readback_sha256": "d5f9fc0580327c80a91cff054c531e675b013489ac64f8ac78903d03b3dcf19a",
+  "network_probe_sources_sha256_lf": {
+    "tests/network-probe/Probe.php": "6c81668f58e5d5c986d572c316f7844d93d1e8c6fc3ff3d77f7ab044a60d3aa5",
+    "tests/network-probe/NetworkProbeTask.php": "2fc8db2eb7cca41e4a4985d4557743560e9ccd704107a6e650f07d83498ec0a1",
+    "tests/network-probe/build.php": "629bf3ec0e6e38fe1703e832a795209960e7f58488c90b438dfaf2ac7d365191",
+    "tests/network-probe/plugin.yml": "a5484f2f90b2483124bc3830362a008e8df848135ffe3fff8bf0b34a24d2bfb7"
+  },
+  "network_before_sha256": "cf5a4d55a2f97c3a097da2c10b120ddef8a9798736e106b73fe634d2a39b643c",
+  "network_after_sha256": "c76ab3665a0ce52c35abc1f4b95ea5d8e8b134bcf655dbd5923865c0fec06fb2",
+  "baseline_phar_sha256": "f5c3d91a60c53decc7a656f65efc9d43aaf42fa5a7adf81cf90ade830af43bf7",
+  "server": "Axolotl-PM version 5.53.1",
+  "devtools": "4.3.0",
+  "world_setup": "Disposable copies of the reference world on an isolated server port. Growth, leaf and network probes ran separately. Network tests used three chunk workers and compared block state properties and serialized subchunks with the main thread."
+}

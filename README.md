@@ -18,6 +18,8 @@ The plugin declares Axolotl-PM API `5.53.0` and targets PHP `8.4` with the `zlib
 1. Copy [`build/VanillaTrees.phar`](build/VanillaTrees.phar) to the server's `plugins/` directory.
 2. Restart the server. The default configuration is created in the plugin data directory.
 
+Restart the server after replacing the plugin. Chunk workers initialize their block mappings at startup. A plugin reload is insufficient.
+
 ## Build and validation
 
 The [GitHub Actions workflow](.github/workflows/build.yml) builds the PHAR with [DevTools latest](https://github.com/AxolotlBucketLabs/DevTools/releases/latest) and runs PHPStan at level `max` against the pinned Axolotl-PM source. Download the PHAR from the workflow run's artifacts.
@@ -79,7 +81,9 @@ if($transaction !== null){
 
 The [controlled feature study](tests/bds/runs/2027-01-01-native-14-v26/summary.json) matched 480 of 480 held-out cases for each of 14 variants against BDS `1.26.71.1`, using shared feature RNG and positions within the captured volume. The study disabled random block ticks and a separate jungle vine decoration. It does not establish exact parity for independent natural growth or complete worlds.
 
-The [selector study](tests/bds/runs/2027-01-01-selectors-v25/summary.json), [growth comparison](tests/bds/runs/2027-01-01-growth-holdout-v14/confirmation.json) and [runtime verification](tests/bds/runs/2027-01-01-runtime-leaf-support-v33/release-verification.json) cover separate parts of the implementation. The runtime report records the tested PHAR hash in its manifest.
+The [selector study](tests/bds/runs/2027-01-01-selectors-v25/summary.json), [growth comparison](tests/bds/runs/2027-01-01-growth-holdout-v14/confirmation.json) and [runtime verification](tests/bds/runs/2027-01-01-runtime-network-v34/release-verification.json) cover separate parts of the implementation. The runtime report records the tested PHAR hash in its manifest.
+
+The [network probe](tests/bds/runs/2027-01-01-runtime-network-v34/network-after.json) checks that chunk workers serialize all registered VanillaTrees block states like the main thread. This prevents plugin blocks from appearing as update placeholders in newly sent chunks.
 
 ## Development and maintenance
 

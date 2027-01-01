@@ -9,6 +9,7 @@ VanillaTrees is an Axolotl-PM plugin for tree, giant fungus, mushroom and chorus
 | Location | Responsibility |
 | --- | --- |
 | `src/VanillaTrees/Main.php` | Registers blocks, serializers, parsers and listeners. It loads the packaged models and constructs the grower. |
+| `src/VanillaTrees/NetworkBlockMappingTask.php` | Installs plugin block-state serializers in chunk workers. |
 | `src/VanillaTrees/ClassLoader.php` | Maps public `VanillaTrees\*` class names to files. Add new classes to this map. |
 | `src/VanillaTrees/Block` | Custom block state, placement, interaction and random-tick behavior. |
 | `src/VanillaTrees/Growth` | Sapling grouping, soil rules, feature selection, growth and placement transactions, including fungal and chorus growth. |
@@ -30,6 +31,12 @@ The [upstream reference guide](UPSTREAM_REFERENCES.md) describes the pinned Heli
 4. The placement layer checks world bounds, loaded chunks and replaceability. It returns a block transaction or a failure. Grouped saplings are included in the transaction when growth succeeds.
 
 Inspect `TreeSapling.php` and `TreeGrowthRules.php` for the current conditions. Growth timing is approximate and depends on server ticks and loaded chunks. A failed attempt can leave the sapling in place.
+
+## Chunk network serialization
+
+Axolotl-PM chunk workers have separate block-state serializers. The main thread captures the registered VanillaTrees states and submits a mapping task when each worker starts. The task registers serializers for those states before subsequent chunk tasks run. It passes scalar state descriptions between threads.
+
+The mapping covers VanillaTrees blocks only. Restart the server after replacing the plugin because workers may cache network states. If a new block uses a property tag other than byte, integer or string, extend the mapping task and the network probe.
 
 ## World-generation callers
 
