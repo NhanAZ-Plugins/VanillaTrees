@@ -1,0 +1,6 @@
+{
+  "format_version": 2,
+  "header": {"name": "VanillaTrees native feature probe", "description": "Disposable native tree feature tests",
+    "uuid": "4d7db20d-2d1e-481d-8e09-36d9af63a9c7", "version": [1,0,0], "min_engine_version": [1,26,0]},
+  "modules": [{"type": "data", "uuid": "5976d47e-b62f-45a9-b2b0-913256d01736", "version": [1,0,0]}]
+}

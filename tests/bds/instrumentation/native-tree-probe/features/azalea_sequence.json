@@ -1,0 +1,7 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:sequence_feature": {
+    "description": {"identifier": "vtseed:azalea_sequence"},
+    "features": ["vtseed:probe_soil", "vtseed:azalea_above"]
+  }
+}

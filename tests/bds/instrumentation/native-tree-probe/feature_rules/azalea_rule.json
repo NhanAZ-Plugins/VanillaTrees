@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.20",
+  "minecraft:feature_rules": {
+    "description": {"identifier": "vtseed:azalea_rule", "places_feature": "vtseed:azalea_sequence"},
+    "conditions": {"placement_pass": "surface_pass", "minecraft:biome_filter": [{"test": "has_biome_tag", "operator": "!=", "value": "the_end"}]},
+    "distribution": {"iterations": 1, "x": 8, "y": 199, "z": 8}
+  }
+}

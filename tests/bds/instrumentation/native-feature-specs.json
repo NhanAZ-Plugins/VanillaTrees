@@ -1,0 +1,18 @@
+{
+  "oak": {"feature":"oak_tree_feature", "blocks":{"oak_log":"l","oak_leaves":"f"}},
+  "fancy_oak": {"feature":"fancy_oak_tree_feature", "blocks":{"oak_log":"l","oak_leaves":"f","vine":"v"}},
+  "birch": {"feature":"birch_tree_feature", "blocks":{"birch_log":"l","birch_leaves":"f"}},
+  "spruce": {"feature":"spruce_tree_feature", "blocks":{"spruce_log":"l","spruce_leaves":"f"}},
+  "spruce2": {"feature":"mega_spruce_tree_feature", "blocks":{"spruce_log":"l","spruce_leaves":"f"}},
+  "jungle": {"feature":"undecorated_jungle_tree_feature", "blocks":{"jungle_log":"l","jungle_leaves":"f","vine":"v"}},
+  "jungle2": {"feature":"mega_jungle_tree_feature", "blocks":{"jungle_log":"l","jungle_leaves":"f","vine":"v"}},
+  "acacia": {"feature":"savanna_tree_feature", "blocks":{"acacia_log":"l","acacia_leaves":"f"}},
+  "dark_oak": {"feature":"roofed_tree_feature", "blocks":{"dark_oak_log":"l","dark_oak_leaves":"f","vine":"v"}},
+  "pale_oak": {"feature":"pale_oak_tree_feature", "blocks":{"pale_oak_log":"l","pale_oak_leaves":"f"}},
+  "poplar": {"feature":"red_poplar_tree_feature", "blocks":{"poplar_log":"l","red_poplar_leaves":"c","shelf_mushroom":"S"}},
+  "mangrove": {"feature":"mangrove_tree_feature", "blocks":{"mangrove_log":"l","mangrove_leaves":"f","mangrove_roots":"r","muddy_mangrove_roots":"m","vine":"v","moss_carpet":"g","mangrove_propagule":"s"}},
+  "tall_mangrove": {"feature":"tall_mangrove_tree_feature", "blocks":{"mangrove_log":"l","mangrove_leaves":"f","mangrove_roots":"r","muddy_mangrove_roots":"m","vine":"v","moss_carpet":"g","mangrove_propagule":"s"}},
+  "azalea": {"feature":"azalea_tree_feature", "blocks":{"oak_log":"l","azalea_leaves":"a","azalea_leaves_flowered":"b","dirt_with_roots":"d","hanging_roots":"h"}},
+  "flowering_azalea": {"feature":"azalea_tree_feature", "blocks":{"oak_log":"l","azalea_leaves":"a","azalea_leaves_flowered":"b","dirt_with_roots":"d","hanging_roots":"h"}},
+  "cherry": {"feature":"cherry_tree_feature", "blocks":{"cherry_log":"l","cherry_leaves":"f","pink_petals":"p"}}
+}
