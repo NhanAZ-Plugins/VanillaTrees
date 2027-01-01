@@ -21,6 +21,7 @@ php -d phar.readonly=0 tools/build-phar.php
 - [Known limitations](docs/LIMITATIONS.md)
 - [Development roadmap](docs/ROADMAP.md)
 - [Measurement and inference methodology](docs/METHODOLOGY.md)
+- [Upstream algorithm references](docs/UPSTREAM_REFERENCES.md)
 - [Maintenance and troubleshooting](docs/MAINTENANCE.md)
 - [Updating and releasing](docs/UPDATING.md)
 
@@ -143,5 +144,6 @@ Historical experiment notes are preserved in `tests/bds/historical-documentation
 - [Minecraft tree reference](https://minecraft.wiki/w/Tree), [sapling reference](https://minecraft.wiki/w/Sapling) and [bone meal reference](https://minecraft.wiki/w/Bone_meal)
 - [Mojang Bedrock samples](https://github.com/Mojang/bedrock-samples) and [feature placement documentation](https://learn.microsoft.com/en-us/minecraft/creator/reference/content/featuresreference/examples/featuresintroduction)
 - [Pinned Helix feature data](https://github.com/helix-bedrock/helix-data/tree/224eb8d4d980d37ea191c221481918aaf88a62d6/data/files/vanilla/features)
+- [Helix worldgen and Unastar references](docs/UPSTREAM_REFERENCES.md) with revision, usage and license notes
 
 Third-party material retains its license and notice files under `licenses/` and `resources/third-party/`.

@@ -6,6 +6,15 @@ Record the target Minecraft Bedrock/BDS version, Axolotl-PM API and PHP version.
 
 The current plugin metadata targets Axolotl-PM 5.53.0 and PHP 8.4. The [layout runtime manifest](../tests/bds/runs/2027-01-01-runtime-layout-v29/manifest.json) records a test on Axolotl-PM 5.53.1. These are recorded versions, not a guarantee for later releases.
 
+## Review upstream algorithms
+
+Use [Upstream references](UPSTREAM_REFERENCES.md) for the current Helix pin and the Unastar review snapshot. Check both projects when a relevant Bedrock version or tree feature changes.
+
+1. Compare the recorded and proposed revisions. Review feature selection, random draw order, clearance, terrain replacement and decorations for the affected species. Check the upstream target version and license changes.
+2. For a Helix dependency update, update the Go module pins in `tools/helix-engine` and `tools/bds-reader` as appropriate, refresh their `go.sum` files and review the resolved Helix data versions. Run the Go tests in both modules. If the packaged worker changes, rebuild it with `tools/build-engines.ps1` and verify `resources/engine/sha256.json` and the packaged binaries.
+3. For an Unastar-inspired rule, record the exact source commit and file with the local experiment. Review the applicable license before adapting code. The current savanna experiment has no recorded upstream commit.
+4. Validate affected features against fresh BDS captures and independent holdouts. Record version and evidence changes before updating the reference table.
+
 ## Compare versions
 
 1. Prepare a separate BDS installation and disposable world. The native training setup checks a pinned archive hash, and `setup.ps1` checks official links metadata. A new version requires reviewing and updating the pinned catalog and hashes before use.

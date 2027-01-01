@@ -20,6 +20,8 @@ VanillaTrees is an Axolotl-PM plugin for tree, giant fungus, mushroom and chorus
 
 The namespace stays `VanillaTrees` even when files live in subdirectories. Run `php tests/source-layout.php` after adding or moving a class. The PHAR builder also checks the class map.
 
+The [upstream reference guide](UPSTREAM_REFERENCES.md) describes the pinned Helix worker, the Unastar research reference and their validation boundaries.
+
 ## Growth path
 
 1. Block interaction or a random tick reaches the block's growth logic. Soil, light, readiness and grouping checks depend on the plant.

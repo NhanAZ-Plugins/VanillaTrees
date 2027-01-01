@@ -13,6 +13,8 @@ Collect the plugin commit or PHAR hash, Axolotl-PM and PHP versions, BDS version
 | Seeded world placement differs | Caller feature order, seed and salt, `FeatureSeeds`, offsets, biome rules and terrain. |
 | Unknown block or startup failure | `Main` registration, class map, resource schema, server API and PHAR contents. |
 
+For a discrepancy that resembles an upstream algorithm change, consult [Upstream references](UPSTREAM_REFERENCES.md). Compare the pinned Helix revision and the relevant Unastar source snapshot with the local implementation. Check BDS at the same version and position before attributing the mismatch to either upstream project.
+
 ## Reproduce and narrow the difference
 
 1. Reproduce on a disposable world. Capture origin-relative block positions and states, including log axes and decorations. Check whether clipping, unloaded chunks or pre-existing blocks explain missing cells.
@@ -42,6 +44,8 @@ php tests/bds/instrumentation/compare-native-neighbors-v2.php tests/bds/runs/202
 ~~~
 
 Compare the result with the stored report, including failures and block-state differences. Use a new independent holdout for changes fitted to existing data. Run the affected behavior and placement probes on a disposable Axolotl-PM server using the candidate PHAR.
+
+When a fix changes an upstream-derived rule, record the source revision, affected files, local changes and BDS evidence. Follow [Updating](UPDATING.md) for dependency and packaged-worker changes.
 
 ## Evidence and rollback
 

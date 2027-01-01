@@ -29,6 +29,8 @@ These scripts require the expected BDS behavior pack and world configuration. Do
 
 Separate decisions about height, trunk, branches, foliage, decorations and placement. Check block states such as log axes and vine directions as well as coordinates. Prefer a procedural rule when the observations support one. Use model sampling for distributions that remain unresolved and document its bounds.
 
+When using [Helix or Unastar](UPSTREAM_REFERENCES.md) to infer a rule, record the source revision and file, the hypothesis, and the BDS observations that support or contradict it. Keep upstream behavior separate from measured Bedrock behavior.
+
 The training pipeline contains several distinct tools.
 
 - `train-native-model.py` builds a component model from `NATIVETRAIN TREE` log records. Optional `--oak-archive` and `--wood-archive` add separately collected samples.
