@@ -32,7 +32,7 @@ final class NativeTreeGenerator{
     private array $blocks = [];
 
     public function __construct(private TreeShapeGenerator $shapes, private FeatureShapeGenerator $features,
-        private \Closure $log, private bool $beeNests = true){}
+        private \Closure $log, private bool $beeNests = true, private ?TreeLeafController $leafController = null){}
 
     private function block(string $species, string $kind, string $axis) : ?Block{
         $name = match($kind){
@@ -405,7 +405,7 @@ final class NativeTreeGenerator{
         bool $fancyOak = false) : ?BlockTransaction{
         $skip = [];
         foreach($saplings as [$sx, $sy, $sz]){ $skip["$sx:$sy:$sz"] = true; }
-        $transaction = new BlockTransaction($world);
+        $transaction = $this->leafController === null ? new BlockTransaction($world) : new TreePlacementTransaction($world, $this->leafController);
         foreach($saplings as [$sx, $sy, $sz]){ $transaction->addBlockAt($sx, $sy, $sz, VanillaBlocks::AIR()); }
         if(in_array($species, ['azalea', 'flowering_azalea'], true)){
             $transaction->addBlockAt($x, $y - 1, $z, VanillaBlocks::DIRT()->setDirtType(DirtType::ROOTED));

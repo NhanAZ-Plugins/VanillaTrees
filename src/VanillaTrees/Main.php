@@ -6,6 +6,9 @@ namespace VanillaTrees;
 
 use pocketmine\block\VanillaBlocks;
 use pocketmine\block\Leaves;
+use pocketmine\block\Wood;
+use pocketmine\event\world\ChunkLoadEvent;
+use pocketmine\event\world\WorldLoadEvent;
 use pocketmine\block\BlockToolType;
 use pocketmine\block\utils\FortuneDropHelper;
 use pocketmine\block\utils\LeavesType;
@@ -36,6 +39,8 @@ ClassLoader::register();
 
 final class Main extends PluginBase implements Listener{
     private TreeGrower $grower;
+    private TreeLeafStore $leafStore;
+    private TreeLeafController $leafController;
     private MangroveLeaves $mangroveLeaves;
     /** @var array<string, TreeSapling> */
     private array $saplings = [];
@@ -55,6 +60,7 @@ final class Main extends PluginBase implements Listener{
 
     public function onLeafBreak(BlockBreakEvent $event) : void{
         $block = $event->getBlock();
+        if($block instanceof Leaves || $block instanceof Wood){ $this->leafController->broken($block); }
         if(!$block instanceof Leaves || ($name = $this->missingLeafSapling($block)) === null){ return; }
         $item = $event->getItem();
         if(($item->getBlockToolType() & BlockToolType::SHEARS) !== 0 ||
@@ -67,6 +73,7 @@ final class Main extends PluginBase implements Listener{
     }
 
     public function onLeafDecay(LeavesDecayEvent $event) : void{
+        $this->leafController->onDecay($event);
         $block = $event->getBlock();
         if(!$block instanceof Leaves || ($name = $this->missingLeafSapling($block)) === null){ return; }
         $pos = $block->getPosition();
@@ -113,8 +120,10 @@ final class Main extends PluginBase implements Listener{
         if($joint === null){ throw new RuntimeException('Missing coherent tree model'); }
         try{ $jointModel = stream_get_contents($joint); }finally{ fclose($joint); }
         if($jointModel === false){ throw new RuntimeException('Cannot read coherent tree model'); }
+        $this->leafStore = new TreeLeafStore($this->getDataFolder() . 'tree-leaves.sqlite3');
+        $this->leafController = new TreeLeafController($this, $this->leafStore);
         $generator = new NativeTreeGenerator(new TreeShapeGenerator($model, $jointModel), new FeatureShapeGenerator($featureModel, $worldModel), $log,
-            (bool) $this->getConfig()->getNested('tree-decorations.bee-nests',true));
+            (bool) $this->getConfig()->getNested('tree-decorations.bee-nests',true), $this->leafController);
         $fungalResource = $this->getResource('models/native-fungal-model.json.gz');
         if($fungalResource === null){ throw new RuntimeException('Missing fungal model'); }
         try{ $fungalModel = stream_get_contents($fungalResource); }finally{ fclose($fungalResource); }
@@ -124,6 +133,18 @@ final class Main extends PluginBase implements Listener{
         $this->registerFungalPlants($fungi);
         $this->registerSaplings();
         $this->getServer()->getPluginManager()->registerEvents($this, $this);
+    }
+
+    protected function onDisable() : void{
+        if(isset($this->leafStore)){ $this->leafStore->close(); }
+    }
+
+    public function onChunkLoad(ChunkLoadEvent $event) : void{
+        $this->leafController->chunkLoaded($event->getWorld(),$event->getChunkX(),$event->getChunkZ());
+    }
+
+    public function onWorldLoad(WorldLoadEvent $event) : void{
+        $this->leafController->resume($event->getWorld());
     }
 
     private function registerBeeNest() : void{
@@ -321,6 +342,9 @@ final class Main extends PluginBase implements Listener{
     /** @priority HIGHEST */
     public function onPlace(BlockPlaceEvent $event) : void{
         foreach($event->getTransaction()->getBlocks() as [$x, $y, $z, $block]){
+            if($block instanceof Leaves || $block instanceof Wood){
+                $this->leafController->changed($event->getPlayer()->getWorld(),$x,$y,$z,false);
+            }
             if($block instanceof GiantFungus || $block instanceof GiantMushroom){ continue; }
             foreach(['crimson_fungus' => VanillaBlocks::CRIMSON_FUNGUS(), 'warped_fungus' => VanillaBlocks::WARPED_FUNGUS(),
                 'red_mushroom' => VanillaBlocks::RED_MUSHROOM(), 'brown_mushroom' => VanillaBlocks::BROWN_MUSHROOM()] as $name => $native){
@@ -375,5 +399,8 @@ final class Main extends PluginBase implements Listener{
         foreach($tree->getBlocks() as [$x, $y, $z, $block]){
             $transaction->addBlockAt($x, $y, $z, $block);
         }
+        $this->getScheduler()->scheduleDelayedTask(new ClosureTask(function() use ($event,$world,$tree) : void{
+            if(!$event->isCancelled() && $world->isLoaded()){ $this->leafController->record($world,$tree); }
+        }), 1);
     }
 }

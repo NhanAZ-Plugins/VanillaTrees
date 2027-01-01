@@ -1,0 +1,12 @@
+{
+    "generated_oak": true,
+    "generated_oak_leaves_recorded": true,
+    "placement": true,
+    "distant_leaf_exists": true,
+    "distant_leaf_retained": true,
+    "untracked_leaf_uses_native_decay": true,
+    "external_wood_supports_canopy": true,
+    "rearmed_after_last_log": true,
+    "unsupported_leaves_decay": true,
+    "persistent_leaf_untouched": true
+}

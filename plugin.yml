@@ -5,3 +5,5 @@ api: 5.53.0
 load: STARTUP
 author: NhanAZ
 description: Grow trees with an independent generator learned from BDS samples.
+extensions:
+  - sqlite3

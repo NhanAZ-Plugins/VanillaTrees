@@ -1,0 +1,10 @@
+{
+  "phar_sha256": "f5c3d91a60c53decc7a656f65efc9d43aaf42fa5a7adf81cf90ade830af43bf7",
+  "probe_source_sha256_lf": "f48bd7c15d27d12d74456e09bda2dd35b0a57d011c3641fb37ebe5beac45c3c3",
+  "readback_sha256": "0bc35d7a0109ccc80cac7840b49d214db75de813b1ed29681be2828f429eb455",
+  "leaf_probe_source_sha256_lf": "98dbd782302e993466c84f44585c65c586d6c5b2b27a21d6145dca25f7fa8775",
+  "leaf_readback_sha256": "d5f9fc0580327c80a91cff054c531e675b013489ac64f8ac78903d03b3dcf19a",
+  "server": "Axolotl-PM version 5.53.1",
+  "devtools": "4.3.0",
+  "world_setup": "Disposable copies of the reference world on an isolated server port. Growth and leaf probes ran separately."
+}

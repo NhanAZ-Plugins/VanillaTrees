@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[2]
 RUNS=ROOT/"tests/bds/runs"
 NATIVE=RUNS/"2027-01-01-native-14-v26"
 DIRECT=RUNS/"2027-01-01-sapling-direct-v27"
-RUNTIME=RUNS/"2027-01-01-runtime-icon-v32"
+RUNTIME=RUNS/"2027-01-01-runtime-leaf-support-v33"
 INTERVENTION=RUNS/"2027-01-01-jungle-vine-intervention"
 SELECTORS=RUNS/"2027-01-01-selectors-v25"
 VARIANTS={"oak","spruce","spruce2","birch","jungle","jungle2","acacia","dark_oak",
@@ -33,7 +33,8 @@ def verify_source_path(target, expected):
     if actual==expected:return True
     path=target.relative_to(ROOT).as_posix()
     steps=[layout_migration()["source_paths"].get(path),
-           read(ROOT/"tests/bds/static-analysis-migration.json")["source_paths"].get(path)]
+           read(ROOT/"tests/bds/static-analysis-migration.json")["source_paths"].get(path),
+           read(ROOT/"tests/bds/leaf-support-migration.json")["source_paths"].get(path)]
     digest=expected
     for step in steps:
         if step and step["previous_sha256_lf"]==digest:
@@ -109,6 +110,11 @@ def main():
     runtime_manifest=read(RUNTIME/"manifest.json")
     if sha(RUNTIME/"readback.json")!=runtime_manifest["readback_sha256"] or hashlib.sha256((ROOT/"tests/runtime-probe/Probe.php").read_bytes().replace(b"\r\n",b"\n")).hexdigest()!=runtime_manifest["probe_source_sha256_lf"]:
         raise RuntimeError("Runtime evidence changed")
+    if sha(RUNTIME/"leaf-readback.json")!=runtime_manifest["leaf_readback_sha256"] or hashlib.sha256((ROOT/"tests/leaf-probe/Probe.php").read_bytes().replace(b"\r\n",b"\n")).hexdigest()!=runtime_manifest["leaf_probe_source_sha256_lf"]:
+        raise RuntimeError("Leaf runtime evidence changed")
+    leaf_runtime=read(RUNTIME/"leaf-readback.json")
+    if len(leaf_runtime)!=10 or not all(v is True for v in leaf_runtime.values()):
+        raise RuntimeError("Leaf runtime probe failed")
     runtime=read(RUNTIME/"readback.json")
     if "fatal" in runtime:raise RuntimeError("Runtime probe failed")
     growth={}
@@ -161,7 +167,7 @@ echo json_encode(['files'=>$n,'mismatches'=>$bad]); if($bad){exit(1);}
         "Actual sapling RNG and complete world generation are not seed-paired.",
         "phar_sha256":sha(phar),"packaged":packaged,"frozen_files":frozen,
         "native_holdout":native,"selector_holdout":selectors,"direct_selector_holdout":direct,
-        "runtime_sapling":saplings,"runtime_growth":growth,
+        "runtime_sapling":saplings,"runtime_growth":growth,"runtime_leaf_support":leaf_runtime,
         "runtime_bee_nest":runtime["bee_nest:sapling"]}
     a.output.write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
     print("Verified",len(native),"native variants and",len(selectors),"selectors")
