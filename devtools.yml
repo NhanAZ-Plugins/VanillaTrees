@@ -1,0 +1,3 @@
+# Preserve the Helix license and notices in the standalone PHAR.
+include-paths:
+  - licenses/helix

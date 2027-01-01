@@ -19,19 +19,24 @@ use Random\Engine\Mt19937;
 use Random\Randomizer;
 use RuntimeException;
 
-/** Places BDS-derived giant fungus and mushroom shapes. */
+require_once dirname(__DIR__) . '/Generation/Shape/ModelData.php';
+
+/**
+ * Places BDS-derived giant fungus and mushroom shapes.
+ * @phpstan-import-type FungalCell from ModelData
+ */
 final class GiantFungalGrower{
+    /** @var array<string,list<list<FungalCell>>> */
     private array $templates;
+    /** @var array<string,Block> */
     private array $blocks = [];
 
     public function __construct(string $compressed){
-        $data = gzdecode($compressed);
-        if($data === false){ throw new RuntimeException('Invalid fungal model'); }
-        $model = json_decode($data, true, 512, JSON_THROW_ON_ERROR);
-        if(($model['schema'] ?? null) !== 1){ throw new RuntimeException('Unsupported fungal model'); }
+        $model = ModelData::fungi($compressed);
         $this->templates = $model['templates'];
     }
 
+    /** @param array<string,bool|int|string> $states */
     private function block(string $name, array $states) : Block{
         $key = $name . json_encode($states, JSON_THROW_ON_ERROR);
         if(isset($this->blocks[$key])){ return clone $this->blocks[$key]; }
@@ -40,8 +45,7 @@ final class GiantFungalGrower{
             $tags[$state] = match(true){
                 is_bool($value) => new ByteTag((int) $value),
                 is_int($value) => new IntTag($value),
-                is_string($value) => new StringTag($value),
-                default => throw new RuntimeException("Invalid state $state")
+                is_string($value) => new StringTag($value)
             };
         }
         $id = GlobalBlockStateHandlers::getDeserializer()->deserialize(BlockStateData::current("minecraft:$name", $tags));
@@ -68,7 +72,10 @@ final class GiantFungalGrower{
                 BlockTypeIds::FARMLAND, BlockTypeIds::CRIMSON_NYLIUM, BlockTypeIds::WARPED_NYLIUM, BlockTypeIds::SOUL_SOIL], true);
     }
 
-    /** Construct the six BDS-observed forms from their height and cap geometry. */
+    /**
+     * Construct the six BDS-observed forms from their height and cap geometry.
+     * @return list<FungalCell>
+     */
     public static function mushroomShape(string $kind, int $height) : array{
         if(!in_array($kind, ['red_mushroom', 'brown_mushroom'], true) || !in_array($height, [5,6,7,9,11,13], true)){
             throw new \InvalidArgumentException('Invalid huge mushroom');

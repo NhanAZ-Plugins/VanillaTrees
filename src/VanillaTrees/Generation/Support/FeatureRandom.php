@@ -17,7 +17,23 @@ final class FeatureRandom{
         for($i = 0; $i < $skip; ++$i){ $this->next(); }
     }
 
-    public function next() : int{ ++$this->position; return unpack('V', $this->engine->generate())[1]; }
+    public static function readUnsignedInt(string $bytes, bool $bigEndian = false) : int{
+        $decoded = unpack($bigEndian ? 'Nvalue' : 'Vvalue', $bytes);
+        $value = $decoded['value'] ?? null;
+        if(!is_int($value)){ throw new \UnexpectedValueException('Invalid unsigned integer'); }
+        return $value;
+    }
+
+    public static function readFloat(string $bytes, int $offset = 0) : float{
+        $decoded = unpack('gvalue', $bytes, $offset);
+        $value = $decoded['value'] ?? null;
+        if(!is_float($value)){ throw new \UnexpectedValueException('Invalid float'); }
+        return $value;
+    }
+
+    public static function float32(float $value) : float{ return self::readFloat(pack('g', $value)); }
+
+    public function next() : int{ ++$this->position; return self::readUnsignedInt($this->engine->generate()); }
 
     public function position() : int{ return $this->position; }
 
@@ -33,13 +49,13 @@ final class FeatureRandom{
     }
 
     public function unit() : float{
-        return unpack('g', pack('g', $this->next() / 4294967296.0))[1];
+        return self::float32($this->next() / 4294967296.0);
     }
 
     public function percent(float $chance) : bool{
         if($chance >= 100){ return true; }
         if($chance <= 0){ return false; }
-        $scaled = unpack('g', pack('g', $this->unit() * 100.0))[1];
-        return $scaled < unpack('g', pack('g', $chance))[1];
+        $scaled = self::float32($this->unit() * 100.0);
+        return $scaled < self::float32($chance);
     }
 }

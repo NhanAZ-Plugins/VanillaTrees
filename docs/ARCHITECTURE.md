@@ -56,6 +56,6 @@ The resource layout separates runtime data from supporting artifacts.
 | `resources/engine/` | Platform-specific Helix worker archives and their checksums |
 | `resources/third-party/` | Third-party licenses and notices |
 
-Each model loader checks its expected schema. The standard PHAR includes the configuration, models, table and notices. Worker archives remain in the source tree. Update `tools/build-phar.php` when adding packaged resources.
+Each model loader checks its expected schema. DevTools includes `resources/`, including the configuration, models, tables and worker archives. The additional license notices are included through `devtools.yml`.
 
-Build with `php -d phar.readonly=0 tools/build-phar.php`. Run the runtime probe on the resulting `build/VanillaTrees.phar` before release. The stored runtime report applies to the PHAR hash in its manifest. See [Maintenance](MAINTENANCE.md) and [Updating](UPDATING.md) for release checks.
+Build with the DevTools CLI described in the README. Run the runtime probe on the resulting `build/VanillaTrees.phar` before release. The stored runtime report applies to the PHAR hash in its manifest. See [Maintenance](MAINTENANCE.md) and [Updating](UPDATING.md) for release checks.

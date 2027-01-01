@@ -28,6 +28,7 @@ use Throwable;
 
 /** Places a generated shape without changing the world until the transaction succeeds. */
 final class NativeTreeGenerator{
+    /** @var array<string,Block|null> */
     private array $blocks = [];
 
     public function __construct(private TreeShapeGenerator $shapes, private FeatureShapeGenerator $features,
@@ -283,7 +284,10 @@ final class NativeTreeGenerator{
         };
     }
 
-    /** Convert eligible ground around a giant spruce without overwriting its placed blocks. */
+    /**
+     * Convert eligible ground around a giant spruce without overwriting its placed blocks.
+     * @param list<array{int,int,int,string,string}> $shape
+     */
     private function addMegaPodzolPatch(World $world, BlockTransaction $tx, int $x, int $y, int $z,
         int $seed, int $offset, array $shape) : void{
         $occupied = [];
@@ -315,7 +319,10 @@ final class NativeTreeGenerator{
         }
     }
 
-    /** Generate relative blocks before checking the surrounding world. */
+    /**
+     * Generate relative blocks before checking the surrounding world.
+     * @return list<array{int,int,int,string,string}>
+     */
     public function generateShape(string $species, int $width, int $seed, int $baseY = 0) : array{
         // Standing jungle features always have vines. Saplings use a separate
         // undecorated selector, so the world feature must enter the vine stream directly.
@@ -390,7 +397,10 @@ final class NativeTreeGenerator{
         return $shape ? $this->placeShape($world,$x,$y,$z,$species,$shape,[]) : null;
     }
 
-    /** @param list<array{int,int,int,string,string}> $shape */
+    /**
+     * @param list<array{int,int,int,string,string}> $shape
+     * @param list<array{int,int,int}> $saplings
+     */
     private function placeShape(World $world, int $x, int $y, int $z, string $species, array $shape, array $saplings,
         bool $fancyOak = false) : ?BlockTransaction{
         $skip = [];

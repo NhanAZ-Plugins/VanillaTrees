@@ -8,6 +8,8 @@ use Random\Engine\Mt19937;
 use Random\Randomizer;
 use RuntimeException;
 
+require_once __DIR__ . '/ModelData.php';
+
 require_once dirname(__DIR__) . '/Support/FeatureRandom.php';
 require_once dirname(__DIR__) . '/Feature/CherryFeatureGenerator.php';
 require_once dirname(__DIR__) . '/Feature/RoofedFeatureGenerator.php';
@@ -20,15 +22,18 @@ require_once dirname(__DIR__) . '/Feature/PoplarFeatureGenerator.php';
 require_once dirname(__DIR__) . '/Feature/FancyOakFeatureGenerator.php';
 
 /** Generates trees from BDS-derived joint and procedural component models. */
+/**
+ * @phpstan-import-type TreeVariant from ModelData
+ * @phpstan-import-type Cell from ModelData
+ * @phpstan-import-type Point from ModelData
+ */
 final class TreeShapeGenerator{
+    /** @var array<string,TreeVariant> */
     private array $variants;
     private ?CoherentShapeGenerator $coherent;
 
     public function __construct(string $compressedModel, ?string $coherentModel = null){
-        $json = gzdecode($compressedModel);
-        if($json === false){ throw new RuntimeException('Invalid tree model compression'); }
-        $model = json_decode($json, true, 512, JSON_THROW_ON_ERROR);
-        if(($model['schema'] ?? null) !== 1){ throw new RuntimeException('Unsupported tree model'); }
+        $model = ModelData::tree($compressedModel);
         $this->variants = $model['variants'];
         $this->coherent = $coherentModel === null ? null : new CoherentShapeGenerator($coherentModel);
     }
@@ -36,7 +41,7 @@ final class TreeShapeGenerator{
     /** Stable per-position seed for world generation. The version is part of the format. */
     public static function seedAt(int|string $worldSeed, int $x, int $y, int $z, string $salt = '') : int{
         $data = json_encode(['VanillaTrees:1', (string) $worldSeed, $x, $y, $z, $salt], JSON_THROW_ON_ERROR);
-        return unpack('Nseed', substr(hash('sha256', $data, true), 0, 4))['seed'];
+        return FeatureRandom::readUnsignedInt(substr(hash('sha256', $data, true), 0, 4), true);
     }
 
     /** @return list<array{int,int,int,string,string}> */
@@ -45,11 +50,19 @@ final class TreeShapeGenerator{
         return $this->generate($species, $width, $seed, $y);
     }
 
+    /**
+     * @template T
+     * @param list<T> $items
+     * @return T
+     */
     private static function pick(array $items, Randomizer $random) : mixed{
         return $items[$random->getInt(0, count($items) - 1)];
     }
 
-    /** Rotate or reflect a vector. Axis follows the horizontal rotation. */
+    /**
+     * Rotate or reflect a vector. Axis follows the horizontal rotation.
+     * @return array{int,int,string}
+     */
     private static function transform(int $x, int $z, string $axis, int $turn) : array{
         if(($turn & 4) !== 0){ $x = -$x; }
         for($i = 0; $i < ($turn & 3); ++$i){ [$x, $z] = [-$z, $x]; }

@@ -12,3 +12,5 @@ tests/bds/runs/2026-12-31-cherry-trunk/** -text
 tests/bds/runs/2026-12-31-mangrove-procedural/** -text
 tests/bds/runs/2026-12-31-mega-jungle-procedural/** -text
 tests/bds/runs/2026-12-31-shared-pool-bounds/** -text
+
+tests/bds/runs/2027-01-01-runtime-devtools-v31/readback.json -text

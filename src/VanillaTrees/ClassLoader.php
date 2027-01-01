@@ -38,6 +38,7 @@ final class ClassLoader{
         'MegaTreeFeatureGenerator' => 'Generation/Feature/MegaTreeFeatureGenerator.php',
         'MossBlock' => 'Block/MossBlock.php',
         'MossCarpet' => 'Block/MossCarpet.php',
+        'ModelData' => 'Generation/Shape/ModelData.php',
         'NativeTreeGenerator' => 'Growth/NativeTreeGenerator.php',
         'OakTreeGenerator' => 'Generation/Shape/OakTreeGenerator.php',
         'PaleHangingMoss' => 'Block/PaleHangingMoss.php',

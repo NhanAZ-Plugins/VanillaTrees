@@ -15,9 +15,11 @@ use pocketmine\math\Facing;
 final class PaleMossCarpet extends Flowable{
     private const SIDES = ['east'=>Facing::EAST, 'north'=>Facing::NORTH, 'south'=>Facing::SOUTH, 'west'=>Facing::WEST];
     private const VALUES = ['none','short','tall'];
+    /** @var array<int,int> */
     private array $sides = [0,0,0,0];
     private bool $upper = false;
 
+    /** @param array<string,string> $sides */
     public function withState(array $sides, bool $upper) : self{
         foreach(array_keys(self::SIDES) as $i => $name){
             $value = array_search($sides[$name] ?? 'none', self::VALUES, true);
@@ -26,6 +28,7 @@ final class PaleMossCarpet extends Flowable{
         $this->upper = $upper;
         return $this;
     }
+    /** @return array<string,string> */
     public function sideStates() : array{
         $out = [];
         foreach(array_keys(self::SIDES) as $i => $name){ $out[$name] = self::VALUES[$this->sides[$i]]; }

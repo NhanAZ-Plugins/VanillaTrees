@@ -6,21 +6,33 @@ namespace VanillaTrees;
 
 /** Flat, unobstructed roofed oak feature driven by an explicit feature stream. */
 final class RoofedFeatureGenerator{
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     */
     private static function wood(array &$cells, int $x, int $y, int $z) : void{
         $cells["$x:$y:$z"] = [$x,$y,$z,'l','y'];
     }
 
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     */
     private static function leaf(array &$cells, int $x, int $y, int $z) : void{
         $key = "$x:$y:$z";
         if(!isset($cells[$key])){ $cells[$key] = [$x,$y,$z,'f','_']; }
     }
 
-    /** @return list<array{int,int,int,string,string}> */
+    /**
+     * @return list<array{int,int,int,string,string}>
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generate(int $seed, int $skip = 0, bool $vines = false) : array{
         return self::generateWithRandom(new FeatureRandom($seed, $skip),false,$vines);
     }
 
-    /** The caller accounts for feature selection before entering this stream. */
+    /**
+     * The caller accounts for feature selection before entering this stream.
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithRandom(FeatureRandom $r, bool $woodOnly = false, bool $vines = false,
         ?callable $clearance = null) : array{
         $height = 6 + $r->between(0, 2) + $r->between(0, 1);
@@ -28,7 +40,10 @@ final class RoofedFeatureGenerator{
         return self::generateWithHeight($r, $height, $woodOnly,$vines);
     }
 
-    /** Continue after the two height draws and the caller's placement check. */
+    /**
+     * Continue after the two height draws and the caller's placement check.
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithHeight(FeatureRandom $r, int $height, bool $woodOnly = false, bool $vines = false) : array{
         if($height < 6 || $height > 9){ throw new \InvalidArgumentException('Invalid roofed oak height'); }
         $r->between(0, 3); // Direction is drawn even when diagonal growth is disabled.

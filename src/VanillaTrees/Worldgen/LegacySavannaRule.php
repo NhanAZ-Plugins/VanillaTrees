@@ -15,7 +15,10 @@ final class LegacySavannaRule{
         return [$r,$count];
     }
 
-    /** Draw one candidate before placing its feature. @return array{int,int,string} */
+    /**
+     * Draw one candidate before placing its feature.
+     * @return array{int,int,string}
+     */
     public static function next(FeatureRandom $r, int $chunkX, int $chunkZ) : array{
         $species = $r->between(0,4) > 0 ? 'acacia' : 'oak';
         $z = $chunkZ*16 + 1 + $r->between(0,13);

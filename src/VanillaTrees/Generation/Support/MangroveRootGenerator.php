@@ -15,6 +15,7 @@ final class MangroveRootGenerator{
      * @return array<string, array{int,int,int}>|null
      */
     private static function radial(int $dx, int $dz, int $lift, Randomizer $random) : ?array{
+        /** @var list<array{int,int,int}> $pending */
         $pending = [[1, $lift, 0]];
         $cells = [];
         $steps = 0;
@@ -37,7 +38,10 @@ final class MangroveRootGenerator{
         return $cells;
     }
 
-    /** Attempt all four roots at the same height. */
+    /**
+     * Attempt all four roots at the same height.
+     * @return array<string,array{int,int,int}>|null
+     */
     private static function rootsAt(int $lift, Randomizer $random) : ?array{
         $roots = ["0:" . ($lift - 1) . ":0" => [0, $lift - 1, 0]];
         foreach([[1, 0], [-1, 0], [0, 1], [0, -1]] as [$dx, $dz]){
@@ -48,7 +52,10 @@ final class MangroveRootGenerator{
         return $roots;
     }
 
-    /** Sample a successful root system, including the regular or tall form. */
+    /**
+     * Sample a successful root system, including the regular or tall form.
+     * @return array{int,array<string,array{int,int,int}>}
+     */
     public static function sample(Randomizer $random) : array{
         for($attempt = 0; $attempt < 128; ++$attempt){
             $tall = $random->getInt(0, 4) !== 0;
@@ -59,7 +66,11 @@ final class MangroveRootGenerator{
         throw new \RuntimeException('Unable to generate a mangrove root system');
     }
 
-    /** Add roots and moss without replacing trunk blocks. */
+    /**
+     * Add roots and moss without replacing trunk blocks.
+     * @param array<string,array{int,int,int,string,string}> $cells
+     * @param array<string,array{int,int,int}> $roots
+     */
     public static function grow(array &$cells, array $roots, Randomizer $random) : void{
         foreach($cells as $key => $cell){
             if(in_array($cell[3], ['r', 'm', 'g'], true)){ unset($cells[$key]); }

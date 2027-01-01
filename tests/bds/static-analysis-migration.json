@@ -1,0 +1,131 @@
+{
+  "baseline_revision": "3aabd1a91870dd3dfc2dd81a98592ad52f93933f",
+  "source_paths": {
+    "src/VanillaTrees/Block/MossBlock.php": {
+      "previous_sha256_lf": "8a45459430fd88d2ba2423cb8663cafda1c0ebdfcdbfc3d8becb6f53aef0b1af",
+      "current_sha256_lf": "53d6576fd630f920d134c9c0fd1718ad556e77e08956395881cbd4c18e85b424"
+    },
+    "src/VanillaTrees/Block/PaleMossCarpet.php": {
+      "previous_sha256_lf": "b96a9845e888a5faacff2b6f0c0fa829f08dfef50505231a8880539e4efe0004",
+      "current_sha256_lf": "d23c6e63306d55e0458fa480add0f8f939eda09f96451e16909435deab7409de"
+    },
+    "src/VanillaTrees/Block/ShelfMushroom.php": {
+      "previous_sha256_lf": "5db5abda6580b22b2248165f2e0b428f886dfe3bd443ed5b031f52f565b953d9",
+      "current_sha256_lf": "de9e2de01fc3548c404528a583c5a534a324f31bfce91d59e6ce460873b23754"
+    },
+    "src/VanillaTrees/ClassLoader.php": {
+      "previous_sha256_lf": "2080fbfb4d68ae1b8b8dbaa5c795f3e2121690aefaa24d2dc4994deaa45c1868",
+      "current_sha256_lf": "b9e0504303e8f93da8501c4783ed9228c89d312fef26588f422ca1b920614194"
+    },
+    "src/VanillaTrees/Decoration/PaleOakDecorations.php": {
+      "previous_sha256_lf": "9bb8be61ca3a5d499a20bcb56134f65796f57cf8b0ea580c31ccfe02092ce348",
+      "current_sha256_lf": "860ca8090635f6563fef12a576a4287b781d18e557bc9b7ea30be76fce763df5"
+    },
+    "src/VanillaTrees/Generation/Feature/AcaciaFeatureGenerator.php": {
+      "previous_sha256_lf": "ab47e25b11e10455e3935b3398b42dc7c349a55aca997487d5aa2b6fd913289b",
+      "current_sha256_lf": "7bc999ca9e77dffe4726bbd79c4c43bfe5ba96eb2bfd34b808c89e97ecf48b45"
+    },
+    "src/VanillaTrees/Generation/Feature/AzaleaFeatureGenerator.php": {
+      "previous_sha256_lf": "494c7b79066bf3f4522d5dac17ba11407016d35cc11568e8036a6cbe989e415d",
+      "current_sha256_lf": "7f0a31d156e8e9beadbc6b3cd1d732a3cf8c1c914180d621b0d1af6a587ccb64"
+    },
+    "src/VanillaTrees/Generation/Feature/CherryFeatureGenerator.php": {
+      "previous_sha256_lf": "b47938aaa570946e434d844d5cc14bd75e086d6b0149ac4a4c4c6b1ac669f501",
+      "current_sha256_lf": "e10597439e79e8fea8d33926cdc889b12757c1bc93d9a47e57bbd34fb57656f4"
+    },
+    "src/VanillaTrees/Generation/Feature/FancyOakFeatureGenerator.php": {
+      "previous_sha256_lf": "4d220dee77e2bb5703b9aafb39306d1384b94162c36c1903172a3b5cee47ba28",
+      "current_sha256_lf": "5e3803818b193f74aa277bf4f5998c8b2c5acb46fef4994bd1286a924151d4c2"
+    },
+    "src/VanillaTrees/Generation/Feature/MangroveFeatureGenerator.php": {
+      "previous_sha256_lf": "8f02632195d365f6a190b102ad207303e4653e1866a641e973369cf3f01cf9cb",
+      "current_sha256_lf": "90c754e4db65063e8ec07bd5721f951905d52804aabb80f94292c59acf53402d"
+    },
+    "src/VanillaTrees/Generation/Feature/MegaTreeFeatureGenerator.php": {
+      "previous_sha256_lf": "c43c49f06fb98a828b93324fe94a24034dc15e74692a5050440131a0b181ca55",
+      "current_sha256_lf": "3c9f94138e1478a79be7a5c574e791b71cb517b26717385f865ddebcd4409b81"
+    },
+    "src/VanillaTrees/Generation/Feature/PineTreeFeatureGenerator.php": {
+      "previous_sha256_lf": "b80f94ca3b1123630ff407756657b2fa81ed209050f232a47194ed7ce9311785",
+      "current_sha256_lf": "8600dadb262beffa9e7ee0f29257891caf189a4ba2842c2a4e747e8fb2874943"
+    },
+    "src/VanillaTrees/Generation/Feature/PoplarFeatureGenerator.php": {
+      "previous_sha256_lf": "7af43d88fb70b6dd3f35f7ccc23c73c853d4d33a4d285285f9f16c41338de5c6",
+      "current_sha256_lf": "ba86dbbad6b18d46562f83691c5ae7da2da327c1339954fe35047d9a5c4d2f1c"
+    },
+    "src/VanillaTrees/Generation/Feature/RoofedFeatureGenerator.php": {
+      "previous_sha256_lf": "3e44db23091b82232b813e5e839faa7ff344ae14124978d76bac939cd36ced64",
+      "current_sha256_lf": "a7f0b0a742180aed341c6e07f351d4a6c3c23cb6847f6894360e48b05307f584"
+    },
+    "src/VanillaTrees/Generation/Feature/SimpleTreeFeatureGenerator.php": {
+      "previous_sha256_lf": "61d844b2f9c3bd2e0f6c5f1e6f57a7b68556c6defc5c16b792ca7253c200f66a",
+      "current_sha256_lf": "27766f43d98b63fad3fdace47ca75657f9335842c46b771b9ae6a339d72d8f2d"
+    },
+    "src/VanillaTrees/Generation/Shape/CoherentShapeGenerator.php": {
+      "previous_sha256_lf": "81f9c96ac5326a51609a491450be16688a3dcf9cbaa549c321170fbc57921ca3",
+      "current_sha256_lf": "d5a78d66a5453c04266cc98ec5d613d7b986af1f7af52442adace414701d84fc"
+    },
+    "src/VanillaTrees/Generation/Shape/FeatureShapeGenerator.php": {
+      "previous_sha256_lf": "4cddf950b8c584ccabcd1e5f4dba1626a279a6232c6049a662237eac345c5918",
+      "current_sha256_lf": "e5049758b580a14f083eacb62e588f88a1e715d38bfb9fd7e92c728bc7bcb11f"
+    },
+    "src/VanillaTrees/Generation/Shape/TreeShapeGenerator.php": {
+      "previous_sha256_lf": "942fc37d355abdb11fddbfb5787854ae8097cfdb8f3d1364f557a6a2b92e3fdc",
+      "current_sha256_lf": "7099d94edc582531ec9f93610f7f05343e47c93c109edb200069bccfd8b9195d"
+    },
+    "src/VanillaTrees/Generation/Support/FeatureRandom.php": {
+      "previous_sha256_lf": "174700e76d29825ee4ad1f8b87a291270b83def01898c5936688155484e4b860",
+      "current_sha256_lf": "77eb5ef5b0bed15eb9cc1d0969e98a93487edd79a79d34cc28c4b2a25e97e814"
+    },
+    "src/VanillaTrees/Generation/Support/MangroveRootGenerator.php": {
+      "previous_sha256_lf": "443525537945c49a9ccc41478aaa600189176b9616bee5911830939d532ddbb9",
+      "current_sha256_lf": "e9cc97ba1683bad8f699ee1a193d6c5ad0e46cddf158b494ff62bd8cc7c70605"
+    },
+    "src/VanillaTrees/Growth/ChorusGrower.php": {
+      "previous_sha256_lf": "5eeca7ea8f3ea332c683092f9a1a8d4ea09735e4163d0809bdd73d1ab505f473",
+      "current_sha256_lf": "16347f7e556e3973c102e94d1758b629e753408a9c01edb45493b6845dd81189"
+    },
+    "src/VanillaTrees/Growth/GiantFungalGrower.php": {
+      "previous_sha256_lf": "b528606679a9a3b3a399d39e379585cfc393723d9e7eab7ec68317a0c0905223",
+      "current_sha256_lf": "147289d3c3b8c6f1a1cff63db9bb007da665a3f8dc22b06bf194e79e87e8fac2"
+    },
+    "src/VanillaTrees/Growth/NativeTreeGenerator.php": {
+      "previous_sha256_lf": "9f4a31423b8f54c46a06b3dae7e8f20a0477395bdc32ddf3cc99c68a7b99195f",
+      "current_sha256_lf": "b69dede8b523ffcc9458b805e9a4d31bf49162ae33e707f7670146ba866a7470"
+    },
+    "src/VanillaTrees/Growth/SaplingFeatureSelector.php": {
+      "previous_sha256_lf": "482a1ac5f446fabbc284120056cbf94172ec075c2ae124628093abff070c6e60",
+      "current_sha256_lf": "89c5661d396874388918f9011a8bd181f35a5f4d232404ceaa510cc62cbc3755"
+    },
+    "src/VanillaTrees/Integration/HelixEngine.php": {
+      "previous_sha256_lf": "5a79b010e0329ae7cb5d6629594d2cd22b7b47399b7c39ab403209813daaa610",
+      "current_sha256_lf": "8783278238208a3d888669261ea9ce62536f0e40ca1e8a228aebf2d7c7f6d5b9"
+    },
+    "src/VanillaTrees/Main.php": {
+      "previous_sha256_lf": "f927407092576106b994181104c99cafcbde103b0eee189051a401509227fcaa",
+      "current_sha256_lf": "b10891d868e5bcc9f313e7587f262c0e689eea5490a330e01845a2d532e34546"
+    },
+    "src/VanillaTrees/Worldgen/LegacyForestFeatures.php": {
+      "previous_sha256_lf": "50710c4c8316bcc2697a2016abf011e02991dbea72d172dc51c3f1beb37acbbd",
+      "current_sha256_lf": "de88fcc37ad541bca14b9b0b9901397e05c69acedb9caa37052b0b8954a1e048"
+    },
+    "src/VanillaTrees/Worldgen/LegacyForestRule.php": {
+      "previous_sha256_lf": "d3094853aba9445548c874a1352003446d60cce2cb54d727362e3891df0228e4",
+      "current_sha256_lf": "a64bc6e4998d5158f74d13495595c93aa548c97398b1147d74f0a0d0307b8f64"
+    },
+    "src/VanillaTrees/Worldgen/LegacySavannaRule.php": {
+      "previous_sha256_lf": "59e01a2a19606f5b1750a8a1c4b96ed9a9209185bbaa2ef139085ada2835983d",
+      "current_sha256_lf": "d6fcb232b1ddb19ae59b98104919add663e844114b0317d85fecf1e8730d2686"
+    }
+  },
+  "behavior_check": {
+    "scope": "Compared baseline and updated source outputs for native shapes (14 variants, 128 seeds each), cherry crowns, chorus shapes, fungal shapes, 13 sapling selectors (128 seeds each), and 17 feature generators (64 seeds each). This is a regression comparison, not a new BDS parity measurement.",
+    "sha256": {
+      "native_shapes": "f64a29efd10ad2400a12793170145b25608301bc12eeee95ccb95c73e233906d",
+      "cherry_crowns": "ba9b0935f819eaf64aed5cb83cfdeaeaae178eab388bc4e040cade7e84eb0156",
+      "chorus_shapes": "a43e369a22387ff85dcf28ad30ebce56f4b5f35ebf639a9ebe3480ba2cc73e1e",
+      "fungal_shapes": "2c7697e71cb9f4a42849611a1ab9d76af0efcae026837142264f2bde976e8def",
+      "feature_fingerprint": "de45010ae56e2d6a86a5a6eab9d28856956698ca09ec67c34740267a53f8e511"
+    }
+  }
+}

@@ -18,13 +18,17 @@ The plugin declares Axolotl-PM API `5.53.0` and targets PHP `8.4` with the `zlib
 1. Copy [`build/VanillaTrees.phar`](build/VanillaTrees.phar) to the server's `plugins/` directory.
 2. Restart the server. The default configuration is created in the plugin data directory.
 
-To build the PHAR from source, run this command from the repository root.
+## Build and validation
 
-~~~sh
-php -d phar.readonly=0 tools/build-phar.php
+The [GitHub Actions workflow](.github/workflows/build.yml) builds the PHAR with [DevTools latest](https://github.com/AxolotlBucketLabs/DevTools/releases/latest) and runs PHPStan at level `max` against the pinned Axolotl-PM source. Download the PHAR from the workflow run's artifacts.
+
+For a local build, check out the DevTools `latest` tag outside this repository, install its Composer dependencies and set `DEVTOOLS_ROOT` to its directory. Run from the VanillaTrees root.
+
+~~~powershell
+php -d phar.readonly=0 "$env:DEVTOOLS_ROOT/bin/devtools.php" build --project=. --out=build --overwrite
 ~~~
 
-The output is `build/VanillaTrees.phar`. To choose another path, pass it as the first argument.
+See [Maintenance](docs/MAINTENANCE.md) for local PHPStan setup and release checks.
 
 ## Configuration
 
@@ -69,7 +73,7 @@ if($transaction !== null){
 
 The [controlled feature study](tests/bds/runs/2027-01-01-native-14-v26/summary.json) matched 480 of 480 held-out cases for each of 14 variants against BDS `1.26.71.1`, using shared feature RNG and positions within the captured volume. The study disabled random block ticks and a separate jungle vine decoration. It does not establish exact parity for independent natural growth or complete worlds.
 
-The [selector study](tests/bds/runs/2027-01-01-selectors-v25/summary.json), [growth comparison](tests/bds/runs/2027-01-01-growth-holdout-v14/confirmation.json) and [runtime verification](tests/bds/runs/2027-01-01-runtime-resources-v30/release-verification.json) cover separate parts of the implementation. The runtime report records the tested PHAR hash in its manifest.
+The [selector study](tests/bds/runs/2027-01-01-selectors-v25/summary.json), [growth comparison](tests/bds/runs/2027-01-01-growth-holdout-v14/confirmation.json) and [runtime verification](tests/bds/runs/2027-01-01-runtime-devtools-v31/release-verification.json) cover separate parts of the implementation. The runtime report records the tested PHAR hash in its manifest.
 
 ## Development and maintenance
 

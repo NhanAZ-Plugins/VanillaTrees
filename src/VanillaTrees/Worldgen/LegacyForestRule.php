@@ -18,7 +18,10 @@ final class LegacyForestRule{
         return [$r,$count];
     }
 
-    /** Draw the feature choice, then Z and X. @return array{int,int,string} */
+    /**
+     * Draw the feature choice, then Z and X.
+     * @return array{int,int,string}
+     */
     public static function next(FeatureRandom $r, int $chunkX, int $chunkZ, string $biome) : array{
         $feature = match($biome){
             'birch_forest' => 'birch',

@@ -69,7 +69,7 @@ final class ChorusGrower{
                     if(isset($visited[$side])){ continue; } $visited[$side] = true;
                     [$dx,$dz] = self::SIDES[$side]; $nx = $x + $dx; $nz = $z + $dz;
                     $target = $key($nx,$y,$nz);
-                    if(abs($nx) > 8 || abs($nz) > 8 || isset($cells[$target]) ||
+                    if(isset($cells[$target]) ||
                         isset($cells[$key($nx,$y-1,$nz)]) || !$clear($nx,$y,$nz,[$x,$z])){ continue; }
                     $cells[$target] = [$nx,$y,$nz,'flower',$age+1];
                     $queue[] = [$nx,$y,$nz,$age+1]; $grown = true;

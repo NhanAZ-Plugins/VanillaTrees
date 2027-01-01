@@ -8,23 +8,30 @@ use Random\Engine\Mt19937;
 use Random\Randomizer;
 use RuntimeException;
 
+require_once __DIR__ . '/ModelData.php';
+
 /** BDS-observed templates for features with decorations and fallen logs. */
+/**
+ * @phpstan-import-type Cell from ModelData
+ */
 final class FeatureShapeGenerator{
+    /** @var array<string,list<list<Cell>>> */
     private array $templates = [];
+    /** @var array<int,int> */
     private array $superBirchHeights = [];
 
     public function __construct(string ...$models){
         foreach($models as $compressed){
-            $json = gzdecode($compressed);
-            if($json === false){ throw new RuntimeException('Invalid feature model compression'); }
-            $model = json_decode($json, true, 512, JSON_THROW_ON_ERROR);
-            if(($model['schema'] ?? null) !== 1){ throw new RuntimeException('Unsupported feature model'); }
+            $model = ModelData::features($compressed);
             $this->templates += $model['templates'];
-            $this->superBirchHeights += $model['superBirchHeights'] ?? [];
+            $this->superBirchHeights += $model['superBirchHeights'];
         }
     }
 
-    /** Canopy layers and corner probabilities inferred from standing BDS features. */
+    /**
+     * Canopy layers and corner probabilities inferred from standing BDS features.
+     * @return list<Cell>
+     */
     private function simpleStanding(string $key, Randomizer $random) : array{
         if($key === 'super_birch'){
             $total = array_sum($this->superBirchHeights);
@@ -59,6 +66,9 @@ final class FeatureShapeGenerator{
         return array_values($cells);
     }
 
+    /**
+     * @return array{int,int}
+     */
     private static function vector(int $x, int $z, int $turn) : array{
         if(($turn & 4) !== 0){ $x = -$x; }
         for($i = 0; $i < ($turn & 3); ++$i){ [$x, $z] = [-$z, $x]; }

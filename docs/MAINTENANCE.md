@@ -34,8 +34,19 @@ php tests/native-shapes.php > $null
 php tests/cherry-crowns.php
 php tests/chorus-shapes.php > $null
 php tests/fungal-shapes.php > $null
-php -d phar.readonly=0 tools/build-phar.php
+php tests/model-validation.php
+php tests/feature-fingerprint.php
+php -d phar.readonly=0 "$env:DEVTOOLS_ROOT/bin/devtools.php" build --project=. --out=build --overwrite
 ~~~
+
+The build follows the [DevTools](https://github.com/AxolotlBucketLabs/DevTools) `latest` tag. Set `DEVTOOLS_ROOT` to a checkout of that tag. The tested version is recorded in the runtime manifest. For local PHPStan, set `AXOLOTL_ROOT` to an Axolotl-PM source checkout at the workflow's pinned revision, and `VIRIONS_ROOT` to an existing directory for local virions. Install the DevTools locked dependencies and the Axolotl-PM Composer dependencies before running the commands below. Use Composer with scripts and plugins disabled for both checkouts.
+
+~~~powershell
+php "$env:DEVTOOLS_ROOT/bin/devtools-phpstan-config.php" --project=. --server="$env:AXOLOTL_ROOT" --virions="$env:VIRIONS_ROOT" --level=max --out="$env:TEMP/vanillatrees-phpstan.neon" --tmp-dir="$env:TEMP/vanillatrees-phpstan-cache"
+php "$env:DEVTOOLS_ROOT/vendor/phpstan/phpstan/phpstan.phar" analyse -c "$env:TEMP/vanillatrees-phpstan.neon" --autoload-file="$env:AXOLOTL_ROOT/vendor/autoload.php" --memory-limit=2G
+~~~
+
+The workflow resolves the same server symbols and runs analysis before packaging. DevTools includes `src/` and `resources/` automatically. Additional runtime paths are listed in `devtools.yml`.
 
 Replay affected frozen captures with the relevant comparator. For example:
 
@@ -51,7 +62,7 @@ When a fix changes an upstream-derived rule, record the source revision, affecte
 
 `tests/bds/verify-release.py` checks frozen inputs, stored study results, runtime readback and the exact packaged PHAR. It does not rerun BDS or the runtime probe. The current PHAR hash must match the runtime manifest.
 
-The [source layout migration record](../tests/bds/source-layout-migration.json) maps historical paths and hashes to the reorganized files. The [resource layout migration record](../tests/bds/resource-layout-migration.json) records subsequent path changes and the unchanged asset hashes. Frozen inputs are checked against these records. Do not silently change historical manifests or expected scores to make a failing check pass.
+The [source layout migration record](../tests/bds/source-layout-migration.json) maps historical paths and hashes to the reorganized files. The [resource layout migration record](../tests/bds/resource-layout-migration.json) records subsequent path changes and the unchanged asset hashes. The [static analysis migration record](../tests/bds/static-analysis-migration.json) tracks subsequent source changes. Frozen inputs are checked against these records. Do not silently change historical manifests or expected scores to make a failing check pass.
 
 Keep the last working PHAR and its matching source revision. If a release fails, stop the server, restore the previous compatible PHAR and configuration, and test on a world backup before reopening it. Back up production worlds before changing plugins that register block states.
 

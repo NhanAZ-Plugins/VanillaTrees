@@ -8,15 +8,24 @@ namespace VanillaTrees;
 final class AzaleaFeatureGenerator{
     private const DIRECTIONS = [[0,1],[-1,0],[0,-1],[1,0]];
 
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generate(int $seed, int $offset = 0) : array{
         return self::generateWithRandom(new FeatureRandom($seed,$offset));
     }
 
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithRandom(FeatureRandom $r) : array{
         $height = 4 + $r->between(0,1);
         return self::generateWithHeight($r,$height);
     }
 
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithHeight(FeatureRandom $r, int $height) : array{
         if($height < 4 || $height > 5){ throw new \InvalidArgumentException('Invalid azalea height'); }
         [$dx,$dz] = self::DIRECTIONS[$r->between(0,3)];

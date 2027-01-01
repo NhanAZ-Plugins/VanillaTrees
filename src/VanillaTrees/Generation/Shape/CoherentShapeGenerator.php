@@ -7,26 +7,37 @@ namespace VanillaTrees;
 use Random\Randomizer;
 use RuntimeException;
 
+require_once __DIR__ . '/ModelData.php';
+
 require_once dirname(__DIR__) . '/Support/AcaciaBranchWeights.php';
 require_once dirname(__DIR__) . '/Support/SpruceCrownProfiles.php';
 require_once dirname(__DIR__) . '/Support/MangroveRootGenerator.php';
 
 /** Samples a joint wood/crown distribution and recombines local foliage patches. */
+/**
+ * @phpstan-import-type CoherentVariant from ModelData
+ * @phpstan-import-type Cell from ModelData
+ * @phpstan-import-type CellMap from ModelData
+ * @phpstan-import-type Point from ModelData
+ */
 final class CoherentShapeGenerator{
+    /** @var array<string,CoherentVariant> */
     private array $variants;
+    /** @var list<list<array{int,string}>> */
     private array $poplarLayers;
+    /** @var array<string,list<array{int,int}>>|null */
     private ?array $poplarSections = null;
 
     public function __construct(string $compressedModel){
-        $json = gzdecode($compressedModel);
-        if($json === false){ throw new RuntimeException('Invalid coherent tree model compression'); }
-        $model = json_decode($json, true, 512, JSON_THROW_ON_ERROR);
-        if(($model['schema'] ?? null) !== 1){ throw new RuntimeException('Unsupported coherent tree model'); }
+        $model = ModelData::coherent($compressedModel);
         $this->variants = $model['variants'];
-        $this->poplarLayers = $model['poplarLayers'] ?? [];
+        $this->poplarLayers = $model['poplarLayers'];
     }
 
-    /** @return array<string, array{int,int,int,string,string}> */
+    /**
+     * @return array<string, array{int,int,int,string,string}>
+     * @return CellMap
+     */
     private static function decode(string $shape) : array{
         $cells = [];
         foreach(explode('.', $shape) as $token){
@@ -44,7 +55,10 @@ final class CoherentShapeGenerator{
         return $cells;
     }
 
-    /** Regrow the four crown layers of a straight, single-width tree. */
+    /**
+     * Regrow the four crown layers of a straight, single-width tree.
+     * @param CellMap $cells
+     */
     private static function growRoundCrown(array &$cells, Randomizer $random) : bool{
         $wood = [];
         foreach($cells as [$x, $y, $z, $kind, $axis]){
@@ -72,7 +86,10 @@ final class CoherentShapeGenerator{
         return true;
     }
 
-    /** Some oak trunks are straight while their foliage extends beyond the round crown. */
+    /**
+     * Some oak trunks are straight while their foliage extends beyond the round crown.
+     * @param CellMap $cells
+     */
     private static function hasExtendedStraightOakCrown(array $cells) : bool{
         $wood = [];
         foreach($cells as [$x, $y, $z, $kind, $axis]){
@@ -92,7 +109,11 @@ final class CoherentShapeGenerator{
         return false;
     }
 
-    /** Build spruce layers from a radius profile measured for the same trunk. */
+    /**
+     * Build spruce layers from a radius profile measured for the same trunk.
+     * @param CellMap $cells
+     * @param CellMap $profileSource
+     */
     private static function growSpruceCrown(array &$cells, array $profileSource, int $width) : void{
         $radii = [];
         foreach($profileSource as [$x, $y, $z, $kind]){
@@ -115,7 +136,10 @@ final class CoherentShapeGenerator{
         }
     }
 
-    /** Build the 2x2 spruce trunk and its layered crown. */
+    /**
+     * Build the 2x2 spruce trunk and its layered crown.
+     * @return CellMap
+     */
     private static function megaSpruceTree(Randomizer $random, int $baseY) : array{
         $height = 13 + $random->getInt(0, 2) + $random->getInt(0, 14);
         $cells = [];
@@ -132,6 +156,9 @@ final class CoherentShapeGenerator{
         return $cells;
     }
 
+    /**
+     * @param CellMap $cells
+     */
     private static function growMegaSpruceCrown(array &$cells, int $height, string $profile) : void{
         for($depth = 0; $depth < strlen($profile); ++$depth){
             $y = $height - $depth;
@@ -149,7 +176,10 @@ final class CoherentShapeGenerator{
         }
     }
 
-    /** Grow a 2x2 jungle trunk and its ascending radial branches. */
+    /**
+     * Grow a 2x2 jungle trunk and its ascending radial branches.
+     * @return array{CellMap,list<Point>}
+     */
     private static function megaJungleTrunk(Randomizer $random) : array{
         $height = 10 + $random->getInt(0, 2) + $random->getInt(0, 19);
         $cells = [];
@@ -177,7 +207,11 @@ final class CoherentShapeGenerator{
         return [$cells, $tips];
     }
 
-    /** Build the large jungle crown from the 2x2 trunk and its outward branches. */
+    /**
+     * Build the large jungle crown from the 2x2 trunk and its outward branches.
+     * @param CellMap $cells
+     * @param list<Point> $tips
+     */
     private static function growMegaJungleCrown(array &$cells, Randomizer $random, array $tips) : void{
         $wood = [];
         foreach($cells as [$x, $y, $z, $kind]){
@@ -228,7 +262,10 @@ final class CoherentShapeGenerator{
         }
     }
 
-    /** Return the main or branch acacia canopy around a terminal log. */
+    /**
+     * Return the main or branch acacia canopy around a terminal log.
+     * @return CellMap
+     */
     private static function acaciaCrown(int $cx, int $cy, int $cz, bool $main) : array{
         $crown = [];
         foreach([0, 1] as $layer){
@@ -246,7 +283,10 @@ final class CoherentShapeGenerator{
         return $crown;
     }
 
-    /** Generate the trunk and one possible branch from measured path parameters. */
+    /**
+     * Generate the trunk and one possible branch from measured path parameters.
+     * @return CellMap
+     */
     private static function acaciaTree(Randomizer $random) : array{
         $height = 5 + $random->getInt(0, 2) + $random->getInt(0, 2);
         $lean = $random->getInt(1, 4);
@@ -257,7 +297,8 @@ final class CoherentShapeGenerator{
             $x = min($steps, max(0, $y - $start + 1));
             $cells["$x:$y:0"] = [$x, $y, 0, 'l', 'y'];
         }
-        $profiles = AcaciaBranchWeights::PROFILES["$lean:$steps:" . min($start, 3)];
+        $profiles = AcaciaBranchWeights::PROFILES["$lean:$steps:" . min($start, 3)] ??
+            throw new \RuntimeException("Missing acacia branch profile");
         $roll = $random->getInt(1, array_sum(array_column($profiles, 2)));
         foreach($profiles as [$offset, $length, $weight]){
             $roll -= $weight;
@@ -280,69 +321,10 @@ final class CoherentShapeGenerator{
         return $cells;
     }
 
-    /** Shortest paths through adjacent logs, with Manhattan costs for diagonals. */
-    private static function woodDistances(array $wood, string $start) : array{
-        if(!isset($wood[$start])){ return []; }
-        $distance = [$start => 0];
-        $queue = new \SplPriorityQueue();
-        $queue->insert([$start, 0], 0);
-        while(!$queue->isEmpty()){
-            [$key, $cost] = $queue->extract();
-            if($distance[$key] !== $cost){ continue; }
-            [$x, $y, $z] = $wood[$key];
-            for($dx = -1; $dx <= 1; ++$dx) for($dy = -1; $dy <= 1; ++$dy) for($dz = -1; $dz <= 1; ++$dz){
-                if($dx === 0 && $dy === 0 && $dz === 0){ continue; }
-                $next = ($x+$dx) . ':' . ($y+$dy) . ':' . ($z+$dz);
-                $nextCost = $cost + abs($dx) + abs($dy) + abs($dz);
-                if(isset($wood[$next]) && $nextCost < ($distance[$next] ?? PHP_INT_MAX)){
-                    $distance[$next] = $nextCost;
-                    $queue->insert([$next, $nextCost], -$nextCost);
-                }
-            }
-        }
-        return $distance;
-    }
-
-    /** Infer the acacia fork from the wood paths and build both canopy layers. */
-    private static function growAcaciaCrown(array &$cells) : bool{
-        $wood = [];
-        foreach($cells as [$x, $y, $z, $kind]){
-            if($kind === 'l'){ $wood["$x:$y:$z"] = [$x, $y, $z]; }
-        }
-        if(!isset($wood['0:0:0'])){ return false; }
-        $main = null; $mainKey = ''; $bestRadius = PHP_INT_MAX;
-        foreach($wood as $key => [$x, $y, $z]){
-            $radius = $x*$x + $z*$z;
-            if($main === null || $y > $main[1] || ($y === $main[1] && $radius < $bestRadius)){
-                $main = [$x, $y, $z]; $mainKey = $key; $bestRadius = $radius;
-            }
-        }
-        [$mx, $my, $mz] = $main;
-        $mainCrown = self::acaciaCrown($mx, $my, $mz, true);
-        $branch = null; $branchKey = ''; $farthest = -1;
-        foreach($wood as $key => [$x, $y, $z]){
-            if($key === $mainKey || $y > $my || $my - $y > 5 || isset($wood["$x:" . ($y+1) . ":$z"])){ continue; }
-            $extra = array_diff_key(self::acaciaCrown($x, $y, $z, false), $wood, $mainCrown);
-            if(!$extra){ continue; }
-            $distance = ($x-$mx)**2 + ($z-$mz)**2;
-            if($distance > $farthest){ $branch = [$x, $y, $z]; $branchKey = $key; $farthest = $distance; }
-        }
-        $fromRoot = self::woodDistances($wood, '0:0:0');
-        if(!isset($fromRoot[$mainKey])){ return false; }
-        $branchCrown = [];
-        if($branch !== null){
-            $fromMain = self::woodDistances($wood, $mainKey);
-            if(!isset($fromRoot[$branchKey], $fromMain[$branchKey])){ return false; }
-            if($fromRoot[$branchKey] + $fromMain[$branchKey] > $fromRoot[$mainKey]){
-                $branchCrown = self::acaciaCrown($branch[0], $branch[1], $branch[2], false);
-            }
-        }
-        foreach($cells as $key => $cell){ if($cell[3] === 'f'){ unset($cells[$key]); } }
-        $cells += $mainCrown + $branchCrown;
-        return true;
-    }
-
-    /** Build the 2x2 trunk, surrounding branch columns and roofed crown. */
+    /**
+     * Build the 2x2 trunk, surrounding branch columns and roofed crown.
+     * @return CellMap
+     */
     private static function roofedOakTree(Randomizer $random, bool $dark) : array{
         $height = 6 + $random->getInt(0, 2) + $random->getInt(0, 1);
         $cells = [];
@@ -404,7 +386,10 @@ final class CoherentShapeGenerator{
         return $cells;
     }
 
-    /** Build the bent azalea trunk and rooted dirt beneath it. */
+    /**
+     * Build the bent azalea trunk and rooted dirt beneath it.
+     * @return CellMap
+     */
     private static function azaleaTree(Randomizer $random) : array{
         $height = $random->getInt(4, 5);
         $cells = ['0:-1:0' => [0, -1, 0, 'd', '_']];
@@ -418,7 +403,10 @@ final class CoherentShapeGenerator{
         return $cells;
     }
 
-    /** Scatter leaves around the upper trunk blocks using the observed spread. */
+    /**
+     * Scatter leaves around the upper trunk blocks using the observed spread.
+     * @param CellMap $cells
+     */
     private static function growAzaleaCrown(array &$cells, Randomizer $random) : void{
         $anchors = [];
         foreach($cells as $key => $cell){
@@ -438,7 +426,10 @@ final class CoherentShapeGenerator{
         }
     }
 
-    /** Grow a cherry trunk with one or two rising branches in a vertical plane. */
+    /**
+     * Grow a cherry trunk with one or two rising branches in a vertical plane.
+     * @return CellMap
+     */
     private static function cherryTrunk(Randomizer $random) : array{
         $form = $random->getInt(0, 2);
         $height = $random->getInt(7, 8);
@@ -456,7 +447,7 @@ final class CoherentShapeGenerator{
         foreach($branches as [$direction, $start]){
             $end = $height - 1 + $random->getInt(-1, 0);
             $reach = $random->getInt(2, 4);
-            $extra = $start < $length - 1 || $end < $start;
+            $extra = $start < $length - 1;
             if($extra){ ++$reach; }
             $x = $direction;
             $y = $start;
@@ -482,7 +473,10 @@ final class CoherentShapeGenerator{
         return $cells;
     }
 
-    /** Regrow cherry crowns at the terminal points of the trunk and branches. */
+    /**
+     * Regrow cherry crowns at the terminal points of the trunk and branches.
+     * @param CellMap $cells
+     */
     private static function growCherryCrowns(array &$cells, Randomizer $random) : void{
         $wood = [];
         foreach($cells as $key => [$x, $y, $z, $kind]){
@@ -540,7 +534,10 @@ final class CoherentShapeGenerator{
         }
     }
 
-    /** Grow the trunk and record the positions used by the mangrove canopy. */
+    /**
+     * Grow the trunk and record the positions used by the mangrove canopy.
+     * @return array{CellMap,list<Point>}
+     */
     private static function mangroveTrunk(Randomizer $random, int $lift) : array{
         $tall = $lift >= 5;
         $height = ($tall ? 4 : 2) + $random->getInt(0, 1) + $random->getInt(0, $tall ? 9 : 4);
@@ -569,7 +566,11 @@ final class CoherentShapeGenerator{
         return [$cells, $crowns];
     }
 
-    /** Scatter leaves around the trunk and branch crown positions. */
+    /**
+     * Scatter leaves around the trunk and branch crown positions.
+     * @param CellMap $cells
+     * @param list<Point> $crowns
+     */
     private static function growMangroveCanopy(array &$cells, array $crowns, Randomizer $random) : void{
         foreach($crowns as [$cx, $cy, $cz]){
             for($attempt = 0; $attempt < 70; ++$attempt){
@@ -582,7 +583,10 @@ final class CoherentShapeGenerator{
         }
     }
 
-    /** Hang propagules below leaves with two clear blocks and space from other propagules. */
+    /**
+     * Hang propagules below leaves with two clear blocks and space from other propagules.
+     * @param CellMap $cells
+     */
     private static function growMangrovePropagules(array &$cells, int $lift, Randomizer $random) : void{
         $leaves = array_values(array_filter($cells, static fn(array $cell) => $cell[3] === 'f'));
         $occupied = [];
@@ -600,7 +604,10 @@ final class CoherentShapeGenerator{
         }
     }
 
-    /** Place a vine on each eligible leaf face with a one-in-four chance. */
+    /**
+     * Place a vine on each eligible leaf face with a one-in-four chance.
+     * @param CellMap $cells
+     */
     private static function growMangroveVines(array &$cells, Randomizer $random) : void{
         foreach($cells as $key => $cell){ if($cell[3] === 'v'){ unset($cells[$key]); } }
         $leaves = array_values(array_filter($cells, static fn(array $cell) => $cell[3] === 'f'));
@@ -636,7 +643,11 @@ final class CoherentShapeGenerator{
         return $result;
     }
 
-    /** Maximum leaf radius at each height, used to keep poplar crown patches compatible. */
+    /**
+     * Maximum leaf radius at each height, used to keep poplar crown patches compatible.
+     * @param CellMap $cells
+     * @return array<int,int>
+     */
     private static function leafEnvelope(array $cells) : array{
         $radii = [];
         foreach($cells as [$x, $y, $z, $kind]){
@@ -647,7 +658,10 @@ final class CoherentShapeGenerator{
         return $radii;
     }
 
-    /** Resample consecutive foliage layers with the same radii as the selected crown. */
+    /**
+     * Resample consecutive foliage layers with the same radii as the selected crown.
+     * @param CellMap $cells
+     */
     private function growPoplarLayers(array &$cells, Randomizer $random) : void{
         if(!$this->poplarLayers){ return; }
         if($this->poplarSections === null){
@@ -675,6 +689,7 @@ final class CoherentShapeGenerator{
         $ys = array_keys($envelope);
         for($i = 0; $i < count($ys);){
             $n = min(7, count($ys) - $i);
+            $matches = [];
             for(; $n > 0; --$n){
                 $profile = [];
                 for($j = 0; $j < $n; ++$j){
@@ -705,6 +720,12 @@ final class CoherentShapeGenerator{
         }
         // Wood can occlude the outermost leaves of a sampled section.
         if(self::leafEnvelope($cells) !== $envelope){ $cells = $original; }
+    }
+
+    /** @param Cell $cell */
+    private static function insidePatch(array $cell, int $cx, int $cy, int $cz, int $radius) : bool{
+        return abs($cell[0] - $cx) <= $radius && abs($cell[1] - $cy) <= $radius &&
+            abs($cell[2] - $cz) <= $radius;
     }
 
     /** @return list<array{int,int,int,string,string}>|null */
@@ -752,6 +773,7 @@ final class CoherentShapeGenerator{
             if($donorIndex !== $index){
                 $donor = self::decode($model['samples'][$donorIndex]);
                 $original = $species === 'poplar' ? $cells : null;
+                /** @var list<Cell> $leaves */
                 $leaves = [];
                 foreach($cells as $cell){
                     if(str_contains('fabcoy', $cell[3])){ $leaves[] = $cell; }
@@ -759,13 +781,11 @@ final class CoherentShapeGenerator{
                 if($leaves){
                     [$cx, $cy, $cz] = $leaves[$random->getInt(0, count($leaves) - 1)];
                     $radius = $random->getInt(1, 2);
-                    $inside = static fn(array $cell) : bool => abs($cell[0] - $cx) <= $radius &&
-                        abs($cell[1] - $cy) <= $radius && abs($cell[2] - $cz) <= $radius;
                     foreach($cells as $key => $cell){
-                        if(str_contains('fabcoy', $cell[3]) && $inside($cell)){ unset($cells[$key]); }
+                        if(str_contains('fabcoy', $cell[3]) && self::insidePatch($cell, $cx, $cy, $cz, $radius)){ unset($cells[$key]); }
                     }
                     foreach($donor as $key => $cell){
-                        if(str_contains('fabcoy', $cell[3]) && $inside($cell) && !isset($cells[$key])){
+                        if(str_contains('fabcoy', $cell[3]) && self::insidePatch($cell, $cx, $cy, $cz, $radius) && !isset($cells[$key])){
                             $cells[$key] = $cell;
                         }
                     }

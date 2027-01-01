@@ -8,12 +8,15 @@ namespace VanillaTrees;
 final class MegaTreeFeatureGenerator{
     private const VINES = [[-1,0,'8'],[1,0,'2'],[0,-1,'1'],[0,1,'4']];
 
-    private static function f32(float $n) : float{ return unpack('g', pack('g', $n))[1]; }
+    private static function f32(float $n) : float{ return FeatureRandom::float32($n); }
 
     private static function sine(int $index) : float{
         return self::f32(sin(self::f32(($index & 65535) / self::f32(10430.378))));
     }
 
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     */
     private static function layer(array &$cells, int $cx, int $y, int $cz, int $radius, int $width, bool $simple) : void{
         // Canopies may extend below the trunk origin on slopes. Placement checks
         // the actual world blocks, including soil, before writing each cell.
@@ -50,13 +53,19 @@ final class MegaTreeFeatureGenerator{
         return $columns;
     }
 
-    /** @return list<array{int,int,int,string,string}> */
+    /**
+     * @return list<array{int,int,int,string,string}>
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generate(string $species, int $seed, int $offset = 0, int $baseY = 0, bool $pine = false,
         ?callable $clearance = null) : array{
         return self::generateWithRandom($species, new FeatureRandom($seed, $offset), $baseY, $pine, $clearance);
     }
 
-    /** Generate directly from the caller's stream so subsequent features share its draws. */
+    /**
+     * Generate directly from the caller's stream so subsequent features share its draws.
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithRandom(string $species, FeatureRandom $r, int $baseY = 0, bool $pine = false,
         ?callable $clearance = null) : array{
         if(!in_array($species, ['jungle','spruce'], true)){ throw new \InvalidArgumentException('Unsupported mega tree'); }
@@ -100,8 +109,10 @@ final class MegaTreeFeatureGenerator{
             $cells["$x:$y:$z"] = [$x,$y,$z,'l','y'];
             if($species !== 'jungle'){ continue; }
             foreach(self::VINES as [$dx,$dz,$face]){
-                if(($dx < 0 && $x !== 0) || ($dx > 0 && $x !== 1) ||
-                    ($dz < 0 && $z !== 0) || ($dz > 0 && $z !== 1)){ continue; }
+                $onEdge = match($face){
+                    '8' => $x === 0, '2' => $x === 1, '1' => $z === 0, '4' => $z === 1
+                };
+                if(!$onEdge){ continue; }
                 if($r->between(0,2) !== 0){ continue; }
                 $vx = $x+$dx; $vz = $z+$dz; $key = "$vx:$y:$vz";
                 if(!isset($cells[$key])){ $cells[$key] = [$vx,$y,$vz,'v',$face]; }

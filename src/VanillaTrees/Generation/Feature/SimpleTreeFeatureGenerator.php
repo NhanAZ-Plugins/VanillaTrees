@@ -9,11 +9,17 @@ final class SimpleTreeFeatureGenerator{
     private const HEIGHTS = ['oak'=>[4,7], 'birch'=>[5,8], 'jungle'=>[4,11]];
     private const VINES = [[-1,0,'8'],[1,0,'2'],[0,-1,'1'],[0,1,'4']];
 
-    /** @return list<array{int,int,int,string,string}> */
+    /**
+     * @return list<array{int,int,int,string,string}>
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generate(string $species, int $seed, int $skip = 0, bool $vines = false) : array{
         return self::generateWithRandom($species, new FeatureRandom($seed, $skip), $vines);
     }
 
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     */
     private static function vines(array &$cells, int $x, int $y, int $z, FeatureRandom $r, bool $canopy) : void{
         foreach(self::VINES as [$dx,$dz,$face]){
             if($canopy ? $r->between(0,3) !== 0 : !$r->percent(33.33)){ continue; }
@@ -27,12 +33,18 @@ final class SimpleTreeFeatureGenerator{
         }
     }
 
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     */
     private static function trunkVines(array &$cells, int $y) : void{
         foreach(self::VINES as [$x,$z,$face]){
             if(!isset($cells["$x:$y:$z"])){ $cells["$x:$y:$z"] = [$x,$y,$z,'v',$face]; }
         }
     }
 
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithRandom(string $species, FeatureRandom $r, bool $vines = false, bool $trunkVines = false,
         ?callable $clearance = null) : array{
         if($vines && $species !== 'jungle'){ throw new \InvalidArgumentException('Unsupported vine feature'); }
@@ -71,6 +83,9 @@ final class SimpleTreeFeatureGenerator{
         return array_values($cells);
     }
 
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     private static function spruce(FeatureRandom $r, bool $trunkVines = false, ?callable $clearance = null) : array{
         $baseHeight = $r->between(6, 9);
         if($clearance !== null && !$clearance($baseHeight)){ return []; }

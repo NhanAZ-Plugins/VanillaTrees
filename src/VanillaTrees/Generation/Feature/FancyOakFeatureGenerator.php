@@ -8,11 +8,11 @@ namespace VanillaTrees;
 final class FancyOakFeatureGenerator{
     private static ?string $sines = null;
 
-    private static function f(float $n) : float{ return unpack('g',pack('g',$n))[1]; }
+    private static function f(float $n) : float{ return FeatureRandom::float32($n); }
 
     private static function sine(int $index) : float{
         self::$sines ??= file_get_contents(__DIR__ . '/../../../../resources/tables/helix-sine-table.bin') ?: throw new \RuntimeException('Missing sine table');
-        return unpack('g',self::$sines,($index & 65535)*4)[1];
+        return FeatureRandom::readFloat(self::$sines, ($index & 65535)*4);
     }
 
     private static function line(int $x, int $y, int $z, int $ex, int $ey, int $ez, callable $through) : bool{
@@ -26,10 +26,16 @@ final class FancyOakFeatureGenerator{
         return true;
     }
 
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generate(int $seed, int $offset = 0) : array{
         return self::generateWithRandom(new FeatureRandom($seed,$offset));
     }
 
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithRandom(FeatureRandom $r, ?callable $through = null) : array{
         $through ??= static fn(int $x, int $y, int $z) : bool => $y >= 0;
         $height = 5 + $r->between(0,11);

@@ -15,6 +15,11 @@ final class MangroveFeatureGenerator{
 
     private static function key(int $x, int $y, int $z) : string{ return "$x:$y:$z"; }
 
+    /**
+     * @param array{int,int,int} $p
+     * @param array{int,int} $direction
+     * @param list<array{int,int,int}> $path
+     */
     private static function walk(FeatureRandom $r, array $p, array $direction, int $lift,
         array &$path, int $depth, callable $terrain) : bool{
         if($depth === 15 || count($path) > 15){ return false; }
@@ -39,7 +44,10 @@ final class MangroveFeatureGenerator{
         return true;
     }
 
-    /** @return list<array{int,int,int,string,string}>|null */
+    /**
+     * @return list<array{int,int,int,string,string}>|null
+     * @return list<array{int,int,int,string,string}>|null
+     */
     public static function generate(int $seed, bool $tall = false, int $skip = 0) : ?array{
         return self::generateWithRandom(new FeatureRandom($seed,$skip), $tall);
     }
@@ -47,6 +55,7 @@ final class MangroveFeatureGenerator{
     /**
      * The terrain callback returns air, free, mud, root, soil or blocked at relative coordinates.
      * Free includes replaceable plants and water. Soil can be traversed by the clearance check.
+     * @return list<array{int,int,int,string,string}>|null
      */
     public static function generateWithRandom(FeatureRandom $r, bool $tall = false, ?callable $terrain = null) : ?array{
         $terrain ??= static fn(int $x, int $y, int $z) : string => $y < 0 ? 'blocked' : 'air';

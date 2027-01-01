@@ -9,6 +9,9 @@ final class PoplarFeatureGenerator{
     private const DIRECTIONS = [[0,-1],[0,1],[-1,0],[1,0]];
     private const FACES = ['north','south','west','east'];
 
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     */
     private static function shelf(array &$cells, int $x, int $y, int $z, FeatureRandom $r) : void{
         if($r->between(0,3) !== 0){ return; }
         $face = $r->between(0,3); [$dx,$dz] = self::DIRECTIONS[$face];
@@ -28,6 +31,9 @@ final class PoplarFeatureGenerator{
         return $long ? 1 : ($top ? -1 : 0);
     }
 
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     */
     private static function layer(array &$cells, FeatureRandom $r, int $y, int $height, int $radius,
         int $offset, bool $flip, string $color) : void{
         $top = $offset === $height-1 || $offset === $height-2;
@@ -42,17 +48,26 @@ final class PoplarFeatureGenerator{
         }
     }
 
-    /** Color is c, o or y for red, orange or yellow. */
+    /**
+     * Color is c, o or y for red, orange or yellow.
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generate(int $seed, int $offset = 0, string $color = 'c') : array{
         return self::generateWithRandom(new FeatureRandom($seed,$offset),$color);
     }
 
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithRandom(FeatureRandom $r, string $color = 'c') : array{
         if(!in_array($color,['c','o','y'],true)){ throw new \InvalidArgumentException('Invalid poplar color'); }
         $height = $r->between(7,10);
         return self::generateWithHeight($r,$height,$color);
     }
 
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithHeight(FeatureRandom $r, int $height, string $color) : array{
         if($height < 7 || $height > 10 || !in_array($color,['c','o','y'],true)){
             throw new \InvalidArgumentException('Invalid poplar feature');
@@ -91,7 +106,7 @@ final class PoplarFeatureGenerator{
             }
         }
         self::layer($cells,$r,$trunk,$canopyHeight,$radius-1,0,$flip,$color);
-        self::layer($cells,$r,$trunk,$canopyHeight,$radius >= 3 ? min($radius-2,2) : 1,-1,$flip,$color);
+        self::layer($cells,$r,$trunk,$canopyHeight,min($radius-2,2),-1,$flip,$color);
         return array_values($cells);
     }
 }

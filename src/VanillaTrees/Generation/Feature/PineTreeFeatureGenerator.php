@@ -6,15 +6,24 @@ namespace VanillaTrees;
 
 /** Single-trunk pine feature used by the taiga selector. */
 final class PineTreeFeatureGenerator{
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generate(int $seed, int $offset = 0) : array{
         return self::generateWithRandom(new FeatureRandom($seed,$offset));
     }
 
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithRandom(FeatureRandom $r) : array{
         $height = $r->between(7,11);
         return self::generateWithHeight($r,$height);
     }
 
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithHeight(FeatureRandom $r, int $height) : array{
         $cells = [];
         for($y = 0; $y < $height; ++$y){ $cells["0:$y:0"] = [0,$y,0,'l','y']; }

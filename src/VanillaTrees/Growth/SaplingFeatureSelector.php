@@ -5,12 +5,18 @@ namespace VanillaTrees;
 
 /** Select a growth feature before consuming its shape draws. World features use their own streams. */
 final class SaplingFeatureSelector{
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generate(string $species, int $width, int $seed, int $baseY = 0,
         ?callable $through = null) : array{
         return self::generateWithRandom($species,$width,new FeatureRandom($seed),$baseY,$through);
     }
 
-    /** Continue a caller-owned stream, including the feature selection draws. */
+    /**
+     * Continue a caller-owned stream, including the feature selection draws.
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithRandom(string $species, int $width, FeatureRandom $r, int $baseY = 0,
         ?callable $through = null) : array{
         if($species === 'oak' && $width === 1){

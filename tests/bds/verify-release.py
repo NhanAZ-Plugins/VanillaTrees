@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[2]
 RUNS=ROOT/"tests/bds/runs"
 NATIVE=RUNS/"2027-01-01-native-14-v26"
 DIRECT=RUNS/"2027-01-01-sapling-direct-v27"
-RUNTIME=RUNS/"2027-01-01-runtime-resources-v30"
+RUNTIME=RUNS/"2027-01-01-runtime-devtools-v31"
 INTERVENTION=RUNS/"2027-01-01-jungle-vine-intervention"
 SELECTORS=RUNS/"2027-01-01-selectors-v25"
 VARIANTS={"oak","spruce","spruce2","birch","jungle","jungle2","acacia","dark_oak",
@@ -32,8 +32,13 @@ def verify_source_path(target, expected):
     actual=hashlib.sha256(target.read_bytes().replace(b"\r\n",b"\n")).hexdigest()
     if actual==expected:return True
     path=target.relative_to(ROOT).as_posix()
-    step=layout_migration()["source_paths"].get(path)
-    return bool(step and step["previous_sha256_lf"]==expected and step["current_sha256_lf"]==actual)
+    steps=[layout_migration()["source_paths"].get(path),
+           read(ROOT/"tests/bds/static-analysis-migration.json")["source_paths"].get(path)]
+    digest=expected
+    for step in steps:
+        if step and step["previous_sha256_lf"]==digest:
+            digest=step["current_sha256_lf"]
+    return digest==actual
 
 def verify_input(name, digest):
     # Frozen manifests retain the paths and hashes used at capture time.
@@ -51,6 +56,8 @@ def verify_input(name, digest):
                 p=ROOT/normalized[normalized.index(marker):]
                 break
         else:p=ROOT/p
+    if p.is_file() and p.is_relative_to(ROOT/"src"):
+        return verify_source_path(p,digest)
     return p.is_file() and sha(p)==digest
 
 def verify_frozen(folder):
@@ -100,7 +107,7 @@ def main():
     if intervention["intervention"]["mangrove"]["changes"]!={"removed_v":4473}:
         raise RuntimeError("Unexpected jungle-vine intervention")
     runtime_manifest=read(RUNTIME/"manifest.json")
-    if sha(RUNTIME/"readback.json")!=runtime_manifest["readback_sha256"] or sha(ROOT/"tests/runtime-probe/Probe.php")!=runtime_manifest["probe_source_sha256"]:
+    if sha(RUNTIME/"readback.json")!=runtime_manifest["readback_sha256"] or hashlib.sha256((ROOT/"tests/runtime-probe/Probe.php").read_bytes().replace(b"\r\n",b"\n")).hexdigest()!=runtime_manifest["probe_source_sha256_lf"]:
         raise RuntimeError("Runtime evidence changed")
     runtime=read(RUNTIME/"readback.json")
     if "fatal" in runtime:raise RuntimeError("Runtime probe failed")

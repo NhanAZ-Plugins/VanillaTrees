@@ -8,18 +8,27 @@ namespace VanillaTrees;
 final class CherryFeatureGenerator{
     private const DIRECTIONS = [[0,1],[-1,0],[0,-1],[1,0]];
 
-    /** @return list<array{int,int,int,string,string}> */
+    /**
+     * @return list<array{int,int,int,string,string}>
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generate(int $seed, int $skip = 0) : array{
         return self::generateWithRandom(new FeatureRandom($seed, $skip));
     }
 
-    /** Advance the supplied feature stream through one cherry tree. */
+    /**
+     * Advance the supplied feature stream through one cherry tree.
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithRandom(FeatureRandom $r) : array{
         $height = 7 + $r->between(0, 1);
         return self::generateWithHeight($r, $height);
     }
 
-    /** Continue after the height draw, once the placement check has passed. */
+    /**
+     * Continue after the height draw, once the placement check has passed.
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithHeight(FeatureRandom $r, int $height) : array{
         if($height !== 7 && $height !== 8){ throw new \InvalidArgumentException('Invalid cherry height'); }
         $form = intdiv($r->between(0, 29), 10);
@@ -40,11 +49,18 @@ final class CherryFeatureGenerator{
         return array_values($cells);
     }
 
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     */
     private static function log(array &$cells, int $x, int $y, int $z, string $axis) : void{
         $key = "$x:$y:$z";
         if(!isset($cells[$key])){ $cells[$key] = [$x,$y,$z,'l',$axis]; }
     }
 
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     * @return array{int,int,int}
+     */
     private static function branch(array &$cells, FeatureRandom $r, int $height, int $start,
         bool $extends, int $dx, int $dz) : array{
         $end = $height - 1 + $r->between(-1, 0);
@@ -58,7 +74,7 @@ final class CherryFeatureGenerator{
         $vertical = $end > $y ? 1 : -1;
         while($x !== $targetX || $y !== $end || $z !== $targetZ){
             $distance = abs($targetX-$x) + abs($end-$y) + abs($targetZ-$z);
-            $fraction = unpack('g', pack('g', abs($end-$y) / $distance))[1];
+            $fraction = FeatureRandom::float32(abs($end-$y) / $distance);
             if($fraction <= $r->unit()){ $x += $dx; $z += $dz; $a = $axis; }
             else{ $y += $vertical; $a = 'y'; }
             self::log($cells, $x, $y, $z, $a);
@@ -66,6 +82,9 @@ final class CherryFeatureGenerator{
         return [$targetX, $end + 1, $targetZ];
     }
 
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     */
     private static function leaf(array &$cells, int $x, int $y, int $z) : bool{
         $key = "$x:$y:$z";
         if(isset($cells[$key])){ return false; }
@@ -73,6 +92,9 @@ final class CherryFeatureGenerator{
         return true;
     }
 
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     */
     private static function row(array &$cells, FeatureRandom $r, int $x, int $y, int $z, int $dy, int $radius) : void{
         for($dx = -$radius; $dx <= $radius; ++$dx) for($dz = -$radius; $dz <= $radius; ++$dz){
             $ax = abs($dx); $az = abs($dz);
@@ -84,6 +106,9 @@ final class CherryFeatureGenerator{
         }
     }
 
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     */
     private static function hanging(array &$cells, FeatureRandom $r, int $x, int $y, int $z, int $dy, int $radius) : void{
         self::row($cells, $r, $x, $y, $z, $dy, $radius);
         foreach(self::DIRECTIONS as $i => [$dx,$dz]){
@@ -97,6 +122,9 @@ final class CherryFeatureGenerator{
         }
     }
 
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     */
     private static function crown(array &$cells, FeatureRandom $r, int $x, int $y, int $z) : void{
         self::row($cells, $r, $x, $y, $z, 2, 1);
         self::row($cells, $r, $x, $y, $z, 1, 2);

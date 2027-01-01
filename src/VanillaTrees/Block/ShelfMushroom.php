@@ -21,7 +21,8 @@ final class ShelfMushroom extends Flowable{
     private const FACES = ['north'=>Facing::NORTH, 'south'=>Facing::SOUTH, 'west'=>Facing::WEST, 'east'=>Facing::EAST];
 
     public function faceName() : string{
-        return array_search($this->facing, self::FACES, true);
+        $face = array_search($this->facing, self::FACES, true);
+        return $face === false ? throw new \LogicException('Invalid mushroom facing') : $face;
     }
     public function growth() : int{ return $this->growth; }
     public function withState(string $face, int $growth) : self{

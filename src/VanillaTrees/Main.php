@@ -11,7 +11,7 @@ use pocketmine\block\utils\FortuneDropHelper;
 use pocketmine\block\utils\LeavesType;
 use pocketmine\event\block\BlockBreakEvent;
 use pocketmine\event\block\LeavesDecayEvent;
-use pocketmine\item\VanillaEnchantments;
+use pocketmine\item\enchantment\VanillaEnchantments;
 use pocketmine\scheduler\ClosureTask;
 use pocketmine\block\BlockBreakInfo;
 use pocketmine\block\BlockIdentifier;

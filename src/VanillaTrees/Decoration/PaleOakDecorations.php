@@ -9,7 +9,10 @@ use Random\Randomizer;
 
 /** Adds the pale-garden decorations used only by world-generated pale oaks. */
 final class PaleOakDecorations{
-    /** @param list<array{int,int,int,string,string}> $shape */
+    /**
+     * @param list<array{int,int,int,string,string}> $shape
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function apply(array $shape, int $seed) : array{
         $random = new Randomizer(new Mt19937(TreeShapeGenerator::seedAt($seed, 0, 0, 0, 'pale-decorations')));
         $cells = [];
@@ -20,7 +23,7 @@ final class PaleOakDecorations{
                 for($z = 0; $z <= 2; ++$z){
                     for($y = 1; $y <= 9; ++$y){
                         $key = "$x:$y:$z";
-                        if(($cells[$key][3] ?? null) === 'l' && ($cells[$key][4] ?? null) === 'y' &&
+                        if(($cells[$key][3] ?? null) === 'l' && $cells[$key][4] === 'y' &&
                             ($cells["$x:" . ($y - 1) . ":$z"][3] ?? null) === 'l' &&
                             ($cells["$x:" . ($y + 1) . ":$z"][3] ?? null) === 'l'){
                             $candidates[] = [$key,$x,$y,$z];

@@ -12,6 +12,7 @@ final class LegacyForestFeatures{
     /**
      * Generate a standing shape on the supplied stream. A null result denotes
      * a feature requiring separate handling, such as a fallen tree.
+     * @return list<array{int,int,int,string,string}>|null
      */
     public static function shape(string $feature, FeatureRandom $r, int $baseY,
         ?callable $clearance = null, ?callable $through = null) : ?array{
@@ -28,12 +29,18 @@ final class LegacyForestFeatures{
         };
     }
 
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     private static function pine(FeatureRandom $r, ?callable $clearance) : array{
         $height=$r->between(7,11);
         return $clearance !== null && !$clearance($height) ? [] : PineTreeFeatureGenerator::generateWithHeight($r,$height);
     }
 
-    /** Jungle bushes use jungle wood and oak foliage. */
+    /**
+     * Jungle bushes use jungle wood and oak foliage.
+     * @return list<array{int,int,int,string,string}>
+     */
     private static function jungleBush(FeatureRandom $r, ?callable $clearance) : array{
         if($clearance !== null && !$clearance(1)){ return []; }
         $cells=['0:0:0'=>[0,0,0,'l','y']];
@@ -54,6 +61,7 @@ final class LegacyForestFeatures{
      * random) applies decorations relative to the original position. It owns
      * any extra draws for beehives and cocoa. Leaf litter state is [growth, facing].
      * $beeChance is the biome's effective percentage for this scatter.
+     * @param callable(string,FeatureRandom):bool $tree
      */
     public static function place(string $feature, string $biome, FeatureRandom $r, callable $tree,
         callable $decorate, float $beeChance) : bool{

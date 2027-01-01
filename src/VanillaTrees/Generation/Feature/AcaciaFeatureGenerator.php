@@ -8,6 +8,9 @@ namespace VanillaTrees;
 final class AcaciaFeatureGenerator{
     private const DIRECTIONS = [[0,1],[-1,0],[0,-1],[1,0]];
 
+    /**
+     * @param array<string,array{int,int,int,string,string}> $cells
+     */
     private static function crown(array &$cells, int $x, int $y, int $z, bool $main) : void{
         $radius = $main ? 3 : 2;
         for($dx = -$radius; $dx <= $radius; ++$dx) for($dz = -$radius; $dz <= $radius; ++$dz){
@@ -24,17 +27,26 @@ final class AcaciaFeatureGenerator{
         }
     }
 
-    /** @return list<array{int,int,int,string,string}> */
+    /**
+     * @return list<array{int,int,int,string,string}>
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generate(int $seed, int $skip = 0) : array{
         return self::generateWithRandom(new FeatureRandom($seed, $skip));
     }
 
+    /**
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithRandom(FeatureRandom $r) : array{
         $height = 5 + $r->between(0,2) + $r->between(0,2);
         return self::generateWithHeight($r, $height);
     }
 
-    /** Continue after the height draws and clearance check. */
+    /**
+     * Continue after the height draws and clearance check.
+     * @return list<array{int,int,int,string,string}>
+     */
     public static function generateWithHeight(FeatureRandom $r, int $height) : array{
         if($height < 5 || $height > 9){ throw new \InvalidArgumentException('Invalid acacia height'); }
         $direction = $r->between(0,3); [$dx,$dz] = self::DIRECTIONS[$direction];

@@ -39,10 +39,10 @@ final class MossBlock extends Opaque{
                         if($above->getTypeId() === BlockTypeIds::AIR && random_int(1, 10) <= 3){
                             if(!$this->pale && random_int(0, 2) === 0){
                                 $name = random_int(0, 1) === 0 ? 'azalea' : 'flowering_azalea';
-                                $plant = StringToItemParser::getInstance()->parse($name)->getBlock();
+                                $plant = (StringToItemParser::getInstance()->parse($name) ?? throw new \RuntimeException("Missing item $name"))->getBlock();
                             }else{
                                 $name = $this->pale ? 'pale_moss_carpet' : 'moss_carpet';
-                                $plant = StringToItemParser::getInstance()->parse($name)->getBlock();
+                                $plant = (StringToItemParser::getInstance()->parse($name) ?? throw new \RuntimeException("Missing item $name"))->getBlock();
                             }
                             $world->setBlockAt($bx, $by + 1, $bz, $plant);
                         }
