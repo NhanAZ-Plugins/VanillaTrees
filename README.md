@@ -73,7 +73,7 @@ if($transaction !== null){
 
 The [controlled feature study](tests/bds/runs/2027-01-01-native-14-v26/summary.json) matched 480 of 480 held-out cases for each of 14 variants against BDS `1.26.71.1`, using shared feature RNG and positions within the captured volume. The study disabled random block ticks and a separate jungle vine decoration. It does not establish exact parity for independent natural growth or complete worlds.
 
-The [selector study](tests/bds/runs/2027-01-01-selectors-v25/summary.json), [growth comparison](tests/bds/runs/2027-01-01-growth-holdout-v14/confirmation.json) and [runtime verification](tests/bds/runs/2027-01-01-runtime-devtools-v31/release-verification.json) cover separate parts of the implementation. The runtime report records the tested PHAR hash in its manifest.
+The [selector study](tests/bds/runs/2027-01-01-selectors-v25/summary.json), [growth comparison](tests/bds/runs/2027-01-01-growth-holdout-v14/confirmation.json) and [runtime verification](tests/bds/runs/2027-01-01-runtime-icon-v32/release-verification.json) cover separate parts of the implementation. The runtime report records the tested PHAR hash in its manifest.
 
 ## Development and maintenance
 

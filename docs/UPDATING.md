@@ -4,7 +4,7 @@
 
 Record the target Minecraft Bedrock/BDS version, Axolotl-PM API and PHP version. Review the upstream block states, feature definitions and behavior changes relevant to trees, fungi and chorus. Keep the previous BDS executable, capture manifests and release PHAR available for comparison.
 
-The current plugin metadata targets Axolotl-PM 5.53.0 and PHP 8.4. The [DevTools runtime manifest](../tests/bds/runs/2027-01-01-runtime-devtools-v31/manifest.json) records a test on Axolotl-PM 5.53.1. These are recorded versions, not a guarantee for later releases.
+The current plugin metadata targets Axolotl-PM 5.53.0 and PHP 8.4. The [DevTools runtime manifest](../tests/bds/runs/2027-01-01-runtime-icon-v32/manifest.json) records a test on Axolotl-PM 5.53.1. These are recorded versions, not a guarantee for later releases.
 
 ## Review upstream algorithms
 
@@ -38,7 +38,7 @@ Check that `Main.php` loads the intended resources and DevTools packages them th
    php -d phar.readonly=0 tests/runtime-probe/build.php C:\vt-runs\VanillaTreesRuntimeProbe.phar
    ~~~
 
-3. Save the probe output and a manifest with the PHAR, probe source and readback SHA-256 hashes and server version. The [DevTools runtime manifest](../tests/bds/runs/2027-01-01-runtime-devtools-v31/manifest.json) shows the format. `verify-release.py` currently points to that specific run and asserts historical counts. Review and update its checks explicitly for a new release while retaining old evidence. Frozen source checks may fail after implementation changes. Verify the old study against its original revision and create a new study for the changed source.
+3. Save the probe output and a manifest with the PHAR, probe source and readback SHA-256 hashes and server version. The [DevTools runtime manifest](../tests/bds/runs/2027-01-01-runtime-icon-v32/manifest.json) shows the format. `verify-release.py` currently points to that specific run and asserts historical counts. Review and update its checks explicitly for a new release while retaining old evidence. Frozen source checks may fail after implementation changes. Verify the old study against its original revision and create a new study for the changed source.
 4. Run `python -B tests/bds/verify-release.py --output <new-report.json>` and `python -B tests/bds/verify-historical-documents.py`. Resolve any mismatch before publishing. The release verifier checks stored evidence and the current PHAR contents. A changed PHAR needs a new runtime probe. The verifier does not collect new evidence.
 5. Review the final diff, version and release notes. Publish the verified PHAR with the supported versions, known limitations and links to the new reports. Retain the previous release for rollback.
 

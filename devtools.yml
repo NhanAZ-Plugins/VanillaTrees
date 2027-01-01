@@ -1,3 +1,4 @@
-# Preserve the Helix license and notices in the standalone PHAR.
+# Include the plugin icon and Helix license notices in the standalone PHAR.
 include-paths:
   - licenses/helix
+  - icon.png

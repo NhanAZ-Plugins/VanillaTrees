@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[2]
 RUNS=ROOT/"tests/bds/runs"
 NATIVE=RUNS/"2027-01-01-native-14-v26"
 DIRECT=RUNS/"2027-01-01-sapling-direct-v27"
-RUNTIME=RUNS/"2027-01-01-runtime-devtools-v31"
+RUNTIME=RUNS/"2027-01-01-runtime-icon-v32"
 INTERVENTION=RUNS/"2027-01-01-jungle-vine-intervention"
 SELECTORS=RUNS/"2027-01-01-selectors-v25"
 VARIANTS={"oak","spruce","spruce2","birch","jungle","jungle2","acacia","dark_oak",
@@ -151,7 +151,7 @@ foreach(new RecursiveIteratorIterator($p) as $f){
 echo json_encode(['files'=>$n,'mismatches'=>$bad]); if($bad){exit(1);}
 """
     required=[entry["path"] for entry in migration["resources"].values()]
-    required += ["resources/config.yml"]
+    required += ["resources/config.yml", "icon.png"]
     required += ["resources/third-party/"+project+"/"+notice
                  for project in ("helix-data","helix-worldgen")
                  for notice in ("LICENSE","ADDITIONAL-PERMISSIONS.md","NOTICE.md")]
