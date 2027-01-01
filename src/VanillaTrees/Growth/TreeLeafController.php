@@ -4,35 +4,67 @@ declare(strict_types=1);
 
 namespace VanillaTrees;
 
-use pocketmine\block\Block;
 use pocketmine\block\Leaves;
 use pocketmine\block\Wood;
 use pocketmine\event\block\LeavesDecayEvent;
 use pocketmine\plugin\PluginBase;
 use pocketmine\scheduler\ClosureTask;
-use pocketmine\world\BlockTransaction;
 use pocketmine\world\World;
-use Throwable;
 
-/** Coordinates leaf support checks and rechecks after wood or leaves change. */
+/** Extends leaf support through connected canopies using bounded work on the server thread. */
 final class TreeLeafController{
-    /** @var array<string,array{int,?bool}> */
+    private const SIDES = [[0,-1,0],[0,1,0],[0,0,-1],[0,0,1],[-1,0,0],[1,0,0]];
+    private const MAX_JOBS = 512;
+    private const MAX_CACHE = 32768;
+    private const CACHE_TICKS = 200;
+    private const MAX_STEPS = 256;
+    private const BUDGET_NS = 1000000;
+
+    /** @var array<string,array{World,int,int,int,int}> World, position and first eligible tick. */
+    private array $jobs = [];
+    /** @var array<string,array<string,array{World,int,int,int}>> Jobs waiting for a chunk. */
+    private array $parked = [];
+    private int $parkedCount = 0;
+    /** @var array<string,array{bool,int}> */
     private array $cache = [];
-    /** @var array<string,array{World,int}> */
-    private array $queue = [];
-    /** @var array<string,true> */
-    private array $released = [];
+    /** @var array{World,int,int,int}|null */
+    private ?array $active = null;
+    private ?LeafSupportSearch $search = null;
+    /** @var list<array{int,int,int}> */
+    private array $leaves = [];
+    private int $leafCursor = 0;
+    private ?bool $result = null;
 
-    public function __construct(private PluginBase $plugin, private TreeLeafStore $store){
-        $plugin->getScheduler()->scheduleRepeatingTask(new ClosureTask($this->process(...)), 20);
+    public function __construct(private PluginBase $plugin, private bool $enabled = true){
+        if($enabled){ $plugin->getScheduler()->scheduleRepeatingTask(new ClosureTask($this->process(...)), 1); }
     }
 
-    public function record(World $world, BlockTransaction $transaction) : void{
-        try{ $this->store->record($world, $transaction); }
-        catch(Throwable $e){ $this->plugin->getLogger()->error("Cannot record tree leaf support: " . $e->getMessage()); }
+    private function key(World $world, int $x, int $y, int $z) : string{
+        return $world->getFolderName() . ':' . LeafSupportSearch::key($x,$y,$z);
     }
 
-    private function key(World $world, int $id) : string{ return $world->getFolderName() . ':' . $id; }
+    private function tick() : int{ return $this->plugin->getServer()->getTick(); }
+
+    private function cached(string $key) : ?bool{
+        if(!isset($this->cache[$key])){ return null; }
+        [$result,$until] = $this->cache[$key];
+        if($until < $this->tick()){ unset($this->cache[$key]); return null; }
+        return $result;
+    }
+
+    private function remember(string $key, bool $result) : void{
+        if(count($this->cache) >= self::MAX_CACHE){ $this->cache = []; }
+        $this->cache[$key] = [$result,$this->tick() + self::CACHE_TICKS];
+    }
+
+    private function enqueue(World $world, int $x, int $y, int $z) : bool{
+        $key = $this->key($world,$x,$y,$z);
+        if(isset($this->jobs[$key]) || ($this->active !== null &&
+            $this->key(...$this->active) === $key)){ return true; }
+        if(count($this->jobs) >= self::MAX_JOBS){ return false; }
+        $this->jobs[$key] = [$world,$x,$y,$z,$this->tick()+1];
+        return true;
+    }
 
     private function probe(World $world, int $x, int $y, int $z) : string{
         if(!$world->isInWorld($x,$y,$z)){ return 'other'; }
@@ -41,151 +73,162 @@ final class TreeLeafController{
         return $block instanceof Wood ? 'wood' : ($block instanceof Leaves ? 'leaf' : 'other');
     }
 
-    private function support(World $world, int $id) : ?bool{
-        $key = $this->key($world,$id);
-        $tick = $this->plugin->getServer()->getTick();
-        if(isset($this->cache[$key]) && $this->cache[$key][0] >= $tick){ return $this->cache[$key][1]; }
-        $unknown = false;
-        foreach($this->store->woods($id) as [$x,$y,$z]){
-            $kind = $this->probe($world,$x,$y,$z);
-            if($kind === 'wood'){ $this->cache[$key] = [$tick + 20,true]; return true; }
-            if($kind === 'unloaded'){ $unknown = true; }
-        }
-        if($unknown){ $this->cache[$key] = [$tick + 20,null]; return null; }
-        $leaves = [];
-        foreach($this->store->leaves($id) as [$x,$y,$z,$kind]){
-            if($world->isChunkLoaded($x >> 4,$z >> 4)){
-                $block = $world->getBlockAt($x,$y,$z);
-                if(!$block instanceof Leaves || $block->isNoDecay() || $block->getLeavesType()->name !== $kind){ continue; }
-            }
-            $leaves[] = [$x,$y,$z];
-        }
-        $result = LeafSupportSearch::search($leaves, fn(int $x,int $y,int $z) => $this->probe($world,$x,$y,$z));
-        $this->cache[$key] = [$tick + 20,$result];
-        return $result;
-    }
-
-    private function enqueue(World $world, int $id) : void{
-        $key = $this->key($world,$id);
-        if(isset($this->queue[$key])){ return; }
-        $this->queue[$key] = [$world,$id];
-        $this->store->pending($id,true);
-    }
-
     public function onDecay(LeavesDecayEvent $event) : void{
+        if(!$this->enabled || $event->isCancelled()){ return; }
         $block = $event->getBlock();
         if(!$block instanceof Leaves || $block->isNoDecay()){ return; }
         $pos = $block->getPosition();
         $world = $pos->getWorld();
         $x = $pos->getFloorX(); $y = $pos->getFloorY(); $z = $pos->getFloorZ();
-        $id = $this->store->treeAt($world->getFolderName(),$x,$y,$z,$block->getLeavesType()->name);
-        if($id === null){ return; }
-        $key = $this->key($world,$id);
-        $cached = isset($this->cache[$key]) && $this->cache[$key][0] >= $this->plugin->getServer()->getTick();
-        $support = $this->support($world,$id);
-        if($support !== false){
+        $cached = $this->cached($this->key($world,$x,$y,$z));
+        if($cached === false){ return; }
+        if($cached === true || $this->enqueue($world,$x,$y,$z)){
+            // The server clears checkDecay on cancellation. Unsupported leaves are rearmed in process().
             $event->cancel();
-            // A cached result may predate a non-player block edit.
-            if($cached && $support === true){ $this->enqueue($world,$id); }
-            if($support === null){ $this->store->pending($id,true); }
-            return;
         }
-        if(!isset($this->released[$this->key($world,$id)])){ $this->enqueue($world,$id); }
-        $this->plugin->getScheduler()->scheduleDelayedTask(new ClosureTask(function() use ($world,$x,$y,$z,$block) : void{
-            if($world->isLoaded() && $world->isChunkLoaded($x >> 4,$z >> 4)){
-                $current = $world->getBlockAt($x,$y,$z);
-                if(!$current instanceof Leaves || $current->isNoDecay() || $current->getLeavesType() !== $block->getLeavesType()){
-                    $this->store->forget($world->getFolderName(),$x,$y,$z);
-                }
-            }
-        }), 1);
+        // When the queue is full, leave the server's normal decay decision in place.
     }
 
-    /** Called before a player changes wood or leaves. Rechecks run after the change. */
-    public function changed(World $world, int $x, int $y, int $z, bool $trace = true) : void{
+    /** Invalidate results before a relevant edit. Recheck neighbours after a removal. */
+    public function changed(World $world, int $x, int $y, int $z, bool $removed = true) : void{
+        if(!$this->enabled){ return; }
         $this->cache = [];
-        $this->released = [];
-        $name = $world->getFolderName();
-        $ids = array_fill_keys($this->store->affected($name,$x,$y,$z),true);
-        // Wood can support a canopy through leaves placed by another source.
-        // Search the loaded leaf network before the changed block is removed.
-        if($trace && $this->store->hasLeavesNear($name,$x,$z)){
-            $sides = [[0,-1,0],[0,1,0],[0,0,-1],[0,0,1],[-1,0,0],[1,0,0]];
-            $queue = [[$x,$y,$z]];
-            foreach($sides as [$dx,$dy,$dz]){ $queue[] = [$x+$dx,$y+$dy,$z+$dz]; }
-            $seen = [];
-            $leaves = [];
-            $minX = $maxX = $x;
-            $minZ = $maxZ = $z;
-            for($i=0; $i<count($queue) && count($seen)<4096; ++$i){
-                [$bx,$by,$bz] = $queue[$i];
-                $key = "$bx:$by:$bz";
-                if(isset($seen[$key])){ continue; }
-                $seen[$key] = true;
-                if($this->probe($world,$bx,$by,$bz) !== 'leaf'){ continue; }
-                $leaves[$key] = true;
-                $minX = min($minX,$bx); $maxX = max($maxX,$bx);
-                $minZ = min($minZ,$bz); $maxZ = max($maxZ,$bz);
-                foreach($sides as [$dx,$dy,$dz]){ $queue[] = [$bx+$dx,$by+$dy,$bz+$dz]; }
-            }
-            foreach($this->store->leafOwnersInBounds($name,$minX,$maxX,$minZ,$maxZ) as [$bx,$by,$bz,$id]){
-                if(isset($leaves["$bx:$by:$bz"])){ $ids[$id] = true; }
+        if($this->active !== null && $this->active[0] === $world &&
+            $this->search !== null && $this->search->contains($x,$y,$z)){
+            [$activeWorld,$ax,$ay,$az] = $this->active;
+            $this->resetActive();
+            $this->enqueue($activeWorld,$ax,$ay,$az);
+        }
+        if($removed){
+            foreach(self::SIDES as [$dx,$dy,$dz]){
+                $this->enqueue($world,$x+$dx,$y+$dy,$z+$dz);
             }
         }
-        foreach(array_keys($ids) as $id){ $this->enqueue($world,$id); }
     }
 
-    public function broken(Block $block) : void{
-        $pos = $block->getPosition();
-        $world = $pos->getWorld();
-        $x = $pos->getFloorX(); $y = $pos->getFloorY(); $z = $pos->getFloorZ();
-        $this->changed($world,$x,$y,$z);
-        if(!$block instanceof Leaves){ return; }
-        $this->plugin->getScheduler()->scheduleDelayedTask(new ClosureTask(function() use ($world,$x,$y,$z,$block) : void{
-            if(!$world->isLoaded() || !$world->isChunkLoaded($x >> 4,$z >> 4)){ return; }
-            $current = $world->getBlockAt($x,$y,$z);
-            if(!$current instanceof Leaves || $current->isNoDecay() || $current->getLeavesType() !== $block->getLeavesType()){
-                $this->store->forget($world->getFolderName(),$x,$y,$z);
+    private function resetActive() : void{
+        $this->active = null;
+        $this->search = null;
+        $this->leaves = [];
+        $this->leafCursor = 0;
+        $this->result = null;
+    }
+
+    private function park(World $world, int $x, int $y, int $z, int $cx, int $cz) : bool{
+        $chunk = $world->getFolderName() . ":$cx:$cz";
+        $key = $this->key($world,$x,$y,$z);
+        if(isset($this->parked[$chunk][$key])){ return true; }
+        if($this->parkedCount >= self::MAX_JOBS){ return false; }
+        $this->parked[$chunk][$key] = [$world,$x,$y,$z];
+        ++$this->parkedCount;
+        return true;
+    }
+
+    public function chunkLoaded(World $world, int $cx, int $cz) : void{
+        $chunk = $world->getFolderName() . ":$cx:$cz";
+        if(!isset($this->parked[$chunk])){ return; }
+        foreach($this->parked[$chunk] as [$w,$x,$y,$z]){
+            --$this->parkedCount;
+            if(!$this->enqueue($w,$x,$y,$z)){ $this->rearm($w,$x,$y,$z); }
+        }
+        unset($this->parked[$chunk]);
+    }
+
+    public function worldUnloaded(World $world) : void{
+        foreach($this->jobs as $key => [$w,$x,$y,$z]){
+            if($w !== $world){ continue; }
+            $this->rearm($w,$x,$y,$z);
+            unset($this->jobs[$key]);
+        }
+        foreach($this->parked as $chunk => $jobs){
+            foreach($jobs as $key => [$w,$x,$y,$z]){
+                if($w !== $world){ continue; }
+                $this->rearm($w,$x,$y,$z);
+                unset($this->parked[$chunk][$key]);
+                --$this->parkedCount;
             }
-        }), 1);
-    }
-
-    public function chunkLoaded(World $world, int $chunkX, int $chunkZ) : void{
+            if($this->parked[$chunk] === []){ unset($this->parked[$chunk]); }
+        }
+        if($this->active !== null && $this->active[0] === $world){
+            $this->rearm(...$this->active);
+            $this->resetActive();
+        }
         $this->cache = [];
-        foreach($this->store->pendingNear($world->getFolderName(),$chunkX,$chunkZ) as $id){ $this->enqueue($world,$id); }
     }
 
-    public function resume(World $world) : void{
-        $this->cache = [];
-        foreach($this->store->pendingIn($world->getFolderName()) as $id){ $this->enqueue($world,$id); }
+    private function rearm(World $world, int $x, int $y, int $z) : void{
+        if(!$world->isLoaded() || !$world->isInWorld($x,$y,$z) || !$world->isChunkLoaded($x >> 4,$z >> 4)){ return; }
+        $block = $world->getBlockAt($x,$y,$z);
+        if($block instanceof Leaves && !$block->isNoDecay() && !$block->isCheckDecay()){
+            $world->setBlockAt($x,$y,$z,$block->setCheckDecay(true),false);
+        }
     }
 
-    /** Limit rearming work per pass to avoid placing the entire canopy in one tick. */
     public function process() : void{
-        $tick = $this->plugin->getServer()->getTick();
-        foreach($this->cache as $key => [$until]){
-            if($until < $tick){ unset($this->cache[$key]); }
-        }
-        $count = 0;
-        foreach($this->queue as $key => [$world,$id]){
-            if(++$count > 2){ break; }
-            unset($this->queue[$key]);
-            if(!$world->isLoaded()){ continue; }
-            unset($this->cache[$key]);
-            $support = $this->support($world,$id);
-            if($support === true){ $this->store->pending($id,false); continue; }
-            if($support === null){ continue; }
-            $allLoaded = true;
-            foreach($this->store->leaves($id) as [$x,$y,$z,$kind]){
-                if(!$world->isChunkLoaded($x >> 4,$z >> 4)){ $allLoaded = false; continue; }
-                $block = $world->getBlockAt($x,$y,$z);
-                if($block instanceof Leaves && !$block->isNoDecay() && $block->getLeavesType()->name === $kind && !$block->isCheckDecay()){
-                    $world->setBlockAt($x,$y,$z,$block->setCheckDecay(true),false);
+        if($this->jobs === [] && $this->active === null){ return; }
+        $deadline = hrtime(true) + self::BUDGET_NS;
+        for($step = 0; $step < self::MAX_STEPS && hrtime(true) < $deadline; ++$step){
+            if($this->active === null){
+                if($this->jobs === []){ return; }
+                $key = array_key_first($this->jobs);
+                [$world,$x,$y,$z,$ready] = $this->jobs[$key];
+                if($ready > $this->tick()){ return; }
+                unset($this->jobs[$key]);
+                if(!$world->isLoaded()){ continue; }
+                $cached = $this->cached($key);
+                if($cached !== null){
+                    if(!$cached){ $this->rearm($world,$x,$y,$z); }
+                    continue;
+                }
+                $this->active = [$world,$x,$y,$z];
+                $this->search = new LeafSupportSearch($x,$y,$z);
+            }
+            [$world,$x,$y,$z] = $this->active;
+            if(!$world->isLoaded()){ $this->resetActive(); continue; }
+            if($this->result === null){
+                $search = $this->search;
+                if($search === null){ throw new \LogicException('Missing leaf search'); }
+                $status = $search->step(fn(int $bx,int $by,int $bz) => $this->probe($world,$bx,$by,$bz));
+                if($status === 'running'){ continue; }
+                if($status === 'limit'){
+                    // An exceptionally large canopy falls back to the server's normal check.
+                    $this->remember($this->key($world,$x,$y,$z),false);
+                    $this->rearm($world,$x,$y,$z);
+                    $this->resetActive();
+                    continue;
+                }
+                if($status === 'unloaded'){
+                    [$cx,$cz] = $search->missingChunk() ?? throw new \LogicException('Missing chunk coordinates');
+                    if(!$this->park($world,$x,$y,$z,$cx,$cz)){ $this->rearm($world,$x,$y,$z); }
+                    $this->resetActive();
+                    continue;
+                }
+                $this->result = $status === 'supported';
+                $this->leaves = $search->leaves();
+                if($this->leaves === []){
+                    $this->resetActive();
+                    continue;
                 }
             }
-            if(count($this->released) >= 4096){ $this->released = []; }
-            $this->released[$key] = true;
-            $this->store->pending($id,!$allLoaded);
+            if(!isset($this->leaves[$this->leafCursor])){
+                $this->resetActive();
+                continue;
+            }
+            [$bx,$by,$bz] = $this->leaves[$this->leafCursor++];
+            $this->remember($this->key($world,$bx,$by,$bz),$this->result);
+            if(!$this->result){ $this->rearm($world,$bx,$by,$bz); }
         }
+    }
+
+    /** Restore random ticks for deferred decay checks during a normal shutdown. */
+    public function close() : void{
+        foreach($this->jobs as [$world,$x,$y,$z]){ $this->rearm($world,$x,$y,$z); }
+        if($this->active !== null){ $this->rearm(...$this->active); }
+        foreach($this->parked as $jobs){
+            foreach($jobs as [$world,$x,$y,$z]){ $this->rearm($world,$x,$y,$z); }
+        }
+        $this->jobs = $this->parked = $this->cache = [];
+        $this->parkedCount = 0;
+        $this->resetActive();
     }
 }

@@ -5,3 +5,7 @@ tree-decorations:
 # Play the bone-meal particle and sound effect on saplings.
 effects:
   bone-meal-particles: true
+
+# Extend support checks for all natural leaves in loaded worlds.
+leaf-support:
+  extended: true

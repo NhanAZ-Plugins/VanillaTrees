@@ -57,8 +57,6 @@ final class ClassLoader{
         'SpruceCrownProfiles' => 'Generation/Support/SpruceCrownProfiles.php',
         'TreeFeatureClearance' => 'Generation/Support/TreeFeatureClearance.php',
         'TreeLeafController' => 'Growth/TreeLeafController.php',
-        'TreeLeafStore' => 'Growth/TreeLeafStore.php',
-        'TreePlacementTransaction' => 'Growth/TreePlacementTransaction.php',
         'TreeGrower' => 'Growth/TreeGrower.php',
         'TreeGrowthRules' => 'Growth/TreeGrowthRules.php',
         'TreeSapling' => 'Block/TreeSapling.php',

@@ -8,7 +8,7 @@ use pocketmine\block\VanillaBlocks;
 use pocketmine\block\Leaves;
 use pocketmine\block\Wood;
 use pocketmine\event\world\ChunkLoadEvent;
-use pocketmine\event\world\WorldLoadEvent;
+use pocketmine\event\world\WorldUnloadEvent;
 use pocketmine\block\BlockToolType;
 use pocketmine\block\utils\FortuneDropHelper;
 use pocketmine\block\utils\LeavesType;
@@ -39,7 +39,6 @@ ClassLoader::register();
 
 final class Main extends PluginBase implements Listener{
     private TreeGrower $grower;
-    private TreeLeafStore $leafStore;
     private TreeLeafController $leafController;
     /** @var (\Closure(int):void)|null */
     private ?\Closure $workerStartHook = null;
@@ -62,7 +61,10 @@ final class Main extends PluginBase implements Listener{
 
     public function onLeafBreak(BlockBreakEvent $event) : void{
         $block = $event->getBlock();
-        if($block instanceof Leaves || $block instanceof Wood){ $this->leafController->broken($block); }
+        if($block instanceof Leaves || $block instanceof Wood){
+            $pos = $block->getPosition();
+            $this->leafController->changed($pos->getWorld(),$pos->getFloorX(),$pos->getFloorY(),$pos->getFloorZ());
+        }
         if(!$block instanceof Leaves || ($name = $this->missingLeafSapling($block)) === null){ return; }
         $item = $event->getItem();
         if(($item->getBlockToolType() & BlockToolType::SHEARS) !== 0 ||
@@ -122,10 +124,9 @@ final class Main extends PluginBase implements Listener{
         if($joint === null){ throw new RuntimeException('Missing coherent tree model'); }
         try{ $jointModel = stream_get_contents($joint); }finally{ fclose($joint); }
         if($jointModel === false){ throw new RuntimeException('Cannot read coherent tree model'); }
-        $this->leafStore = new TreeLeafStore($this->getDataFolder() . 'tree-leaves.sqlite3');
-        $this->leafController = new TreeLeafController($this, $this->leafStore);
+        $this->leafController = new TreeLeafController($this, (bool) $this->getConfig()->getNested('leaf-support.extended',true));
         $generator = new NativeTreeGenerator(new TreeShapeGenerator($model, $jointModel), new FeatureShapeGenerator($featureModel, $worldModel), $log,
-            (bool) $this->getConfig()->getNested('tree-decorations.bee-nests',true), $this->leafController);
+            (bool) $this->getConfig()->getNested('tree-decorations.bee-nests',true));
         $fungalResource = $this->getResource('models/native-fungal-model.json.gz');
         if($fungalResource === null){ throw new RuntimeException('Missing fungal model'); }
         try{ $fungalModel = stream_get_contents($fungalResource); }finally{ fclose($fungalResource); }
@@ -148,15 +149,15 @@ final class Main extends PluginBase implements Listener{
             $this->getServer()->getAsyncPool()->removeWorkerStartHook($this->workerStartHook);
             $this->workerStartHook = null;
         }
-        if(isset($this->leafStore)){ $this->leafStore->close(); }
+        if(isset($this->leafController)){ $this->leafController->close(); }
     }
 
     public function onChunkLoad(ChunkLoadEvent $event) : void{
         $this->leafController->chunkLoaded($event->getWorld(),$event->getChunkX(),$event->getChunkZ());
     }
 
-    public function onWorldLoad(WorldLoadEvent $event) : void{
-        $this->leafController->resume($event->getWorld());
+    public function onWorldUnload(WorldUnloadEvent $event) : void{
+        $this->leafController->worldUnloaded($event->getWorld());
     }
 
     private function registerBeeNest() : void{
@@ -412,8 +413,5 @@ final class Main extends PluginBase implements Listener{
         foreach($tree->getBlocks() as [$x, $y, $z, $block]){
             $transaction->addBlockAt($x, $y, $z, $block);
         }
-        $this->getScheduler()->scheduleDelayedTask(new ClosureTask(function() use ($event,$world,$tree) : void{
-            if(!$event->isCancelled() && $world->isLoaded()){ $this->leafController->record($world,$tree); }
-        }), 1);
     }
 }

@@ -1,9 +1,7 @@
 name: VanillaTrees
 main: VanillaTrees\Main
-version: 2.3.0
+version: 2.4.0
 api: 5.53.0
 load: STARTUP
 author: NhanAZ
 description: Grow trees with an independent generator learned from BDS samples.
-extensions:
-  - sqlite3
