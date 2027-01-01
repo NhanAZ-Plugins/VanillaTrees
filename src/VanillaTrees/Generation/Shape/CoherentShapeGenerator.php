@@ -7,9 +7,9 @@ namespace VanillaTrees;
 use Random\Randomizer;
 use RuntimeException;
 
-require_once __DIR__ . '/AcaciaBranchWeights.php';
-require_once __DIR__ . '/SpruceCrownProfiles.php';
-require_once __DIR__ . '/MangroveRootGenerator.php';
+require_once dirname(__DIR__) . '/Support/AcaciaBranchWeights.php';
+require_once dirname(__DIR__) . '/Support/SpruceCrownProfiles.php';
+require_once dirname(__DIR__) . '/Support/MangroveRootGenerator.php';
 
 /** Samples a joint wood/crown distribution and recombines local foliage patches. */
 final class CoherentShapeGenerator{

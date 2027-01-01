@@ -2,12 +2,16 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\{FeatureRandom, FeatureSeeds, LegacyForestRule, SimpleTreeFeatureGenerator,
     FancyOakFeatureGenerator, PineTreeFeatureGenerator, MegaTreeFeatureGenerator};
 
 foreach(['FeatureRandom','FeatureSeeds','LegacyForestRule','SimpleTreeFeatureGenerator',
     'FancyOakFeatureGenerator','PineTreeFeatureGenerator','MegaTreeFeatureGenerator'] as $class){
-    require_once __DIR__ . "/../../src/VanillaTrees/$class.php";
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 
 /** The same provisional wrapper choices used by legacy-forest-shapes.php. */

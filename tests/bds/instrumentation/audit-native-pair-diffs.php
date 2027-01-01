@@ -2,13 +2,17 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../../../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\FeatureRandom;
 use VanillaTrees\FeatureSeeds;
 use VanillaTrees\MegaTreeFeatureGenerator;
 use VanillaTrees\AcaciaFeatureGenerator;
 
 foreach(['FeatureRandom','FeatureSeeds','MegaTreeFeatureGenerator','AcaciaFeatureGenerator'] as $class){
-    require __DIR__ . "/../../../src/VanillaTrees/$class.php";
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 if($argc!==4){ throw new InvalidArgumentException('Expected capture, report and fixed offset'); }
 $data=json_decode(file_get_contents($argv[1]),true,512,JSON_THROW_ON_ERROR); $offset=(int)$argv[3];

@@ -8,16 +8,16 @@ use Random\Engine\Mt19937;
 use Random\Randomizer;
 use RuntimeException;
 
-require_once __DIR__ . '/FeatureRandom.php';
-require_once __DIR__ . '/CherryFeatureGenerator.php';
-require_once __DIR__ . '/RoofedFeatureGenerator.php';
-require_once __DIR__ . '/SimpleTreeFeatureGenerator.php';
-require_once __DIR__ . '/AcaciaFeatureGenerator.php';
-require_once __DIR__ . '/MegaTreeFeatureGenerator.php';
-require_once __DIR__ . '/MangroveFeatureGenerator.php';
-require_once __DIR__ . '/AzaleaFeatureGenerator.php';
-require_once __DIR__ . '/PoplarFeatureGenerator.php';
-require_once __DIR__ . '/FancyOakFeatureGenerator.php';
+require_once dirname(__DIR__) . '/Support/FeatureRandom.php';
+require_once dirname(__DIR__) . '/Feature/CherryFeatureGenerator.php';
+require_once dirname(__DIR__) . '/Feature/RoofedFeatureGenerator.php';
+require_once dirname(__DIR__) . '/Feature/SimpleTreeFeatureGenerator.php';
+require_once dirname(__DIR__) . '/Feature/AcaciaFeatureGenerator.php';
+require_once dirname(__DIR__) . '/Feature/MegaTreeFeatureGenerator.php';
+require_once dirname(__DIR__) . '/Feature/MangroveFeatureGenerator.php';
+require_once dirname(__DIR__) . '/Feature/AzaleaFeatureGenerator.php';
+require_once dirname(__DIR__) . '/Feature/PoplarFeatureGenerator.php';
+require_once dirname(__DIR__) . '/Feature/FancyOakFeatureGenerator.php';
 
 /** Generates trees from BDS-derived joint and procedural component models. */
 final class TreeShapeGenerator{

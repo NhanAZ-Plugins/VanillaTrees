@@ -2,13 +2,17 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\FeatureShapeGenerator;
 use VanillaTrees\PaleOakDecorations;
 use VanillaTrees\TreeShapeGenerator;
 
 $root = dirname(__DIR__);
 foreach(['CoherentShapeGenerator','TreeShapeGenerator','FeatureShapeGenerator','PaleOakDecorations'] as $class){
-    require_once "$root/src/VanillaTrees/$class.php";
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 $trees = new TreeShapeGenerator(file_get_contents("$root/resources/native-tree-model.json.gz"),
     file_get_contents("$root/resources/native-coherent-model.json.gz"));

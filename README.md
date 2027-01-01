@@ -14,6 +14,21 @@ PHP requires zlib. Build from the project root with
 php -d phar.readonly=0 tools/build-phar.php
 ~~~
 
+## Source layout
+
+The public PHP namespace remains `VanillaTrees`. The class loader maps these names to the source directories and is registered by `Main.php`.
+
+| Directory | Responsibility |
+| --- | --- |
+| `src/VanillaTrees/Block` | Custom blocks and tile data |
+| `src/VanillaTrees/Decoration` | Tree decorations |
+| `src/VanillaTrees/Generation/Feature` | Individual tree feature algorithms |
+| `src/VanillaTrees/Generation/Shape` | Shape generation and model sampling |
+| `src/VanillaTrees/Generation/Support` | Random streams and generation helpers |
+| `src/VanillaTrees/Growth` | Growth rules, selection and block placement |
+| `src/VanillaTrees/Worldgen` | World-generation selection and scatter rules |
+| `src/VanillaTrees/Integration` | External engine integration |
+
 ## Configuration
 
 The default configuration enables bee nests on eligible trees.
@@ -73,11 +88,12 @@ The test disables random block ticks and the independent jungle vine decoration.
 
 The [six selector holdouts](tests/bds/runs/2027-01-01-selectors-v25/summary.json) and [eight direct-feature replays](tests/bds/runs/2027-01-01-sapling-direct-v27) cover the sapling selectors. The replays use the frozen native-feature captures. These tests establish conditional feature parity within the measured volume. They do not establish per-tree parity for independent natural growth or full world-generation parity.
 
-The [release verification](tests/bds/runs/2027-01-01-runtime-release-v28/release-verification.json) records the tested PHAR and Axolotl-PM block readback. The [growth comparison](tests/bds/runs/2027-01-01-growth-holdout-v14/confirmation.json) compares independent natural and bone-meal samples at the population level.
+The [release verification](tests/bds/runs/2027-01-01-runtime-layout-v29/release-verification.json) records the tested PHAR and Axolotl-PM block readback. The [growth comparison](tests/bds/runs/2027-01-01-growth-holdout-v14/confirmation.json) compares independent natural and bone-meal samples at the population level.
 
 Run the checks from the project root with a new report path.
 
 ~~~powershell
+php tests/source-layout.php
 php tests/generator.php
 php tests/native-shapes.php > $null
 php tests/cherry-crowns.php
@@ -87,7 +103,7 @@ python -B tests/bds/verify-release.py --output <new-release-report.json>
 python -B tests/bds/verify-historical-documents.py
 ~~~
 
-Release verification checks frozen input hashes and the exact PHAR tested by the runtime probe. The stored manifests refer to the original local test paths. Rebuild and rerun the runtime probe after changing the PHAR.
+Release verification checks frozen input hashes and the exact PHAR tested by the runtime probe. The stored manifests retain their original paths and hashes. The source layout migration record maps historical inputs to their current locations and verifies their current content. Rebuild and rerun the runtime probe after changing the PHAR.
 
 ## Reproducing BDS tests
 

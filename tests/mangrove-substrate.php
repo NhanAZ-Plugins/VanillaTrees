@@ -1,12 +1,16 @@
 <?php
 declare(strict_types=1);
 
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\FeatureRandom;
 use VanillaTrees\MangroveFeatureGenerator;
 
 $root=dirname(__DIR__);
-require "$root/src/VanillaTrees/FeatureRandom.php";
-require "$root/src/VanillaTrees/MangroveFeatureGenerator.php";
+require_once \VanillaTrees\ClassLoader::file('FeatureRandom');
+require_once \VanillaTrees\ClassLoader::file('MangroveFeatureGenerator');
 $input=$argv[1] ?? throw new InvalidArgumentException('Provide BDS substrate report');
 $output=$argv[2] ?? throw new InvalidArgumentException('Provide output report');
 $data=json_decode(file_get_contents($input),true,512,JSON_THROW_ON_ERROR);

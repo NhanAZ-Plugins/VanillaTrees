@@ -2,7 +2,11 @@
 
 declare(strict_types=1);
 
-require_once __DIR__ . '/../src/VanillaTrees/FeatureShapeGenerator.php';
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
+require_once \VanillaTrees\ClassLoader::file('FeatureShapeGenerator');
 
 $root = dirname(__DIR__);
 $generator = new \VanillaTrees\FeatureShapeGenerator(file_get_contents("$root/resources/native-world-feature-model.json.gz"));

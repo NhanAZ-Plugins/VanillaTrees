@@ -1,0 +1,657 @@
+{
+  "src/VanillaTrees/AcaciaBranchWeights.php": {
+    "path": "src/VanillaTrees/Generation/Support/AcaciaBranchWeights.php",
+    "before_sha256": "5f1f2a68d8b45bf88fce1812355d426f3963d51f05560cf409ced004405d30d9",
+    "after_sha256_lf": "ad3cbb799c4c40df2d159ee9163f1827deb55358198b6dacc42e831f5aec4cf6"
+  },
+  "src/VanillaTrees/AcaciaFeatureGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Feature/AcaciaFeatureGenerator.php",
+    "before_sha256": "ab47e25b11e10455e3935b3398b42dc7c349a55aca997487d5aa2b6fd913289b",
+    "after_sha256_lf": "ab47e25b11e10455e3935b3398b42dc7c349a55aca997487d5aa2b6fd913289b"
+  },
+  "src/VanillaTrees/AzaleaFeatureGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Feature/AzaleaFeatureGenerator.php",
+    "before_sha256": "494c7b79066bf3f4522d5dac17ba11407016d35cc11568e8036a6cbe989e415d",
+    "after_sha256_lf": "494c7b79066bf3f4522d5dac17ba11407016d35cc11568e8036a6cbe989e415d"
+  },
+  "src/VanillaTrees/BeeNest.php": {
+    "path": "src/VanillaTrees/Block/BeeNest.php",
+    "before_sha256": "20a71264d24e236a5266d2d7fc50765bd25ff242c9781032da5caa2d61c9e61e",
+    "after_sha256_lf": "20a71264d24e236a5266d2d7fc50765bd25ff242c9781032da5caa2d61c9e61e"
+  },
+  "src/VanillaTrees/BeeNestDecoration.php": {
+    "path": "src/VanillaTrees/Decoration/BeeNestDecoration.php",
+    "before_sha256": "f4aff1294264e6dee9727c3a089b66163c8513fef96f2623dd9e042bc584459d",
+    "after_sha256_lf": "f4aff1294264e6dee9727c3a089b66163c8513fef96f2623dd9e042bc584459d"
+  },
+  "src/VanillaTrees/BeeNestTile.php": {
+    "path": "src/VanillaTrees/Block/BeeNestTile.php",
+    "before_sha256": "c8039141707fde038fad4fb3ec603f9f64215da7574a48cd85803b906e9db98e",
+    "after_sha256_lf": "c8039141707fde038fad4fb3ec603f9f64215da7574a48cd85803b906e9db98e"
+  },
+  "src/VanillaTrees/CherryFeatureGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Feature/CherryFeatureGenerator.php",
+    "before_sha256": "b47938aaa570946e434d844d5cc14bd75e086d6b0149ac4a4c4c6b1ac669f501",
+    "after_sha256_lf": "b47938aaa570946e434d844d5cc14bd75e086d6b0149ac4a4c4c6b1ac669f501"
+  },
+  "src/VanillaTrees/CherryGroveRule.php": {
+    "path": "src/VanillaTrees/Worldgen/CherryGroveRule.php",
+    "before_sha256": "48887b22a23cf2b0632b805445d23d96c209265f6b298f4ea9b3552d8392c6c1",
+    "after_sha256_lf": "48887b22a23cf2b0632b805445d23d96c209265f6b298f4ea9b3552d8392c6c1"
+  },
+  "src/VanillaTrees/ChorusGrower.php": {
+    "path": "src/VanillaTrees/Growth/ChorusGrower.php",
+    "before_sha256": "50f5bc63ca6526022512c1b69d670df2168a528ba356f57e86b06eac6dcdbb45",
+    "after_sha256_lf": "5eeca7ea8f3ea332c683092f9a1a8d4ea09735e4163d0809bdd73d1ab505f473"
+  },
+  "src/VanillaTrees/CoherentShapeGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Shape/CoherentShapeGenerator.php",
+    "before_sha256": "01082cb62be1268e9bc0bd45f371ce965e32385b5724923d32fb4736daf9e1de",
+    "after_sha256_lf": "81f9c96ac5326a51609a491450be16688a3dcf9cbaa549c321170fbc57921ca3"
+  },
+  "src/VanillaTrees/CreakingHeart.php": {
+    "path": "src/VanillaTrees/Block/CreakingHeart.php",
+    "before_sha256": "672000333d517a6289437c26c91323735608237fdb00d83b8dd468f55ab428de",
+    "after_sha256_lf": "6334bd6ebe7893301420824a444bb060e5ac3eac655183f99ec726789ec7882e"
+  },
+  "src/VanillaTrees/FancyOakFeatureGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Feature/FancyOakFeatureGenerator.php",
+    "before_sha256": "f1b37f6008851e2109cbe0a6b2927422439c462bda60b73cc35b7cdea8939c2e",
+    "after_sha256_lf": "655419a79ea2ba9dd2dea5315af535cf74a2de335703ce3144c06f8f568cb5e8"
+  },
+  "src/VanillaTrees/FancyOakTreeGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Shape/FancyOakTreeGenerator.php",
+    "before_sha256": "d0ce5239e19cd20e683cb834d6c6b18045d71ed857228bec488dd1e90e77513a",
+    "after_sha256_lf": "039fbb64592aa139884584cead3328935ab38a2bb700a0eb9f3afd77d7f7fc8d"
+  },
+  "src/VanillaTrees/FeatureRandom.php": {
+    "path": "src/VanillaTrees/Generation/Support/FeatureRandom.php",
+    "before_sha256": "174700e76d29825ee4ad1f8b87a291270b83def01898c5936688155484e4b860",
+    "after_sha256_lf": "174700e76d29825ee4ad1f8b87a291270b83def01898c5936688155484e4b860"
+  },
+  "src/VanillaTrees/FeatureSeeds.php": {
+    "path": "src/VanillaTrees/Generation/Support/FeatureSeeds.php",
+    "before_sha256": "3bcf1a009bd211d74384749245efe28f3c95a4846b604516d05c4e77beedbc23",
+    "after_sha256_lf": "3bcf1a009bd211d74384749245efe28f3c95a4846b604516d05c4e77beedbc23"
+  },
+  "src/VanillaTrees/FeatureShapeGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Shape/FeatureShapeGenerator.php",
+    "before_sha256": "3226e4b27acb20f5478f1e6c4c6aab1e0dd5337f2dd1cfb93457ea2b2090551d",
+    "after_sha256_lf": "4cddf950b8c584ccabcd1e5f4dba1626a279a6232c6049a662237eac345c5918"
+  },
+  "src/VanillaTrees/GiantFungalGrower.php": {
+    "path": "src/VanillaTrees/Growth/GiantFungalGrower.php",
+    "before_sha256": "35e9d360ea7429e28cf325da1a4ad2ff9a0196acc9883376fb39f20dfcd8f683",
+    "after_sha256_lf": "b528606679a9a3b3a399d39e379585cfc393723d9e7eab7ec68317a0c0905223"
+  },
+  "src/VanillaTrees/GiantFungus.php": {
+    "path": "src/VanillaTrees/Growth/GiantFungus.php",
+    "before_sha256": "e4e7e386c139c9847588d251ce8a6962c6476d1fc2a68a8687f27991ebc8a0a8",
+    "after_sha256_lf": "c9a9e37f32ba8b4be6edde8821755cc485a27f7ae1ccbde4a2070966092dadda"
+  },
+  "src/VanillaTrees/GiantMushroom.php": {
+    "path": "src/VanillaTrees/Growth/GiantMushroom.php",
+    "before_sha256": "bc097f20ac920d25350d4450208420688fe42a1e5e02e679f69d1bb64d77c4f5",
+    "after_sha256_lf": "f536fbd2d14b60cf2187901a03027178b3f95625ac166a116faa655a2e66acdc"
+  },
+  "src/VanillaTrees/HelixEngine.php": {
+    "path": "src/VanillaTrees/Integration/HelixEngine.php",
+    "before_sha256": "3e32850e41ff37816e10082dcee6146f7abf7aa1adf6e97d4894420ed99e1be2",
+    "after_sha256_lf": "5a79b010e0329ae7cb5d6629594d2cd22b7b47399b7c39ab403209813daaa610"
+  },
+  "src/VanillaTrees/LegacyCocoaFeature.php": {
+    "path": "src/VanillaTrees/Worldgen/LegacyCocoaFeature.php",
+    "before_sha256": "43e517961c1757b37dd95fd59ba2407dff4dd8705aa7904ce5733d0daa7fc5fc",
+    "after_sha256_lf": "43e517961c1757b37dd95fd59ba2407dff4dd8705aa7904ce5733d0daa7fc5fc"
+  },
+  "src/VanillaTrees/LegacyForestFeatures.php": {
+    "path": "src/VanillaTrees/Worldgen/LegacyForestFeatures.php",
+    "before_sha256": "50710c4c8316bcc2697a2016abf011e02991dbea72d172dc51c3f1beb37acbbd",
+    "after_sha256_lf": "50710c4c8316bcc2697a2016abf011e02991dbea72d172dc51c3f1beb37acbbd"
+  },
+  "src/VanillaTrees/LegacyForestRule.php": {
+    "path": "src/VanillaTrees/Worldgen/LegacyForestRule.php",
+    "before_sha256": "d3094853aba9445548c874a1352003446d60cce2cb54d727362e3891df0228e4",
+    "after_sha256_lf": "d3094853aba9445548c874a1352003446d60cce2cb54d727362e3891df0228e4"
+  },
+  "src/VanillaTrees/LegacySavannaRule.php": {
+    "path": "src/VanillaTrees/Worldgen/LegacySavannaRule.php",
+    "before_sha256": "59e01a2a19606f5b1750a8a1c4b96ed9a9209185bbaa2ef139085ada2835983d",
+    "after_sha256_lf": "59e01a2a19606f5b1750a8a1c4b96ed9a9209185bbaa2ef139085ada2835983d"
+  },
+  "src/VanillaTrees/Main.php": {
+    "path": "src/VanillaTrees/Main.php",
+    "before_sha256": "f752a73acc15cda18d95f724ac2fb05eb58936e0ba4ddbafd927e4bd8aa77348",
+    "after_sha256_lf": "858601ea9e654894d97eed90622d688fce2c5e5818c54295b513c14a1653c244"
+  },
+  "src/VanillaTrees/MangroveFeatureGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Feature/MangroveFeatureGenerator.php",
+    "before_sha256": "8f02632195d365f6a190b102ad207303e4653e1866a641e973369cf3f01cf9cb",
+    "after_sha256_lf": "8f02632195d365f6a190b102ad207303e4653e1866a641e973369cf3f01cf9cb"
+  },
+  "src/VanillaTrees/MangroveLeaves.php": {
+    "path": "src/VanillaTrees/Block/MangroveLeaves.php",
+    "before_sha256": "6db2ea2b3630a33ed1ec6c894a18582bdc302a394e6ccd6492a9438302d11c15",
+    "after_sha256_lf": "6e1c8897c046c4e63f14108a0d80a0ce9123656b71e077c615ede0dd9f884922"
+  },
+  "src/VanillaTrees/MangroveRootGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Support/MangroveRootGenerator.php",
+    "before_sha256": "443525537945c49a9ccc41478aaa600189176b9616bee5911830939d532ddbb9",
+    "after_sha256_lf": "443525537945c49a9ccc41478aaa600189176b9616bee5911830939d532ddbb9"
+  },
+  "src/VanillaTrees/MegaTreeFeatureGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Feature/MegaTreeFeatureGenerator.php",
+    "before_sha256": "c43c49f06fb98a828b93324fe94a24034dc15e74692a5050440131a0b181ca55",
+    "after_sha256_lf": "c43c49f06fb98a828b93324fe94a24034dc15e74692a5050440131a0b181ca55"
+  },
+  "src/VanillaTrees/MossBlock.php": {
+    "path": "src/VanillaTrees/Block/MossBlock.php",
+    "before_sha256": "d6218c2c896562af178d01fe111184c99a4b1f0f4707f633af163a223b3b6313",
+    "after_sha256_lf": "8a45459430fd88d2ba2423cb8663cafda1c0ebdfcdbfc3d8becb6f53aef0b1af"
+  },
+  "src/VanillaTrees/MossCarpet.php": {
+    "path": "src/VanillaTrees/Block/MossCarpet.php",
+    "before_sha256": "9c916763e224dcd831488b40d526e8f2916a6c8f8d9921ddaefcdb361dcb7df6",
+    "after_sha256_lf": "c79d443ea929851b50c6440a4ca41a84223cfbb293f323044ad2ae137d799398"
+  },
+  "src/VanillaTrees/NativeTreeGenerator.php": {
+    "path": "src/VanillaTrees/Growth/NativeTreeGenerator.php",
+    "before_sha256": "d52cce0ff624f4226a6a00c1534e384de1e457e65c4ba78840d4f26b44ab98f8",
+    "after_sha256_lf": "9f4a31423b8f54c46a06b3dae7e8f20a0477395bdc32ddf3cc99c68a7b99195f"
+  },
+  "src/VanillaTrees/OakTreeGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Shape/OakTreeGenerator.php",
+    "before_sha256": "0a34bb327f26572682121e38dd5e88e535a192235a7cb866cce777314b952263",
+    "after_sha256_lf": "301b3390baeaa6372bb265327e182884adbdaac6675b89bde8c92e95ddcbe7a6"
+  },
+  "src/VanillaTrees/PaleHangingMoss.php": {
+    "path": "src/VanillaTrees/Block/PaleHangingMoss.php",
+    "before_sha256": "41566aca6b0e313442112e9b9d2918ae0b188055561427c33444268f171f377a",
+    "after_sha256_lf": "20b24c07ded35eb3d0ee870e2102c3114e11ddce6dbc8837b1c9c52e4a8cea07"
+  },
+  "src/VanillaTrees/PaleMossCarpet.php": {
+    "path": "src/VanillaTrees/Block/PaleMossCarpet.php",
+    "before_sha256": "94414970555a0b9fd1db936685c7a5f3317a236074d0dcd11195904436784416",
+    "after_sha256_lf": "b96a9845e888a5faacff2b6f0c0fa829f08dfef50505231a8880539e4efe0004"
+  },
+  "src/VanillaTrees/PaleOakDecorations.php": {
+    "path": "src/VanillaTrees/Decoration/PaleOakDecorations.php",
+    "before_sha256": "48d2a5806159d409f0b4048ab06541c316bbb86397d732acad62afbcfc8d3814",
+    "after_sha256_lf": "9bb8be61ca3a5d499a20bcb56134f65796f57cf8b0ea580c31ccfe02092ce348"
+  },
+  "src/VanillaTrees/PaleOakGroveRule.php": {
+    "path": "src/VanillaTrees/Worldgen/PaleOakGroveRule.php",
+    "before_sha256": "fb26b336370dc4d1fb49e61fb93b5e1505e026d4248f95df3d69b7759b56a229",
+    "after_sha256_lf": "fb26b336370dc4d1fb49e61fb93b5e1505e026d4248f95df3d69b7759b56a229"
+  },
+  "src/VanillaTrees/PineTreeFeatureGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Feature/PineTreeFeatureGenerator.php",
+    "before_sha256": "b80f94ca3b1123630ff407756657b2fa81ed209050f232a47194ed7ce9311785",
+    "after_sha256_lf": "b80f94ca3b1123630ff407756657b2fa81ed209050f232a47194ed7ce9311785"
+  },
+  "src/VanillaTrees/PoplarFeatureGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Feature/PoplarFeatureGenerator.php",
+    "before_sha256": "7af43d88fb70b6dd3f35f7ccc23c73c853d4d33a4d285285f9f16c41338de5c6",
+    "after_sha256_lf": "7af43d88fb70b6dd3f35f7ccc23c73c853d4d33a4d285285f9f16c41338de5c6"
+  },
+  "src/VanillaTrees/RoofedFeatureGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Feature/RoofedFeatureGenerator.php",
+    "before_sha256": "3e44db23091b82232b813e5e839faa7ff344ae14124978d76bac939cd36ced64",
+    "after_sha256_lf": "3e44db23091b82232b813e5e839faa7ff344ae14124978d76bac939cd36ced64"
+  },
+  "src/VanillaTrees/SaplingFeatureSelector.php": {
+    "path": "src/VanillaTrees/Growth/SaplingFeatureSelector.php",
+    "before_sha256": "482a1ac5f446fabbc284120056cbf94172ec075c2ae124628093abff070c6e60",
+    "after_sha256_lf": "482a1ac5f446fabbc284120056cbf94172ec075c2ae124628093abff070c6e60"
+  },
+  "src/VanillaTrees/ShelfMushroom.php": {
+    "path": "src/VanillaTrees/Block/ShelfMushroom.php",
+    "before_sha256": "bad3defe8190f5deed2a3b3329074f27de54be53ae2d0e78013d1e5c7637afd9",
+    "after_sha256_lf": "5db5abda6580b22b2248165f2e0b428f886dfe3bd443ed5b031f52f565b953d9"
+  },
+  "src/VanillaTrees/SimpleTreeFeatureGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Feature/SimpleTreeFeatureGenerator.php",
+    "before_sha256": "61d844b2f9c3bd2e0f6c5f1e6f57a7b68556c6defc5c16b792ca7253c200f66a",
+    "after_sha256_lf": "61d844b2f9c3bd2e0f6c5f1e6f57a7b68556c6defc5c16b792ca7253c200f66a"
+  },
+  "src/VanillaTrees/SpruceCrownProfiles.php": {
+    "path": "src/VanillaTrees/Generation/Support/SpruceCrownProfiles.php",
+    "before_sha256": "b52d54a391a97057891028306aab3c84dbb35356789c7ff3ad11ff73fd27d60f",
+    "after_sha256_lf": "9e32c9c475a39dab50d796986153d2859b1b0229fdee407e01669802dfd59acc"
+  },
+  "src/VanillaTrees/TreeFeatureClearance.php": {
+    "path": "src/VanillaTrees/Generation/Support/TreeFeatureClearance.php",
+    "before_sha256": "800fd9f9f09a77dee1d522f81bb889941d640189466a37a4176436dc737bb842",
+    "after_sha256_lf": "800fd9f9f09a77dee1d522f81bb889941d640189466a37a4176436dc737bb842"
+  },
+  "src/VanillaTrees/TreeGrower.php": {
+    "path": "src/VanillaTrees/Growth/TreeGrower.php",
+    "before_sha256": "368f9f92a0688534a6a46ed4b4afe866e9af0ab014c01ae215d00e7967fca1f4",
+    "after_sha256_lf": "379c65c2b00a4a0b5668fbb2915ddc5df3847e81c8b979c8ae7eba58a85ccc8c"
+  },
+  "src/VanillaTrees/TreeGrowthRules.php": {
+    "path": "src/VanillaTrees/Growth/TreeGrowthRules.php",
+    "before_sha256": "2c9fe1289444bc00fef30ff9783cfe63ad9272d497451f2694a2e91a35e61ede",
+    "after_sha256_lf": "86afd60c2f01469a59098fd0d0c4b5962e26d7c1b14d803ea5241c2d3acf39ef"
+  },
+  "src/VanillaTrees/TreeSapling.php": {
+    "path": "src/VanillaTrees/Block/TreeSapling.php",
+    "before_sha256": "330ba08493ee0516118e7a9118464e1c06b77752f74ef03fcad6264264ed43c4",
+    "after_sha256_lf": "bc637083ef78d32de669c58878be84e1103e7ef7e370e51ee8aa52ecf6cf6c4f"
+  },
+  "src/VanillaTrees/TreeScatterRules.php": {
+    "path": "src/VanillaTrees/Worldgen/TreeScatterRules.php",
+    "before_sha256": "00ba73076408a881c7a64772f4d1230a0e0fd5dc522523f00b04e006849d1381",
+    "after_sha256_lf": "00ba73076408a881c7a64772f4d1230a0e0fd5dc522523f00b04e006849d1381"
+  },
+  "src/VanillaTrees/TreeShapeGenerator.php": {
+    "path": "src/VanillaTrees/Generation/Shape/TreeShapeGenerator.php",
+    "before_sha256": "636dd73b6bca451abea90343f06a49efa4d4f6dd170f3650952e6e14cfbdfd9f",
+    "after_sha256_lf": "942fc37d355abdb11fddbfb5787854ae8097cfdb8f3d1364f557a6a2b92e3fdc"
+  },
+  "tests/acacia-crowns.php": {
+    "path": "tests/acacia-crowns.php",
+    "before_sha256": "7cfff471b212e31767e293b5c366a0b03df962e5ff9b0e4ae6d718bb473dc2fd",
+    "after_sha256_lf": "aeab47b675eff3c850d6d9e39915f5678e28a3c2fdb53b243e9d5b468776f27d"
+  },
+  "tests/azalea-feature-generate.php": {
+    "path": "tests/azalea-feature-generate.php",
+    "before_sha256": "cf552de2a7219e862373353f1550007711b2b21a2ab9abef4ebd10409231ca48",
+    "after_sha256_lf": "2ed3e34386da319e7a132518183eea736e59de8b855f2d33086610f54f814374"
+  },
+  "tests/azalea-wood.php": {
+    "path": "tests/azalea-wood.php",
+    "before_sha256": "e79540925ab54a5cbcd68b249a84a56bcbab2b1028631dd48dfc15f09e48525f",
+    "after_sha256_lf": "2c9d5cabfe482342ff69f2a61ab828b603cb68d08d4edc1b38a210e0eb0b22f1"
+  },
+  "tests/bds/cocoa-scatter-probe.php": {
+    "path": "tests/bds/cocoa-scatter-probe.php",
+    "before_sha256": "4ca9f3e04a540cf1eb3728017fdcf9f1d3b3591b73a9f42ccf19b1b97f04266f",
+    "after_sha256_lf": "f84d5d373e6665863d1a0beca7435d347ba9844d3ea89641856ed1fb0d3ce9a7"
+  },
+  "tests/bds/instrumentation/audit-mangrove-presence.php": {
+    "path": "tests/bds/instrumentation/audit-mangrove-presence.php",
+    "before_sha256": "dbefec618b3a23ef67b9b953627fd6f8f2c7c4342349e0245da435c176435fd8",
+    "after_sha256_lf": "27e1b145a84c2c8fe5ff71c0a4ea22cde58dae0295c35b1f88f44f55151ddee2"
+  },
+  "tests/bds/instrumentation/audit-native-feature-diffs.php": {
+    "path": "tests/bds/instrumentation/audit-native-feature-diffs.php",
+    "before_sha256": "fbb7cbb6315d4ea1fc6cbe7ddf595c14cbcf65edfd7896a2a77b25fe79c70c0d",
+    "after_sha256_lf": "863189a583553f3bebf8ebf48e7b1c1051842fa5e211968cd563684abc6dab19"
+  },
+  "tests/bds/instrumentation/audit-native-pair-diffs.php": {
+    "path": "tests/bds/instrumentation/audit-native-pair-diffs.php",
+    "before_sha256": "a35db010e8d4b89c7664383b37ddc473168604c0f1276c65a3df33c7eb85e803",
+    "after_sha256_lf": "464b932858f791a06eb8a7291578e6ca8895e72b598254fc1b426aafd78f73d0"
+  },
+  "tests/bds/instrumentation/compare-isolated-neighbors.php": {
+    "path": "tests/bds/instrumentation/compare-isolated-neighbors.php",
+    "before_sha256": "060a6a60a2419c4193e4ef97fa438cf1ec6ec3dd2a4bdf2ee1da30b594db668e",
+    "after_sha256_lf": "34c89f0efb84c7f9eef705c6ab5ef587e236672c4f18cb31ceba4e9d229979f9"
+  },
+  "tests/bds/instrumentation/compare-native-feature-seeds.php": {
+    "path": "tests/bds/instrumentation/compare-native-feature-seeds.php",
+    "before_sha256": "79b5cbe34176268907267ef7a3389c03f499eb549f0660ea9e2f04b0bd03a531",
+    "after_sha256_lf": "cf115fef5df2c9d6a8f0801b507f638c4fb1691a45f7d8055bef07e128e71c0e"
+  },
+  "tests/bds/instrumentation/compare-native-neighbors-v2.php": {
+    "path": "tests/bds/instrumentation/compare-native-neighbors-v2.php",
+    "before_sha256": "2b58e0b0d7e7273adb02e05e8a3c23571c48808b20bfe2c4ad9004260e12fa2d",
+    "after_sha256_lf": "d7aab8dfc0ae1a6781b996a0cb1c0f33330fe36e1a4fce7cd1689688d512e4d0"
+  },
+  "tests/bds/instrumentation/compare-native-neighbors.php": {
+    "path": "tests/bds/instrumentation/compare-native-neighbors.php",
+    "before_sha256": "b3199ff1ffee22726507e836b3e202f2d5795021d807804f2bb0298b57044d71",
+    "after_sha256_lf": "139ca5dac9ea3a0eb232d542168cc8dec50b44a536890b9ba016b6825c883f13"
+  },
+  "tests/bds/instrumentation/compare-native-pair.php": {
+    "path": "tests/bds/instrumentation/compare-native-pair.php",
+    "before_sha256": "c4345e0c77891091be2ccdef58ee03ad2c30a5a7586b116e0aa3c2f8d09e1c7c",
+    "after_sha256_lf": "6903c6a8b624b71950dd6139e016e37dc9dd69e897ae56a9ffac1cf11278af7f"
+  },
+  "tests/bds/instrumentation/compare-rule-seeds.php": {
+    "path": "tests/bds/instrumentation/compare-rule-seeds.php",
+    "before_sha256": "7036db83516d2f4f4da885cdb11202c3c86b2baef84cb9b36e85d1cdb26a707f",
+    "after_sha256_lf": "b7a4865a9e56c92de03f9ebf2d75f78d501a5ca2c0b0ce6b270605892a2e997e"
+  },
+  "tests/bds/instrumentation/compare-sapling-direct-features.php": {
+    "path": "tests/bds/instrumentation/compare-sapling-direct-features.php",
+    "before_sha256": "bcb77ca4c69f919159274b7e524b24f1ff4e40586905c67275c4158c053d55fb",
+    "after_sha256_lf": "1327cfd0dabbc69cfa42df8e078a79079865b8631d3b70a6daecbf37dd326571"
+  },
+  "tests/bds/instrumentation/compare-sapling-selectors.php": {
+    "path": "tests/bds/instrumentation/compare-sapling-selectors.php",
+    "before_sha256": "93a969e47efb0641898a4175cdce0011c688d7c28565529875dcd70b18fd83c6",
+    "after_sha256_lf": "7cdaffda82205be051f9c91242c8474112d073e51016fbd75b4bed303f2169d5"
+  },
+  "tests/bds/instrumentation/diagnose-native-vines.php": {
+    "path": "tests/bds/instrumentation/diagnose-native-vines.php",
+    "before_sha256": "38cffea69767d496a96ff53b8078f9aaa523237d64393d670bee86b4470edd34",
+    "after_sha256_lf": "e0b72387a4991a949049b3678126a7de86be8a23d7001eee662b401a7c8052f3"
+  },
+  "tests/bds/instrumentation/export-mega-spruce-alternatives.php": {
+    "path": "tests/bds/instrumentation/export-mega-spruce-alternatives.php",
+    "before_sha256": "4368afd340f4a5330498e3ef8bc39052ddae5b81e78dc1782ff9a19bd4d41817",
+    "after_sha256_lf": "945cd8be8a2d75f2f8fe0933dbdd15f514da978fb0e872d76eb7413f46d60da0"
+  },
+  "tests/bds/instrumentation/scan-mangrove-offset.php": {
+    "path": "tests/bds/instrumentation/scan-mangrove-offset.php",
+    "before_sha256": "87af3e9b0fa2fb33bf3601d77ae27e202936e90c81cec0e4f6c442cf39658d0f",
+    "after_sha256_lf": "7c77765cca5ab7bd4ef07601181adae48696eed39fe858c3ecf9fe1171fa0966"
+  },
+  "tests/bds/instrumentation/scan-native-pair-offsets.php": {
+    "path": "tests/bds/instrumentation/scan-native-pair-offsets.php",
+    "before_sha256": "f231ea3f3c2c4ccb02eb403baf235710cdf5686ab824d26f25707df5b4e461c1",
+    "after_sha256_lf": "2ae94c63c7cce9d8699edad0f7d31829477455a32b3272766b1cb37679f8c72c"
+  },
+  "tests/bds/instrumentation/scan-oak-selector.php": {
+    "path": "tests/bds/instrumentation/scan-oak-selector.php",
+    "before_sha256": "26d0d2f0ef6257d25f09bcdaa919c2d66e179ef74c51cf042a7a10fdcbf82cc5",
+    "after_sha256_lf": "c5e43bdaf0671e07e51060fef40f917028cd72f88560d6e2ed2344cfe4ef4ff7"
+  },
+  "tests/bds/instrumentation/test-rule-seed-fixtures.php": {
+    "path": "tests/bds/instrumentation/test-rule-seed-fixtures.php",
+    "before_sha256": "0bf134a3729c6ad9b9e0cd6bd4fdba6dbbe3d28372fb822fdbcf63568e53b817",
+    "after_sha256_lf": "898e4a3f81a0c6df6e3313e0189635206f92db8fb9d20afccb07d526bc8228cd"
+  },
+  "tests/bds/instrumentation/test-vanilla-rule-fixtures.php": {
+    "path": "tests/bds/instrumentation/test-vanilla-rule-fixtures.php",
+    "before_sha256": "9516e779cb260cb49d01ce460471898d7f915044e6cabf11688e852062fad9e7",
+    "after_sha256_lf": "b527baaf948647f2a7263e07d5c2be09be274c56ad68cd4f93b48a6c30ea4238"
+  },
+  "tests/bds/instrumentation/trace-mangrove-failures.php": {
+    "path": "tests/bds/instrumentation/trace-mangrove-failures.php",
+    "before_sha256": "e99c4a9460eb51d0ecb9850fdd4c495008a03b5179a407567f439abb3ffa7277",
+    "after_sha256_lf": "61eb33f628b64dbcf6b7630315eb445f0cafd4ade711f2ed9551224495fceec5"
+  },
+  "tests/bds/legacy-first-candidate.php": {
+    "path": "tests/bds/legacy-first-candidate.php",
+    "before_sha256": "92ac6d0521e18061d1178bab100263e582a39fadfebefa12079a0f9808fd8398",
+    "after_sha256_lf": "510207a1a0a5ee420dc54919cb5746dc54f764b4a67083bf9eed4072d23413bb"
+  },
+  "tests/bds/legacy-forest-first.php": {
+    "path": "tests/bds/legacy-forest-first.php",
+    "before_sha256": "feb9df83474fcaaa65eb2cfda715336abfa7e7394b048eb289c51337cab2ec43",
+    "after_sha256_lf": "7fc3db626a350cf9e2f4bea1fba3c2cf4a2e6d3e0a8b0fa54dffc3fd7caf0369"
+  },
+  "tests/bds/legacy-forest-shapes.php": {
+    "path": "tests/bds/legacy-forest-shapes.php",
+    "before_sha256": "35e472ca8fd3e0801f05f9f0b916a657e2f41b938a69239b927e05931b50db52",
+    "after_sha256_lf": "db90d80c00673be8ceb6c6616beba1ed73af401bc4a0ba6a33f2dd62a2d827b5"
+  },
+  "tests/bds/legacy-sequence-probe.php": {
+    "path": "tests/bds/legacy-sequence-probe.php",
+    "before_sha256": "94c3deab0a8ce366c04252a465ca22275719ddfbe410064cd1c98cfd147a8be6",
+    "after_sha256_lf": "a1bafc60fc385cf9df9fef6001b70a74bf7e390ff369ad5ffe5de6664c78f6be"
+  },
+  "tests/bds/legacy-shape-probe.php": {
+    "path": "tests/bds/legacy-shape-probe.php",
+    "before_sha256": "7c51076df51002b6403e63ced60169a3c4e4d4213c19de17e5096d751fe6e5cc",
+    "after_sha256_lf": "17779695fda40b9cd77c03e641c521485c2173cfd71acf1f716a37a9219cc133"
+  },
+  "tests/bds/predict-legacy-first.php": {
+    "path": "tests/bds/predict-legacy-first.php",
+    "before_sha256": "90d34ef0849f75d2cda633243a9db044da2546c1bf3be6622825326a1a0300d0",
+    "after_sha256_lf": "4eaefa1d4bd474b7ecde05d7e5e9f6c9ce03e53fd9d8e6d142f8aa418ccda44f"
+  },
+  "tests/bds/predict-legacy-pair.php": {
+    "path": "tests/bds/predict-legacy-pair.php",
+    "before_sha256": "4a9340b265a8a7303667f398609fdb272aee7a443fd0b97e81ea4d511d2a9a9a",
+    "after_sha256_lf": "89456c9ad1697dee52b244df7ca2f34b1272a596927a04b3c0744072cfc1800c"
+  },
+  "tests/bds/probe-vine-paths.php": {
+    "path": "tests/bds/probe-vine-paths.php",
+    "before_sha256": "84dd8ddd55a76a764c1032912d73ea1431991600e9b1ee1814c3fe3df233dfe5",
+    "after_sha256_lf": "2e0f0cea205e8b0ae6d453d810da22d5230ca60b3e1c365dace390f35cc47ca1"
+  },
+  "tests/bds/savanna-first-candidate.php": {
+    "path": "tests/bds/savanna-first-candidate.php",
+    "before_sha256": "441e25ebf4e3afb6787912d29f2ecaf2c08dd67977e430c4531b3eba28d8c105",
+    "after_sha256_lf": "af7d0349d41f9552c3670287bffe3585dc32a7b08a62d207a8bc0f456e7c41bd"
+  },
+  "tests/bds/scan-legacy-intertree-offsets.php": {
+    "path": "tests/bds/scan-legacy-intertree-offsets.php",
+    "before_sha256": "56243713dd7f3351785267641413f55bf72a2218afd81d92a56002e9016458da",
+    "after_sha256_lf": "1ee678b942031be9c96965780c56a15e12f81a1c8f7e2596f60eb444e8ddb4dc"
+  },
+  "tests/bds/trace-forest-stream.php": {
+    "path": "tests/bds/trace-forest-stream.php",
+    "before_sha256": "5f506b95665f809b04ad6989bee9da06b59b0d9cb76cfc361dc2cffb05bae1e9",
+    "after_sha256_lf": "5bdba9f90ea7a2462da5bd74b82542561050c8fd2596d683e5e79571f88beba7"
+  },
+  "tests/cherry-crowns.php": {
+    "path": "tests/cherry-crowns.php",
+    "before_sha256": "285695738c4ead4b88681a10a96ba8d9cec53fcd008a93896fca0d81e79792a5",
+    "after_sha256_lf": "7a235ae27a56475aa4c380d9a753183f4fd504b68e31b810d6d6459ad7d77760"
+  },
+  "tests/cherry-feature-generate.php": {
+    "path": "tests/cherry-feature-generate.php",
+    "before_sha256": "262a59b2ee6a3fbb4687505d15c79b13702c04acadfa09268f979c5905676571",
+    "after_sha256_lf": "4be2ee25ba29b560ae175f0ad4eb1f25e3e683aa96807a77afa173d68c612f5a"
+  },
+  "tests/cherry-feature-probe.php": {
+    "path": "tests/cherry-feature-probe.php",
+    "before_sha256": "63e683337cc426ccde017ccba37ae84d8fea871e0a550b390cdcdde1e917cff0",
+    "after_sha256_lf": "5c08a4dccec3d74a94ef3e7d5df36c6971d3967917c5df4232955a7697eba637"
+  },
+  "tests/cherry-feature-seed.php": {
+    "path": "tests/cherry-feature-seed.php",
+    "before_sha256": "5360e78c29d0e761edcc469736349b64593f98496a86098da56ab30d8c78f35f",
+    "after_sha256_lf": "0688fae27169c04e41da28a6072c15ad58da178eeb6621e7375895f9628c2cbb"
+  },
+  "tests/cherry-feature-stream.php": {
+    "path": "tests/cherry-feature-stream.php",
+    "before_sha256": "49fbea9585fa71f68915b3b02dd813f25f9f50f784288f0c6067fcbb024d8442",
+    "after_sha256_lf": "bcb5e8aaf1e5b16cc22c77d86f1d41b9706dcd9dab114e5485e81f839c5f9bd9"
+  },
+  "tests/cherry-rule-trace.php": {
+    "path": "tests/cherry-rule-trace.php",
+    "before_sha256": "13cfbe4e7541ea2795155d3b00592d1d3cb04f3340d312d1a2e49b1a0ce34d4e",
+    "after_sha256_lf": "9c50bfd75139e972fbe7f1d027e3b2cb73bd14881dfa67b48b7b8a6c8176bf5c"
+  },
+  "tests/cherry-trunks.php": {
+    "path": "tests/cherry-trunks.php",
+    "before_sha256": "6ec3295c4c4aed7ea837ad21cd3aaf5f32746d3e44d1878bf1ff4f62b67071e5",
+    "after_sha256_lf": "329e6ed661bcabbbd65a7a8fc0ab8cb11f153ba882711ea9e0eea57846fee8a4"
+  },
+  "tests/chorus-shapes.php": {
+    "path": "tests/chorus-shapes.php",
+    "before_sha256": "d328eb414ae77ebfaaff39447ab9fb73f771cf27a7b3a4b1334ff9f130ee4aff",
+    "after_sha256_lf": "0a561786ddec5af5b1940c69c85613e340e5a8086954e89c9655a263bf5e772c"
+  },
+  "tests/fancy-oak-feature-generate.php": {
+    "path": "tests/fancy-oak-feature-generate.php",
+    "before_sha256": "1ce4fc69d1b4772ad8698aa5168855197de85b49411ab56b258b44599d2fb607",
+    "after_sha256_lf": "8dbbdd089a94d2c730285f2e7b8296c6aed1b0d99ac67b9d285b903571c87894"
+  },
+  "tests/feature-clearance.php": {
+    "path": "tests/feature-clearance.php",
+    "before_sha256": "e3e89fe00d5d04d6741ce6f1658f26515436a1f9571cd7da81de61ddcfb5bf8d",
+    "after_sha256_lf": "f08c2dcc26875d500a45f7ddc9d0d05d082258f4b003c9c78f170bb68434bd43"
+  },
+  "tests/feature-rules.php": {
+    "path": "tests/feature-rules.php",
+    "before_sha256": "5de7ddf058263bca7c5848a1b7286328e45e49514c2f7e160bacb636b628e510",
+    "after_sha256_lf": "ea346ba81429d9c2523e335929ebe8e935a0eee20e2081f4b6035f94b6316bb5"
+  },
+  "tests/first-scatter-prediction.php": {
+    "path": "tests/first-scatter-prediction.php",
+    "before_sha256": "ac53fc14992a69b1b90f5584455efffc4e414d71858cef7df2426fbb6efdc470",
+    "after_sha256_lf": "ab4d0d2c812cfa1ba0371f157daa2844f7e743dbf473cfb00f2e67d237377e2a"
+  },
+  "tests/fungal-shapes.php": {
+    "path": "tests/fungal-shapes.php",
+    "before_sha256": "33dbe647bcfa701c0a5f0a9015fa603f8b800c48f5e5e470cf7f8ca14d882c4b",
+    "after_sha256_lf": "7948b9aee3c5d33ef46cdd3b16f302e124da07c8d1fb9fcebed7651de9182509"
+  },
+  "tests/generator.php": {
+    "path": "tests/generator.php",
+    "before_sha256": "61c4548daa97c4fd63839b4b62720fee115632c085ad7770986b7f8ecf8ea2ad",
+    "after_sha256_lf": "35ce09868cdf2d70df584c96b5773567508102e06bf2cfb6c10e422efd3e6efb"
+  },
+  "tests/legacy-feature-stream.php": {
+    "path": "tests/legacy-feature-stream.php",
+    "before_sha256": "9e6ee40b2578d190f88f63e09e9cb8b39f304f0233e713fe98d4871a15b5d718",
+    "after_sha256_lf": "8a1813489c84d73696f6375327a499a56f0292f7d2d8f0b6b0bbf7ce10d36828"
+  },
+  "tests/mangrove-crowns.php": {
+    "path": "tests/mangrove-crowns.php",
+    "before_sha256": "84eedf7bcfbdf222730edacf8c6d8076e5edf71d06c4160f4db8e0de70b790ec",
+    "after_sha256_lf": "95fcc335f0357291904b5eddccf4fd59c24cb9fcebdb6ed7cfdb05eca4aa4429"
+  },
+  "tests/mangrove-feature-generate.php": {
+    "path": "tests/mangrove-feature-generate.php",
+    "before_sha256": "8605f64dff6a10c4bd7ee1a5403e43f2f3360012cfbf19a192b0b99a28b30b45",
+    "after_sha256_lf": "85a99ee2e6db558b6f28c51e6c48d9a0e02b957ea6912bd144b9bd9c1842955f"
+  },
+  "tests/mangrove-first-prediction.php": {
+    "path": "tests/mangrove-first-prediction.php",
+    "before_sha256": "5e1a89004c97ab0e4e93abe8cc25e68c11f2ff58d0e90e9fd942dcf8ebf6e028",
+    "after_sha256_lf": "2398491c5c5a82619ca9daab3a66213ebbf027d965063fb434804a1e6b470d30"
+  },
+  "tests/mangrove-structure.php": {
+    "path": "tests/mangrove-structure.php",
+    "before_sha256": "ea360a87b4e167faed15b53726693b43272f6bb1b780e42b941b1c38c1ede3c6",
+    "after_sha256_lf": "f0c2d1b7d9a7eacb597c9e56e4ab3976eaab9e427714b354a72242dc060a1c1a"
+  },
+  "tests/mangrove-substrate.php": {
+    "path": "tests/mangrove-substrate.php",
+    "before_sha256": "0f1aa0bfd435d3509f062ec941f91d90d47c15d7978f277938be52afb828e1bf",
+    "after_sha256_lf": "c76e90f0cad3940051ba684107c502f6ee5d57b3251f3c3b711a0526c445dc43"
+  },
+  "tests/mangrove-terrain-generate.php": {
+    "path": "tests/mangrove-terrain-generate.php",
+    "before_sha256": "3379e3fb9568b9a2753d2bda8a9b396551ef3f4e4dfbe0c84e5ab2240b753a68",
+    "after_sha256_lf": "fd2fc6658a863def247dde3d99d6befa3bfe9cceb4690138fc809732e045ca1e"
+  },
+  "tests/mangrove-trunk-samples.php": {
+    "path": "tests/mangrove-trunk-samples.php",
+    "before_sha256": "4d062a26137f0e9ac87c085b9ca382c0d3c5e6ec4bd03d43499529c76b383076",
+    "after_sha256_lf": "a2735655bce4a944e068991f7b4a3279f3c78b57b005d5756149d34c727b895c"
+  },
+  "tests/mega-feature-generate.php": {
+    "path": "tests/mega-feature-generate.php",
+    "before_sha256": "da8b0cc4b9f92372f19b73af0171d5401fc43d01a13c40efa290ce1461a2c148",
+    "after_sha256_lf": "c75ead2d3c939823f589737fe4958f95cb06cfe0cf38c9e1ddf0354fdfde8084"
+  },
+  "tests/mega-growth-sequences.php": {
+    "path": "tests/mega-growth-sequences.php",
+    "before_sha256": "f251a4b03fbbbbf4c81872ed9a347f72e0ca10387edb96a3d870d9a29d09fc75",
+    "after_sha256_lf": "fe70f257df98298e2523df1059fe4b816f176e555056d4308ea66895684d39bf"
+  },
+  "tests/mega-jungle-crowns.php": {
+    "path": "tests/mega-jungle-crowns.php",
+    "before_sha256": "9ae99c8b6257a94591d40da837cd074221c730afab4489e13055ea261095a6fb",
+    "after_sha256_lf": "3bdcd03217bc2744d012ce036bb138a1155cbfe98d358008710169c5d3863e84"
+  },
+  "tests/mega-jungle-structure.php": {
+    "path": "tests/mega-jungle-structure.php",
+    "before_sha256": "3fa82eb4919cc2f1337133b8d1301b7f10d28fac836caaff41d90e60a25a0da3",
+    "after_sha256_lf": "4ee98cdeab8f528b5a8f3df31213bf965c60028605f1d124f298e85495155536"
+  },
+  "tests/mega-jungle-trunk-samples.php": {
+    "path": "tests/mega-jungle-trunk-samples.php",
+    "before_sha256": "87689d0d793623b34d1db49ffedd571dc79e8b3ff6da57abb9c8140298841664",
+    "after_sha256_lf": "31ef4da966104582c778e140561c7ccf238dbe2ae572183f2f27645a8ff759d1"
+  },
+  "tests/mega-spruce-crowns.php": {
+    "path": "tests/mega-spruce-crowns.php",
+    "before_sha256": "6416534df877d25deb10b646837782e6687e222b3c349d125c558bf1c350478c",
+    "after_sha256_lf": "13ee62daf800ea5f57a28c2aa774c8b59de7df39b9218058c1b8ebd6e5ef7724"
+  },
+  "tests/native-shapes.php": {
+    "path": "tests/native-shapes.php",
+    "before_sha256": "17d1617fc2b9642e5a8bc691f3718deeda79a616319d474bd785c96713ce0411",
+    "after_sha256_lf": "fb3ff910cebfc0e8039affb59215ddd4dbc5482e8ef614497aa1e967562d6593"
+  },
+  "tests/oak-extended-crowns.php": {
+    "path": "tests/oak-extended-crowns.php",
+    "before_sha256": "c265b30f99cea7652c0e79cb7e19f6f8fa120498d7c7465236f2bf771eea6a3b",
+    "after_sha256_lf": "7966d66deba95887ebf249cb9a986bf0f3f024e93b60dfaa50f04af42a102147"
+  },
+  "tests/oak-growth-sequences.php": {
+    "path": "tests/oak-growth-sequences.php",
+    "before_sha256": "ed4dfc4e7aaf3f625dccd87ae303985d2c53c117255a0f0c8b3b588081606fa8",
+    "after_sha256_lf": "a6c13bf2ca74f527e732af0e4098bd07ca571ca019b54ece1954db61b050c69b"
+  },
+  "tests/paired-feature-generator.php": {
+    "path": "tests/paired-feature-generator.php",
+    "before_sha256": "462528ca2d98d03ad6610d043d9bc73d97e5bfd34bf01a7e8ea16be2300243b6",
+    "after_sha256_lf": "ba9653d7a9af86141d8c9ee22002893afd7450e9d061cf0eb62c1d7b95959cd3"
+  },
+  "tests/poplar-feature-generate.php": {
+    "path": "tests/poplar-feature-generate.php",
+    "before_sha256": "8bd598aa96ee293d94b85d0b52eaa13e6711e0daccc6b0ac606a143063b5ddb0",
+    "after_sha256_lf": "a85229fed979a2c08fcd19e6bc9e6d9b13be9d8b8dc768bc11740008d713b04b"
+  },
+  "tests/roofed-feature-generate.php": {
+    "path": "tests/roofed-feature-generate.php",
+    "before_sha256": "67e55b7f3cbe9a5b2fa52f228292234d4faae1d18b4532232c9d5da05e895b89",
+    "after_sha256_lf": "e9721acd97c938d72c17ffc1318ee82f2c7d68007e354c2b07ea105cbec690d1"
+  },
+  "tests/roofed-feature-probe.php": {
+    "path": "tests/roofed-feature-probe.php",
+    "before_sha256": "9eb03fad1af35367f8ee6c6803d3af19cb292a3eb66dc8368e7497401cc43fc3",
+    "after_sha256_lf": "8b463ab0bb669e2bc99b1bc8c7b7358ecc860104be223c8d20a793e8fe4161be"
+  },
+  "tests/roofed-growth-sequences.php": {
+    "path": "tests/roofed-growth-sequences.php",
+    "before_sha256": "d57efcd6e638f1cfe355716c55b89eabead8e2df3504c0a7ff1f60addca9e5ea",
+    "after_sha256_lf": "7150c37dddab5f270b8533c71a3eafedf9ae5dce2e02d478ca04355004d04e8c"
+  },
+  "tests/roofed-oak.php": {
+    "path": "tests/roofed-oak.php",
+    "before_sha256": "ae670a1c54a3efaaaf7d9d4f70067f664aa7bc7f85f8e78165c973ee5ac16d65",
+    "after_sha256_lf": "b541849d80343908471f4d38cafd41b062ce37f1411fb70843046367ba91f359"
+  },
+  "tests/sample-tree-shapes.php": {
+    "path": "tests/sample-tree-shapes.php",
+    "before_sha256": "e839d50e996b5c580bc19a9142b4669d090722d8b6084fcfec113ea51ee3d592",
+    "after_sha256_lf": "157b4fac6005bc0e821caba12f4fb2a55090270ad80cee9134ada8aa08f7332b"
+  },
+  "tests/sapling-shapes.php": {
+    "path": "tests/sapling-shapes.php",
+    "before_sha256": "f5ec10fa9d717cf91e9c507ab5aa6c386b83fd8506a2e41db3193a118ecd69b2",
+    "after_sha256_lf": "be9f75610d3acfa716701e5ad2347086103f4fbdb59dc18ca095d0d3b32c24c2"
+  },
+  "tests/sapling-terrain-sequences.php": {
+    "path": "tests/sapling-terrain-sequences.php",
+    "before_sha256": "486bb8a7f9c15d791505a92ac5455436d8d4dd640b917e10ec8e2447822508ef",
+    "after_sha256_lf": "a366cf82072715565eb41bc36b2e265c9a474f68d0aa50dcffb326fa3f92258a"
+  },
+  "tests/simple-feature-generate.php": {
+    "path": "tests/simple-feature-generate.php",
+    "before_sha256": "81d19e8926f4dc7da7e22cf005768f8726b9c1f74dee74a9a8d8af091d38e065",
+    "after_sha256_lf": "c78df7a27d872bf06c82aad112796cda7c329175fc18f40f335beb0fc224e9b8"
+  },
+  "tests/single-clearance-sequences.php": {
+    "path": "tests/single-clearance-sequences.php",
+    "before_sha256": "ecf06eab359d80d4d16c2e7754561dae1d24f23f70aa1536105cc2cf88e2396b",
+    "after_sha256_lf": "b2ce93b5cc2c31db67d2fa696eebfdadc3f99e1e85ae84190a3e10f866e7d0d8"
+  },
+  "tests/special-shapes.php": {
+    "path": "tests/special-shapes.php",
+    "before_sha256": "cb0df0be6fb5845effe22a0215ce2d687e010f5afc02049742486e906d48363a",
+    "after_sha256_lf": "477ff94f35cd05fdcc460ae71a7b4233471360f40f960e0e1041ad1404746c3f"
+  },
+  "tests/tree-obstacle-simulation.php": {
+    "path": "tests/tree-obstacle-simulation.php",
+    "before_sha256": "542eae52c2606241024a6263d7ef6c7a57a81a9498cca35ac6b7f19f984016de",
+    "after_sha256_lf": "6a31db7b86f28bdcdd8a9778351685aa8a40c8b3c716620418a9c0c4101ef09a"
+  },
+  "tests/tree-scatter-positions.php": {
+    "path": "tests/tree-scatter-positions.php",
+    "before_sha256": "63b9a78d04a24bfa612a799207e9507676596478b924523fb697755f73d3f316",
+    "after_sha256_lf": "1a90b7d9d8591fd06ab89f8cc34671af4a096220125822fd66b798e14b3f10c9"
+  },
+  "tests/vine-feature-generate.php": {
+    "path": "tests/vine-feature-generate.php",
+    "before_sha256": "f8e84dea7ba8646bfd82f52cff10141c4c885eb5c80e2fefd3f40f5b0fa11088",
+    "after_sha256_lf": "49f85f35d9d2b082d09454edcfcefd4f825e567c0c1e74430e9334fe86fdf403"
+  },
+  "tests/world-shapes.php": {
+    "path": "tests/world-shapes.php",
+    "before_sha256": "4cb55d529a5696903a7c811b63f898584843a58c3a58285123e3c02ac7cefa9c",
+    "after_sha256_lf": "fa85bd1a386b7fe8ceeb94c820c3600a64563bbb965f5f71dc2a2980970390ac"
+  }
+}

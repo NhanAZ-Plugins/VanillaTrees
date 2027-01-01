@@ -11,20 +11,22 @@ try{
     $phar = new Phar($temp);
     $phar->startBuffering();
     $phar->addFile("$root/plugin.yml", 'plugin.yml');
-    foreach(['Main', 'TreeGrower', 'TreeSapling', 'TreeShapeGenerator', 'CoherentShapeGenerator', 'AcaciaBranchWeights', 'SpruceCrownProfiles', 'MangroveRootGenerator', 'NativeTreeGenerator', 'FeatureRandom', 'FeatureSeeds', 'TreeScatterRules', 'CherryFeatureGenerator', 'RoofedFeatureGenerator', 'SimpleTreeFeatureGenerator', 'AcaciaFeatureGenerator', 'MegaTreeFeatureGenerator', 'MangroveFeatureGenerator', 'CherryGroveRule', 'PaleOakGroveRule', 'TreeGrowthRules', 'MossBlock', 'MossCarpet', 'PaleMossCarpet', 'FeatureShapeGenerator', 'ShelfMushroom', 'PaleHangingMoss', 'CreakingHeart', 'PaleOakDecorations', 'MangroveLeaves', 'GiantFungalGrower', 'GiantFungus', 'GiantMushroom', 'ChorusGrower'] as $class){
-        $path = "src/VanillaTrees/$class.php";
-        $phar->addFile("$root/$path", $path);
+    require_once "$root/src/VanillaTrees/ClassLoader.php";
+    $source = "$root/src/VanillaTrees";
+    $paths = [];
+    foreach(new RecursiveIteratorIterator(new RecursiveDirectoryIterator($source, FilesystemIterator::SKIP_DOTS)) as $file){
+        if($file->isFile() && $file->getExtension() === 'php'){
+            $paths[] = str_replace('\\', '/', substr($file->getPathname(), strlen($source) + 1));
+        }
     }
-    $phar->addFile("$root/src/VanillaTrees/TreeFeatureClearance.php", 'src/VanillaTrees/TreeFeatureClearance.php');
-    $phar->addFile("$root/src/VanillaTrees/LegacySavannaRule.php", 'src/VanillaTrees/LegacySavannaRule.php');
-    $phar->addFile("$root/src/VanillaTrees/LegacyForestRule.php", 'src/VanillaTrees/LegacyForestRule.php');
-    $phar->addFile("$root/src/VanillaTrees/LegacyForestFeatures.php", 'src/VanillaTrees/LegacyForestFeatures.php');
-    $phar->addFile("$root/src/VanillaTrees/LegacyCocoaFeature.php", 'src/VanillaTrees/LegacyCocoaFeature.php');
-    $phar->addFile("$root/src/VanillaTrees/PineTreeFeatureGenerator.php", 'src/VanillaTrees/PineTreeFeatureGenerator.php');
-    $phar->addFile("$root/src/VanillaTrees/AzaleaFeatureGenerator.php", 'src/VanillaTrees/AzaleaFeatureGenerator.php');
-    $phar->addFile("$root/src/VanillaTrees/PoplarFeatureGenerator.php", 'src/VanillaTrees/PoplarFeatureGenerator.php');
-    foreach(['FancyOakFeatureGenerator','SaplingFeatureSelector','BeeNest','BeeNestTile','BeeNestDecoration'] as $class){
-        $phar->addFile("$root/src/VanillaTrees/$class.php","src/VanillaTrees/$class.php");
+    sort($paths, SORT_STRING);
+    $expected = array_values(VanillaTrees\ClassLoader::files());
+    $expected[] = 'ClassLoader.php';
+    sort($expected, SORT_STRING);
+    if($paths !== $expected){ throw new RuntimeException('Source files and class map differ'); }
+    foreach($paths as $relative){
+        $path = "src/VanillaTrees/$relative";
+        $phar->addFile("$root/$path", $path);
     }
     $phar->addFile("$root/resources/helix-sine-table.bin", 'resources/helix-sine-table.bin');
     $phar->addFile("$root/resources/config.yml", 'resources/config.yml');

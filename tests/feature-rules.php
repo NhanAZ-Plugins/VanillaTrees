@@ -2,6 +2,10 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\CherryFeatureGenerator;
 use VanillaTrees\CherryGroveRule;
 use VanillaTrees\FeatureRandom;
@@ -12,7 +16,7 @@ use VanillaTrees\TreeScatterRules;
 
 foreach(['FeatureRandom','FeatureSeeds','TreeScatterRules','CherryFeatureGenerator',
     'RoofedFeatureGenerator','CherryGroveRule','PaleOakGroveRule'] as $class){
-    require_once __DIR__ . '/../src/VanillaTrees/' . $class . '.php';
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 
 $vectors = [

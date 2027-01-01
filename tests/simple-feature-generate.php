@@ -2,12 +2,16 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\SimpleTreeFeatureGenerator;
 
-require_once __DIR__ . '/../src/VanillaTrees/FeatureRandom.php';
-require_once __DIR__ . '/../src/VanillaTrees/SimpleTreeFeatureGenerator.php';
-require_once __DIR__ . '/../src/VanillaTrees/AcaciaFeatureGenerator.php';
-require_once __DIR__ . '/../src/VanillaTrees/PineTreeFeatureGenerator.php';
+require_once \VanillaTrees\ClassLoader::file('FeatureRandom');
+require_once \VanillaTrees\ClassLoader::file('SimpleTreeFeatureGenerator');
+require_once \VanillaTrees\ClassLoader::file('AcaciaFeatureGenerator');
+require_once \VanillaTrees\ClassLoader::file('PineTreeFeatureGenerator');
 
 while(($line = fgets(STDIN)) !== false){
     $r = json_decode($line, true, flags: JSON_THROW_ON_ERROR);

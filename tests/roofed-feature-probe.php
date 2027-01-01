@@ -2,13 +2,17 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\FeatureRandom;
 use VanillaTrees\FeatureSeeds;
 use VanillaTrees\RoofedFeatureGenerator;
 use VanillaTrees\TreeScatterRules;
 
 foreach(['FeatureRandom','FeatureSeeds','TreeScatterRules','RoofedFeatureGenerator'] as $class){
-    require_once __DIR__ . '/../src/VanillaTrees/' . $class . '.php';
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 
 while(($line = fgets(STDIN)) !== false){

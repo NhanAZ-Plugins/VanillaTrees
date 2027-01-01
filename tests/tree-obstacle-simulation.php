@@ -1,11 +1,15 @@
 <?php
 declare(strict_types=1);
 
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\FeatureRandom;
 use VanillaTrees\SaplingFeatureSelector;
 
 foreach(['FeatureRandom','TreeFeatureClearance','SaplingFeatureSelector','AcaciaFeatureGenerator','CherryFeatureGenerator'] as $class){
-    require_once __DIR__ . "/../src/VanillaTrees/$class.php";
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 $cases=['flat'=>null,'center'=>[0,3,0],'near'=>[1,3,0],
     'branch3'=>[3,5,0],'branch4'=>[4,6,0],'outer'=>[3,8,0]];

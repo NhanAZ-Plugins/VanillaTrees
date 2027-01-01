@@ -31,6 +31,9 @@ use pocketmine\plugin\PluginBase;
 use pocketmine\world\format\io\GlobalBlockStateHandlers;
 use RuntimeException;
 
+require_once __DIR__ . '/ClassLoader.php';
+ClassLoader::register();
+
 final class Main extends PluginBase implements Listener{
     private TreeGrower $grower;
     private MangroveLeaves $mangroveLeaves;

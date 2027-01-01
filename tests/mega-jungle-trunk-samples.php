@@ -2,11 +2,15 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use Random\Engine\Mt19937;
 use Random\Randomizer;
 use VanillaTrees\CoherentShapeGenerator;
 
-require_once __DIR__ . '/../src/VanillaTrees/CoherentShapeGenerator.php';
+require_once \VanillaTrees\ClassLoader::file('CoherentShapeGenerator');
 $count = (int) ($argv[1] ?? 4096);
 if($count < 1){ throw new InvalidArgumentException('Positive sample count required'); }
 $trunk = new ReflectionMethod(CoherentShapeGenerator::class, 'megaJungleTrunk');

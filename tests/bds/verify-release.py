@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[2]
 RUNS=ROOT/"tests/bds/runs"
 NATIVE=RUNS/"2027-01-01-native-14-v26"
 DIRECT=RUNS/"2027-01-01-sapling-direct-v27"
-RUNTIME=RUNS/"2027-01-01-runtime-release-v28"
+RUNTIME=RUNS/"2027-01-01-runtime-layout-v29"
 INTERVENTION=RUNS/"2027-01-01-jungle-vine-intervention"
 SELECTORS=RUNS/"2027-01-01-selectors-v25"
 VARIANTS={"oak","spruce","spruce2","birch","jungle","jungle2","acacia","dark_oak",
@@ -24,12 +24,27 @@ def sha(p):
 
 def read(p):return json.loads(p.read_text(encoding="utf-8-sig"))
 
+def verify_input(name, digest):
+    # Frozen manifests retain the paths and hashes used at capture time.
+    normalized=name.replace("\\", "/")
+    ledger=read(ROOT/"tests/bds/source-layout-migration.json")
+    for old, entry in ledger.items():
+        if normalized==old or normalized.endswith("/"+old):
+            if digest!=entry["before_sha256"]:return False
+            target=ROOT/entry["path"]
+            return target.is_file() and hashlib.sha256(target.read_bytes().replace(b"\r\n",b"\n")).hexdigest()==entry["after_sha256_lf"]
+    p=Path(normalized)
+    if not p.is_absolute():
+        for marker in ("src/VanillaTrees/", "tests/"):
+            if marker in normalized:
+                p=ROOT/normalized[normalized.index(marker):]
+                break
+        else:p=ROOT/p
+    return p.is_file() and sha(p)==digest
+
 def verify_frozen(folder):
     frozen=read(folder/"frozen.json")["files"]
-    def resolve(name):
-        p=Path(name)
-        return p if p.is_absolute() else ROOT/p
-    bad=[name for name,digest in frozen.items() if not resolve(name).is_file() or sha(resolve(name))!=digest]
+    bad=[name for name,digest in frozen.items() if not verify_input(name,digest)]
     if bad:raise RuntimeError("Frozen inputs changed: "+str(bad))
     return len(frozen)
 
@@ -59,7 +74,7 @@ def main():
             raise RuntimeError("Selector mismatch "+name)
     direct_manifest=read(DIRECT/"manifest.json")["files"]
     for name,digest in direct_manifest.items():
-        if sha(ROOT/name)!=digest:raise RuntimeError("Direct selector input changed "+name)
+        if not verify_input(name,digest):raise RuntimeError("Direct selector input changed "+name)
     direct={}
     for path in DIRECT.glob("*.json"):
         if path.name=="manifest.json":continue

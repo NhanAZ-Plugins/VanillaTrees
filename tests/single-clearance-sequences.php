@@ -1,12 +1,14 @@
 <?php
 declare(strict_types=1);
+
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
 use VanillaTrees\FeatureRandom;
 use VanillaTrees\TreeFeatureClearance;
 
 $root=dirname(__DIR__);
-spl_autoload_register(static function(string $class) use($root) : void{
-    if(str_starts_with($class,'VanillaTrees\\')){ require_once "$root/src/VanillaTrees/".substr($class,13).'.php'; }
-});
+
 $count=(int)($argv[1] ?? 4096);
 if($count<1 || $count>100000){ throw new InvalidArgumentException('Invalid sample count'); }
 $cases=['none'=>null,'east2y5'=>[2,5,0],'east2y8'=>[2,8,0],'center8'=>[0,8,0]];

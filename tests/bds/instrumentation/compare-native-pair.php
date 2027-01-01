@@ -2,6 +2,10 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../../../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\FeatureRandom;
 use VanillaTrees\FeatureSeeds;
 use VanillaTrees\SimpleTreeFeatureGenerator as Simple;
@@ -17,7 +21,7 @@ use VanillaTrees\FancyOakFeatureGenerator as FancyOak;
 foreach(['FeatureRandom','FeatureSeeds','SimpleTreeFeatureGenerator','MegaTreeFeatureGenerator','RoofedFeatureGenerator',
     'AzaleaFeatureGenerator','CherryFeatureGenerator','AcaciaFeatureGenerator','PoplarFeatureGenerator',
     'MangroveFeatureGenerator','FancyOakFeatureGenerator'] as $class){
-    require __DIR__ . "/../../../src/VanillaTrees/$class.php";
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 if($argc!==3){ throw new InvalidArgumentException('Expected capture and report paths'); }
 $capture=json_decode(file_get_contents($argv[1]),true,512,JSON_THROW_ON_ERROR);

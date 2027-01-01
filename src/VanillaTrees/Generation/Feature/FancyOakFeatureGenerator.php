@@ -11,7 +11,7 @@ final class FancyOakFeatureGenerator{
     private static function f(float $n) : float{ return unpack('g',pack('g',$n))[1]; }
 
     private static function sine(int $index) : float{
-        self::$sines ??= file_get_contents(__DIR__ . '/../../resources/helix-sine-table.bin') ?: throw new \RuntimeException('Missing sine table');
+        self::$sines ??= file_get_contents(__DIR__ . '/../../../../resources/helix-sine-table.bin') ?: throw new \RuntimeException('Missing sine table');
         return unpack('g',self::$sines,($index & 65535)*4)[1];
     }
 

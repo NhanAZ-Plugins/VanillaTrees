@@ -2,11 +2,15 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\{FeatureRandom, LegacyForestFeatures, MegaTreeFeatureGenerator};
 
 foreach(['FeatureRandom','SimpleTreeFeatureGenerator','FancyOakFeatureGenerator','PineTreeFeatureGenerator',
     'MegaTreeFeatureGenerator','LegacyForestFeatures'] as $class){
-    require_once __DIR__ . "/../src/VanillaTrees/$class.php";
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 
 function check(bool $ok, string $message) : void{

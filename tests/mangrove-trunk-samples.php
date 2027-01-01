@@ -2,11 +2,15 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\FeatureRandom;
 use VanillaTrees\MangroveFeatureGenerator;
 
-require_once __DIR__ . '/../src/VanillaTrees/FeatureRandom.php';
-require_once __DIR__ . '/../src/VanillaTrees/MangroveFeatureGenerator.php';
+require_once \VanillaTrees\ClassLoader::file('FeatureRandom');
+require_once \VanillaTrees\ClassLoader::file('MangroveFeatureGenerator');
 $count=(int) ($argv[1] ?? 3000);
 if($count<1){ throw new InvalidArgumentException('Positive sample count required'); }
 for($seed=0;$seed<$count;++$seed){

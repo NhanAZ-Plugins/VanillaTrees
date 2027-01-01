@@ -1,15 +1,15 @@
 <?php
 declare(strict_types=1);
 
+require_once __DIR__ . '/../../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\{FeatureRandom,FeatureShapeGenerator,NativeTreeGenerator,TreeShapeGenerator,
     SimpleTreeFeatureGenerator,FancyOakFeatureGenerator};
 
 $root=dirname(__DIR__,2);
-spl_autoload_register(static function(string $class) use($root) : void{
-    if(str_starts_with($class,'VanillaTrees\\')){
-        require_once "$root/src/VanillaTrees/".substr($class,13).'.php';
-    }
-});
+
 $trees=new TreeShapeGenerator(file_get_contents("$root/resources/native-tree-model.json.gz"),
     file_get_contents("$root/resources/native-coherent-model.json.gz"));
 $features=new FeatureShapeGenerator(file_get_contents("$root/resources/native-feature-model.json.gz"));

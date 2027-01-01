@@ -18,8 +18,8 @@ import time
 
 ROOT = Path(__file__).resolve().parents[2]
 SEED = -583926410782653901
-FILES = ('src/VanillaTrees/SaplingFeatureSelector.php', 'src/VanillaTrees/RoofedFeatureGenerator.php',
-         'src/VanillaTrees/FeatureRandom.php', 'tests/bds/native-capture.js',
+FILES = ('src/VanillaTrees/Growth/SaplingFeatureSelector.php', 'src/VanillaTrees/Generation/Feature/RoofedFeatureGenerator.php',
+         'src/VanillaTrees/Generation/Support/FeatureRandom.php', 'tests/bds/native-capture.js',
          'tests/bds/probe-dark-oak-v6.js', 'tests/bds/run-dark-oak-v6.py',
          'tests/bds/evaluate-dark-oak-v6.py', 'tests/bds/gametest-level.dat')
 

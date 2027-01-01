@@ -2,12 +2,16 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../../../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\FeatureSeeds;
 use VanillaTrees\AzaleaFeatureGenerator;
 use VanillaTrees\CherryFeatureGenerator;
 
 foreach(['FeatureRandom','FeatureSeeds','AzaleaFeatureGenerator','CherryFeatureGenerator'] as $class){
-    require __DIR__ . "/../../../src/VanillaTrees/$class.php";
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 if($argc !== 3){ throw new InvalidArgumentException('Expected capture and report paths'); }
 $capture = json_decode(file_get_contents($argv[1]),true,512,JSON_THROW_ON_ERROR);

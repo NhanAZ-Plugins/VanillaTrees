@@ -2,8 +2,12 @@
 
 declare(strict_types=1);
 
-require_once __DIR__ . '/../src/VanillaTrees/CoherentShapeGenerator.php';
-require_once __DIR__ . '/../src/VanillaTrees/TreeShapeGenerator.php';
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
+require_once \VanillaTrees\ClassLoader::file('CoherentShapeGenerator');
+require_once \VanillaTrees\ClassLoader::file('TreeShapeGenerator');
 
 use VanillaTrees\TreeShapeGenerator;
 

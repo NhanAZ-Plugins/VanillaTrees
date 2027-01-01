@@ -2,10 +2,14 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../../../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\TreeScatterRules;
 
 foreach(['FeatureRandom','FeatureSeeds','TreeScatterRules'] as $class){
-    require __DIR__ . "/../../../src/VanillaTrees/$class.php";
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 $capture = json_decode(file_get_contents(__DIR__ . '/../runs/2026-12-31-feature-streams/vanilla-rule-markers.json'),
     true, 512, JSON_THROW_ON_ERROR);

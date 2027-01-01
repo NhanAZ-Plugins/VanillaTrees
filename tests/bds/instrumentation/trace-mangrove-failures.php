@@ -1,14 +1,18 @@
 <?php
 declare(strict_types=1);
 
+require_once __DIR__ . '/../../../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\FeatureRandom;
 use VanillaTrees\FeatureSeeds;
 use VanillaTrees\MangroveFeatureGenerator;
 
-foreach(['FeatureRandom','FeatureSeeds'] as $class){ require __DIR__ . "/../../../src/VanillaTrees/$class.php"; }
+foreach(['FeatureRandom','FeatureSeeds'] as $class){ require_once \VanillaTrees\ClassLoader::file($class); }
 if($argc!==2){ throw new InvalidArgumentException('Expected capture path'); }
 // Instrument a local copy in memory. The production generator remains unchanged.
-$source=file_get_contents(__DIR__.'/../../../src/VanillaTrees/MangroveFeatureGenerator.php');
+$source=file_get_contents(\VanillaTrees\ClassLoader::file('MangroveFeatureGenerator'));
 $source=substr($source,strpos($source,'declare(strict_types=1)'));
 $lines=explode("\n",$source);
 foreach($lines as $i=>&$line){

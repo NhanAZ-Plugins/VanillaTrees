@@ -1,12 +1,16 @@
 <?php
 declare(strict_types=1);
 
+require_once __DIR__ . '/../../../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\FeatureRandom;
 use VanillaTrees\FeatureSeeds;
 use VanillaTrees\MangroveFeatureGenerator;
 
 foreach(['FeatureRandom','FeatureSeeds','MangroveFeatureGenerator'] as $class){
-    require __DIR__ . "/../../../src/VanillaTrees/$class.php";
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 if($argc!==2){ throw new InvalidArgumentException('Expected capture path'); }
 $raw=file_get_contents($argv[1]);

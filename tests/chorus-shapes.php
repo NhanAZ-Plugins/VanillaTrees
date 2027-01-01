@@ -2,7 +2,11 @@
 
 declare(strict_types=1);
 
-require_once __DIR__ . '/../src/VanillaTrees/ChorusGrower.php';
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
+require_once \VanillaTrees\ClassLoader::file('ChorusGrower');
 $grower = new \VanillaTrees\ChorusGrower();
 for($seed=0;$seed<512;++$seed){
     $shape=$grower->shape($seed);

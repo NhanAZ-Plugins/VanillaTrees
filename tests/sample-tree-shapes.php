@@ -2,8 +2,12 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 foreach(['CoherentShapeGenerator', 'TreeShapeGenerator', 'FeatureShapeGenerator', 'FeatureRandom', 'CherryFeatureGenerator', 'SaplingFeatureSelector', 'NativeTreeGenerator'] as $class){
-    require_once __DIR__ . "/../src/VanillaTrees/$class.php";
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 
 use Random\Engine\Mt19937;

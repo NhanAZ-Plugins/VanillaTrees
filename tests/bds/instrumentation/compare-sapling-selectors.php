@@ -2,6 +2,10 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../../../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\FeatureRandom;
 use VanillaTrees\FeatureSeeds;
 use VanillaTrees\SimpleTreeFeatureGenerator as Simple;
@@ -19,7 +23,7 @@ foreach(['FeatureRandom','FeatureSeeds','SimpleTreeFeatureGenerator','MegaTreeFe
     'AzaleaFeatureGenerator','CherryFeatureGenerator','AcaciaFeatureGenerator','PoplarFeatureGenerator',
     'TreeFeatureClearance','SaplingFeatureSelector',
     'MangroveFeatureGenerator','FancyOakFeatureGenerator'] as $class){
-    require __DIR__ . "/../../../src/VanillaTrees/$class.php";
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 if($argc!==4 && !($argc===5 && $argv[4]==='--details')){ throw new InvalidArgumentException('Expected capture, report, fixed offset and optional --details'); }
 $details=$argc===5;

@@ -1,10 +1,14 @@
 <?php
 declare(strict_types=1);
 
+require_once __DIR__ . '/../../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\{FeatureRandom,LegacyForestRule,LegacyForestFeatures,LegacyCocoaFeature};
 foreach(['FeatureRandom','FeatureSeeds','LegacyForestRule','LegacyForestFeatures','SimpleTreeFeatureGenerator',
     'FancyOakFeatureGenerator','PineTreeFeatureGenerator','MegaTreeFeatureGenerator','LegacyCocoaFeature'] as $class){
-    require_once __DIR__."/../../src/VanillaTrees/$class.php";
+    require_once \VanillaTrees\ClassLoader::file($class);
 }
 
 /** Post-hoc diagnostic for missing draws between two legacy features. */

@@ -2,11 +2,15 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\FeatureRandom;
 use VanillaTrees\FeatureSeeds;
 
-require_once __DIR__ . '/../../src/VanillaTrees/FeatureRandom.php';
-require_once __DIR__ . '/../../src/VanillaTrees/FeatureSeeds.php';
+require_once \VanillaTrees\ClassLoader::file('FeatureRandom');
+require_once \VanillaTrees\ClassLoader::file('FeatureSeeds');
 
 // Experimental Unastar interpretation. A candidate can still fail to grow.
 while(($line = fgets(STDIN)) !== false){

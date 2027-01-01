@@ -1,15 +1,15 @@
 <?php
 declare(strict_types=1);
+
+require_once __DIR__ . '/../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
 use VanillaTrees\FeatureRandom;
 use VanillaTrees\MangroveFeatureGenerator;
 use VanillaTrees\SaplingFeatureSelector;
 
 $root=dirname(__DIR__);
-spl_autoload_register(static function(string $class) use($root) : void{
-    if(str_starts_with($class,'VanillaTrees\\')){
-        require_once "$root/src/VanillaTrees/".substr($class,13).'.php';
-    }
-});
+
 $species=$argv[1] ?? throw new InvalidArgumentException('Species required');
 $width=(int)($argv[2] ?? 1);
 $count=(int)($argv[3] ?? 128);

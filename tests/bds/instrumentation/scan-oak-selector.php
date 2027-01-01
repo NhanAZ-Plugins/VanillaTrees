@@ -1,6 +1,10 @@
 <?php
 declare(strict_types=1);
 
+require_once __DIR__ . '/../../../src/VanillaTrees/ClassLoader.php';
+\VanillaTrees\ClassLoader::register();
+
+
 use VanillaTrees\FeatureRandom;
 use VanillaTrees\FeatureSeeds;
 use VanillaTrees\SimpleTreeFeatureGenerator as Simple;
@@ -8,7 +12,7 @@ use VanillaTrees\FancyOakFeatureGenerator as Fancy;
 use VanillaTrees\SaplingFeatureSelector;
 
 foreach(['FeatureRandom','FeatureSeeds','SimpleTreeFeatureGenerator','FancyOakFeatureGenerator',
-    'TreeFeatureClearance','SaplingFeatureSelector'] as $class){ require __DIR__ . "/../../../src/VanillaTrees/$class.php"; }
+    'TreeFeatureClearance','SaplingFeatureSelector'] as $class){ require_once \VanillaTrees\ClassLoader::file($class); }
 if($argc!==2){ throw new InvalidArgumentException('Expected selector capture'); }
 $data=json_decode(gzdecode(file_get_contents($argv[1])),true,512,JSON_THROW_ON_ERROR);
 $map=static function(array $shape) : array{
