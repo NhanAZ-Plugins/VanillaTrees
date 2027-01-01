@@ -1,0 +1,6 @@
+{
+  "phar_sha256": "5f7df656ce985d28624f108fc500aae26e1cf7b9d6011c40fb8954f7fe112b68",
+  "probe_source_sha256": "64ab5523befa871fb434164c7520ee6be726b49dba693a5460fb993cc01ae83a",
+  "readback_sha256": "692dd11203ff4e4f48060d5df91a595dde66a0bef7a3bc60a31c61c4f91b94ee",
+  "server": "Axolotl-PM 5.53.0"
+}
