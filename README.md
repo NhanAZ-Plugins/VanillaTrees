@@ -13,7 +13,7 @@ Growth timing, placement and decorations do not match every Bedrock behavior. Se
 
 ## Requirements and installation
 
-The plugin declares Axolotl-PM API `5.53.0` and targets PHP `8.4` with the `zlib` and `sqlite3` extensions.
+The plugin declares Axolotl-PM API `5.53.0` and targets PHP `8.4` with the `zlib` extension.
 
 1. Copy [`build/VanillaTrees.phar`](build/VanillaTrees.phar) to the server's `plugins/` directory.
 2. Restart the server. The default configuration is created in the plugin data directory.
@@ -34,16 +34,20 @@ See [Maintenance](docs/MAINTENANCE.md) for local PHPStan setup and release check
 
 ## Configuration
 
-The default configuration enables bee nests and the bone-meal effect on saplings.
+The default configuration enables bee nests, the bone-meal effect on saplings and extended leaf support.
 
 ~~~yaml
 tree-decorations:
   bee-nests: true
 effects:
   bone-meal-particles: true
+leaf-support:
+  extended: true
 ~~~
 
 Set `bee-nests` to `false` to stop adding new nests. Existing blocks remain in place. Set `bone-meal-particles` to `false` to disable the plugin's bone-meal particle and sound event on saplings. The effect also occurs when an accepted use does not grow the tree. Normal growth requires no commands or permissions.
+
+Set `leaf-support.extended` to `false` to use Axolotl-PM's normal leaf support checks in every world.
 
 ## Growth behavior
 
@@ -62,13 +66,13 @@ Bone meal can grow huge fungi on matching nylium and huge mushrooms on suitable 
 
 ## Leaf support
 
-Leaves from trees placed by VanillaTrees retain their normal, nonpersistent block state. The plugin tracks each generated canopy and prevents premature decay while its wood remains or connected leaves reach other wood. After support is removed, it rechecks the canopy and allows normal server decay.
+Natural leaves retain their nonpersistent block state. VanillaTrees extends the server's support check through face-connected leaves and rearms unsupported canopies after nearby wood or leaves are removed. This check also applies to natural leaves from other sources. Player-placed persistent leaves are never rearmed.
 
-The ownership database is stored in the plugin data directory as `tree-leaves.sqlite3`. Back it up with the world while the server is stopped. Existing trees and leaves placed by players keep the server's behavior. See [Leaf support behavior](docs/VANILLA_BEHAVIOR.md#leaf-support) for boundaries.
+The check uses a bounded in-memory queue and does not require a database. Detached leaves cannot be associated with their original tree. See [Leaf support behavior](docs/VANILLA_BEHAVIOR.md#leaf-support) for limits and upgrade guidance, and [Performance measurements](docs/PERFORMANCE.md) for the placement comparison.
 
 ## World generation integration
 
-VanillaTrees exposes placement transactions for callers that generate terrain. It does not replace the server's world generator. The caller selects the biome and position, ensures chunks are loaded and applies transactions in the intended order. Apply the returned transaction directly so the plugin can record leaf ownership.
+VanillaTrees exposes placement transactions for callers that generate terrain. It does not replace the server's world generator. The caller selects the biome and position, ensures chunks are loaded and applies transactions in the intended order.
 
 ~~~php
 $transaction = $plugin->getTreeGrower()->generateAt($world, $x, $y, $z, 'oak', 1, 'forest');

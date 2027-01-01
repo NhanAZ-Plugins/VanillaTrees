@@ -75,7 +75,7 @@ These are Java values. The [Bedrock feature holdout](../tests/bds/runs/2027-01-0
 * Jungle vines and cocoa, mangrove propagules and roots, cherry petals, poplar shelf mushrooms, spruce podzol and pale-oak moss or creaking hearts need separate tests. World-generated and sapling-grown decorations can differ.
 * Bone meal on mangrove leaves can create a hanging propagule below. Small shelf mushrooms can grow into large ones with bone meal. Moss and pale moss can spread or place vegetation when fertilized. Rooted dirt can produce hanging roots. Test these block interactions separately from tree placement.
 * Breaking leaves can yield saplings, sticks or species-specific items. Shears and enchantments affect drops. Record persistent and naturally generated leaves separately, including decay after removing the last supporting log.
-* The plugin's [leaf ownership mechanism](VANILLA_BEHAVIOR.md#leaf-support) intentionally protects recorded canopies. It can retain leaves beyond vanilla support distance. Compare this behavior with BDS before claiming leaf-decay parity.
+* The plugin's [extended leaf support check](VANILLA_BEHAVIOR.md#leaf-support) can retain connected natural leaves beyond the server's support distance. Compare this behavior with BDS before claiming leaf-decay parity.
 
 ## Fungi, mushrooms and chorus
 
@@ -107,7 +107,7 @@ The matching values alone cannot establish whether any particular rule originate
 
 ### Differences from Java
 
-The planted 2×2 spruce selector has no separate mega-pine draw. The plugin's planted mangrove does not use Java's intermediate stage. Its leaf ownership mechanism can retain distant leaves beyond the vanilla support distance. These differences do not establish whether the plugin differs from Bedrock in the same way.
+The planted 2×2 spruce selector has no separate mega-pine draw. The plugin's planted mangrove does not use Java's intermediate stage. Its extended leaf support check can retain distant connected leaves beyond the server's support distance. These differences do not establish whether the plugin differs from Bedrock in the same way.
 
 * The [sapling implementation](../src/VanillaTrees/Block/TreeSapling.php) uses approximate random-tick rates. It does not establish normal-speed Bedrock timing. The [timing fit](../tests/bds/growth-timing-fit.json) documents its assumptions.
 * The [selector](../src/VanillaTrees/Growth/SaplingFeatureSelector.php) selects the large spruce generator without a separate pine draw for planted 2×2 groups. Verify the Bedrock selection frequency before changing it. Java's equal-weight choice is a useful comparison case.

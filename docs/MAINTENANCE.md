@@ -9,7 +9,7 @@ Collect the plugin commit or PHAR hash, Axolotl-PM and PHP versions, BDS version
 | Sapling never grows | `TreeSapling`, `TreeGrower`, `TreeGrowthRules`, random ticks, light and 2×2 grouping. |
 | Wrong height or branch shape | `SaplingFeatureSelector`, the relevant `Generation/Feature` class and the random draw order. |
 | Wrong canopy or decorations | Feature code, `Generation/Shape`, model resources and decoration settings. |
-| Leaves disappear before the wood is removed | Check `tree-leaves.sqlite3`, world folder names, whether the tree was recorded, and `TreeLeafController` decay and chunk-load handling. |
+| Leaves disappear before the wood is removed | Check whether leaves are face-connected to wood, whether chunks were loaded and whether the search or queue reached its limit. Inspect `TreeLeafController`. |
 | Tree partly missing near a boundary | `NativeTreeGenerator::placeShape()`, loaded chunks, world bounds and replaceability. |
 | Seeded world placement differs | Caller feature order, seed and salt, `FeatureSeeds`, offsets, biome rules and terrain. |
 | Unknown block or startup failure | `Main` registration, class map, resource schema, server API and PHAR contents. |
@@ -72,9 +72,9 @@ Track unresolved behavior differences in [Known limitations](LIMITATIONS.md) and
 
 ## Leaf support checks
 
-Run `php tests/leaf-support.php` with SQLite enabled. For a live check, build the [leaf probe](../tests/leaf-probe/build.php) to a new PHAR and load it alongside VanillaTrees on a disposable Axolotl-PM world. It modifies blocks and shuts down the server. Collect `leaf-probe-results.json` and record the probe source and PHAR hashes.
+Run `php tests/leaf-support.php`. For a live check, build the [leaf probe](../tests/leaf-probe/build.php) to a new PHAR and load it alongside VanillaTrees on a disposable Axolotl-PM world. It modifies blocks and shuts down the server. Collect `leaf-probe-results.json` and record the probe source and PHAR hashes.
 
-Back up the world and the plugin data directory together with the server stopped. SQLite may use WAL files while the server runs. Renaming a world changes its ownership key, so preserve the folder name when restoring a backup. Removing the database discards ownership records and leaves revert to normal server decay behavior.
+The current version does not read or write `tree-leaves.sqlite3`. When upgrading from 2.3.0, stop the server and back up the world and plugin data together. Keep the old database and matching PHAR for rollback. Old ownership records are not imported, so disconnected leaves can behave differently after upgrading.
 
 ## Chunk block display checks
 
