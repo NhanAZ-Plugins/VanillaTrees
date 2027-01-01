@@ -1,0 +1,9 @@
+{
+  "world_seed": "723498102469337255",
+  "chunks": 432,
+  "counts": {
+    "savanna": 34,
+    "savanna_plateau": 4
+  },
+  "scope": "Isolated components with inferred anchors and leaf assignment. Biome is read at the anchor."
+}

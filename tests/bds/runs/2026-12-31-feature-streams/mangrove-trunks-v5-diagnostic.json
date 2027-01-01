@@ -1,0 +1,238 @@
+{
+  "method": "Compare central trunk height and off-center log counts, conditional on form. PHP samples use the production mangrove generator on flat ground with sequential seeds. This is a wood diagnostic and does not replace full-tree geometry scores.",
+  "bds": {
+    "natural": {
+      "tall": {
+        "samples": 31,
+        "lifts": {
+          "5": 11,
+          "6": 10,
+          "7": 10
+        },
+        "mean_height": 8.0323,
+        "mean_branch_logs": 8.9032,
+        "by_height": {
+          "4": {
+            "samples": 4,
+            "mean_branch_logs": 3.5
+          },
+          "5": {
+            "samples": 3,
+            "mean_branch_logs": 5.3333
+          },
+          "6": {
+            "samples": 5,
+            "mean_branch_logs": 6.8
+          },
+          "7": {
+            "samples": 1,
+            "mean_branch_logs": 10
+          },
+          "8": {
+            "samples": 4,
+            "mean_branch_logs": 9.75
+          },
+          "9": {
+            "samples": 5,
+            "mean_branch_logs": 6
+          },
+          "10": {
+            "samples": 2,
+            "mean_branch_logs": 13
+          },
+          "11": {
+            "samples": 4,
+            "mean_branch_logs": 11.75
+          },
+          "12": {
+            "samples": 1,
+            "mean_branch_logs": 21
+          },
+          "14": {
+            "samples": 2,
+            "mean_branch_logs": 19.5
+          }
+        }
+      },
+      "regular": {
+        "samples": 1,
+        "lifts": {
+          "2": 1
+        },
+        "mean_height": 6,
+        "mean_branch_logs": 6,
+        "by_height": {
+          "6": {
+            "samples": 1,
+            "mean_branch_logs": 6
+          }
+        }
+      }
+    },
+    "meal": {
+      "tall": {
+        "samples": 29,
+        "lifts": {
+          "5": 14,
+          "6": 11,
+          "7": 4
+        },
+        "mean_height": 8.7586,
+        "mean_branch_logs": 9.7241,
+        "by_height": {
+          "5": {
+            "samples": 6,
+            "mean_branch_logs": 4.8333
+          },
+          "6": {
+            "samples": 5,
+            "mean_branch_logs": 5.2
+          },
+          "7": {
+            "samples": 1,
+            "mean_branch_logs": 2
+          },
+          "8": {
+            "samples": 2,
+            "mean_branch_logs": 9
+          },
+          "9": {
+            "samples": 4,
+            "mean_branch_logs": 8
+          },
+          "10": {
+            "samples": 1,
+            "mean_branch_logs": 10
+          },
+          "11": {
+            "samples": 1,
+            "mean_branch_logs": 10
+          },
+          "12": {
+            "samples": 4,
+            "mean_branch_logs": 14.75
+          },
+          "13": {
+            "samples": 4,
+            "mean_branch_logs": 17
+          },
+          "14": {
+            "samples": 1,
+            "mean_branch_logs": 28
+          }
+        }
+      },
+      "regular": {
+        "samples": 3,
+        "lifts": {
+          "1": 1,
+          "2": 1,
+          "3": 1
+        },
+        "mean_height": 6,
+        "mean_branch_logs": 5,
+        "by_height": {
+          "6": {
+            "samples": 3,
+            "mean_branch_logs": 5
+          }
+        }
+      }
+    }
+  },
+  "generated": {
+    "tall": {
+      "samples": 2158,
+      "lifts": {
+        "5": 781,
+        "6": 795,
+        "7": 582
+      },
+      "mean_height": 8.9296,
+      "mean_branch_logs": 9.7359,
+      "by_height": {
+        "4": {
+          "samples": 108,
+          "mean_branch_logs": 2.75
+        },
+        "5": {
+          "samples": 232,
+          "mean_branch_logs": 4.4181
+        },
+        "6": {
+          "samples": 230,
+          "mean_branch_logs": 6.5826
+        },
+        "7": {
+          "samples": 199,
+          "mean_branch_logs": 7.5427
+        },
+        "8": {
+          "samples": 221,
+          "mean_branch_logs": 8.8371
+        },
+        "9": {
+          "samples": 224,
+          "mean_branch_logs": 9.7991
+        },
+        "10": {
+          "samples": 225,
+          "mean_branch_logs": 11.2089
+        },
+        "11": {
+          "samples": 183,
+          "mean_branch_logs": 12.5738
+        },
+        "12": {
+          "samples": 213,
+          "mean_branch_logs": 13.6995
+        },
+        "13": {
+          "samples": 220,
+          "mean_branch_logs": 14.8091
+        },
+        "14": {
+          "samples": 103,
+          "mean_branch_logs": 14.8155
+        }
+      }
+    },
+    "regular": {
+      "samples": 472,
+      "lifts": {
+        "1": 155,
+        "2": 151,
+        "3": 166
+      },
+      "mean_height": 4.6144,
+      "mean_branch_logs": 2.5106,
+      "by_height": {
+        "2": {
+          "samples": 37,
+          "mean_branch_logs": 0.3514
+        },
+        "3": {
+          "samples": 94,
+          "mean_branch_logs": 1.2872
+        },
+        "4": {
+          "samples": 97,
+          "mean_branch_logs": 2.1134
+        },
+        "5": {
+          "samples": 92,
+          "mean_branch_logs": 3.2826
+        },
+        "6": {
+          "samples": 90,
+          "mean_branch_logs": 3.3778
+        },
+        "7": {
+          "samples": 62,
+          "mean_branch_logs": 3.871
+        }
+      }
+    }
+  },
+  "generated_failed": 370
+}

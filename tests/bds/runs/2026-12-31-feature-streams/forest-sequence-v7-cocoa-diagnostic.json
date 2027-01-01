@@ -1,0 +1,5813 @@
+{
+  "world_seed": "-692763804518290177",
+  "scope": "Post hoc diagnostic on all selected centers. Open-ground stream; a match requires all predicted wood and all but at most two predicted leaves at the same positions. Foreign leaves allowed as possible occlusion: True. Second matches are conditional on the first. Extra blocks and vines are not scored. Cocoa stream resolved: True. Fallen trees and beehives are unresolved. Neighboring trees can contribute hits. This is not full-tree equality or a measure of overall parity.",
+  "counts": {
+    "birch_forest": {
+      "centers": 24,
+      "matching_1": 17,
+      "matching_2": 14,
+      "second_feature_birch": 14
+    },
+    "flower_forest": {
+      "centers": 24,
+      "matching_1": 14,
+      "matching_2": 12,
+      "second_feature_oak": 9,
+      "second_feature_fancy_oak": 1,
+      "second_feature_birch": 2,
+      "unresolved_1": 1
+    },
+    "forest": {
+      "centers": 24,
+      "matching_1": 20,
+      "matching_2": 12,
+      "second_feature_birch": 2,
+      "second_feature_oak": 9,
+      "second_feature_fancy_oak": 1
+    },
+    "jungle": {
+      "centers": 24,
+      "matching_1": 14,
+      "matching_2": 4,
+      "second_feature_jungle_bush": 1,
+      "second_feature_mega_jungle": 2,
+      "second_feature_jungle": 1
+    },
+    "taiga": {
+      "centers": 24,
+      "matching_1": 17,
+      "matching_2": 12,
+      "second_feature_pine": 6,
+      "second_feature_spruce": 6
+    }
+  },
+  "details": [
+    {
+      "chunk": [
+        -260,
+        -470
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -4147,
+            -7511
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              53,
+              55
+            ],
+            "foreign_leaf": 2,
+            "leaf_misses": {
+              "birch_leaves": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -4150,
+            -7517
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              50,
+              53
+            ],
+            "foreign_leaf": 3,
+            "leaf_misses": {
+              "oak_leaves": 3
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        20,
+        -770
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            332,
+            -12312
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              0,
+              6
+            ],
+            "leaf": [
+              0,
+              58
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 58
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1190,
+        -520
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -19033,
+            -8311
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              53,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -19028,
+            -8308
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              52,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1210,
+        290
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            19366,
+            4653
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              54,
+              58
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 4
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        460,
+        1290
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            7369,
+            20648
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              52,
+              55
+            ],
+            "foreign_leaf": 3,
+            "leaf_misses": {
+              "birch_leaves": 3
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            7373,
+            20652
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              44,
+              54
+            ],
+            "foreign_leaf": 10,
+            "leaf_misses": {
+              "birch_leaves": 10
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -550,
+        -720
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -8795,
+            -11507
+          ],
+          "feature": "fancy_oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              77,
+              118
+            ],
+            "foreign_leaf": 37,
+            "leaf_misses": {
+              "birch_leaves": 37,
+              "birch_log": 4
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        830,
+        -870
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            13292,
+            -13909
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              0,
+              7
+            ],
+            "leaf": [
+              13,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 40
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1280,
+        -70
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            20489,
+            -1119
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              57,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            20485,
+            -1108
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              56,
+              56
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        860,
+        -760
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            13770,
+            -12157
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              47,
+              57
+            ],
+            "foreign_leaf": 10,
+            "leaf_misses": {
+              "oak_leaves": 10
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            13767,
+            -12148
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              52,
+              54
+            ],
+            "foreign_leaf": 2,
+            "leaf_misses": {
+              "oak_leaves": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1240,
+        1400
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -19829,
+            22403
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              51,
+              54
+            ],
+            "foreign_leaf": 1,
+            "leaf_misses": {
+              "oak_log": 2,
+              "birch_leaves": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -19833,
+            22403
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -60,
+        1010
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -955,
+            16161
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              52,
+              52
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -959,
+            16168
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              54,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 1
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -60,
+        -1480
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -957,
+            -23677
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              52,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -952,
+            -23672
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              57,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1420,
+        -720
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -22709,
+            -11517
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              51,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -22715,
+            -11513
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              0,
+              5
+            ],
+            "leaf": [
+              2,
+              56
+            ],
+            "foreign_leaf": 1,
+            "leaf_misses": {
+              "no_exported_tree_block": 53,
+              "birch_leaves": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        330,
+        -1240
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            5290,
+            -19832
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              52,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 1
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            5283,
+            -19828
+          ],
+          "feature": "fancy_oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              75,
+              75
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -330,
+        -1330
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -5278,
+            -21277
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              9,
+              9
+            ],
+            "leaf": [
+              30,
+              30
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -5275,
+            -21268
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              11,
+              11
+            ],
+            "leaf": [
+              10,
+              10
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -340,
+        -1040
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -5429,
+            -16632
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              56,
+              56
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -5427,
+            -16628
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              53,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -250,
+        0
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -3993,
+            2
+          ],
+          "feature": "fancy_oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              48,
+              49
+            ],
+            "foreign_leaf": 1,
+            "leaf_misses": {
+              "jungle_leaves": 1
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -3993,
+            13
+          ],
+          "feature": "jungle",
+          "score": {
+            "wood": [
+              0,
+              7
+            ],
+            "leaf": [
+              0,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 57
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -460,
+        -1080
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -7356,
+            -17270
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -7358,
+            -17279
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              48,
+              55
+            ],
+            "foreign_leaf": 7,
+            "leaf_misses": {
+              "birch_leaves": 7
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        60,
+        1340
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            966,
+            21446
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -300,
+        700
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -4786,
+            11210
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              0,
+              4
+            ],
+            "leaf": [
+              0,
+              9
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 9
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        700,
+        830
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            11211,
+            13282
+          ],
+          "feature": "fancy_oak",
+          "score": {
+            "wood": [
+              35,
+              35
+            ],
+            "leaf": [
+              469,
+              472
+            ],
+            "foreign_leaf": 3,
+            "leaf_misses": {
+              "birch_leaves": 3
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            11205,
+            13291
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              0,
+              7
+            ],
+            "leaf": [
+              0,
+              57
+            ],
+            "foreign_leaf": 38,
+            "leaf_misses": {
+              "oak_leaves": 38,
+              "no_exported_tree_block": 19
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        910,
+        -160
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            14572,
+            -2546
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              47,
+              51
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 4
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        170,
+        -780
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            2728,
+            -12478
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              53,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            2731,
+            -12477
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              56,
+              56
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1380,
+        500
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -22068,
+            8011
+          ],
+          "feature": "fancy_oak",
+          "score": {
+            "wood": [
+              0,
+              7
+            ],
+            "leaf": [
+              0,
+              125
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 125
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        960,
+        -650
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            15369,
+            -10396
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              8,
+              8
+            ],
+            "leaf": [
+              159,
+              167
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "spruce_log": 3,
+              "no_exported_tree_block": 5
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1300,
+        1220
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -20794,
+            19534
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              53,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -20795,
+            19534
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              0,
+              6
+            ],
+            "leaf": [
+              31,
+              56
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 22,
+              "oak_log": 3
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1240,
+        -810
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -19838,
+            -12947
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -19837,
+            -12947
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              0,
+              6
+            ],
+            "leaf": [
+              0,
+              56
+            ],
+            "foreign_leaf": 36,
+            "leaf_misses": {
+              "birch_leaves": 36,
+              "birch_log": 3,
+              "no_exported_tree_block": 17
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -590,
+        700
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -9429,
+            11208
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              1,
+              1
+            ],
+            "leaf": [
+              30,
+              31
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "jungle_log": 1
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -9439,
+            11208
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              1,
+              1
+            ],
+            "leaf": [
+              25,
+              28
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "jungle_log": 2,
+              "oak_log": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -250,
+        -730
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -3986,
+            -11671
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              52,
+              52
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -3996,
+            -11676
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              0,
+              7
+            ],
+            "leaf": [
+              0,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 54
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        610,
+        -240
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            9768,
+            -3830
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              48,
+              54
+            ],
+            "foreign_leaf": 6,
+            "leaf_misses": {
+              "birch_leaves": 6
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            9774,
+            -3831
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              0,
+              5
+            ],
+            "leaf": [
+              0,
+              54
+            ],
+            "foreign_leaf": 4,
+            "leaf_misses": {
+              "no_exported_tree_block": 49,
+              "birch_log": 1,
+              "birch_leaves": 4
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1160,
+        1490
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -18554,
+            23854
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              58,
+              58
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -18555,
+            23850
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -820,
+        890
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -13109,
+            14244
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              56,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 1
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -13115,
+            14245
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              48,
+              56
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 8
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1310,
+        440
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            20965,
+            7054
+          ],
+          "feature": "fancy_oak",
+          "score": {
+            "wood": [
+              22,
+              22
+            ],
+            "leaf": [
+              398,
+              398
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            20963,
+            7043
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              0,
+              4
+            ],
+            "leaf": [
+              1,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 54
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1440,
+        900
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -23033,
+            14411
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              11,
+              11
+            ],
+            "leaf": [
+              90,
+              90
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -23033,
+            14413
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              0,
+              6
+            ],
+            "leaf": [
+              1,
+              34
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 32,
+              "spruce_log": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1390,
+        -1100
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            22252,
+            -17592
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              56,
+              56
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            22254,
+            -17597
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              42,
+              56
+            ],
+            "foreign_leaf": 14,
+            "leaf_misses": {
+              "birch_leaves": 14
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -190,
+        1300
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -3039,
+            20811
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              79,
+              79
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -3027,
+            20806
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -870,
+        110
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -13906,
+            1765
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              0,
+              6
+            ],
+            "leaf": [
+              0,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 55
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -880,
+        1350
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -14079,
+            21603
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              90,
+              90
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -14067,
+            21603
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              8,
+              8
+            ],
+            "leaf": [
+              83,
+              83
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        950,
+        10
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            15214,
+            173
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            15214,
+            172
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              0,
+              9
+            ],
+            "leaf": [
+              5,
+              50
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 44,
+              "spruce_log": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -860,
+        290
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -13756,
+            4644
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              56,
+              58
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "spruce_log": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -13755,
+            4649
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              102,
+              103
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "spruce_log": 1
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        730,
+        1410
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            11682,
+            22564
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              1,
+              1
+            ],
+            "leaf": [
+              29,
+              30
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 1
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            11694,
+            22574
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              1,
+              1
+            ],
+            "leaf": [
+              32,
+              32
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1140,
+        -820
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -18236,
+            -13112
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              57,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -18229,
+            -13116
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              55,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        100,
+        570
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            1607,
+            9121
+          ],
+          "feature": "jungle",
+          "score": {
+            "wood": [
+              8,
+              8
+            ],
+            "leaf": [
+              20,
+              53
+            ],
+            "foreign_leaf": 30,
+            "leaf_misses": {
+              "oak_leaves": 30,
+              "oak_log": 3
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        440,
+        -290
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            7041,
+            -4634
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              55,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            7043,
+            -4628
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              57,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        970,
+        -1060
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            15524,
+            -16958
+          ],
+          "feature": "jungle",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              17,
+              52
+            ],
+            "foreign_leaf": 34,
+            "leaf_misses": {
+              "oak_leaves": 34,
+              "oak_log": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            15533,
+            -16956
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              1,
+              1
+            ],
+            "leaf": [
+              18,
+              27
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 8,
+              "jungle_log": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        40,
+        310
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            647,
+            4970
+          ],
+          "feature": "jungle",
+          "score": {
+            "wood": [
+              10,
+              10
+            ],
+            "leaf": [
+              34,
+              55
+            ],
+            "foreign_leaf": 20,
+            "leaf_misses": {
+              "oak_leaves": 20,
+              "oak_log": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            641,
+            4972
+          ],
+          "feature": "mega_jungle",
+          "score": {
+            "wood": [
+              57,
+              57
+            ],
+            "leaf": [
+              250,
+              255
+            ],
+            "foreign_leaf": 5,
+            "leaf_misses": {
+              "oak_leaves": 5
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        70,
+        1040
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            1121,
+            16641
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              9,
+              9
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            1125,
+            16654
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              11,
+              11
+            ],
+            "leaf": [
+              90,
+              90
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1240,
+        650
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -19832,
+            10403
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              0,
+              9
+            ],
+            "leaf": [
+              0,
+              101
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 101
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1290,
+        -920
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -20636,
+            -14711
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              49,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 4,
+              "oak_log": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1470,
+        -1290
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -23512,
+            -20633
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              53,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -23508,
+            -20636
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              30,
+              30
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -820,
+        680
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -13106,
+            10889
+          ],
+          "feature": "jungle",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              31,
+              53
+            ],
+            "foreign_leaf": 22,
+            "leaf_misses": {
+              "oak_leaves": 22
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -13119,
+            10886
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              1,
+              1
+            ],
+            "leaf": [
+              23,
+              28
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 2,
+              "no_exported_tree_block": 3
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        640,
+        1260
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            10249,
+            20168
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              52,
+              52
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            10245,
+            20166
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              56,
+              56
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        940,
+        -290
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            15047,
+            -4637
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              0,
+              1
+            ],
+            "leaf": [
+              0,
+              30
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 30
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -800,
+        -90
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -12799,
+            -1433
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              8,
+              8
+            ],
+            "leaf": [
+              89,
+              90
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "spruce_log": 1
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -12792,
+            -1437
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              95,
+              98
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 2,
+              "spruce_log": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -180,
+        630
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -2877,
+            10089
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              51,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "spruce_log": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -2872,
+            10082
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              9,
+              9
+            ],
+            "leaf": [
+              171,
+              171
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        950,
+        -480
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            15208,
+            -7674
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              11,
+              11
+            ],
+            "leaf": [
+              30,
+              30
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            15213,
+            -7676
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              96,
+              99
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "spruce_log": 3
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -480,
+        -1110
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -7678,
+            -17755
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              8,
+              8
+            ],
+            "leaf": [
+              30,
+              30
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -7675,
+            -17757
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        30,
+        -770
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            489,
+            -12319
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              0,
+              6
+            ],
+            "leaf": [
+              0,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 54
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -80,
+        -1330
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -1274,
+            -21274
+          ],
+          "feature": "jungle",
+          "score": {
+            "wood": [
+              10,
+              10
+            ],
+            "leaf": [
+              37,
+              51
+            ],
+            "foreign_leaf": 14,
+            "leaf_misses": {
+              "oak_leaves": 14
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -1272,
+            -21266
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              0,
+              1
+            ],
+            "leaf": [
+              5,
+              31
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 21,
+              "vine": 3,
+              "oak_log": 2
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -860,
+        590
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -13749,
+            9444
+          ],
+          "feature": "mega_jungle",
+          "score": {
+            "wood": [
+              105,
+              105
+            ],
+            "leaf": [
+              316,
+              316
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -13750,
+            9442
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              0,
+              1
+            ],
+            "leaf": [
+              5,
+              30
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 22,
+              "jungle_log": 2,
+              "vine": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -440,
+        -640
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -7029,
+            -10231
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              47,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 8
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -720,
+        -1270
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -11511,
+            -20315
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -11511,
+            -20309
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              55,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        490,
+        1380
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            7850,
+            22082
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              56,
+              56
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            7843,
+            22094
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              52,
+              52
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -640,
+        240
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -10236,
+            3848
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              0,
+              5
+            ],
+            "leaf": [
+              0,
+              29
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 29
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        490,
+        370
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            7846,
+            5921
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              1,
+              1
+            ],
+            "leaf": [
+              24,
+              27
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 3
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1390,
+        830
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            22243,
+            13288
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              53,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            22243,
+            13289
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              0,
+              8
+            ],
+            "leaf": [
+              35,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 14,
+              "spruce_log": 4
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -820,
+        -520
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -13107,
+            -8311
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              8,
+              8
+            ],
+            "leaf": [
+              110,
+              123
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 13
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        490,
+        390
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            7843,
+            6245
+          ],
+          "feature": "fancy_oak",
+          "score": {
+            "wood": [
+              14,
+              14
+            ],
+            "leaf": [
+              197,
+              235
+            ],
+            "foreign_leaf": 20,
+            "leaf_misses": {
+              "no_exported_tree_block": 18,
+              "jungle_leaves": 20
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1480,
+        1490
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -23666,
+            23841
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              1,
+              1
+            ],
+            "leaf": [
+              32,
+              32
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -23668,
+            23846
+          ],
+          "feature": "jungle",
+          "score": {
+            "wood": [
+              10,
+              10
+            ],
+            "leaf": [
+              33,
+              52
+            ],
+            "foreign_leaf": 19,
+            "leaf_misses": {
+              "oak_leaves": 19
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        770,
+        500
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            12322,
+            8003
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              49,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 4
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        840,
+        980
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            13448,
+            15694
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              58,
+              58
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            13443,
+            15692
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              9,
+              9
+            ],
+            "leaf": [
+              90,
+              90
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -240,
+        -1310
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -3828,
+            -20949
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              33,
+              33
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -3837,
+            -20953
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              99,
+              99
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        780,
+        300
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            12491,
+            4810
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              0,
+              5
+            ],
+            "leaf": [
+              0,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 54
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -940,
+        910
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -15039,
+            14566
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              0,
+              6
+            ],
+            "leaf": [
+              0,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 54
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -950,
+        840
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -15199,
+            13443
+          ],
+          "feature": "spruce",
+          "score": {
+            "wood": [
+              0,
+              6
+            ],
+            "leaf": [
+              2,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 50,
+              "spruce_log": 2
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1210,
+        -1480
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            19369,
+            -23677
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              8,
+              8
+            ],
+            "leaf": [
+              90,
+              90
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            19370,
+            -23671
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              90,
+              90
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        560,
+        730
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            8961,
+            11692
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              8,
+              8
+            ],
+            "leaf": [
+              30,
+              30
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            8966,
+            11688
+          ],
+          "feature": "pine",
+          "score": {
+            "wood": [
+              10,
+              10
+            ],
+            "leaf": [
+              30,
+              30
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -830,
+        660
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -13278,
+            10565
+          ],
+          "feature": "mega_jungle",
+          "score": {
+            "wood": [
+              43,
+              43
+            ],
+            "leaf": [
+              111,
+              222
+            ],
+            "foreign_leaf": 107,
+            "leaf_misses": {
+              "oak_leaves": 107,
+              "oak_log": 4
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        490,
+        520
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            7846,
+            8325
+          ],
+          "feature": "mega_jungle",
+          "score": {
+            "wood": [
+              60,
+              60
+            ],
+            "leaf": [
+              190,
+              228
+            ],
+            "foreign_leaf": 35,
+            "leaf_misses": {
+              "jungle_log": 3,
+              "oak_leaves": 35
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -480,
+        -560
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -7679,
+            -8955
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              1,
+              1
+            ],
+            "leaf": [
+              27,
+              29
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -7668,
+            -8950
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              0,
+              1
+            ],
+            "leaf": [
+              0,
+              28
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 28
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1300,
+        -810
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -20794,
+            -12953
+          ],
+          "feature": "fancy_oak",
+          "score": {
+            "wood": [
+              30,
+              30
+            ],
+            "leaf": [
+              377,
+              384
+            ],
+            "foreign_leaf": 3,
+            "leaf_misses": {
+              "oak_log": 2,
+              "jungle_leaves": 3,
+              "jungle_log": 2
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -740,
+        -270
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -11832,
+            -4307
+          ],
+          "feature": "mega_jungle",
+          "score": {
+            "wood": [
+              57,
+              57
+            ],
+            "leaf": [
+              214,
+              255
+            ],
+            "foreign_leaf": 39,
+            "leaf_misses": {
+              "oak_leaves": 39,
+              "oak_log": 2
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -11837,
+            -4313
+          ],
+          "feature": "mega_jungle",
+          "score": {
+            "wood": [
+              87,
+              87
+            ],
+            "leaf": [
+              243,
+              244
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "vine": 1
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -430,
+        -610
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -6879,
+            -9756
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              0,
+              1
+            ],
+            "leaf": [
+              0,
+              29
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 28,
+              "vine": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1210,
+        -500
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -19346,
+            -7995
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              57,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -19357,
+            -7990
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              0,
+              7
+            ],
+            "leaf": [
+              9,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 44,
+              "birch_log": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -730,
+        800
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -11670,
+            12804
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              55,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -11673,
+            12812
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              52,
+              52
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -800,
+        -1270
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -12798,
+            -20315
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              50,
+              52
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -12793,
+            -20313
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              53,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        750,
+        -1210
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            12003,
+            -19351
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              53,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "birch_log": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            12004,
+            -19354
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              0,
+              5
+            ],
+            "leaf": [
+              23,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 34
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -560,
+        -480
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -8952,
+            -7671
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              55,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -8952,
+            -7667
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              52,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "birch_log": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -890,
+        -910
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -14229,
+            -14549
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -14238,
+            -14554
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              57,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1260,
+        1100
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -20156,
+            17601
+          ],
+          "feature": "jungle",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -20156,
+            17610
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              1,
+              1
+            ],
+            "leaf": [
+              23,
+              27
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 3,
+              "oak_log": 1
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1220,
+        1050
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -19519,
+            16807
+          ],
+          "feature": "jungle",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              25,
+              54
+            ],
+            "foreign_leaf": 26,
+            "leaf_misses": {
+              "oak_leaves": 26,
+              "oak_log": 3
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -380,
+        1230
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -6075,
+            19694
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              0,
+              4
+            ],
+            "leaf": [
+              0,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 53
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -240,
+        680
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -3828,
+            10890
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              56,
+              58
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -3827,
+            10889
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              0,
+              6
+            ],
+            "leaf": [
+              31,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 23,
+              "oak_log": 3
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1270,
+        -820
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -20308,
+            -13113
+          ],
+          "feature": "mega_jungle",
+          "score": {
+            "wood": [
+              60,
+              60
+            ],
+            "leaf": [
+              228,
+              228
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -20311,
+            -13116
+          ],
+          "feature": "jungle",
+          "score": {
+            "wood": [
+              8,
+              8
+            ],
+            "leaf": [
+              13,
+              53
+            ],
+            "foreign_leaf": 31,
+            "leaf_misses": {
+              "oak_leaves": 31,
+              "oak_log": 9
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1330,
+        1470
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            21283,
+            23524
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              1,
+              1
+            ],
+            "leaf": [
+              25,
+              30
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 1,
+              "no_exported_tree_block": 4
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1290,
+        1100
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -20635,
+            17611
+          ],
+          "feature": "jungle_bush",
+          "score": {
+            "wood": [
+              1,
+              1
+            ],
+            "leaf": [
+              29,
+              30
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 1
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -20637,
+            17605
+          ],
+          "feature": "fancy_oak",
+          "score": {
+            "wood": [
+              17,
+              17
+            ],
+            "leaf": [
+              254,
+              281
+            ],
+            "foreign_leaf": 9,
+            "leaf_misses": {
+              "oak_log": 18,
+              "jungle_leaves": 9
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -460,
+        -330
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -7346,
+            -5269
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              0,
+              7
+            ],
+            "leaf": [
+              0,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 53
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -680,
+        -1280
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -10875,
+            -20477
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              54,
+              56
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "birch_log": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -10870,
+            -20472
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              58,
+              58
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -650,
+        510
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -10399,
+            8166
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -10393,
+            8170
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1460,
+        610
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            23371,
+            9761
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              57,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            23367,
+            9768
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              53,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1450,
+        930
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            23206,
+            14885
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              55,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            23203,
+            14889
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              56,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "birch_log": 1
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -570,
+        -190
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -9119,
+            -3028
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              57,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -9107,
+            -3032
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              58,
+              58
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1440,
+        970
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -23036,
+            15533
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              0,
+              5
+            ],
+            "leaf": [
+              0,
+              56
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 56
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        670,
+        970
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            10727,
+            15521
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              0,
+              7
+            ],
+            "leaf": [
+              6,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 48
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1250,
+        -890
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -19994,
+            -14235
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              53,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -19999,
+            -14228
+          ],
+          "feature": "fancy_oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              75,
+              75
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        420,
+        850
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            6725,
+            13613
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              49,
+              56
+            ],
+            "foreign_leaf": 7,
+            "leaf_misses": {
+              "birch_leaves": 7
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            6722,
+            13613
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              55,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        50,
+        140
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            814,
+            2248
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              53,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            806,
+            2241
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              7,
+              7
+            ],
+            "leaf": [
+              53,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        770,
+        -380
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            12330,
+            -6077
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              0,
+              6
+            ],
+            "leaf": [
+              4,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 49
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1240,
+        180
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            19843,
+            2883
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              57,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            19843,
+            2889
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              0,
+              5
+            ],
+            "leaf": [
+              0,
+              54
+            ],
+            "foreign_leaf": 6,
+            "leaf_misses": {
+              "no_exported_tree_block": 46,
+              "birch_log": 2,
+              "birch_leaves": 6
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1230,
+        -880
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -19673,
+            -14077
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              53,
+              53
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -19677,
+            -14067
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              55,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        60,
+        1410
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            973,
+            22567
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              56,
+              56
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            963,
+            22573
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1150,
+        -1500
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            18409,
+            -23986
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              0,
+              4
+            ],
+            "leaf": [
+              7,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 48
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1400,
+        860
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -22394,
+            13774
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              4,
+              4
+            ],
+            "leaf": [
+              46,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 9
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -530,
+        -1120
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -8467,
+            -17907
+          ],
+          "feature": "fancy_oak",
+          "score": {
+            "wood": [
+              37,
+              37
+            ],
+            "leaf": [
+              424,
+              424
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -8469,
+            -17914
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              58,
+              58
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1380,
+        -450
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -22069,
+            -7197
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              56,
+              56
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -22079,
+            -7190
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              55,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "oak_log": 2
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1010,
+        -1230
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            16166,
+            -19672
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              1,
+              5
+            ],
+            "leaf": [
+              0,
+              51
+            ],
+            "foreign_leaf": 11,
+            "leaf_misses": {
+              "no_exported_tree_block": 40,
+              "oak_leaves": 11
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": true
+        }
+      ]
+    },
+    {
+      "chunk": [
+        850,
+        320
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            13610,
+            5127
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              51,
+              57
+            ],
+            "foreign_leaf": 6,
+            "leaf_misses": {
+              "birch_leaves": 6
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            13610,
+            5132
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              54,
+              54
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1250,
+        -1260
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            20005,
+            -20155
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              0,
+              5
+            ],
+            "leaf": [
+              0,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {
+              "no_exported_tree_block": 55
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": false
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -490,
+        970
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -7833,
+            15523
+          ],
+          "feature": "birch",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              57,
+              58
+            ],
+            "foreign_leaf": 1,
+            "leaf_misses": {
+              "oak_leaves": 1
+            },
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            -7833,
+            15528
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              6,
+              6
+            ],
+            "leaf": [
+              54,
+              58
+            ],
+            "foreign_leaf": 4,
+            "leaf_misses": {
+              "birch_leaves": 4
+            },
+            "matches": false,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        130,
+        860
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            2090,
+            13769
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              57,
+              57
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        },
+        {
+          "position": [
+            2089,
+            13761
+          ],
+          "feature": "oak",
+          "score": {
+            "wood": [
+              5,
+              5
+            ],
+            "leaf": [
+              55,
+              55
+            ],
+            "foreign_leaf": 0,
+            "leaf_misses": {},
+            "matches": true,
+            "matches_with_foreign_leaves": true
+          },
+          "uncertain": false
+        }
+      ]
+    }
+  ]
+}

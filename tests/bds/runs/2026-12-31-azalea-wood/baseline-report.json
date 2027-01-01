@@ -1,0 +1,43 @@
+{
+  "method": "Mean nearest Jaccard over independent BDS samples and actual plugin transactions, allowing 8 horizontal symmetries. Geometry merges leaf varieties; full retains block kind, wood retains logs and roots. Log axes are compared. Samples are not seed/position paired. Nearest scores depend on candidate count and do not establish vanilla parity.",
+  "results": {
+    "azalea:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "geometry": {
+        "mean": 0.6628,
+        "p05": 0.6196,
+        "exact": 0
+      },
+      "full": {
+        "mean": 0.4361,
+        "p05": 0.3846,
+        "exact": 0
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128
+      }
+    },
+    "flowering_azalea:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "geometry": {
+        "mean": 0.6527,
+        "p05": 0.6119,
+        "exact": 0
+      },
+      "full": {
+        "mean": 0.4313,
+        "p05": 0.3832,
+        "exact": 0
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128
+      }
+    }
+  }
+}

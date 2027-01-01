@@ -1,0 +1,393 @@
+{
+    "acacia\/1\/meal": {
+        "samples": 8,
+        "exact": 5,
+        "exactLogs": 5,
+        "nearestFeatures": {
+            "savanna_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.9063,
+        "meanNearestLogJaccard": 0.9363,
+        "meanLogs": 9.38,
+        "meanLeaves": 78.25,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 8.52,
+        "helixMeanLeaves": 75.74,
+        "helixMeanRoots": 0
+    },
+    "acacia\/1\/natural": {
+        "samples": 8,
+        "exact": 2,
+        "exactLogs": 2,
+        "nearestFeatures": {
+            "savanna_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.8974,
+        "meanNearestLogJaccard": 0.9214,
+        "meanLogs": 8.63,
+        "meanLeaves": 77.88,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 8.52,
+        "helixMeanLeaves": 75.74,
+        "helixMeanRoots": 0
+    },
+    "azalea\/1\/meal": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 8,
+        "nearestFeatures": {
+            "azalea_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.6608,
+        "meanNearestLogJaccard": 1,
+        "meanLogs": 5.38,
+        "meanLeaves": 57.63,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 5.53,
+        "helixMeanLeaves": 58.31,
+        "helixMeanRoots": 0
+    },
+    "birch\/1\/meal": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 8,
+        "nearestFeatures": {
+            "birch_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.976,
+        "meanNearestLogJaccard": 1,
+        "meanLogs": 5.38,
+        "meanLeaves": 56.13,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 6.03,
+        "helixMeanLeaves": 55.04,
+        "helixMeanRoots": 0
+    },
+    "birch\/1\/natural": {
+        "samples": 8,
+        "exact": 2,
+        "exactLogs": 8,
+        "nearestFeatures": {
+            "birch_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.9858,
+        "meanNearestLogJaccard": 1,
+        "meanLogs": 6,
+        "meanLeaves": 54.88,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 6.03,
+        "helixMeanLeaves": 55.04,
+        "helixMeanRoots": 0
+    },
+    "cherry\/1\/meal": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 1,
+        "nearestFeatures": {
+            "cherry_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.8173,
+        "meanNearestLogJaccard": 0.8833,
+        "meanLogs": 14.13,
+        "meanLeaves": 224.38,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 16.43,
+        "helixMeanLeaves": 247.17,
+        "helixMeanRoots": 0
+    },
+    "cherry\/1\/natural": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 2,
+        "nearestFeatures": {
+            "cherry_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.8341,
+        "meanNearestLogJaccard": 0.8672,
+        "meanLogs": 15.38,
+        "meanLeaves": 235.25,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 16.43,
+        "helixMeanLeaves": 247.17,
+        "helixMeanRoots": 0
+    },
+    "dark_oak\/2\/meal": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 0,
+        "nearestFeatures": {
+            "roofed_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.9455,
+        "meanNearestLogJaccard": 0.927,
+        "meanLogs": 39.75,
+        "meanLeaves": 117.25,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 42.36,
+        "helixMeanLeaves": 118.31,
+        "helixMeanRoots": 0
+    },
+    "dark_oak\/2\/natural": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 0,
+        "nearestFeatures": {
+            "roofed_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.9353,
+        "meanNearestLogJaccard": 0.9105,
+        "meanLogs": 40.88,
+        "meanLeaves": 118.13,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 42.36,
+        "helixMeanLeaves": 118.31,
+        "helixMeanRoots": 0
+    },
+    "jungle\/1\/meal": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 8,
+        "nearestFeatures": {
+            "undecorated_jungle_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.9768,
+        "meanNearestLogJaccard": 1,
+        "meanLogs": 8.13,
+        "meanLeaves": 55.38,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 7.02,
+        "helixMeanLeaves": 55.04,
+        "helixMeanRoots": 0
+    },
+    "jungle\/1\/natural": {
+        "samples": 8,
+        "exact": 1,
+        "exactLogs": 8,
+        "nearestFeatures": {
+            "undecorated_jungle_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.9749,
+        "meanNearestLogJaccard": 1,
+        "meanLogs": 8,
+        "meanLeaves": 55.63,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 7.02,
+        "helixMeanLeaves": 55.04,
+        "helixMeanRoots": 0
+    },
+    "jungle\/2\/meal": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 0,
+        "nearestFeatures": {
+            "mega_jungle_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.7713,
+        "meanNearestLogJaccard": 0.8923,
+        "meanLogs": 97.13,
+        "meanLeaves": 293.13,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 88.06,
+        "helixMeanLeaves": 280.23,
+        "helixMeanRoots": 0
+    },
+    "jungle\/2\/natural": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 0,
+        "nearestFeatures": {
+            "mega_jungle_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.7952,
+        "meanNearestLogJaccard": 0.8945,
+        "meanLogs": 83.13,
+        "meanLeaves": 275.88,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 88.06,
+        "helixMeanLeaves": 280.23,
+        "helixMeanRoots": 0
+    },
+    "mangrove\/1\/meal": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 0,
+        "nearestFeatures": {
+            "random_mangrove_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.4578,
+        "meanNearestLogJaccard": 0.6224,
+        "meanLogs": 17.63,
+        "meanLeaves": 315.75,
+        "meanRoots": 34.38,
+        "helixSamples": 177,
+        "helixMeanLogs": 16.93,
+        "helixMeanLeaves": 296.98,
+        "helixMeanRoots": 36.04
+    },
+    "mangrove\/1\/natural": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 0,
+        "nearestFeatures": {
+            "random_mangrove_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.4495,
+        "meanNearestLogJaccard": 0.6517,
+        "meanLogs": 12.88,
+        "meanLeaves": 215.38,
+        "meanRoots": 39.13,
+        "helixSamples": 177,
+        "helixMeanLogs": 16.93,
+        "helixMeanLeaves": 296.98,
+        "helixMeanRoots": 36.04
+    },
+    "pale_oak\/2\/meal": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 0,
+        "nearestFeatures": {
+            "pale_oak_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.9394,
+        "meanNearestLogJaccard": 0.8896,
+        "meanLogs": 42.75,
+        "meanLeaves": 117.25,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 42.36,
+        "helixMeanLeaves": 118.31,
+        "helixMeanRoots": 0
+    },
+    "pale_oak\/2\/natural": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 1,
+        "nearestFeatures": {
+            "pale_oak_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.9249,
+        "meanNearestLogJaccard": 0.8941,
+        "meanLogs": 39.5,
+        "meanLeaves": 118.63,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 42.36,
+        "helixMeanLeaves": 118.31,
+        "helixMeanRoots": 0
+    },
+    "poplar\/1\/meal": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 7,
+        "nearestFeatures": {
+            "select_poplar_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.9267,
+        "meanNearestLogJaccard": 0.9952,
+        "meanLogs": 15.63,
+        "meanLeaves": 266.63,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 14.5,
+        "helixMeanLeaves": 242.17,
+        "helixMeanRoots": 0
+    },
+    "poplar\/1\/natural": {
+        "samples": 8,
+        "exact": 0,
+        "exactLogs": 5,
+        "nearestFeatures": {
+            "select_poplar_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.9306,
+        "meanNearestLogJaccard": 0.9774,
+        "meanLogs": 17.75,
+        "meanLeaves": 309,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 14.5,
+        "helixMeanLeaves": 242.17,
+        "helixMeanRoots": 0
+    },
+    "spruce\/1\/meal": {
+        "samples": 8,
+        "exact": 6,
+        "exactLogs": 8,
+        "nearestFeatures": {
+            "spruce_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.99,
+        "meanNearestLogJaccard": 1,
+        "meanLogs": 6.63,
+        "meanLeaves": 70,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 6.56,
+        "helixMeanLeaves": 63.21,
+        "helixMeanRoots": 0
+    },
+    "spruce\/1\/natural": {
+        "samples": 8,
+        "exact": 7,
+        "exactLogs": 8,
+        "nearestFeatures": {
+            "spruce_tree_feature": 8
+        },
+        "meanNearestJaccard": 0.9936,
+        "meanNearestLogJaccard": 1,
+        "meanLogs": 5.63,
+        "meanLeaves": 56.88,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 6.56,
+        "helixMeanLeaves": 63.21,
+        "helixMeanRoots": 0
+    },
+    "spruce\/2\/meal": {
+        "samples": 8,
+        "exact": 8,
+        "exactLogs": 8,
+        "nearestFeatures": {
+            "mega_spruce_tree_feature": 8
+        },
+        "meanNearestJaccard": 1,
+        "meanNearestLogJaccard": 1,
+        "meanLogs": 80.5,
+        "meanLeaves": 323,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 80.26,
+        "helixMeanLeaves": 320.24,
+        "helixMeanRoots": 0
+    },
+    "spruce\/2\/natural": {
+        "samples": 8,
+        "exact": 8,
+        "exactLogs": 8,
+        "nearestFeatures": {
+            "mega_spruce_tree_feature": 8
+        },
+        "meanNearestJaccard": 1,
+        "meanNearestLogJaccard": 1,
+        "meanLogs": 77,
+        "meanLeaves": 286,
+        "meanRoots": 0,
+        "helixSamples": 200,
+        "helixMeanLogs": 80.26,
+        "helixMeanLeaves": 320.24,
+        "helixMeanRoots": 0
+    }
+}

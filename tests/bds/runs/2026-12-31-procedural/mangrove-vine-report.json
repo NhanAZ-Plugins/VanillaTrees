@@ -1,0 +1,247 @@
+{
+  "method": "Supplemental full-block Jaccard with vine directions rotated; also reports the same metric with vines projected out and block-count distributions. Independent samples, nearest of all exported shapes over 8 symmetries.",
+  "bds": {
+    "meal": {
+      "samples": 128,
+      "counts": {
+        "l": {
+          "mean": 15.7,
+          "sd": 8.94,
+          "p05": 4,
+          "p95": 31
+        },
+        "f": {
+          "mean": 275.81,
+          "sd": 174.1,
+          "p05": 39,
+          "p95": 583
+        },
+        "r": {
+          "mean": 36.55,
+          "sd": 9.44,
+          "p05": 17,
+          "p95": 49
+        },
+        "m": {
+          "mean": 0,
+          "sd": 0.0,
+          "p05": 0,
+          "p95": 0
+        },
+        "s": {
+          "mean": 4.75,
+          "sd": 2.58,
+          "p05": 1,
+          "p95": 9
+        },
+        "v": {
+          "mean": 207.49,
+          "sd": 105.09,
+          "p05": 64,
+          "p95": 379
+        },
+        "g": {
+          "mean": 4.72,
+          "sd": 2.33,
+          "p05": 1,
+          "p95": 9
+        }
+      }
+    },
+    "natural": {
+      "samples": 128,
+      "counts": {
+        "l": {
+          "mean": 17.14,
+          "sd": 8.45,
+          "p05": 4,
+          "p95": 32
+        },
+        "f": {
+          "mean": 302.91,
+          "sd": 158.09,
+          "p05": 91,
+          "p95": 571
+        },
+        "r": {
+          "mean": 35.22,
+          "sd": 9.54,
+          "p05": 14,
+          "p95": 47
+        },
+        "m": {
+          "mean": 0,
+          "sd": 0.0,
+          "p05": 0,
+          "p95": 0
+        },
+        "s": {
+          "mean": 5.16,
+          "sd": 2.52,
+          "p05": 1,
+          "p95": 9
+        },
+        "v": {
+          "mean": 220.88,
+          "sd": 100.27,
+          "p05": 67,
+          "p95": 377
+        },
+        "g": {
+          "mean": 4.49,
+          "sd": 2.3,
+          "p05": 1,
+          "p95": 8
+        }
+      }
+    }
+  },
+  "plugins": {
+    "0:plugin-shapes.jsonl.gz": {
+      "samples": 128,
+      "counts": {
+        "l": {
+          "mean": 17.52,
+          "sd": 9.05,
+          "p05": 5,
+          "p95": 34
+        },
+        "f": {
+          "mean": 316.39,
+          "sd": 169.71,
+          "p05": 101,
+          "p95": 624
+        },
+        "r": {
+          "mean": 38.14,
+          "sd": 8.44,
+          "p05": 18,
+          "p95": 49
+        },
+        "m": {
+          "mean": 0,
+          "sd": 0.0,
+          "p05": 0,
+          "p95": 0
+        },
+        "s": {
+          "mean": 5.3,
+          "sd": 2.76,
+          "p05": 1,
+          "p95": 10
+        },
+        "v": {
+          "mean": 0,
+          "sd": 0.0,
+          "p05": 0,
+          "p95": 0
+        },
+        "g": {
+          "mean": 5.13,
+          "sd": 2.51,
+          "p05": 1,
+          "p95": 9
+        }
+      },
+      "scores": {
+        "without_vines": {
+          "meal": {
+            "mean": 0.4378,
+            "p05": 0.2819,
+            "exact": 0
+          },
+          "natural": {
+            "mean": 0.4529,
+            "p05": 0.3641,
+            "exact": 0
+          }
+        },
+        "with_vines": {
+          "meal": {
+            "mean": 0.3057,
+            "p05": 0.2126,
+            "exact": 0
+          },
+          "natural": {
+            "mean": 0.3154,
+            "p05": 0.2618,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "1:plugin-shapes.jsonl.gz": {
+      "samples": 128,
+      "counts": {
+        "l": {
+          "mean": 17.52,
+          "sd": 9.05,
+          "p05": 5,
+          "p95": 34
+        },
+        "f": {
+          "mean": 316.39,
+          "sd": 169.71,
+          "p05": 101,
+          "p95": 624
+        },
+        "r": {
+          "mean": 38.16,
+          "sd": 8.39,
+          "p05": 19,
+          "p95": 49
+        },
+        "m": {
+          "mean": 0,
+          "sd": 0.0,
+          "p05": 0,
+          "p95": 0
+        },
+        "s": {
+          "mean": 5.3,
+          "sd": 2.76,
+          "p05": 1,
+          "p95": 10
+        },
+        "v": {
+          "mean": 197.62,
+          "sd": 90.19,
+          "p05": 79,
+          "p95": 348
+        },
+        "g": {
+          "mean": 5.13,
+          "sd": 2.51,
+          "p05": 1,
+          "p95": 9
+        }
+      },
+      "scores": {
+        "without_vines": {
+          "meal": {
+            "mean": 0.4379,
+            "p05": 0.2857,
+            "exact": 0
+          },
+          "natural": {
+            "mean": 0.4529,
+            "p05": 0.3641,
+            "exact": 0
+          }
+        },
+        "with_vines": {
+          "meal": {
+            "mean": 0.3092,
+            "p05": 0.2073,
+            "exact": 0
+          },
+          "natural": {
+            "mean": 0.3197,
+            "p05": 0.2598,
+            "exact": 0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "method": "Marginal leaf occupancy around a single wood-derived tip, grouped by horizontal symmetry. Independent samples; this is a supplementary check.",
+  "bds_samples": 256,
+  "plugin_samples": 128,
+  "bds_tip_counts": {
+    "1": 75,
+    "2": 95,
+    "3": 86
+  },
+  "plugin_tip_counts": {
+    "1": 49,
+    "2": 43,
+    "3": 36
+  },
+  "bds_mean_leaves": 250.422,
+  "plugin_mean_leaves": 234.375,
+  "mean_absolute_probability_error": 0.00582,
+  "positions": [
+    {
+      "dy": -3,
+      "outer": 0,
+      "inner": 0,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": -3,
+      "outer": 1,
+      "inner": 0,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": -3,
+      "outer": 1,
+      "inner": 1,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": -3,
+      "outer": 2,
+      "inner": 0,
+      "bds_probability": 0.0514,
+      "plugin_probability": 0.0299
+    },
+    {
+      "dy": -3,
+      "outer": 2,
+      "inner": 1,
+      "bds_probability": 0.055,
+      "plugin_probability": 0.0459
+    },
+    {
+      "dy": -3,
+      "outer": 2,
+      "inner": 2,
+      "bds_probability": 0.02,
+      "plugin_probability": 0.0153
+    },
+    {
+      "dy": -3,
+      "outer": 3,
+      "inner": 0,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": -3,
+      "outer": 3,
+      "inner": 1,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": -3,
+      "outer": 3,
+      "inner": 2,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": -3,
+      "outer": 3,
+      "inner": 3,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": -2,
+      "outer": 0,
+      "inner": 0,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": -2,
+      "outer": 1,
+      "inner": 0,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": -2,
+      "outer": 1,
+      "inner": 1,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": -2,
+      "outer": 2,
+      "inner": 0,
+      "bds_probability": 0.1467,
+      "plugin_probability": 0.1588
+    },
+    {
+      "dy": -2,
+      "outer": 2,
+      "inner": 1,
+      "bds_probability": 0.1767,
+      "plugin_probability": 0.148
+    },
+    {
+      "dy": -2,
+      "outer": 2,
+      "inner": 2,
+      "bds_probability": 0.0767,
+      "plugin_probability": 0.0714
+    },
+    {
+      "dy": -2,
+      "outer": 3,
+      "inner": 0,
+      "bds_probability": 0.0321,
+      "plugin_probability": 0.0166
+    },
+    {
+      "dy": -2,
+      "outer": 3,
+      "inner": 1,
+      "bds_probability": 0.03,
+      "plugin_probability": 0.0281
+    },
+    {
+      "dy": -2,
+      "outer": 3,
+      "inner": 2,
+      "bds_probability": 0.0233,
+      "plugin_probability": 0.0255
+    },
+    {
+      "dy": -2,
+      "outer": 3,
+      "inner": 3,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": -1,
+      "outer": 0,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": -1,
+      "outer": 1,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": -1,
+      "outer": 1,
+      "inner": 1,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": -1,
+      "outer": 2,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": -1,
+      "outer": 2,
+      "inner": 1,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": -1,
+      "outer": 2,
+      "inner": 2,
+      "bds_probability": 0.44,
+      "plugin_probability": 0.5153
+    },
+    {
+      "dy": -1,
+      "outer": 3,
+      "inner": 0,
+      "bds_probability": 0.1047,
+      "plugin_probability": 0.1347
+    },
+    {
+      "dy": -1,
+      "outer": 3,
+      "inner": 1,
+      "bds_probability": 0.1283,
+      "plugin_probability": 0.1199
+    },
+    {
+      "dy": -1,
+      "outer": 3,
+      "inner": 2,
+      "bds_probability": 0.0533,
+      "plugin_probability": 0.0663
+    },
+    {
+      "dy": -1,
+      "outer": 3,
+      "inner": 3,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": 0,
+      "outer": 1,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 0,
+      "outer": 1,
+      "inner": 1,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 0,
+      "outer": 2,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 0,
+      "outer": 2,
+      "inner": 1,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 0,
+      "outer": 2,
+      "inner": 2,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 0,
+      "outer": 3,
+      "inner": 0,
+      "bds_probability": 0.7358,
+      "plugin_probability": 0.7755
+    },
+    {
+      "dy": 0,
+      "outer": 3,
+      "inner": 1,
+      "bds_probability": 0.7683,
+      "plugin_probability": 0.7117
+    },
+    {
+      "dy": 0,
+      "outer": 3,
+      "inner": 2,
+      "bds_probability": 0.38,
+      "plugin_probability": 0.3776
+    },
+    {
+      "dy": 0,
+      "outer": 3,
+      "inner": 3,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": 1,
+      "outer": 0,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 1,
+      "outer": 1,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 1,
+      "outer": 1,
+      "inner": 1,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 1,
+      "outer": 2,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 1,
+      "outer": 2,
+      "inner": 1,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 1,
+      "outer": 2,
+      "inner": 2,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 1,
+      "outer": 3,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 1,
+      "outer": 3,
+      "inner": 1,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 1,
+      "outer": 3,
+      "inner": 2,
+      "bds_probability": 0.4917,
+      "plugin_probability": 0.4643
+    },
+    {
+      "dy": 1,
+      "outer": 3,
+      "inner": 3,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": 2,
+      "outer": 0,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 2,
+      "outer": 1,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 2,
+      "outer": 1,
+      "inner": 1,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 2,
+      "outer": 2,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 2,
+      "outer": 2,
+      "inner": 1,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 2,
+      "outer": 2,
+      "inner": 2,
+      "bds_probability": 0.5367,
+      "plugin_probability": 0.5408
+    },
+    {
+      "dy": 2,
+      "outer": 3,
+      "inner": 0,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": 2,
+      "outer": 3,
+      "inner": 1,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": 2,
+      "outer": 3,
+      "inner": 2,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": 2,
+      "outer": 3,
+      "inner": 3,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": 3,
+      "outer": 0,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 3,
+      "outer": 1,
+      "inner": 0,
+      "bds_probability": 1.0,
+      "plugin_probability": 1.0
+    },
+    {
+      "dy": 3,
+      "outer": 1,
+      "inner": 1,
+      "bds_probability": 0.5133,
+      "plugin_probability": 0.4694
+    },
+    {
+      "dy": 3,
+      "outer": 2,
+      "inner": 0,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": 3,
+      "outer": 2,
+      "inner": 1,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": 3,
+      "outer": 2,
+      "inner": 2,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": 3,
+      "outer": 3,
+      "inner": 0,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": 3,
+      "outer": 3,
+      "inner": 1,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": 3,
+      "outer": 3,
+      "inner": 2,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    },
+    {
+      "dy": 3,
+      "outer": 3,
+      "inner": 3,
+      "bds_probability": 0.0,
+      "plugin_probability": 0.0
+    }
+  ]
+}

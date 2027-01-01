@@ -1,0 +1,161 @@
+{
+  "method": "Rotation-invariant descriptors and empirical two-sample KS distance. Lower KS is closer. Each descriptor is marginal and does not establish 99% blockwise similarity. Reference BDS and target BDS are independent runs.",
+  "results": {
+    "jungle:2:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "features": {
+        "wood_height": {
+          "bds_mean": 20.875,
+          "plugin_mean": 20.844,
+          "bds_vs_bds_ks": 0.1328,
+          "plugin_vs_bds_ks": 0.125
+        },
+        "total_height": {
+          "bds_mean": 21.875,
+          "plugin_mean": 21.844,
+          "bds_vs_bds_ks": 0.1328,
+          "plugin_vs_bds_ks": 0.125
+        },
+        "wood_blocks": {
+          "bds_mean": 88.422,
+          "plugin_mean": 88.414,
+          "bds_vs_bds_ks": 0.1484,
+          "plugin_vs_bds_ks": 0.1016
+        },
+        "leaf_blocks": {
+          "bds_mean": 286.555,
+          "plugin_mean": 283.352,
+          "bds_vs_bds_ks": 0.1953,
+          "plugin_vs_bds_ks": 0.1172
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 12.227,
+          "plugin_mean": 12.281,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0391
+        },
+        "canopy_width_max": {
+          "bds_mean": 13.164,
+          "plugin_mean": 13.156,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0078
+        },
+        "canopy_depth": {
+          "bds_mean": 10.898,
+          "plugin_mean": 10.773,
+          "bds_vs_bds_ks": 0.1484,
+          "plugin_vs_bds_ks": 0.0938
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 84.172,
+          "plugin_mean": 84.18,
+          "bds_vs_bds_ks": 0.1406,
+          "plugin_vs_bds_ks": 0.1172
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 14.411,
+          "plugin_mean": 14.465,
+          "bds_vs_bds_ks": 0.1328,
+          "plugin_vs_bds_ks": 0.0625
+        }
+      }
+    },
+    "jungle:2:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "features": {
+        "wood_height": {
+          "bds_mean": 20.125,
+          "plugin_mean": 20.844,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.1016
+        },
+        "total_height": {
+          "bds_mean": 21.125,
+          "plugin_mean": 21.844,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.1016
+        },
+        "wood_blocks": {
+          "bds_mean": 85.078,
+          "plugin_mean": 88.414,
+          "bds_vs_bds_ks": 0.0469,
+          "plugin_vs_bds_ks": 0.1172
+        },
+        "leaf_blocks": {
+          "bds_mean": 283.594,
+          "plugin_mean": 283.352,
+          "bds_vs_bds_ks": 0.125,
+          "plugin_vs_bds_ks": 0.0547
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 12.227,
+          "plugin_mean": 12.281,
+          "bds_vs_bds_ks": 0.0156,
+          "plugin_vs_bds_ks": 0.0391
+        },
+        "canopy_width_max": {
+          "bds_mean": 13.023,
+          "plugin_mean": 13.156,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.0703
+        },
+        "canopy_depth": {
+          "bds_mean": 10.523,
+          "plugin_mean": 10.773,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.1016
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 81.188,
+          "plugin_mean": 84.18,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.1094
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 14.321,
+          "plugin_mean": 14.465,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0859
+        }
+      }
+    }
+  }
+}

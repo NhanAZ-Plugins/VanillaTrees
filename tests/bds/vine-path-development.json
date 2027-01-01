@@ -1,0 +1,84 @@
+{
+  "method": "Pure generator at Y=100, sequential seeds starting at zero. Classify the actual result by exact equality with both generation paths. A shape shared by both paths is ambiguous. No BDS score.",
+  "seeds_per_species": 4096,
+  "results": {
+    "oak": {
+      "ordinary": {
+        "trees": 3801,
+        "trees_with_vines": 0,
+        "vines": 0,
+        "unknown_masks": 0
+      },
+      "feature": {
+        "trees": 295,
+        "trees_with_vines": 295,
+        "vines": 2432,
+        "unknown_masks": 0
+      },
+      "ambiguous": {
+        "trees": 0,
+        "trees_with_vines": 0,
+        "vines": 0,
+        "unknown_masks": 0
+      },
+      "neither": {
+        "trees": 0,
+        "trees_with_vines": 0,
+        "vines": 0,
+        "unknown_masks": 0
+      }
+    },
+    "spruce": {
+      "ordinary": {
+        "trees": 3736,
+        "trees_with_vines": 0,
+        "vines": 0,
+        "unknown_masks": 0
+      },
+      "feature": {
+        "trees": 360,
+        "trees_with_vines": 360,
+        "vines": 2832,
+        "unknown_masks": 0
+      },
+      "ambiguous": {
+        "trees": 0,
+        "trees_with_vines": 0,
+        "vines": 0,
+        "unknown_masks": 0
+      },
+      "neither": {
+        "trees": 0,
+        "trees_with_vines": 0,
+        "vines": 0,
+        "unknown_masks": 0
+      }
+    },
+    "jungle": {
+      "ordinary": {
+        "trees": 3736,
+        "trees_with_vines": 310,
+        "vines": 5032,
+        "unknown_masks": 5032
+      },
+      "feature": {
+        "trees": 360,
+        "trees_with_vines": 360,
+        "vines": 5688,
+        "unknown_masks": 0
+      },
+      "ambiguous": {
+        "trees": 0,
+        "trees_with_vines": 0,
+        "vines": 0,
+        "unknown_masks": 0
+      },
+      "neither": {
+        "trees": 0,
+        "trees_with_vines": 0,
+        "vines": 0,
+        "unknown_masks": 0
+      }
+    }
+  }
+}

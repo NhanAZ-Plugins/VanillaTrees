@@ -1,0 +1,878 @@
+{
+  "scope": "First candidate, fixed seed and position. Only matching wood and simple canopies are included. Coordinates are not rotated or fitted.",
+  "trees": 26,
+  "groups": {
+    "birch:layer-1:abs0,1": {
+      "cells": 48,
+      "bds_leaf": 47,
+      "plugin_leaf": 48,
+      "different": 1
+    },
+    "birch:layer-1:abs1,1": {
+      "cells": 48,
+      "bds_leaf": 26,
+      "plugin_leaf": 26,
+      "different": 4
+    },
+    "birch:layer-1:corner": {
+      "cells": 48,
+      "bds_leaf": 26,
+      "plugin_leaf": 26,
+      "different": 4
+    },
+    "birch:layer-1:inner": {
+      "cells": 48,
+      "bds_leaf": 47,
+      "plugin_leaf": 48,
+      "different": 1
+    },
+    "birch:layer-2:abs0,1": {
+      "cells": 48,
+      "bds_leaf": 47,
+      "plugin_leaf": 48,
+      "different": 1
+    },
+    "birch:layer-2:abs0,2": {
+      "cells": 48,
+      "bds_leaf": 40,
+      "plugin_leaf": 48,
+      "different": 8
+    },
+    "birch:layer-2:abs1,1": {
+      "cells": 48,
+      "bds_leaf": 46,
+      "plugin_leaf": 48,
+      "different": 2
+    },
+    "birch:layer-2:abs1,2": {
+      "cells": 96,
+      "bds_leaf": 79,
+      "plugin_leaf": 96,
+      "different": 17
+    },
+    "birch:layer-2:abs2,2": {
+      "cells": 48,
+      "bds_leaf": 20,
+      "plugin_leaf": 28,
+      "different": 8
+    },
+    "birch:layer-2:corner": {
+      "cells": 48,
+      "bds_leaf": 20,
+      "plugin_leaf": 28,
+      "different": 8
+    },
+    "birch:layer-2:inner": {
+      "cells": 240,
+      "bds_leaf": 212,
+      "plugin_leaf": 240,
+      "different": 28
+    },
+    "birch:layer-3:abs0,1": {
+      "cells": 48,
+      "bds_leaf": 47,
+      "plugin_leaf": 48,
+      "different": 1
+    },
+    "birch:layer-3:abs0,2": {
+      "cells": 48,
+      "bds_leaf": 40,
+      "plugin_leaf": 48,
+      "different": 8
+    },
+    "birch:layer-3:abs1,1": {
+      "cells": 48,
+      "bds_leaf": 46,
+      "plugin_leaf": 48,
+      "different": 2
+    },
+    "birch:layer-3:abs1,2": {
+      "cells": 96,
+      "bds_leaf": 79,
+      "plugin_leaf": 96,
+      "different": 17
+    },
+    "birch:layer-3:abs2,2": {
+      "cells": 48,
+      "bds_leaf": 23,
+      "plugin_leaf": 30,
+      "different": 7
+    },
+    "birch:layer-3:corner": {
+      "cells": 48,
+      "bds_leaf": 23,
+      "plugin_leaf": 30,
+      "different": 7
+    },
+    "birch:layer-3:inner": {
+      "cells": 240,
+      "bds_leaf": 212,
+      "plugin_leaf": 240,
+      "different": 28
+    },
+    "birch:layer0:abs0,0": {
+      "cells": 12,
+      "bds_leaf": 12,
+      "plugin_leaf": 12,
+      "different": 0
+    },
+    "birch:layer0:abs0,1": {
+      "cells": 48,
+      "bds_leaf": 47,
+      "plugin_leaf": 48,
+      "different": 1
+    },
+    "birch:layer0:abs1,1": {
+      "cells": 48,
+      "bds_leaf": 3,
+      "plugin_leaf": 0,
+      "different": 3
+    },
+    "birch:layer0:corner": {
+      "cells": 48,
+      "bds_leaf": 3,
+      "plugin_leaf": 0,
+      "different": 3
+    },
+    "birch:layer0:inner": {
+      "cells": 60,
+      "bds_leaf": 59,
+      "plugin_leaf": 60,
+      "different": 1
+    },
+    "conflict:birch": {
+      "minecraft:birch_log": 7
+    },
+    "conflict:jungle": {
+      "minecraft:oak_log": 7,
+      "minecraft:oak_leaves": 18
+    },
+    "conflict:oak": {
+      "minecraft:oak_log": 2,
+      "minecraft:birch_leaves": 41
+    },
+    "jungle:layer-1:abs0,1": {
+      "cells": 8,
+      "bds_leaf": 6,
+      "plugin_leaf": 8,
+      "different": 2
+    },
+    "jungle:layer-1:abs1,1": {
+      "cells": 8,
+      "bds_leaf": 1,
+      "plugin_leaf": 4,
+      "different": 3
+    },
+    "jungle:layer-1:corner": {
+      "cells": 8,
+      "bds_leaf": 1,
+      "plugin_leaf": 4,
+      "different": 3
+    },
+    "jungle:layer-1:inner": {
+      "cells": 8,
+      "bds_leaf": 6,
+      "plugin_leaf": 8,
+      "different": 2
+    },
+    "jungle:layer-2:abs0,1": {
+      "cells": 8,
+      "bds_leaf": 7,
+      "plugin_leaf": 8,
+      "different": 1
+    },
+    "jungle:layer-2:abs0,2": {
+      "cells": 8,
+      "bds_leaf": 7,
+      "plugin_leaf": 8,
+      "different": 1
+    },
+    "jungle:layer-2:abs1,1": {
+      "cells": 8,
+      "bds_leaf": 7,
+      "plugin_leaf": 8,
+      "different": 1
+    },
+    "jungle:layer-2:abs1,2": {
+      "cells": 16,
+      "bds_leaf": 14,
+      "plugin_leaf": 16,
+      "different": 2
+    },
+    "jungle:layer-2:abs2,2": {
+      "cells": 8,
+      "bds_leaf": 3,
+      "plugin_leaf": 6,
+      "different": 3
+    },
+    "jungle:layer-2:corner": {
+      "cells": 8,
+      "bds_leaf": 3,
+      "plugin_leaf": 6,
+      "different": 3
+    },
+    "jungle:layer-2:inner": {
+      "cells": 40,
+      "bds_leaf": 35,
+      "plugin_leaf": 40,
+      "different": 5
+    },
+    "jungle:layer-3:abs0,1": {
+      "cells": 8,
+      "bds_leaf": 7,
+      "plugin_leaf": 8,
+      "different": 1
+    },
+    "jungle:layer-3:abs0,2": {
+      "cells": 8,
+      "bds_leaf": 7,
+      "plugin_leaf": 8,
+      "different": 1
+    },
+    "jungle:layer-3:abs1,1": {
+      "cells": 8,
+      "bds_leaf": 7,
+      "plugin_leaf": 8,
+      "different": 1
+    },
+    "jungle:layer-3:abs1,2": {
+      "cells": 16,
+      "bds_leaf": 12,
+      "plugin_leaf": 16,
+      "different": 4
+    },
+    "jungle:layer-3:abs2,2": {
+      "cells": 8,
+      "bds_leaf": 2,
+      "plugin_leaf": 3,
+      "different": 1
+    },
+    "jungle:layer-3:corner": {
+      "cells": 8,
+      "bds_leaf": 2,
+      "plugin_leaf": 3,
+      "different": 1
+    },
+    "jungle:layer-3:inner": {
+      "cells": 40,
+      "bds_leaf": 33,
+      "plugin_leaf": 40,
+      "different": 7
+    },
+    "jungle:layer0:abs0,0": {
+      "cells": 2,
+      "bds_leaf": 1,
+      "plugin_leaf": 2,
+      "different": 1
+    },
+    "jungle:layer0:abs0,1": {
+      "cells": 8,
+      "bds_leaf": 4,
+      "plugin_leaf": 8,
+      "different": 4
+    },
+    "jungle:layer0:abs1,1": {
+      "cells": 8,
+      "bds_leaf": 0,
+      "plugin_leaf": 0,
+      "different": 0
+    },
+    "jungle:layer0:corner": {
+      "cells": 8,
+      "bds_leaf": 0,
+      "plugin_leaf": 0,
+      "different": 0
+    },
+    "jungle:layer0:inner": {
+      "cells": 10,
+      "bds_leaf": 5,
+      "plugin_leaf": 10,
+      "different": 5
+    },
+    "missing_in_component": {
+      "total": 200,
+      "minecraft:birch_leaves": 109,
+      "minecraft:oak_leaves": 62,
+      "absent_from_tree_export": 13,
+      "minecraft:oak_log": 9,
+      "minecraft:birch_log": 7
+    },
+    "oak:layer-1:abs0,1": {
+      "cells": 48,
+      "bds_leaf": 46,
+      "plugin_leaf": 48,
+      "different": 2
+    },
+    "oak:layer-1:abs1,1": {
+      "cells": 48,
+      "bds_leaf": 30,
+      "plugin_leaf": 29,
+      "different": 1
+    },
+    "oak:layer-1:corner": {
+      "cells": 48,
+      "bds_leaf": 30,
+      "plugin_leaf": 29,
+      "different": 1
+    },
+    "oak:layer-1:inner": {
+      "cells": 48,
+      "bds_leaf": 46,
+      "plugin_leaf": 48,
+      "different": 2
+    },
+    "oak:layer-2:abs0,1": {
+      "cells": 48,
+      "bds_leaf": 45,
+      "plugin_leaf": 48,
+      "different": 3
+    },
+    "oak:layer-2:abs0,2": {
+      "cells": 48,
+      "bds_leaf": 36,
+      "plugin_leaf": 48,
+      "different": 12
+    },
+    "oak:layer-2:abs1,1": {
+      "cells": 48,
+      "bds_leaf": 46,
+      "plugin_leaf": 48,
+      "different": 2
+    },
+    "oak:layer-2:abs1,2": {
+      "cells": 96,
+      "bds_leaf": 71,
+      "plugin_leaf": 96,
+      "different": 25
+    },
+    "oak:layer-2:abs2,2": {
+      "cells": 48,
+      "bds_leaf": 17,
+      "plugin_leaf": 24,
+      "different": 9
+    },
+    "oak:layer-2:corner": {
+      "cells": 48,
+      "bds_leaf": 17,
+      "plugin_leaf": 24,
+      "different": 9
+    },
+    "oak:layer-2:inner": {
+      "cells": 240,
+      "bds_leaf": 198,
+      "plugin_leaf": 240,
+      "different": 42
+    },
+    "oak:layer-3:abs0,1": {
+      "cells": 48,
+      "bds_leaf": 47,
+      "plugin_leaf": 48,
+      "different": 1
+    },
+    "oak:layer-3:abs0,2": {
+      "cells": 48,
+      "bds_leaf": 36,
+      "plugin_leaf": 48,
+      "different": 12
+    },
+    "oak:layer-3:abs1,1": {
+      "cells": 48,
+      "bds_leaf": 46,
+      "plugin_leaf": 48,
+      "different": 2
+    },
+    "oak:layer-3:abs1,2": {
+      "cells": 96,
+      "bds_leaf": 71,
+      "plugin_leaf": 96,
+      "different": 25
+    },
+    "oak:layer-3:abs2,2": {
+      "cells": 48,
+      "bds_leaf": 18,
+      "plugin_leaf": 22,
+      "different": 10
+    },
+    "oak:layer-3:corner": {
+      "cells": 48,
+      "bds_leaf": 18,
+      "plugin_leaf": 22,
+      "different": 10
+    },
+    "oak:layer-3:inner": {
+      "cells": 240,
+      "bds_leaf": 200,
+      "plugin_leaf": 240,
+      "different": 40
+    },
+    "oak:layer0:abs0,0": {
+      "cells": 12,
+      "bds_leaf": 12,
+      "plugin_leaf": 12,
+      "different": 0
+    },
+    "oak:layer0:abs0,1": {
+      "cells": 48,
+      "bds_leaf": 48,
+      "plugin_leaf": 48,
+      "different": 0
+    },
+    "oak:layer0:abs1,1": {
+      "cells": 48,
+      "bds_leaf": 1,
+      "plugin_leaf": 0,
+      "different": 1
+    },
+    "oak:layer0:corner": {
+      "cells": 48,
+      "bds_leaf": 1,
+      "plugin_leaf": 0,
+      "different": 1
+    },
+    "oak:layer0:inner": {
+      "cells": 60,
+      "bds_leaf": 60,
+      "plugin_leaf": 60,
+      "different": 0
+    },
+    "raw_projection:birch": {
+      "canopy_tp": 665,
+      "canopy_excluded_tree_blocks": 44,
+      "same_leaf": 665,
+      "predicted_leaves": 672,
+      "assigned_leaf": 597,
+      "assigned_unpredicted_leaf": 13,
+      "canopy_fn": 9,
+      "other_tree_block": 7
+    },
+    "raw_projection:jungle": {
+      "canopy_excluded_tree_blocks": 48,
+      "canopy_tp": 85,
+      "same_leaf": 85,
+      "predicted_leaves": 111,
+      "assigned_leaf": 85,
+      "other_tree_block": 25,
+      "assigned_unpredicted_leaf": 1,
+      "canopy_fp": 1,
+      "absent_from_tree_export": 1
+    },
+    "raw_projection:oak": {
+      "canopy_tp": 608,
+      "canopy_excluded_tree_blocks": 85,
+      "same_leaf": 608,
+      "predicted_leaves": 663,
+      "assigned_leaf": 564,
+      "assigned_unpredicted_leaf": 20,
+      "canopy_fp": 12,
+      "canopy_fn": 6,
+      "absent_from_tree_export": 12,
+      "other_tree_block": 43
+    }
+  },
+  "details": [
+    {
+      "species": "birch",
+      "plot": [
+        -23506,
+        79,
+        -20631
+      ],
+      "projection": {
+        "tp": 57,
+        "excluded_tree_blocks": 3,
+        "same_leaf": 57
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "oak",
+      "plot": [
+        -22708,
+        66,
+        9763
+      ],
+      "projection": {
+        "tp": 55,
+        "excluded_tree_blocks": 3,
+        "same_leaf": 55
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "oak",
+      "plot": [
+        -19518,
+        89,
+        2886
+      ],
+      "projection": {
+        "tp": 47,
+        "excluded_tree_blocks": 5,
+        "fp": 7,
+        "fn": 2,
+        "same_leaf": 47,
+        "absent_from_tree_export": 7,
+        "other_tree_block": 2,
+        "assigned_unpredicted_leaf": 4
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "birch",
+      "plot": [
+        -18706,
+        78,
+        -306
+      ],
+      "projection": {
+        "tp": 57,
+        "excluded_tree_blocks": 3,
+        "fn": 1,
+        "same_leaf": 57
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "jungle",
+      "plot": [
+        -17750,
+        79,
+        -23034
+      ],
+      "projection": {
+        "excluded_tree_blocks": 35,
+        "tp": 33,
+        "same_leaf": 33,
+        "other_tree_block": 24
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "birch",
+      "plot": [
+        -17277,
+        104,
+        -10072
+      ],
+      "projection": {
+        "tp": 53,
+        "excluded_tree_blocks": 5,
+        "fn": 2,
+        "same_leaf": 53,
+        "other_tree_block": 2,
+        "assigned_unpredicted_leaf": 3
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "oak",
+      "plot": [
+        -16312,
+        68,
+        -20791
+      ],
+      "projection": {
+        "tp": 56,
+        "fn": 2,
+        "excluded_tree_blocks": 3,
+        "same_leaf": 56,
+        "assigned_unpredicted_leaf": 7
+      },
+      "outside_layers": 5
+    },
+    {
+      "species": "oak",
+      "plot": [
+        -13906,
+        95,
+        -19990
+      ],
+      "projection": {
+        "tp": 53,
+        "fn": 1,
+        "excluded_tree_blocks": 6,
+        "same_leaf": 53,
+        "other_tree_block": 3,
+        "assigned_unpredicted_leaf": 1
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "birch",
+      "plot": [
+        -8477,
+        107,
+        -21437
+      ],
+      "projection": {
+        "tp": 58,
+        "excluded_tree_blocks": 3,
+        "same_leaf": 58
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "birch",
+      "plot": [
+        -8470,
+        72,
+        -10228
+      ],
+      "projection": {
+        "tp": 59,
+        "excluded_tree_blocks": 3,
+        "same_leaf": 59
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "birch",
+      "plot": [
+        -4152,
+        67,
+        14411
+      ],
+      "projection": {
+        "tp": 55,
+        "excluded_tree_blocks": 5,
+        "fn": 2,
+        "same_leaf": 55,
+        "other_tree_block": 2,
+        "assigned_unpredicted_leaf": 4
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "birch",
+      "plot": [
+        -795,
+        72,
+        20802
+      ],
+      "projection": {
+        "tp": 55,
+        "excluded_tree_blocks": 5,
+        "fn": 2,
+        "same_leaf": 55,
+        "other_tree_block": 2,
+        "assigned_unpredicted_leaf": 1
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "oak",
+      "plot": [
+        326,
+        80,
+        -7517
+      ],
+      "projection": {
+        "tp": 48,
+        "excluded_tree_blocks": 3,
+        "fp": 5,
+        "same_leaf": 48,
+        "absent_from_tree_export": 5
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "oak",
+      "plot": [
+        1771,
+        65,
+        2563
+      ],
+      "projection": {
+        "tp": 42,
+        "excluded_tree_blocks": 17,
+        "same_leaf": 42,
+        "other_tree_block": 13
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "oak",
+      "plot": [
+        3203,
+        64,
+        22083
+      ],
+      "projection": {
+        "tp": 56,
+        "excluded_tree_blocks": 3,
+        "same_leaf": 56
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "oak",
+      "plot": [
+        8325,
+        64,
+        19844
+      ],
+      "projection": {
+        "tp": 44,
+        "excluded_tree_blocks": 15,
+        "same_leaf": 44,
+        "other_tree_block": 9
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "birch",
+      "plot": [
+        11692,
+        75,
+        -7826
+      ],
+      "projection": {
+        "excluded_tree_blocks": 5,
+        "tp": 54,
+        "fn": 1,
+        "same_leaf": 54,
+        "other_tree_block": 1,
+        "assigned_unpredicted_leaf": 2
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "jungle",
+      "plot": [
+        11682,
+        80,
+        22564
+      ],
+      "projection": {
+        "tp": 52,
+        "excluded_tree_blocks": 13,
+        "fp": 1,
+        "same_leaf": 52,
+        "absent_from_tree_export": 1,
+        "other_tree_block": 1,
+        "assigned_unpredicted_leaf": 1
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "oak",
+      "plot": [
+        13441,
+        86,
+        2888
+      ],
+      "projection": {
+        "excluded_tree_blocks": 10,
+        "tp": 49,
+        "other_tree_block": 6,
+        "same_leaf": 49
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "birch",
+      "plot": [
+        16651,
+        64,
+        -23993
+      ],
+      "projection": {
+        "tp": 54,
+        "excluded_tree_blocks": 3,
+        "fn": 1,
+        "same_leaf": 54,
+        "assigned_unpredicted_leaf": 3
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "oak",
+      "plot": [
+        16645,
+        64,
+        -12628
+      ],
+      "projection": {
+        "tp": 54,
+        "excluded_tree_blocks": 3,
+        "fn": 1,
+        "same_leaf": 54,
+        "assigned_unpredicted_leaf": 5
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "oak",
+      "plot": [
+        17289,
+        72,
+        -7186
+      ],
+      "projection": {
+        "tp": 49,
+        "excluded_tree_blocks": 11,
+        "same_leaf": 49,
+        "other_tree_block": 7
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "birch",
+      "plot": [
+        17442,
+        65,
+        20014
+      ],
+      "projection": {
+        "tp": 54,
+        "excluded_tree_blocks": 3,
+        "same_leaf": 54
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "birch",
+      "plot": [
+        17768,
+        64,
+        -9435
+      ],
+      "projection": {
+        "tp": 54,
+        "excluded_tree_blocks": 3,
+        "same_leaf": 54
+      },
+      "outside_layers": 0
+    },
+    {
+      "species": "oak",
+      "plot": [
+        17921,
+        67,
+        -16794
+      ],
+      "projection": {
+        "tp": 55,
+        "excluded_tree_blocks": 6,
+        "same_leaf": 55,
+        "other_tree_block": 3,
+        "assigned_unpredicted_leaf": 3
+      },
+      "outside_layers": 3
+    },
+    {
+      "species": "birch",
+      "plot": [
+        23051,
+        91,
+        -15355
+      ],
+      "projection": {
+        "tp": 55,
+        "excluded_tree_blocks": 3,
+        "same_leaf": 55
+      },
+      "outside_layers": 0
+    }
+  ]
+}

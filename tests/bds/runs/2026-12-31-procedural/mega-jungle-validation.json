@@ -1,0 +1,37 @@
+{
+  "method": "Wood-derived crown rules. Optional branch layers are resolved using BDS leaves for this diagnostic, so exact_crowns is a representability check, not a generated score. Vines and other decorations are excluded.",
+  "modes": {
+    "meal": {
+      "trees": 128,
+      "branches": 291,
+      "false_leaves": 0,
+      "missing_leaves": 0,
+      "exact_crowns": 128,
+      "optional_layers": 142
+    }
+  },
+  "runtime_crown_scores": {
+    "0:plugin-shapes.jsonl.gz": {
+      "samples": 128,
+      "mean_leaves": 280.89,
+      "nearest_wood_and_leaves": {
+        "meal": {
+          "mean": 0.7853,
+          "p05": 0.6505,
+          "exact": 4
+        }
+      }
+    },
+    "1:plugin-shapes.jsonl.gz": {
+      "samples": 128,
+      "mean_leaves": 283.35,
+      "nearest_wood_and_leaves": {
+        "meal": {
+          "mean": 0.7849,
+          "p05": 0.6655,
+          "exact": 2
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "method": "Development-only layer masks grouped by radius. Independently resample and rotate blocks of consecutive layers on the baseline wood and envelope. Compare against the separate BDS development holdout. The trial is a Python simulation without world placement, vines or leaf colors. This does not replace the runtime gate.",
+  "seeds": [
+    20261231,
+    20261232,
+    20261233
+  ],
+  "results": {
+    "natural": {
+      "baseline": {
+        "mean_scores": [
+          0.9058,
+          0.9058,
+          0.9058
+        ],
+        "average": 0.9058
+      },
+      "layers_1": {
+        "mean_scores": [
+          0.8403,
+          0.8353,
+          0.8374
+        ],
+        "average": 0.8377
+      },
+      "layers_2": {
+        "mean_scores": [
+          0.8547,
+          0.87,
+          0.8621
+        ],
+        "average": 0.8623
+      },
+      "layers_3": {
+        "mean_scores": [
+          0.8904,
+          0.8789,
+          0.8876
+        ],
+        "average": 0.8856
+      },
+      "layers_4": {
+        "mean_scores": [
+          0.8893,
+          0.8973,
+          0.8962
+        ],
+        "average": 0.8943
+      },
+      "layers_7": {
+        "mean_scores": [
+          0.9069,
+          0.9086,
+          0.9096
+        ],
+        "average": 0.9084
+      }
+    },
+    "meal": {
+      "baseline": {
+        "mean_scores": [
+          0.9098,
+          0.9098,
+          0.9098
+        ],
+        "average": 0.9098
+      },
+      "layers_1": {
+        "mean_scores": [
+          0.8432,
+          0.8388,
+          0.8427
+        ],
+        "average": 0.8416
+      },
+      "layers_2": {
+        "mean_scores": [
+          0.8588,
+          0.875,
+          0.863
+        ],
+        "average": 0.8656
+      },
+      "layers_3": {
+        "mean_scores": [
+          0.8953,
+          0.8818,
+          0.8936
+        ],
+        "average": 0.8902
+      },
+      "layers_4": {
+        "mean_scores": [
+          0.8921,
+          0.9026,
+          0.8989
+        ],
+        "average": 0.8979
+      },
+      "layers_7": {
+        "mean_scores": [
+          0.9126,
+          0.9144,
+          0.9148
+        ],
+        "average": 0.9139
+      }
+    }
+  }
+}

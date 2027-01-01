@@ -1,0 +1,2105 @@
+{
+  "scope": "Development captures, pooled growth modes. Independent draws and correlated statistics. No seed-matched parity claim.",
+  "results": {
+    "acacia:1": {
+      "bds_samples": 256,
+      "plugin_samples": 512,
+      "features": {
+        "wood_top": {
+          "bds_mean": 7.0625,
+          "plugin_mean": 7.0117,
+          "standard_error": 0.087,
+          "difference_in_se": -0.584
+        },
+        "full_stem": {
+          "bds_mean": 4.4883,
+          "plugin_mean": 4.5215,
+          "standard_error": 0.1239,
+          "difference_in_se": 0.268
+        },
+        "logs": {
+          "bds_mean": 8.4688,
+          "plugin_mean": 8.4277,
+          "standard_error": 0.1302,
+          "difference_in_se": -0.315
+        },
+        "leaves": {
+          "bds_mean": 74.5117,
+          "plugin_mean": 74.5859,
+          "standard_error": 0.9268,
+          "difference_in_se": 0.08
+        },
+        "outer_wood": {
+          "bds_mean": 3.9805,
+          "plugin_mean": 3.9062,
+          "standard_error": 0.1261,
+          "difference_in_se": -0.589
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaf_top": {
+          "bds_mean": 8.0625,
+          "plugin_mean": 8.0117,
+          "standard_error": 0.087,
+          "difference_in_se": -0.584
+        },
+        "leaf_bottom": {
+          "bds_mean": 4.6758,
+          "plugin_mean": 4.623,
+          "standard_error": 0.1347,
+          "difference_in_se": -0.392
+        },
+        "leaf_mean_y": {
+          "bds_mean": 5.8555,
+          "plugin_mean": 5.807,
+          "standard_error": 0.0919,
+          "difference_in_se": -0.528
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 37.0728,
+          "plugin_mean": 36.9396,
+          "standard_error": 0.8028,
+          "difference_in_se": -0.166
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 108.8906,
+          "plugin_mean": 109.2578,
+          "standard_error": 2.2515,
+          "difference_in_se": 0.163
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 0.3711,
+          "plugin_mean": 0.4453,
+          "standard_error": 0.208,
+          "difference_in_se": 0.357
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 1.3438,
+          "plugin_mean": 1.8574,
+          "standard_error": 0.3802,
+          "difference_in_se": 1.351
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 3.3086,
+          "plugin_mean": 3.2012,
+          "standard_error": 0.5199,
+          "difference_in_se": -0.207
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 5.3398,
+          "plugin_mean": 4.7676,
+          "standard_error": 0.5959,
+          "difference_in_se": -0.96
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 5.4141,
+          "plugin_mean": 4.7695,
+          "standard_error": 0.5707,
+          "difference_in_se": -1.129
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 45.1445,
+          "plugin_mean": 45.5,
+          "standard_error": 0.2219,
+          "difference_in_se": 1.602
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 13.5898,
+          "plugin_mean": 14.0449,
+          "standard_error": 0.175,
+          "difference_in_se": 2.601
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    },
+    "azalea:1": {
+      "bds_samples": 128,
+      "plugin_samples": 512,
+      "features": {
+        "wood_top": {
+          "bds_mean": 4.4766,
+          "plugin_mean": 4.4707,
+          "standard_error": 0.0495,
+          "difference_in_se": -0.118
+        },
+        "full_stem": {
+          "bds_mean": 2.4766,
+          "plugin_mean": 2.4707,
+          "standard_error": 0.0495,
+          "difference_in_se": -0.118
+        },
+        "logs": {
+          "bds_mean": 5.4766,
+          "plugin_mean": 5.4707,
+          "standard_error": 0.0495,
+          "difference_in_se": -0.118
+        },
+        "leaves": {
+          "bds_mean": 56.7109,
+          "plugin_mean": 56.7734,
+          "standard_error": 1.007,
+          "difference_in_se": 0.062
+        },
+        "outer_wood": {
+          "bds_mean": 3,
+          "plugin_mean": 3,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaf_top": {
+          "bds_mean": 5.4766,
+          "plugin_mean": 5.4707,
+          "standard_error": 0.0495,
+          "difference_in_se": -0.118
+        },
+        "leaf_bottom": {
+          "bds_mean": 2,
+          "plugin_mean": 2,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaf_mean_y": {
+          "bds_mean": 3.3194,
+          "plugin_mean": 3.3146,
+          "standard_error": 0.0316,
+          "difference_in_se": -0.153
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 37.02,
+          "plugin_mean": 37.433,
+          "standard_error": 0.4186,
+          "difference_in_se": 0.987
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 112.5938,
+          "plugin_mean": 112.4062,
+          "standard_error": 0.6768,
+          "difference_in_se": -0.277
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 4.0078,
+          "plugin_mean": 4.0742,
+          "standard_error": 0.4375,
+          "difference_in_se": 0.152
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 17.6016,
+          "plugin_mean": 17.4629,
+          "standard_error": 0.452,
+          "difference_in_se": -0.307
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 20.2031,
+          "plugin_mean": 20.2695,
+          "standard_error": 0.2599,
+          "difference_in_se": 0.256
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 14.8984,
+          "plugin_mean": 14.9668,
+          "standard_error": 0.2284,
+          "difference_in_se": 0.299
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    },
+    "birch:1": {
+      "bds_samples": 256,
+      "plugin_samples": 512,
+      "features": {
+        "wood_top": {
+          "bds_mean": 5.9492,
+          "plugin_mean": 6,
+          "standard_error": 0.063,
+          "difference_in_se": 0.806
+        },
+        "full_stem": {
+          "bds_mean": 5.9492,
+          "plugin_mean": 6,
+          "standard_error": 0.063,
+          "difference_in_se": 0.806
+        },
+        "logs": {
+          "bds_mean": 5.9492,
+          "plugin_mean": 6,
+          "standard_error": 0.063,
+          "difference_in_se": 0.806
+        },
+        "leaves": {
+          "bds_mean": 54.9883,
+          "plugin_mean": 54.9824,
+          "standard_error": 0.1346,
+          "difference_in_se": -0.044
+        },
+        "outer_wood": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaf_top": {
+          "bds_mean": 6.9492,
+          "plugin_mean": 7,
+          "standard_error": 0.063,
+          "difference_in_se": 0.806
+        },
+        "leaf_bottom": {
+          "bds_mean": 2.9492,
+          "plugin_mean": 3,
+          "standard_error": 0.063,
+          "difference_in_se": 0.806
+        },
+        "leaf_mean_y": {
+          "bds_mean": 3.8394,
+          "plugin_mean": 3.8919,
+          "standard_error": 0.0631,
+          "difference_in_se": 0.832
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 13.0634,
+          "plugin_mean": 13.0699,
+          "standard_error": 0.0384,
+          "difference_in_se": 0.169
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 31.9531,
+          "plugin_mean": 31.9531,
+          "standard_error": 0.0574,
+          "difference_in_se": 0.0
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 22.0625,
+          "plugin_mean": 21.9473,
+          "standard_error": 0.0767,
+          "difference_in_se": -1.503
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 21.8984,
+          "plugin_mean": 22.0254,
+          "standard_error": 0.0778,
+          "difference_in_se": 1.631
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 6.0273,
+          "plugin_mean": 6.0098,
+          "standard_error": 0.0763,
+          "difference_in_se": -0.23
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 5,
+          "plugin_mean": 5,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    },
+    "cherry:1": {
+      "bds_samples": 256,
+      "plugin_samples": 512,
+      "features": {
+        "wood_top": {
+          "bds_mean": 7.2305,
+          "plugin_mean": 7.2832,
+          "standard_error": 0.0485,
+          "difference_in_se": 1.088
+        },
+        "full_stem": {
+          "bds_mean": 5.3594,
+          "plugin_mean": 5.3164,
+          "standard_error": 0.1195,
+          "difference_in_se": -0.36
+        },
+        "logs": {
+          "bds_mean": 16.5977,
+          "plugin_mean": 16.0273,
+          "standard_error": 0.3656,
+          "difference_in_se": -1.56
+        },
+        "leaves": {
+          "bds_mean": 250.4219,
+          "plugin_mean": 239.9336,
+          "standard_error": 6.3899,
+          "difference_in_se": -1.641
+        },
+        "outer_wood": {
+          "bds_mean": 11.2383,
+          "plugin_mean": 10.7109,
+          "standard_error": 0.2827,
+          "difference_in_se": -1.865
+        },
+        "horizontal_logs": {
+          "bds_mean": 6.1172,
+          "plugin_mean": 5.7969,
+          "standard_error": 0.1794,
+          "difference_in_se": -1.785
+        },
+        "leaf_top": {
+          "bds_mean": 10.2305,
+          "plugin_mean": 10.2832,
+          "standard_error": 0.0485,
+          "difference_in_se": 1.088
+        },
+        "leaf_bottom": {
+          "bds_mean": 3.2812,
+          "plugin_mean": 3.2617,
+          "standard_error": 0.0679,
+          "difference_in_se": -0.287
+        },
+        "leaf_mean_y": {
+          "bds_mean": 6.6204,
+          "plugin_mean": 6.657,
+          "standard_error": 0.0481,
+          "difference_in_se": 0.761
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 69.2511,
+          "plugin_mean": 67.9453,
+          "standard_error": 1.3216,
+          "difference_in_se": -0.988
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 205.75,
+          "plugin_mean": 201.8594,
+          "standard_error": 3.8642,
+          "difference_in_se": -1.007
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 0.3477,
+          "plugin_mean": 0.3594,
+          "standard_error": 0.0573,
+          "difference_in_se": 0.204
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 2.3828,
+          "plugin_mean": 2.4668,
+          "standard_error": 0.1702,
+          "difference_in_se": 0.493
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 15.3633,
+          "plugin_mean": 15.9023,
+          "standard_error": 1.0898,
+          "difference_in_se": 0.495
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 49.7578,
+          "plugin_mean": 47.875,
+          "standard_error": 1.5186,
+          "difference_in_se": -1.24
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 66.5234,
+          "plugin_mean": 63.8086,
+          "standard_error": 1.6845,
+          "difference_in_se": -1.612
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 67.082,
+          "plugin_mean": 63.6641,
+          "standard_error": 1.4842,
+          "difference_in_se": -2.303
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 37.8516,
+          "plugin_mean": 35.6328,
+          "standard_error": 0.9858,
+          "difference_in_se": -2.251
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 11.1133,
+          "plugin_mean": 10.2246,
+          "standard_error": 0.3659,
+          "difference_in_se": -2.429
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    },
+    "dark_oak:2": {
+      "bds_samples": 256,
+      "plugin_samples": 512,
+      "features": {
+        "wood_top": {
+          "bds_mean": 7.4297,
+          "plugin_mean": 7.5371,
+          "standard_error": 0.0747,
+          "difference_in_se": 1.439
+        },
+        "full_stem": {
+          "bds_mean": 7.4297,
+          "plugin_mean": 7.5371,
+          "standard_error": 0.0747,
+          "difference_in_se": 1.439
+        },
+        "logs": {
+          "bds_mean": 42.3203,
+          "plugin_mean": 42,
+          "standard_error": 0.4949,
+          "difference_in_se": -0.647
+        },
+        "leaves": {
+          "bds_mean": 116.1445,
+          "plugin_mean": 117.3672,
+          "standard_error": 0.4229,
+          "difference_in_se": 2.891
+        },
+        "outer_wood": {
+          "bds_mean": 12.6016,
+          "plugin_mean": 11.8516,
+          "standard_error": 0.3884,
+          "difference_in_se": -1.931
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaf_top": {
+          "bds_mean": 8.8945,
+          "plugin_mean": 9.0859,
+          "standard_error": 0.0848,
+          "difference_in_se": 2.258
+        },
+        "leaf_bottom": {
+          "bds_mean": 5.4297,
+          "plugin_mean": 5.5371,
+          "standard_error": 0.0747,
+          "difference_in_se": 1.439
+        },
+        "leaf_mean_y": {
+          "bds_mean": 6.3233,
+          "plugin_mean": 6.4351,
+          "standard_error": 0.0747,
+          "difference_in_se": 1.497
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 41.0472,
+          "plugin_mean": 40.6215,
+          "standard_error": 0.1955,
+          "difference_in_se": -2.177
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 113.875,
+          "plugin_mean": 113.6406,
+          "standard_error": 0.8617,
+          "difference_in_se": -0.272
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 40.1406,
+          "plugin_mean": 40.4043,
+          "standard_error": 0.2792,
+          "difference_in_se": 0.945
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 50.1445,
+          "plugin_mean": 50.7676,
+          "standard_error": 0.1852,
+          "difference_in_se": 3.364
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 24,
+          "plugin_mean": 24,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 1.8594,
+          "plugin_mean": 2.1953,
+          "standard_error": 0.1528,
+          "difference_in_se": 2.198
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    },
+    "flowering_azalea:1": {
+      "bds_samples": 128,
+      "plugin_samples": 512,
+      "features": {
+        "wood_top": {
+          "bds_mean": 4.5078,
+          "plugin_mean": 4.5098,
+          "standard_error": 0.0496,
+          "difference_in_se": 0.039
+        },
+        "full_stem": {
+          "bds_mean": 2.5078,
+          "plugin_mean": 2.5098,
+          "standard_error": 0.0496,
+          "difference_in_se": 0.039
+        },
+        "logs": {
+          "bds_mean": 5.5078,
+          "plugin_mean": 5.5098,
+          "standard_error": 0.0496,
+          "difference_in_se": 0.039
+        },
+        "leaves": {
+          "bds_mean": 57.9609,
+          "plugin_mean": 57.5,
+          "standard_error": 0.9857,
+          "difference_in_se": -0.468
+        },
+        "outer_wood": {
+          "bds_mean": 3,
+          "plugin_mean": 3,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaf_top": {
+          "bds_mean": 5.5078,
+          "plugin_mean": 5.5098,
+          "standard_error": 0.0496,
+          "difference_in_se": 0.039
+        },
+        "leaf_bottom": {
+          "bds_mean": 2,
+          "plugin_mean": 2,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaf_mean_y": {
+          "bds_mean": 3.335,
+          "plugin_mean": 3.3383,
+          "standard_error": 0.0322,
+          "difference_in_se": 0.103
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 37.2739,
+          "plugin_mean": 37.0222,
+          "standard_error": 0.4666,
+          "difference_in_se": -0.539
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 113,
+          "plugin_mean": 112.5547,
+          "standard_error": 0.5332,
+          "difference_in_se": -0.835
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 4.3906,
+          "plugin_mean": 4.4336,
+          "standard_error": 0.457,
+          "difference_in_se": 0.094
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 17.875,
+          "plugin_mean": 17.7148,
+          "standard_error": 0.3976,
+          "difference_in_se": -0.403
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 20.7188,
+          "plugin_mean": 20.3867,
+          "standard_error": 0.2604,
+          "difference_in_se": -1.275
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 14.9766,
+          "plugin_mean": 14.9648,
+          "standard_error": 0.2331,
+          "difference_in_se": -0.05
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    },
+    "jungle:1": {
+      "bds_samples": 256,
+      "plugin_samples": 512,
+      "features": {
+        "wood_top": {
+          "bds_mean": 7.0859,
+          "plugin_mean": 6.9004,
+          "standard_error": 0.1539,
+          "difference_in_se": -1.206
+        },
+        "full_stem": {
+          "bds_mean": 7.0859,
+          "plugin_mean": 6.9004,
+          "standard_error": 0.1539,
+          "difference_in_se": -1.206
+        },
+        "logs": {
+          "bds_mean": 7.0859,
+          "plugin_mean": 6.9004,
+          "standard_error": 0.1539,
+          "difference_in_se": -1.206
+        },
+        "leaves": {
+          "bds_mean": 55.0117,
+          "plugin_mean": 55.1055,
+          "standard_error": 0.1339,
+          "difference_in_se": 0.7
+        },
+        "outer_wood": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaf_top": {
+          "bds_mean": 8.0859,
+          "plugin_mean": 7.9004,
+          "standard_error": 0.1539,
+          "difference_in_se": -1.206
+        },
+        "leaf_bottom": {
+          "bds_mean": 4.0859,
+          "plugin_mean": 3.9004,
+          "standard_error": 0.1539,
+          "difference_in_se": -1.206
+        },
+        "leaf_mean_y": {
+          "bds_mean": 4.9783,
+          "plugin_mean": 4.7923,
+          "standard_error": 0.1539,
+          "difference_in_se": -1.209
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 13.0504,
+          "plugin_mean": 13.0864,
+          "standard_error": 0.0393,
+          "difference_in_se": 0.917
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 31.9531,
+          "plugin_mean": 31.9297,
+          "standard_error": 0.062,
+          "difference_in_se": -0.378
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 21.9961,
+          "plugin_mean": 22.0215,
+          "standard_error": 0.0789,
+          "difference_in_se": 0.322
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 21.9414,
+          "plugin_mean": 22.0156,
+          "standard_error": 0.077,
+          "difference_in_se": 0.963
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 6.0742,
+          "plugin_mean": 6.0684,
+          "standard_error": 0.0745,
+          "difference_in_se": -0.079
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 5,
+          "plugin_mean": 5,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    },
+    "jungle:2": {
+      "bds_samples": 256,
+      "plugin_samples": 512,
+      "features": {
+        "wood_top": {
+          "bds_mean": 20.2031,
+          "plugin_mean": 20.3594,
+          "standard_error": 0.4502,
+          "difference_in_se": 0.347
+        },
+        "full_stem": {
+          "bds_mean": 19.2031,
+          "plugin_mean": 19.3594,
+          "standard_error": 0.4502,
+          "difference_in_se": 0.347
+        },
+        "logs": {
+          "bds_mean": 85.4062,
+          "plugin_mean": 86.0371,
+          "standard_error": 2.0044,
+          "difference_in_se": 0.315
+        },
+        "leaves": {
+          "bds_mean": 279.2148,
+          "plugin_mean": 279.8457,
+          "standard_error": 2.7114,
+          "difference_in_se": 0.233
+        },
+        "outer_wood": {
+          "bds_mean": 7.5938,
+          "plugin_mean": 7.5996,
+          "standard_error": 0.2694,
+          "difference_in_se": 0.022
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaf_top": {
+          "bds_mean": 21.2031,
+          "plugin_mean": 21.3594,
+          "standard_error": 0.4502,
+          "difference_in_se": 0.347
+        },
+        "leaf_bottom": {
+          "bds_mean": 10.6875,
+          "plugin_mean": 10.9297,
+          "standard_error": 0.2527,
+          "difference_in_se": 0.958
+        },
+        "leaf_mean_y": {
+          "bds_mean": 17.4836,
+          "plugin_mean": 17.6398,
+          "standard_error": 0.3966,
+          "difference_in_se": 0.394
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 56.7562,
+          "plugin_mean": 57.13,
+          "standard_error": 0.3721,
+          "difference_in_se": 1.004
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 183.1562,
+          "plugin_mean": 184.1875,
+          "standard_error": 3.0585,
+          "difference_in_se": 0.337
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 5.9258,
+          "plugin_mean": 5.8477,
+          "standard_error": 0.6791,
+          "difference_in_se": -0.115
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 6.7109,
+          "plugin_mean": 6.6777,
+          "standard_error": 0.6648,
+          "difference_in_se": -0.05
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 7.3008,
+          "plugin_mean": 8.6035,
+          "standard_error": 0.7157,
+          "difference_in_se": 1.82
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 9.2539,
+          "plugin_mean": 9.332,
+          "standard_error": 0.7044,
+          "difference_in_se": 0.111
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 8.3359,
+          "plugin_mean": 8.459,
+          "standard_error": 0.601,
+          "difference_in_se": 0.205
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 7.543,
+          "plugin_mean": 7.0723,
+          "standard_error": 0.6416,
+          "difference_in_se": -0.734
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 4.2891,
+          "plugin_mean": 4.3262,
+          "standard_error": 0.3756,
+          "difference_in_se": 0.099
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 100.0312,
+          "plugin_mean": 100.0449,
+          "standard_error": 0.0142,
+          "difference_in_se": 0.96
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 67,
+          "plugin_mean": 67,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 44,
+          "plugin_mean": 44,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    },
+    "mangrove:1": {
+      "bds_samples": 256,
+      "plugin_samples": 452,
+      "features": {
+        "wood_top": {
+          "bds_mean": 15.0312,
+          "plugin_mean": 14.7965,
+          "standard_error": 0.3474,
+          "difference_in_se": -0.676
+        },
+        "full_stem": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "logs": {
+          "bds_mean": 17.4062,
+          "plugin_mean": 17.281,
+          "standard_error": 0.683,
+          "difference_in_se": -0.183
+        },
+        "leaves": {
+          "bds_mean": 307.4805,
+          "plugin_mean": 307.0177,
+          "standard_error": 12.8161,
+          "difference_in_se": -0.036
+        },
+        "outer_wood": {
+          "bds_mean": 8.9023,
+          "plugin_mean": 8.9425,
+          "standard_error": 0.4998,
+          "difference_in_se": 0.08
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaf_top": {
+          "bds_mean": 17.0312,
+          "plugin_mean": 16.7965,
+          "standard_error": 0.3474,
+          "difference_in_se": -0.676
+        },
+        "leaf_bottom": {
+          "bds_mean": 6.582,
+          "plugin_mean": 6.3739,
+          "standard_error": 0.1965,
+          "difference_in_se": -1.059
+        },
+        "leaf_mean_y": {
+          "bds_mean": 11.4423,
+          "plugin_mean": 11.2371,
+          "standard_error": 0.2426,
+          "difference_in_se": -0.846
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 43.7753,
+          "plugin_mean": 43.369,
+          "standard_error": 1.2253,
+          "difference_in_se": -0.332
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 152.1875,
+          "plugin_mean": 150.0442,
+          "standard_error": 4.6842,
+          "difference_in_se": -0.458
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 13.5781,
+          "plugin_mean": 14.2854,
+          "standard_error": 1.3137,
+          "difference_in_se": 0.538
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 17.125,
+          "plugin_mean": 17.5221,
+          "standard_error": 1.4108,
+          "difference_in_se": 0.281
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 20.6914,
+          "plugin_mean": 20.6173,
+          "standard_error": 1.4847,
+          "difference_in_se": -0.05
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 24.8398,
+          "plugin_mean": 24.5288,
+          "standard_error": 1.5105,
+          "difference_in_se": -0.206
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 28.6523,
+          "plugin_mean": 28.0221,
+          "standard_error": 1.4911,
+          "difference_in_se": -0.423
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 31.9062,
+          "plugin_mean": 31.0642,
+          "standard_error": 1.4153,
+          "difference_in_se": -0.595
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 36.4531,
+          "plugin_mean": 35.2677,
+          "standard_error": 1.3405,
+          "difference_in_se": -0.884
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 34.8711,
+          "plugin_mean": 33.8274,
+          "standard_error": 1.2994,
+          "difference_in_se": -0.803
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 31.1562,
+          "plugin_mean": 30.7434,
+          "standard_error": 0.9611,
+          "difference_in_se": -0.43
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 25.5938,
+          "plugin_mean": 25.6394,
+          "standard_error": 0.6726,
+          "difference_in_se": 0.068
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 13.6562,
+          "plugin_mean": 14.0199,
+          "standard_error": 0.3704,
+          "difference_in_se": 0.982
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    },
+    "oak:1": {
+      "bds_samples": 256,
+      "plugin_samples": 512,
+      "features": {
+        "wood_top": {
+          "bds_mean": 5.2188,
+          "plugin_mean": 5.2109,
+          "standard_error": 0.1113,
+          "difference_in_se": -0.07
+        },
+        "full_stem": {
+          "bds_mean": 5.2188,
+          "plugin_mean": 5.2109,
+          "standard_error": 0.1113,
+          "difference_in_se": -0.07
+        },
+        "logs": {
+          "bds_mean": 6.0312,
+          "plugin_mean": 5.7148,
+          "standard_error": 0.3691,
+          "difference_in_se": -0.857
+        },
+        "leaves": {
+          "bds_mean": 71.375,
+          "plugin_mean": 67.5605,
+          "standard_error": 5.1726,
+          "difference_in_se": -0.737
+        },
+        "outer_wood": {
+          "bds_mean": 0.8125,
+          "plugin_mean": 0.5039,
+          "standard_error": 0.2712,
+          "difference_in_se": -1.138
+        },
+        "horizontal_logs": {
+          "bds_mean": 0.8125,
+          "plugin_mean": 0.5039,
+          "standard_error": 0.2712,
+          "difference_in_se": -1.138
+        },
+        "leaf_top": {
+          "bds_mean": 6.3633,
+          "plugin_mean": 6.3574,
+          "standard_error": 0.1391,
+          "difference_in_se": -0.042
+        },
+        "leaf_bottom": {
+          "bds_mean": 2.0078,
+          "plugin_mean": 2.0625,
+          "standard_error": 0.0654,
+          "difference_in_se": 0.836
+        },
+        "leaf_mean_y": {
+          "bds_mean": 3.1209,
+          "plugin_mean": 3.1488,
+          "standard_error": 0.1023,
+          "difference_in_se": 0.272
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 14.5667,
+          "plugin_mean": 14.3141,
+          "standard_error": 0.4624,
+          "difference_in_se": -0.546
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 37.9062,
+          "plugin_mean": 37.0547,
+          "standard_error": 1.8406,
+          "difference_in_se": -0.463
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 0.1016,
+          "plugin_mean": 0.0371,
+          "standard_error": 0.0646,
+          "difference_in_se": -0.998
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 0.543,
+          "plugin_mean": 0.1738,
+          "standard_error": 0.2818,
+          "difference_in_se": -1.31
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 1.0859,
+          "plugin_mean": 0.4004,
+          "standard_error": 0.4587,
+          "difference_in_se": -1.494
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 1.6211,
+          "plugin_mean": 0.8711,
+          "standard_error": 0.6125,
+          "difference_in_se": -1.225
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 1.9453,
+          "plugin_mean": 1.3926,
+          "standard_error": 0.7019,
+          "difference_in_se": -0.787
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 2.1758,
+          "plugin_mean": 1.8281,
+          "standard_error": 0.7456,
+          "difference_in_se": -0.466
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 22.5898,
+          "plugin_mean": 22.3301,
+          "standard_error": 0.5148,
+          "difference_in_se": -0.505
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 23.4414,
+          "plugin_mean": 22.9648,
+          "standard_error": 0.4837,
+          "difference_in_se": -0.985
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 8.7305,
+          "plugin_mean": 8.5312,
+          "standard_error": 0.7433,
+          "difference_in_se": -0.268
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 7.2773,
+          "plugin_mean": 7.1387,
+          "standard_error": 0.6096,
+          "difference_in_se": -0.227
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 1.5508,
+          "plugin_mean": 1.5703,
+          "standard_error": 0.4357,
+          "difference_in_se": 0.045
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 0.3125,
+          "plugin_mean": 0.3223,
+          "standard_error": 0.0932,
+          "difference_in_se": 0.105
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    },
+    "pale_oak:2": {
+      "bds_samples": 256,
+      "plugin_samples": 512,
+      "features": {
+        "wood_top": {
+          "bds_mean": 7.5898,
+          "plugin_mean": 7.457,
+          "standard_error": 0.0734,
+          "difference_in_se": -1.809
+        },
+        "full_stem": {
+          "bds_mean": 7.5898,
+          "plugin_mean": 7.457,
+          "standard_error": 0.0734,
+          "difference_in_se": -1.809
+        },
+        "logs": {
+          "bds_mean": 42.1211,
+          "plugin_mean": 41.6367,
+          "standard_error": 0.5011,
+          "difference_in_se": -0.967
+        },
+        "leaves": {
+          "bds_mean": 118.1836,
+          "plugin_mean": 118.0859,
+          "standard_error": 0.3296,
+          "difference_in_se": -0.296
+        },
+        "outer_wood": {
+          "bds_mean": 11.7617,
+          "plugin_mean": 11.8086,
+          "standard_error": 0.4009,
+          "difference_in_se": 0.117
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaf_top": {
+          "bds_mean": 9.0664,
+          "plugin_mean": 8.9414,
+          "standard_error": 0.0837,
+          "difference_in_se": -1.494
+        },
+        "leaf_bottom": {
+          "bds_mean": 5.5898,
+          "plugin_mean": 5.457,
+          "standard_error": 0.0734,
+          "difference_in_se": -1.809
+        },
+        "leaf_mean_y": {
+          "bds_mean": 6.4792,
+          "plugin_mean": 6.3479,
+          "standard_error": 0.0736,
+          "difference_in_se": -1.783
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 40.4702,
+          "plugin_mean": 40.5087,
+          "standard_error": 0.1599,
+          "difference_in_se": 0.241
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 114.7188,
+          "plugin_mean": 114.7188,
+          "standard_error": 0.885,
+          "difference_in_se": 0.0
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 40.9141,
+          "plugin_mean": 40.7852,
+          "standard_error": 0.2667,
+          "difference_in_se": -0.483
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 51.3633,
+          "plugin_mean": 51.3633,
+          "standard_error": 0.0369,
+          "difference_in_se": 0.0
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 24,
+          "plugin_mean": 24,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 1.9062,
+          "plugin_mean": 1.9375,
+          "standard_error": 0.1532,
+          "difference_in_se": 0.204
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    },
+    "poplar:1": {
+      "bds_samples": 256,
+      "plugin_samples": 512,
+      "features": {
+        "wood_top": {
+          "bds_mean": 8.5508,
+          "plugin_mean": 8.457,
+          "standard_error": 0.086,
+          "difference_in_se": -1.091
+        },
+        "full_stem": {
+          "bds_mean": 8.5508,
+          "plugin_mean": 8.457,
+          "standard_error": 0.086,
+          "difference_in_se": -1.091
+        },
+        "logs": {
+          "bds_mean": 14.293,
+          "plugin_mean": 14.1113,
+          "standard_error": 0.2917,
+          "difference_in_se": -0.623
+        },
+        "leaves": {
+          "bds_mean": 233.8359,
+          "plugin_mean": 236.416,
+          "standard_error": 7.5007,
+          "difference_in_se": 0.344
+        },
+        "outer_wood": {
+          "bds_mean": 5.7422,
+          "plugin_mean": 5.6543,
+          "standard_error": 0.2765,
+          "difference_in_se": -0.318
+        },
+        "horizontal_logs": {
+          "bds_mean": 5.7422,
+          "plugin_mean": 5.6543,
+          "standard_error": 0.2765,
+          "difference_in_se": -0.318
+        },
+        "leaf_top": {
+          "bds_mean": 9.9961,
+          "plugin_mean": 9.959,
+          "standard_error": 0.0926,
+          "difference_in_se": -0.401
+        },
+        "leaf_bottom": {
+          "bds_mean": 3.5508,
+          "plugin_mean": 3.457,
+          "standard_error": 0.086,
+          "difference_in_se": -1.091
+        },
+        "leaf_mean_y": {
+          "bds_mean": 6.1285,
+          "plugin_mean": 6.0599,
+          "standard_error": 0.0882,
+          "difference_in_se": -0.778
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 33.0918,
+          "plugin_mean": 33.1308,
+          "standard_error": 0.901,
+          "difference_in_se": 0.043
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 98.9375,
+          "plugin_mean": 98.6328,
+          "standard_error": 2.7983,
+          "difference_in_se": -0.109
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 12.0352,
+          "plugin_mean": 11.9941,
+          "standard_error": 0.1194,
+          "difference_in_se": -0.344
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 42.9297,
+          "plugin_mean": 42.6484,
+          "standard_error": 1.3573,
+          "difference_in_se": -0.207
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 61.7734,
+          "plugin_mean": 61.6719,
+          "standard_error": 1.5025,
+          "difference_in_se": -0.068
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 50.8086,
+          "plugin_mean": 51.4902,
+          "standard_error": 1.5151,
+          "difference_in_se": 0.45
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 35.793,
+          "plugin_mean": 36.4961,
+          "standard_error": 1.3808,
+          "difference_in_se": 0.509
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 23.1133,
+          "plugin_mean": 23.875,
+          "standard_error": 1.233,
+          "difference_in_se": 0.618
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 7.3828,
+          "plugin_mean": 8.2402,
+          "standard_error": 0.9277,
+          "difference_in_se": 0.924
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    },
+    "spruce:1": {
+      "bds_samples": 256,
+      "plugin_samples": 512,
+      "features": {
+        "wood_top": {
+          "bds_mean": 6.5625,
+          "plugin_mean": 6.4746,
+          "standard_error": 0.105,
+          "difference_in_se": -0.837
+        },
+        "full_stem": {
+          "bds_mean": 6.5625,
+          "plugin_mean": 6.4746,
+          "standard_error": 0.105,
+          "difference_in_se": -0.837
+        },
+        "logs": {
+          "bds_mean": 6.5625,
+          "plugin_mean": 6.4746,
+          "standard_error": 0.105,
+          "difference_in_se": -0.837
+        },
+        "leaves": {
+          "bds_mean": 63.7617,
+          "plugin_mean": 64.7773,
+          "standard_error": 2.4641,
+          "difference_in_se": 0.412
+        },
+        "outer_wood": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaf_top": {
+          "bds_mean": 8.4648,
+          "plugin_mean": 8.4707,
+          "standard_error": 0.1266,
+          "difference_in_se": 0.046
+        },
+        "leaf_bottom": {
+          "bds_mean": 1.4805,
+          "plugin_mean": 1.4785,
+          "standard_error": 0.0394,
+          "difference_in_se": -0.05
+        },
+        "leaf_mean_y": {
+          "bds_mean": 3.3792,
+          "plugin_mean": 3.3652,
+          "standard_error": 0.0613,
+          "difference_in_se": -0.229
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 12.0548,
+          "plugin_mean": 12.2461,
+          "standard_error": 0.3083,
+          "difference_in_se": 0.62
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 26.5,
+          "plugin_mean": 27.375,
+          "standard_error": 1.1058,
+          "difference_in_se": 0.791
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 0.7656,
+          "plugin_mean": 0.6094,
+          "standard_error": 0.2869,
+          "difference_in_se": -0.545
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 2.8906,
+          "plugin_mean": 3.1094,
+          "standard_error": 0.6474,
+          "difference_in_se": 0.338
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 6.7031,
+          "plugin_mean": 5.8906,
+          "standard_error": 0.9077,
+          "difference_in_se": -0.895
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 10.375,
+          "plugin_mean": 11.3594,
+          "standard_error": 1.0566,
+          "difference_in_se": 0.932
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 12.5,
+          "plugin_mean": 12.4062,
+          "standard_error": 0.8906,
+          "difference_in_se": -0.105
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 12,
+          "plugin_mean": 11.6797,
+          "standard_error": 0.6224,
+          "difference_in_se": -0.515
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 7.9688,
+          "plugin_mean": 8.3438,
+          "standard_error": 0.612,
+          "difference_in_se": 0.613
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 4.8594,
+          "plugin_mean": 5.3828,
+          "standard_error": 0.508,
+          "difference_in_se": 1.03
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 3.0312,
+          "plugin_mean": 3.0547,
+          "standard_error": 0.1533,
+          "difference_in_se": 0.153
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 1.8008,
+          "plugin_mean": 1.9258,
+          "standard_error": 0.1626,
+          "difference_in_se": 0.769
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 0.8672,
+          "plugin_mean": 1.0156,
+          "standard_error": 0.136,
+          "difference_in_se": 1.092
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    },
+    "spruce:2": {
+      "bds_samples": 256,
+      "plugin_samples": 512,
+      "features": {
+        "wood_top": {
+          "bds_mean": 20.8828,
+          "plugin_mean": 21.0352,
+          "standard_error": 0.3426,
+          "difference_in_se": 0.445
+        },
+        "full_stem": {
+          "bds_mean": 19.8828,
+          "plugin_mean": 20.0352,
+          "standard_error": 0.3426,
+          "difference_in_se": 0.445
+        },
+        "logs": {
+          "bds_mean": 80.5312,
+          "plugin_mean": 81.1406,
+          "standard_error": 1.3703,
+          "difference_in_se": 0.445
+        },
+        "leaves": {
+          "bds_mean": 314.0078,
+          "plugin_mean": 317.6797,
+          "standard_error": 3.0511,
+          "difference_in_se": 1.203
+        },
+        "outer_wood": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaf_top": {
+          "bds_mean": 21.8828,
+          "plugin_mean": 22.0352,
+          "standard_error": 0.3426,
+          "difference_in_se": 0.445
+        },
+        "leaf_bottom": {
+          "bds_mean": 6.125,
+          "plugin_mean": 6.1035,
+          "standard_error": 0.3373,
+          "difference_in_se": -0.064
+        },
+        "leaf_mean_y": {
+          "bds_mean": 10.3697,
+          "plugin_mean": 10.3969,
+          "standard_error": 0.3358,
+          "difference_in_se": 0.081
+        },
+        "leaf_mean_radius2": {
+          "bds_mean": 27.1478,
+          "plugin_mean": 27.0871,
+          "standard_error": 0.1385,
+          "difference_in_se": -0.438
+        },
+        "leaf_max_radius2": {
+          "bds_mean": 78.5,
+          "plugin_mean": 77.9375,
+          "standard_error": 0.7831,
+          "difference_in_se": -0.718
+        },
+        "leaves_at_wood_top_-8": {
+          "bds_mean": 20.875,
+          "plugin_mean": 20.75,
+          "standard_error": 1.0171,
+          "difference_in_se": -0.123
+        },
+        "leaves_at_wood_top_-7": {
+          "bds_mean": 20.375,
+          "plugin_mean": 18.8281,
+          "standard_error": 0.9028,
+          "difference_in_se": -1.713
+        },
+        "leaves_at_wood_top_-6": {
+          "bds_mean": 11.375,
+          "plugin_mean": 11.7969,
+          "standard_error": 0.4185,
+          "difference_in_se": 1.008
+        },
+        "leaves_at_wood_top_-5": {
+          "bds_mean": 14.2812,
+          "plugin_mean": 13.7188,
+          "standard_error": 0.4595,
+          "difference_in_se": -1.224
+        },
+        "leaves_at_wood_top_-4": {
+          "bds_mean": 13.7188,
+          "plugin_mean": 14.2812,
+          "standard_error": 0.4595,
+          "difference_in_se": 1.224
+        },
+        "leaves_at_wood_top_-3": {
+          "bds_mean": 6.25,
+          "plugin_mean": 5.1719,
+          "standard_error": 0.6121,
+          "difference_in_se": -1.761
+        },
+        "leaves_at_wood_top_-2": {
+          "bds_mean": 2.25,
+          "plugin_mean": 2.5312,
+          "standard_error": 0.279,
+          "difference_in_se": 1.008
+        },
+        "leaves_at_wood_top_-1": {
+          "bds_mean": 4.1875,
+          "plugin_mean": 3.8125,
+          "standard_error": 0.3063,
+          "difference_in_se": -1.224
+        },
+        "leaves_at_wood_top_+0": {
+          "bds_mean": 6.8125,
+          "plugin_mean": 7.1875,
+          "standard_error": 0.3063,
+          "difference_in_se": 1.224
+        },
+        "leaves_at_wood_top_+1": {
+          "bds_mean": 4,
+          "plugin_mean": 4,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+2": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+3": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        },
+        "leaves_at_wood_top_+4": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "standard_error": 0.0,
+          "difference_in_se": null
+        }
+      }
+    }
+  }
+}

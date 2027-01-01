@@ -1,0 +1,43 @@
+{
+  "runtime": "Axolotl-PM disposable world immediate readback",
+  "origin": [
+    264,
+    100,
+    264
+  ],
+  "seeds": "0..127 per variant",
+  "variants": 14,
+  "source_export_sha256": "023ea9a08cbeeeb6f00e262331f68fe7721635c6a6a73839fcd982a1b588e044",
+  "phar_sha256": "e934e4364ed1e446c5a0319b387f087f9c8b118fd2c015296de8a22ea82ddb02",
+  "generator_sha256": "5234c2bf1c9691281072cfd1fe2b53a67d1f946f0fcd00f2b6824eaaa599eacf",
+  "archive_sha256": "028a47fdf0aa5c501baf3fd0e4786a78b2774858f82bc32f50cff452c2c1da9b",
+  "baseline_commit": "31d0bda",
+  "limitations": [
+    "Immediate readback only",
+    "Historical independent BDS targets, not fresh validation",
+    "Scores use nearest among 128 candidates and horizontal symmetries"
+  ],
+  "bds_jungle": {
+    "version": "1.26.71.1",
+    "natural": 128,
+    "meal": 128,
+    "failed_natural": 0,
+    "failed_meal": 7,
+    "capture": "BedrockEngineeringSuite, simulated meal and StructureAudit, one shard, two lanes",
+    "status": "sample_limit, full saturation unresolved"
+  },
+  "files_sha256": {
+    "generated.jsonl.gz": "028a47fdf0aa5c501baf3fd0e4786a78b2774858f82bc32f50cff452c2c1da9b",
+    "jungle-after-score.json": "84d47b21fce3186f7d7bf8bfbec2f8378a2ba0b9f451e7ce4a8ac8150bf54770",
+    "jungle-after-vines.json": "64394970cd78773f56f1d05be3f294805657cd8637817ca2ddd8e76d7b6c6ef9",
+    "jungle-after.jsonl.gz": "f93ffc466d7cbad4439bba434e68f39c776d552bad2388be3d56ca46c3869ee1",
+    "jungle-bds.jsonl.gz": "572b1e66c171a71f1d8302d3e073c07cba51fa7f2217694e5117d8f365dc8a67",
+    "jungle-before-score.json": "6289bce7666685f1a560f1360ad1987dbcf398517574b31572b1c3003add160e",
+    "jungle-before-vines.json": "a1d0a07a00ff45c397ea37035aba517d45797981334828170bd2fafd6a145eb0",
+    "jungle-before.jsonl.gz": "c7406509b3235c9dfc68ccdad46e7ac6c226a3f0d0ed9496903b0835a3a46126",
+    "poplar-readback.json": "8f0841cbebaae4a2fe994921d1c5445452c92d8b5bb0c04b5bfe1686649177ca",
+    "readback-report.json": "a54612145b2f9e3847e40e3a22232a526b10f842a9a2c5457137d22095c8cb86",
+    "readback-score.json": "0aabd0b32668931abadd8856a37f5683e298e6f7c666060dbe903844d7bd5e6c",
+    "README.md": "7b3f9e0320c32e868935d1fa759eb7c3195cc1c4051878466e0b1327d7dfa67f"
+  }
+}

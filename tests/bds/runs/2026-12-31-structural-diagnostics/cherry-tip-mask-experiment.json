@@ -1,0 +1,83 @@
+{
+  "method": "Development-only leaf masks assigned to the nearest wood-derived tip, normalized by outward direction and grouped by tip count, relative height and radius. Resample masks independently onto actual runtime wood. Three simulations against historical BDS targets. This is not a world readback or fresh validation.",
+  "results": {
+    "20261231": {
+      "meal": {
+        "runtime": {
+          "mean": 0.7794,
+          "p05": 0.7065,
+          "exact": 0
+        },
+        "tip_masks": {
+          "mean": 0.766,
+          "p05": 0.6948,
+          "exact": 0
+        }
+      },
+      "natural": {
+        "runtime": {
+          "mean": 0.7785,
+          "p05": 0.6862,
+          "exact": 0
+        },
+        "tip_masks": {
+          "mean": 0.7662,
+          "p05": 0.6822,
+          "exact": 0
+        }
+      }
+    },
+    "20261232": {
+      "meal": {
+        "runtime": {
+          "mean": 0.7794,
+          "p05": 0.7065,
+          "exact": 0
+        },
+        "tip_masks": {
+          "mean": 0.7664,
+          "p05": 0.693,
+          "exact": 0
+        }
+      },
+      "natural": {
+        "runtime": {
+          "mean": 0.7785,
+          "p05": 0.6862,
+          "exact": 0
+        },
+        "tip_masks": {
+          "mean": 0.7697,
+          "p05": 0.6894,
+          "exact": 0
+        }
+      }
+    },
+    "20261233": {
+      "meal": {
+        "runtime": {
+          "mean": 0.7794,
+          "p05": 0.7065,
+          "exact": 0
+        },
+        "tip_masks": {
+          "mean": 0.7647,
+          "p05": 0.6862,
+          "exact": 0
+        }
+      },
+      "natural": {
+        "runtime": {
+          "mean": 0.7785,
+          "p05": 0.6862,
+          "exact": 0
+        },
+        "tip_masks": {
+          "mean": 0.7655,
+          "p05": 0.6865,
+          "exact": 0
+        }
+      }
+    }
+  }
+}

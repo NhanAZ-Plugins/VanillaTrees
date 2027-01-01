@@ -1,0 +1,302 @@
+[
+  {
+    "x": 17920,
+    "z": -16800,
+    "biome": "forest"
+  },
+  {
+    "x": 10720,
+    "z": -7200,
+    "biome": "forest"
+  },
+  {
+    "x": -18720,
+    "z": -320,
+    "biome": "forest"
+  },
+  {
+    "x": 3200,
+    "z": 22080,
+    "biome": "forest"
+  },
+  {
+    "x": -13920,
+    "z": -20000,
+    "biome": "forest"
+  },
+  {
+    "x": 13440,
+    "z": 2880,
+    "biome": "forest"
+  },
+  {
+    "x": 5280,
+    "z": -19840,
+    "biome": "forest"
+  },
+  {
+    "x": -19520,
+    "z": 2880,
+    "biome": "forest"
+  },
+  {
+    "x": 11360,
+    "z": -17600,
+    "biome": "forest"
+  },
+  {
+    "x": 16640,
+    "z": -12640,
+    "biome": "forest"
+  },
+  {
+    "x": -17280,
+    "z": -10080,
+    "biome": "birch_forest"
+  },
+  {
+    "x": -4320,
+    "z": -320,
+    "biome": "forest"
+  },
+  {
+    "x": 16320,
+    "z": -320,
+    "biome": "forest"
+  },
+  {
+    "x": -4000,
+    "z": 0,
+    "biome": "jungle"
+  },
+  {
+    "x": -21280,
+    "z": -11840,
+    "biome": "taiga"
+  },
+  {
+    "x": -4800,
+    "z": -17280,
+    "biome": "birch_forest"
+  },
+  {
+    "x": -20960,
+    "z": -11680,
+    "biome": "taiga"
+  },
+  {
+    "x": 8320,
+    "z": 19840,
+    "biome": "flower_forest"
+  },
+  {
+    "x": -3040,
+    "z": 14880,
+    "biome": "taiga"
+  },
+  {
+    "x": 23840,
+    "z": -160,
+    "biome": "birch_forest"
+  },
+  {
+    "x": -22720,
+    "z": 9760,
+    "biome": "flower_forest"
+  },
+  {
+    "x": -13280,
+    "z": 21920,
+    "biome": "jungle"
+  },
+  {
+    "x": -17760,
+    "z": -23040,
+    "biome": "jungle"
+  },
+  {
+    "x": 640,
+    "z": -2880,
+    "biome": "taiga"
+  },
+  {
+    "x": 4480,
+    "z": 3200,
+    "biome": "taiga"
+  },
+  {
+    "x": 16320,
+    "z": -8160,
+    "biome": "taiga"
+  },
+  {
+    "x": 11680,
+    "z": 22560,
+    "biome": "jungle"
+  },
+  {
+    "x": -18240,
+    "z": -13120,
+    "biome": "taiga"
+  },
+  {
+    "x": -4160,
+    "z": 14400,
+    "biome": "birch_forest"
+  },
+  {
+    "x": -11520,
+    "z": -16960,
+    "biome": "flower_forest"
+  },
+  {
+    "x": -800,
+    "z": 20800,
+    "biome": "birch_forest"
+  },
+  {
+    "x": 320,
+    "z": -10400,
+    "biome": "taiga"
+  },
+  {
+    "x": -7840,
+    "z": -6400,
+    "biome": "jungle"
+  },
+  {
+    "x": -23520,
+    "z": -20640,
+    "biome": "birch_forest"
+  },
+  {
+    "x": 11680,
+    "z": -7840,
+    "biome": "birch_forest"
+  },
+  {
+    "x": -6720,
+    "z": 17440,
+    "biome": "jungle"
+  },
+  {
+    "x": 3360,
+    "z": -13600,
+    "biome": "taiga"
+  },
+  {
+    "x": -5440,
+    "z": 6240,
+    "biome": "taiga"
+  },
+  {
+    "x": 16640,
+    "z": -24000,
+    "biome": "birch_forest"
+  },
+  {
+    "x": 10400,
+    "z": 22400,
+    "biome": "jungle"
+  },
+  {
+    "x": -6720,
+    "z": -12320,
+    "biome": "taiga"
+  },
+  {
+    "x": -22560,
+    "z": 21440,
+    "biome": "jungle"
+  },
+  {
+    "x": -7680,
+    "z": -17760,
+    "biome": "jungle"
+  },
+  {
+    "x": 23040,
+    "z": -15360,
+    "biome": "birch_forest"
+  },
+  {
+    "x": 15360,
+    "z": 10400,
+    "biome": "jungle"
+  },
+  {
+    "x": -8480,
+    "z": -10240,
+    "biome": "birch_forest"
+  },
+  {
+    "x": -3840,
+    "z": 7520,
+    "biome": "birch_forest"
+  },
+  {
+    "x": 17280,
+    "z": -7200,
+    "biome": "flower_forest"
+  },
+  {
+    "x": -14240,
+    "z": -5440,
+    "biome": "taiga"
+  },
+  {
+    "x": 17760,
+    "z": -9440,
+    "biome": "birch_forest"
+  },
+  {
+    "x": 1760,
+    "z": 2560,
+    "biome": "flower_forest"
+  },
+  {
+    "x": 23360,
+    "z": 17440,
+    "biome": "jungle"
+  },
+  {
+    "x": -17760,
+    "z": -9920,
+    "biome": "jungle"
+  },
+  {
+    "x": 960,
+    "z": -960,
+    "biome": "flower_forest"
+  },
+  {
+    "x": 17440,
+    "z": 20000,
+    "biome": "flower_forest"
+  },
+  {
+    "x": -12000,
+    "z": -7200,
+    "biome": "flower_forest"
+  },
+  {
+    "x": 320,
+    "z": -7520,
+    "biome": "flower_forest"
+  },
+  {
+    "x": -16320,
+    "z": -20800,
+    "biome": "flower_forest"
+  },
+  {
+    "x": -8480,
+    "z": -21440,
+    "biome": "flower_forest"
+  },
+  {
+    "x": 160,
+    "z": -3680,
+    "biome": "flower_forest"
+  }
+]

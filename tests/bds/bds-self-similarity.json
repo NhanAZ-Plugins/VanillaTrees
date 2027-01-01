@@ -1,0 +1,135 @@
+{
+  "method": "Existing nearest geometry Jaccard, 128 separate BDS reference shapes and 128 BDS targets per mode, eight symmetries. Reference selection uses fixed random seed 0. Historical capture scope excludes dark oak vines. This measures sample variability and is not a mathematical ceiling.",
+  "results": {
+    "acacia:1:meal": {
+      "mean": 0.8324,
+      "p05": 0.62,
+      "exact": 43
+    },
+    "acacia:1:natural": {
+      "mean": 0.8522,
+      "p05": 0.641,
+      "exact": 40
+    },
+    "azalea:1:meal": {
+      "mean": 0.658,
+      "p05": 0.619,
+      "exact": 0
+    },
+    "birch:1:meal": {
+      "mean": 0.9778,
+      "p05": 0.9667,
+      "exact": 9
+    },
+    "birch:1:natural": {
+      "mean": 0.9792,
+      "p05": 0.9667,
+      "exact": 12
+    },
+    "cherry:1:meal": {
+      "mean": 0.7808,
+      "p05": 0.6909,
+      "exact": 0
+    },
+    "cherry:1:natural": {
+      "mean": 0.7812,
+      "p05": 0.6815,
+      "exact": 0
+    },
+    "dark_oak:2:meal": {
+      "mean": 0.9017,
+      "p05": 0.858,
+      "exact": 0
+    },
+    "dark_oak:2:natural": {
+      "mean": 0.9057,
+      "p05": 0.8512,
+      "exact": 1
+    },
+    "flowering_azalea:1:meal": {
+      "mean": 0.6559,
+      "p05": 0.6129,
+      "exact": 0
+    },
+    "jungle:1:meal": {
+      "mean": 0.9673,
+      "p05": 0.9467,
+      "exact": 5
+    },
+    "jungle:1:natural": {
+      "mean": 0.9667,
+      "p05": 0.9492,
+      "exact": 5
+    },
+    "jungle:2:meal": {
+      "mean": 0.6835,
+      "p05": 0.5342,
+      "exact": 0
+    },
+    "jungle:2:natural": {
+      "mean": 0.6857,
+      "p05": 0.5698,
+      "exact": 0
+    },
+    "mangrove:1:meal": {
+      "mean": 0.4541,
+      "p05": 0.3732,
+      "exact": 0
+    },
+    "mangrove:1:natural": {
+      "mean": 0.455,
+      "p05": 0.355,
+      "exact": 0
+    },
+    "oak:1:meal": {
+      "mean": 0.9569,
+      "p05": 0.7586,
+      "exact": 8
+    },
+    "oak:1:natural": {
+      "mean": 0.9261,
+      "p05": 0.4492,
+      "exact": 6
+    },
+    "pale_oak:2:meal": {
+      "mean": 0.9167,
+      "p05": 0.8757,
+      "exact": 1
+    },
+    "pale_oak:2:natural": {
+      "mean": 0.9136,
+      "p05": 0.8656,
+      "exact": 1
+    },
+    "poplar:1:meal": {
+      "mean": 0.9121,
+      "p05": 0.8726,
+      "exact": 0
+    },
+    "poplar:1:natural": {
+      "mean": 0.9112,
+      "p05": 0.8889,
+      "exact": 0
+    },
+    "spruce:1:meal": {
+      "mean": 0.9646,
+      "p05": 0.6923,
+      "exact": 80
+    },
+    "spruce:1:natural": {
+      "mean": 0.9704,
+      "p05": 0.9677,
+      "exact": 82
+    },
+    "spruce:2:meal": {
+      "mean": 0.9716,
+      "p05": 0.8477,
+      "exact": 96
+    },
+    "spruce:2:natural": {
+      "mean": 0.9821,
+      "p05": 0.8485,
+      "exact": 107
+    }
+  }
+}

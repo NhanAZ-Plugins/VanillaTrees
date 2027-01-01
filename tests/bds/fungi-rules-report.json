@@ -1,0 +1,1915 @@
+{
+  "bdsVersion": "1.26.71.1",
+  "soilAndObstacle": [
+    {
+      "plant": "crimson_fungus",
+      "test": "crimson_nylium",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "crimson_nylium",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "crimson_nylium",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 4,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "crimson_nylium",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "warped_nylium",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "warped_nylium",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "warped_nylium",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 5,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "warped_nylium",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "dirt",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "dirt",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 6,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "dirt",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "dirt",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "mycelium",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 3,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "mycelium",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 7,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "mycelium",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "mycelium",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "stone",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:air",
+      "grown": false,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "stone",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:air",
+      "grown": false,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "stone",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:red_mushroom",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "stone",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:brown_mushroom",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "podzol",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "podzol",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 3,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "podzol",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "podzol",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "soul_soil",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "soul_soil",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "soul_soil",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:red_mushroom",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "soul_soil",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:brown_mushroom",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "farmland",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:air",
+      "grown": false,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "farmland",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:air",
+      "grown": false,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "farmland",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "farmland",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "stem_obstacle",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_stem",
+      "grown": true,
+      "attempts": 2,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "stem_obstacle",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_stem",
+      "grown": true,
+      "attempts": 2,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "stem_obstacle",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:red_mushroom",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "stem_obstacle",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:brown_mushroom",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "side_obstacle",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "side_obstacle",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_stem",
+      "grown": true,
+      "attempts": 3,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "side_obstacle",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_stem",
+      "grown": true,
+      "attempts": 5,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "side_obstacle",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 13,
+      "obstacle": "minecraft:stone"
+    }
+  ],
+  "mushroomClearance": [
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side2",
+        2,
+        2,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side2",
+        2,
+        3,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side3",
+        3,
+        2,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "dirt"
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "dirt_with_roots"
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "farmland"
+      ],
+      "origin": "minecraft:air",
+      "attempts": 1,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side2",
+        2,
+        2,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side3",
+        3,
+        1,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side3",
+        3,
+        2,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side3",
+        3,
+        3,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side3",
+        3,
+        8,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "grass_block"
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "dirt"
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "dirt_with_roots"
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "farmland"
+      ],
+      "origin": "minecraft:air",
+      "attempts": 1,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side2",
+        2,
+        1,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side2",
+        2,
+        8,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "grass_block"
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side2",
+        2,
+        1,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side2",
+        2,
+        8,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side3",
+        3,
+        7,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "coarse_dirt"
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side2",
+        2,
+        6,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 5,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side3",
+        3,
+        1,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 5,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side3",
+        3,
+        7,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 5,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side3",
+        3,
+        8,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 5,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "axis",
+        0,
+        8,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 5,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side2",
+        2,
+        3,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 5,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "axis",
+        0,
+        6,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 7,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "axis",
+        0,
+        8,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 7,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side2",
+        2,
+        7,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 7,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side3",
+        3,
+        3,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 7,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "axis",
+        0,
+        7,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 9,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "coarse_dirt"
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 11,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side2",
+        2,
+        7,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 11,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side3",
+        3,
+        6,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 13,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "axis",
+        0,
+        7,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 13,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side2",
+        2,
+        6,
+        0
+      ],
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 13,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "axis",
+        0,
+        1,
+        0
+      ],
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "axis",
+        0,
+        2,
+        0
+      ],
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "axis",
+        0,
+        3,
+        0
+      ],
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "axis",
+        0,
+        4,
+        0
+      ],
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "axis",
+        0,
+        5,
+        0
+      ],
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side2",
+        2,
+        4,
+        0
+      ],
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side2",
+        2,
+        5,
+        0
+      ],
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side3",
+        3,
+        4,
+        0
+      ],
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "side3",
+        3,
+        5,
+        0
+      ],
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "mud"
+      ],
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "moss_block"
+      ],
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "test": [
+        "pale_moss_block"
+      ],
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "axis",
+        0,
+        1,
+        0
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "axis",
+        0,
+        2,
+        0
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "axis",
+        0,
+        3,
+        0
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "axis",
+        0,
+        4,
+        0
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "axis",
+        0,
+        5,
+        0
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "axis",
+        0,
+        6,
+        0
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side2",
+        2,
+        4,
+        0
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side2",
+        2,
+        5,
+        0
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side3",
+        3,
+        4,
+        0
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side3",
+        3,
+        5,
+        0
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "side3",
+        3,
+        6,
+        0
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "mud"
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "moss_block"
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "test": [
+        "pale_moss_block"
+      ],
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    }
+  ],
+  "mushroomSoils": [
+    {
+      "kind": "red_mushroom",
+      "soil": "farmland",
+      "dark": false,
+      "origin": "minecraft:air",
+      "attempts": 1,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "mycelium",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "dirt",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "coarse_dirt",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "farmland",
+      "dark": false,
+      "origin": "minecraft:air",
+      "attempts": 1,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "podzol",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "crimson_nylium",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "dirt_with_roots",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "crimson_nylium",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "dirt_with_roots",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "grass_block",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 5,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "coarse_dirt",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 5,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "grass_block",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 5,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "mycelium",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 5,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "warped_nylium",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 5,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "podzol",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 9,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "dirt",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 11,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "warped_nylium",
+      "dark": false,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 13,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "mud",
+      "dark": false,
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "muddy_mangrove_roots",
+      "dark": false,
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "moss_block",
+      "dark": false,
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "pale_moss_block",
+      "dark": false,
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "stone",
+      "dark": false,
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "mud",
+      "dark": false,
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "muddy_mangrove_roots",
+      "dark": false,
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "moss_block",
+      "dark": false,
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "pale_moss_block",
+      "dark": false,
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "stone",
+      "dark": false,
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "grass_block",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "coarse_dirt",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "dirt_with_roots",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "farmland",
+      "dark": true,
+      "origin": "minecraft:air",
+      "attempts": 1,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "podzol",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "warped_nylium",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "farmland",
+      "dark": true,
+      "origin": "minecraft:air",
+      "attempts": 1,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "mycelium",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "warped_nylium",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 1,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "mycelium",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "grass_block",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "dirt",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "podzol",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 3,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "crimson_nylium",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 5,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "coarse_dirt",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 7,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "crimson_nylium",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 7,
+      "grown": true
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "dirt_with_roots",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 9,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "dirt",
+      "dark": true,
+      "origin": "minecraft:mushroom_stem",
+      "attempts": 11,
+      "grown": true
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "mud",
+      "dark": true,
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "muddy_mangrove_roots",
+      "dark": true,
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "moss_block",
+      "dark": true,
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "pale_moss_block",
+      "dark": true,
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "red_mushroom",
+      "soil": "stone",
+      "dark": true,
+      "origin": "minecraft:red_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "mud",
+      "dark": true,
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "muddy_mangrove_roots",
+      "dark": true,
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "moss_block",
+      "dark": true,
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "pale_moss_block",
+      "dark": true,
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    },
+    {
+      "kind": "brown_mushroom",
+      "soil": "stone",
+      "dark": true,
+      "origin": "minecraft:brown_mushroom",
+      "attempts": 16,
+      "grown": false
+    }
+  ],
+  "mushroomSpread": [
+    {
+      "ticks": 40,
+      "counts": {
+        "red_mushroom": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          1,
+          3
+        ],
+        "brown_mushroom": [
+          3,
+          1,
+          2,
+          4,
+          2,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "ticks": 80,
+      "counts": {
+        "red_mushroom": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          6,
+          5,
+          5
+        ],
+        "brown_mushroom": [
+          5,
+          1,
+          5,
+          5,
+          5,
+          1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "ticks": 120,
+      "counts": {
+        "red_mushroom": [
+          5,
+          1,
+          2,
+          3,
+          2,
+          7,
+          5,
+          7
+        ],
+        "brown_mushroom": [
+          5,
+          2,
+          5,
+          5,
+          5,
+          1,
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "ticks": 160,
+      "counts": {
+        "red_mushroom": [
+          5,
+          3,
+          2,
+          4,
+          3,
+          7,
+          7,
+          9
+        ],
+        "brown_mushroom": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          7,
+          5,
+          1
+        ]
+      }
+    },
+    {
+      "ticks": 200,
+      "counts": {
+        "red_mushroom": [
+          5,
+          7,
+          3,
+          5,
+          4,
+          7,
+          9,
+          9
+        ],
+        "brown_mushroom": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          9,
+          7,
+          1
+        ]
+      }
+    },
+    {
+      "ticks": 240,
+      "counts": {
+        "red_mushroom": [
+          5,
+          7,
+          6,
+          5,
+          5,
+          7,
+          10,
+          9
+        ],
+        "brown_mushroom": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          9,
+          1
+        ]
+      }
+    },
+    {
+      "ticks": 280,
+      "counts": {
+        "red_mushroom": [
+          5,
+          7,
+          6,
+          7,
+          5,
+          7,
+          11,
+          9
+        ],
+        "brown_mushroom": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          10,
+          1
+        ]
+      }
+    },
+    {
+      "ticks": 320,
+      "counts": {
+        "red_mushroom": [
+          5,
+          8,
+          7,
+          8,
+          5,
+          7,
+          11,
+          9
+        ],
+        "brown_mushroom": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          10,
+          1
+        ]
+      }
+    },
+    {
+      "ticks": 360,
+      "counts": {
+        "red_mushroom": [
+          5,
+          8,
+          7,
+          8,
+          5,
+          7,
+          11,
+          9
+        ],
+        "brown_mushroom": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          10,
+          2
+        ]
+      }
+    },
+    {
+      "ticks": 400,
+      "counts": {
+        "red_mushroom": [
+          5,
+          8,
+          7,
+          8,
+          5,
+          7,
+          11,
+          9
+        ],
+        "brown_mushroom": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          10,
+          2
+        ]
+      }
+    },
+    {
+      "ticks": 440,
+      "counts": {
+        "red_mushroom": [
+          5,
+          8,
+          8,
+          8,
+          5,
+          7,
+          11,
+          9
+        ],
+        "brown_mushroom": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          10,
+          3
+        ]
+      }
+    },
+    {
+      "ticks": 480,
+      "counts": {
+        "red_mushroom": [
+          5,
+          8,
+          8,
+          9,
+          5,
+          7,
+          11,
+          9
+        ],
+        "brown_mushroom": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          10,
+          8
+        ]
+      }
+    },
+    {
+      "ticks": 520,
+      "counts": {
+        "red_mushroom": [
+          5,
+          8,
+          10,
+          9,
+          5,
+          7,
+          11,
+          9
+        ],
+        "brown_mushroom": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          10,
+          8
+        ]
+      }
+    },
+    {
+      "ticks": 560,
+      "counts": {
+        "red_mushroom": [
+          5,
+          8,
+          10,
+          10,
+          5,
+          7,
+          11,
+          9
+        ],
+        "brown_mushroom": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          10,
+          8
+        ]
+      }
+    },
+    {
+      "ticks": 600,
+      "counts": {
+        "red_mushroom": [
+          5,
+          8,
+          10,
+          10,
+          5,
+          7,
+          11,
+          9
+        ],
+        "brown_mushroom": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          10,
+          8
+        ]
+      }
+    }
+  ],
+  "note": "Forced block placement and up to 16 dispenser applications per case. A failure is an observation, not proof of impossibility."
+}

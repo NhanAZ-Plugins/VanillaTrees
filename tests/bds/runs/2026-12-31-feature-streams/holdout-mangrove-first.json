@@ -1,0 +1,708 @@
+{
+  "scope": "Inferred isolated BDS trees at first candidate only. Lowest wood is aligned vertically. Root material is merged, decorations excluded. This is a geometry diagnostic, not seed parity.",
+  "anchors": 40,
+  "summary": {
+    "minecraft:mangrove_swamp_mangrove_tree_feature": {
+      "samples": 3,
+      "mean_jaccard": 0.3474,
+      "category_mean": {
+        "leaves": 0.3371,
+        "roots": 0.415,
+        "wood": 0.6385
+      }
+    },
+    "minecraft:mangrove_swamp_mangrove_tree_with_beenest_feature": {
+      "samples": 2,
+      "mean_jaccard": 0.3737,
+      "category_mean": {
+        "leaves": 0.3863,
+        "roots": 0.2922,
+        "wood": 0.5054
+      }
+    }
+  },
+  "results": [
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -23193,
+        57,
+        11052
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 9
+        },
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 10
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -23191,
+        57,
+        11047
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 14
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -23186,
+        58,
+        11051
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 21
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -23185,
+        60,
+        11055
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 22
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -17917,
+        58,
+        14
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -17912,
+        57,
+        2
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -17911,
+        59,
+        15
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 0,
+          "tall": true
+        }
+      ],
+      "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+      "tall": true,
+      "vertical_alignment": 2,
+      "jaccard": 0.3963963963963964,
+      "first_difference": {
+        "position": [
+          -17911,
+          59,
+          12
+        ],
+        "bds": [
+          "r",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.3516260162601626,
+        "roots": 0.7209302325581395,
+        "wood": 0.6153846153846154
+      }
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -17907,
+        57,
+        1
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 18
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -17906,
+        57,
+        6
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 7
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -14391,
+        56,
+        -16315
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 0,
+          "tall": true
+        }
+      ],
+      "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+      "tall": true,
+      "vertical_alignment": 5,
+      "jaccard": 0.3425692695214106,
+      "first_difference": {
+        "position": [
+          -14395,
+          56,
+          -16315
+        ],
+        "bds": [
+          "r",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.3365695792880259,
+        "roots": 0.32051282051282054,
+        "wood": 0.5
+      }
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -14391,
+        57,
+        -16320
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 7
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -14387,
+        58,
+        -16305
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 20
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -10552,
+        61,
+        -2718
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 10
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -10549,
+        59,
+        -2711
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 4
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -10549,
+        58,
+        -2705
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 7
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -3520,
+        64,
+        -23199
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_with_beenest_feature",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -3518,
+        58,
+        -23186
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 5
+        },
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 10
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -3512,
+        59,
+        -23190
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 3
+        },
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 13
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -3512,
+        62,
+        -23195
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        -3506,
+        59,
+        -23192
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_with_beenest_feature",
+          "index": 0,
+          "tall": false
+        }
+      ],
+      "rule": "minecraft:mangrove_swamp_mangrove_tree_with_beenest_feature",
+      "tall": false,
+      "vertical_alignment": 6,
+      "jaccard": 0.49884526558891457,
+      "first_difference": {
+        "position": [
+          -3506,
+          59,
+          -23188
+        ],
+        "bds": [
+          "r",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.5040871934604905,
+        "roots": 0.423728813559322,
+        "wood": 0.2608695652173913
+      }
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        1121,
+        67,
+        12161
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 4
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        1122,
+        62,
+        12169
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 10
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        1127,
+        72,
+        12168
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 14
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        1135,
+        72,
+        12165
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 16
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        1132,
+        72,
+        12161
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_with_beenest_feature",
+          "index": 0,
+          "tall": false
+        }
+      ],
+      "rule": "minecraft:mangrove_swamp_mangrove_tree_with_beenest_feature",
+      "tall": false,
+      "vertical_alignment": 4,
+      "jaccard": 0.24848484848484848,
+      "first_difference": {
+        "position": [
+          1132,
+          72,
+          12156
+        ],
+        "bds": [
+          "r",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.26851851851851855,
+        "roots": 0.16071428571428573,
+        "wood": 0.75
+      }
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        1134,
+        71,
+        12172
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 20
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        1600,
+        55,
+        12330
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 8
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        1611,
+        56,
+        12325
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        8642,
+        52,
+        -20308
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 10
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        8649,
+        57,
+        -20308
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 8
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        8653,
+        56,
+        -20319
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 6
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        10410,
+        57,
+        11685
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        10415,
+        58,
+        11682
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 18
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        10400,
+        58,
+        11855
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 4
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        10406,
+        58,
+        11853
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 6
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        10410,
+        57,
+        11841
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 9
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        10569,
+        55,
+        11841
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 20
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        10572,
+        54,
+        11846
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 0,
+          "tall": false
+        }
+      ],
+      "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+      "tall": false,
+      "vertical_alignment": 6,
+      "jaccard": 0.3032258064516129,
+      "first_difference": {
+        "position": [
+          10568,
+          54,
+          11846
+        ],
+        "bds": [
+          "r",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.32323232323232326,
+        "roots": 0.2037037037037037,
+        "wood": 0.8
+      }
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        10575,
+        57,
+        11850
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 11
+        }
+      ]
+    },
+    {
+      "world_seed": "827310456723891012",
+      "plot": [
+        19211,
+        84,
+        20485
+      ],
+      "candidate_rules": [
+        {
+          "rule": "minecraft:mangrove_swamp_mangrove_tree_feature",
+          "index": 23
+        }
+      ]
+    }
+  ]
+}

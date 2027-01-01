@@ -1,0 +1,1355 @@
+{
+  "scope": "BDS placeFeature on controlled terrain. RNG is not controlled. A log count indicates observable placement, not exact geometry.",
+  "results": {
+    "azalea_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "birch_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "cherry_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "jungle_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "mangrove_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "mega_jungle_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "mega_pine_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "mega_spruce_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "oak_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "pale_oak_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "red_poplar_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "roofed_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "savanna_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "spruce_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    },
+    "tall_mangrove_tree_feature": {
+      "clay": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "dirt": {
+        "samples": 4,
+        "place_returned_true": 3,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "farmland": {
+        "samples": 4,
+        "place_returned_true": 3,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "grass_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "moss_block": {
+        "samples": 4,
+        "place_returned_true": 1,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "mud": {
+        "samples": 4,
+        "place_returned_true": 3,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "pale_moss_block": {
+        "samples": 4,
+        "place_returned_true": 4,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      },
+      "stone": {
+        "samples": 4,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 4
+        },
+        "root_counts": {
+          "0": 4
+        }
+      }
+    }
+  }
+}

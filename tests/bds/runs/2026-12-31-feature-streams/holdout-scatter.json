@@ -1,0 +1,1171 @@
+{
+  "scope": "Inferred BDS anchors only. A candidate hit is not a successful placement. Extra candidates can fail clearance, biome or other checks. Mangrove anchors can be ambiguous. The mangrove result includes two additional beenest rules, so chance matches are more likely.",
+  "summary": {
+    "cherry": {
+      "anchors": 11,
+      "candidate_hits": 11
+    },
+    "mangrove": {
+      "anchors": 40,
+      "candidate_hits": 40
+    },
+    "pale_oak": {
+      "anchors": 31,
+      "candidate_hits": 31
+    }
+  },
+  "anchors": [
+    {
+      "species": "cherry",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -23348,
+        116,
+        -19194
+      ],
+      "candidate_rules": {
+        "minecraft:cherry_grove_after_surface_cherry_tree_feature_rules": [
+          4
+        ]
+      }
+    },
+    {
+      "species": "cherry",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -23346,
+        115,
+        -19195
+      ],
+      "candidate_rules": {
+        "minecraft:cherry_grove_after_surface_cherry_tree_feature_rules": [
+          2
+        ]
+      }
+    },
+    {
+      "species": "cherry",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -23199,
+        100,
+        -8792
+      ],
+      "candidate_rules": {
+        "minecraft:cherry_grove_after_surface_cherry_tree_feature_rules": [
+          4
+        ]
+      }
+    },
+    {
+      "species": "cherry",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -23189,
+        96,
+        -8796
+      ],
+      "candidate_rules": {
+        "minecraft:cherry_grove_after_surface_cherry_tree_feature_rules": [
+          2
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -23193,
+        57,
+        11052
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -23191,
+        57,
+        11047
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          14
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -23186,
+        58,
+        11051
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          21
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -23185,
+        60,
+        11055
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          22
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -21905,
+        126,
+        13768
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          3
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -21905,
+        126,
+        13772
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          0
+        ]
+      }
+    },
+    {
+      "species": "cherry",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -20795,
+        110,
+        13609
+      ],
+      "candidate_rules": {
+        "minecraft:cherry_grove_after_surface_cherry_tree_feature_rules": [
+          2
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -19839,
+        102,
+        23366
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          4
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -19831,
+        102,
+        23371
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          5
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -19831,
+        104,
+        23364
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          1
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -19826,
+        103,
+        23370
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          2
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -19825,
+        104,
+        23365
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -19200,
+        87,
+        20008
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          0
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -19195,
+        87,
+        20009
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          1
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -17917,
+        58,
+        14
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          2
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -17912,
+        57,
+        2
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          5
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -17911,
+        59,
+        15
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          0
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -17907,
+        57,
+        1
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          18
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -17906,
+        57,
+        6
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          7
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -16956,
+        101,
+        -6879
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          0
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -16956,
+        102,
+        -6873
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          5
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -16955,
+        101,
+        -6867
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          14
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -16951,
+        100,
+        -6872
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          2
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -16945,
+        96,
+        -6866
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          1
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -16945,
+        99,
+        -6878
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          15
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -15838,
+        104,
+        -17120
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          11
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -14391,
+        56,
+        -16315
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          0
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -14391,
+        57,
+        -16320
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          7
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -14387,
+        58,
+        -16305
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          20
+        ]
+      }
+    },
+    {
+      "species": "cherry",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -10877,
+        107,
+        8641
+      ],
+      "candidate_rules": {
+        "minecraft:cherry_grove_after_surface_cherry_tree_feature_rules": [
+          0
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -10552,
+        61,
+        -2718
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          10
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -10549,
+        59,
+        -2711
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          4
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -10549,
+        58,
+        -2705
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          7
+        ]
+      }
+    },
+    {
+      "species": "cherry",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -10560,
+        102,
+        7855
+      ],
+      "candidate_rules": {
+        "minecraft:cherry_grove_after_surface_cherry_tree_feature_rules": [
+          0
+        ]
+      }
+    },
+    {
+      "species": "cherry",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -10559,
+        102,
+        7850
+      ],
+      "candidate_rules": {
+        "minecraft:cherry_grove_after_surface_cherry_tree_feature_rules": [
+          2
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -6400,
+        120,
+        -23505
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          1
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -6398,
+        115,
+        -23510
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          3
+        ]
+      }
+    },
+    {
+      "species": "cherry",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -6240,
+        113,
+        6241
+      ],
+      "candidate_rules": {
+        "minecraft:cherry_grove_after_surface_cherry_tree_feature_rules": [
+          2
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -3520,
+        64,
+        -23199
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_with_beenest_feature": [
+          1
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -3518,
+        58,
+        -23186
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          5,
+          10
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -3512,
+        59,
+        -23190
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          3,
+          13
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -3512,
+        62,
+        -23195
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          2
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -3506,
+        59,
+        -23192
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_with_beenest_feature": [
+          0
+        ]
+      }
+    },
+    {
+      "species": "cherry",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -632,
+        109,
+        -2385
+      ],
+      "candidate_rules": {
+        "minecraft:cherry_grove_after_surface_cherry_tree_feature_rules": [
+          1
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -473,
+        102,
+        -10238
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          14
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        -468,
+        103,
+        -10235
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          5
+        ]
+      }
+    },
+    {
+      "species": "cherry",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        495,
+        99,
+        14414
+      ],
+      "candidate_rules": {
+        "minecraft:cherry_grove_after_surface_cherry_tree_feature_rules": [
+          3
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        1121,
+        67,
+        12161
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          4
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        1122,
+        62,
+        12169
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          10
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        1127,
+        72,
+        12168
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          14
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        1135,
+        72,
+        12165
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          16
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        1132,
+        72,
+        12161
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_with_beenest_feature": [
+          0
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        1134,
+        71,
+        12172
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          20
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        1600,
+        55,
+        12330
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          8
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        1611,
+        56,
+        12325
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          1
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        6240,
+        105,
+        655
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          3
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        6242,
+        103,
+        643
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          5
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        6253,
+        112,
+        655
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          14
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        8642,
+        52,
+        -20308
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          10
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        8649,
+        57,
+        -20308
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          8
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        8653,
+        56,
+        -20319
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          6
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        9921,
+        104,
+        6246
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          0
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        10410,
+        57,
+        11685
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          5
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        10415,
+        58,
+        11682
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          18
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        10400,
+        58,
+        11855
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          4
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        10406,
+        58,
+        11853
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          6
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        10410,
+        57,
+        11841
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          9
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        10569,
+        55,
+        11841
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          20
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        10572,
+        54,
+        11846
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          0
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        10575,
+        57,
+        11850
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          11
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        12161,
+        84,
+        -1439
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          8
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        12171,
+        101,
+        -1426
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          10
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        13282,
+        104,
+        2405
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          2
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        13282,
+        104,
+        2413
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          10
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        13286,
+        103,
+        2405
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          1
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        13287,
+        103,
+        2401
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          14
+        ]
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        13294,
+        100,
+        2401
+      ],
+      "candidate_rules": {
+        "minecraft:pale_garden_pale_oak_tree_feature_rules": [
+          3
+        ]
+      }
+    },
+    {
+      "species": "mangrove",
+      "world_seed": "827310456723891012",
+      "anchor": [
+        19211,
+        84,
+        20485
+      ],
+      "candidate_rules": {
+        "minecraft:mangrove_swamp_mangrove_tree_feature": [
+          23
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+    "method": "Conditional profile and absolute-Y phase check using BDS wood. This does not measure independent generation.",
+    "base_y": 100,
+    "modes": {
+        "meal": {
+            "trees": 128,
+            "unique_exact_profiles": 128,
+            "ambiguous_profiles": 0,
+            "correct_phase": 128
+        },
+        "natural": {
+            "trees": 128,
+            "unique_exact_profiles": 128,
+            "ambiguous_profiles": 0,
+            "correct_phase": 128
+        }
+    }
+}

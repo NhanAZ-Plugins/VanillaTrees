@@ -1,0 +1,66 @@
+{
+  "scope": "Independent BDS growth on flat grass. Vine presence is a proxy for the selected feature, conditional on successful capture; feature probability and attachment success can differ.",
+  "hypotheses": {
+    "baseline": "1/12",
+    "candidate": "1/6"
+  },
+  "pooled": {
+    "attempts": 512,
+    "statuses": {
+      "tree": 512
+    },
+    "trees": 512,
+    "with_vines": 96,
+    "fraction": 0.1875,
+    "wilson_95": [
+      0.15606,
+      0.22359
+    ],
+    "round_bootstrap_95": [
+      0.16016,
+      0.2168
+    ],
+    "mean_vine_blocks_if_present": 44.479,
+    "log_likelihood_candidate_minus_baseline": 26.8931
+  },
+  "by_mode": {
+    "natural": {
+      "attempts": 256,
+      "statuses": {
+        "tree": 256
+      },
+      "trees": 256,
+      "with_vines": 59,
+      "fraction": 0.23047,
+      "wilson_95": [
+        0.18309,
+        0.28581
+      ],
+      "round_bootstrap_95": [
+        0.18359,
+        0.28125
+      ],
+      "mean_vine_blocks_if_present": 43.746,
+      "log_likelihood_candidate_minus_baseline": 22.1196
+    },
+    "meal": {
+      "attempts": 256,
+      "statuses": {
+        "tree": 256
+      },
+      "trees": 256,
+      "with_vines": 37,
+      "fraction": 0.14453,
+      "wilson_95": [
+        0.10671,
+        0.19286
+      ],
+      "round_bootstrap_95": [
+        0.10156,
+        0.19141
+      ],
+      "mean_vine_blocks_if_present": 45.649,
+      "log_likelihood_candidate_minus_baseline": 4.7735
+    }
+  }
+}

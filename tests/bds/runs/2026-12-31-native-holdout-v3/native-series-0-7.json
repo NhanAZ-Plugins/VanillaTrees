@@ -1,0 +1,79 @@
+{
+  "offsets": {
+    "standard": 4,
+    "mangrove": 1083
+  },
+  "scope": "Controlled native features, including predicted neighboring trees.",
+  "pairs": [
+    {
+      "pair": [
+        "oak",
+        "fancy_oak"
+      ],
+      "seed": "712408395610273841",
+      "status": "measured",
+      "capture": "native-pair-oak-fancy_oak.json.gz",
+      "report": "native-pair-oak-fancy_oak-neighbors.json"
+    },
+    {
+      "pair": [
+        "birch",
+        "spruce"
+      ],
+      "seed": "712408395610378570",
+      "status": "measured",
+      "capture": "native-pair-birch-spruce.json.gz",
+      "report": "native-pair-birch-spruce-neighbors.json"
+    },
+    {
+      "pair": [
+        "spruce2",
+        "jungle"
+      ],
+      "seed": "712408395610483299",
+      "status": "measured",
+      "capture": "native-pair-spruce2-jungle.json.gz",
+      "report": "native-pair-spruce2-jungle-neighbors.json"
+    },
+    {
+      "pair": [
+        "dark_oak",
+        "pale_oak"
+      ],
+      "seed": "712408395610588028",
+      "status": "measured",
+      "capture": "native-pair-dark_oak-pale_oak.json.gz",
+      "report": "native-pair-dark_oak-pale_oak-neighbors.json"
+    },
+    {
+      "pair": [
+        "poplar",
+        "mangrove"
+      ],
+      "seed": "712408395610692757",
+      "status": "measured",
+      "capture": "native-pair-poplar-mangrove.json.gz",
+      "report": "native-pair-poplar-mangrove-neighbors.json"
+    },
+    {
+      "pair": [
+        "tall_mangrove",
+        "azalea"
+      ],
+      "seed": "712408395610797486",
+      "status": "partial",
+      "capture": "native-pair-tall_mangrove-azalea.json.gz",
+      "report": "native-pair-tall_mangrove-azalea-neighbors.json"
+    },
+    {
+      "pair": [
+        "flowering_azalea",
+        "cherry"
+      ],
+      "seed": "712408395610902215",
+      "status": "measured",
+      "capture": "native-pair-flowering_azalea-cherry.json.gz",
+      "report": "native-pair-flowering_azalea-cherry-neighbors.json"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "method": "Supplemental directional full-block Jaccard over independent samples. Vine masks rotate with coordinates. Face counts are local support checks only.",
+  "plugin": {
+    "samples": 128,
+    "counts": {
+      "trees_with_vines": 13,
+      "mean_blocks": {
+        "l": 6.961,
+        "f": 55.008,
+        "v": 1.719,
+        "r": 0
+      },
+      "vine_masks": {
+        "4": 55,
+        "1": 55,
+        "2": 55,
+        "8": 55
+      },
+      "vine_faces": {
+        "direct_wood": 220
+      }
+    }
+  },
+  "bds": {
+    "meal": {
+      "samples": 128,
+      "counts": {
+        "trees_with_vines": 10,
+        "mean_blocks": {
+          "l": 6.609,
+          "f": 55.047,
+          "v": 1.312,
+          "r": 0
+        },
+        "vine_masks": {
+          "8": 42,
+          "2": 42,
+          "1": 42,
+          "4": 42
+        },
+        "vine_faces": {
+          "direct_wood": 168
+        }
+      },
+      "scores": {
+        "with_vines": {
+          "mean": 0.9697,
+          "p05": 0.9516,
+          "exact": 3
+        },
+        "without_vines": {
+          "mean": 0.9712,
+          "p05": 0.9524,
+          "exact": 3
+        },
+        "wood": {
+          "mean": 1.0,
+          "p05": 1.0,
+          "exact": 128
+        }
+      }
+    },
+    "natural": {
+      "samples": 128,
+      "counts": {
+        "trees_with_vines": 10,
+        "mean_blocks": {
+          "l": 6.852,
+          "f": 55.234,
+          "v": 1.188,
+          "r": 0
+        },
+        "vine_masks": {
+          "1": 38,
+          "8": 38,
+          "2": 38,
+          "4": 38
+        },
+        "vine_faces": {
+          "direct_wood": 152
+        }
+      },
+      "scores": {
+        "with_vines": {
+          "mean": 0.9698,
+          "p05": 0.9474,
+          "exact": 4
+        },
+        "without_vines": {
+          "mean": 0.9726,
+          "p05": 0.9538,
+          "exact": 4
+        },
+        "wood": {
+          "mean": 1.0,
+          "p05": 1.0,
+          "exact": 128
+        }
+      }
+    }
+  }
+}

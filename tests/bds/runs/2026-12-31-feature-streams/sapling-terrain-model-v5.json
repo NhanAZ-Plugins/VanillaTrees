@@ -1,0 +1,555 @@
+{
+  "scope": "Independent trials with ten meal opportunities. BDS snapshots count logs in a bounded region; this is a behavior diagnostic, not paired shape parity.",
+  "results": {
+    "acacia:center_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 31,
+      "bds_sapling_removed": 31,
+      "bds_mean_logs": 7.290322580645161,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 8.500998003992017
+      }
+    },
+    "acacia:none": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 8.875,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 8.500998003992017
+      }
+    },
+    "acacia:outer_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 31,
+      "bds_sapling_removed": 31,
+      "bds_mean_logs": 8.0,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 8.500998003992017
+      }
+    },
+    "acacia:side_clay": {
+      "bds_samples": 32,
+      "bds_trees": 0,
+      "bds_sapling_removed": 0,
+      "bds_mean_logs": 0.0,
+      "plugin": {
+        "total": 512,
+        "grown": 0,
+        "mean_logs": null
+      }
+    },
+    "acacia:side_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 31,
+      "bds_sapling_removed": 31,
+      "bds_mean_logs": 7.741935483870968,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 8.500998003992017
+      }
+    },
+    "acacia:side_grass": {
+      "bds_samples": 32,
+      "bds_trees": 31,
+      "bds_sapling_removed": 31,
+      "bds_mean_logs": 7.838709677419355,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 8.500998003992017
+      }
+    },
+    "acacia:side_leaves": {
+      "bds_samples": 32,
+      "bds_trees": 31,
+      "bds_sapling_removed": 31,
+      "bds_mean_logs": 7.612903225806452,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 8.500998003992017
+      }
+    },
+    "acacia:side_log": {
+      "bds_samples": 32,
+      "bds_trees": 0,
+      "bds_sapling_removed": 0,
+      "bds_mean_logs": 0.0,
+      "plugin": {
+        "total": 512,
+        "grown": 0,
+        "mean_logs": null
+      }
+    },
+    "acacia:side_snow": {
+      "bds_samples": 32,
+      "bds_trees": 31,
+      "bds_sapling_removed": 31,
+      "bds_mean_logs": 8.774193548387096,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 8.500998003992017
+      }
+    },
+    "acacia:side_water": {
+      "bds_samples": 32,
+      "bds_trees": 0,
+      "bds_sapling_removed": 0,
+      "bds_mean_logs": 0.0,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 8.500998003992017
+      }
+    },
+    "azalea:center_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 5.0,
+      "plugin": {
+        "total": 512,
+        "grown": 511,
+        "mean_logs": 5.477495107632094
+      }
+    },
+    "azalea:none": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 5.59375,
+      "plugin": {
+        "total": 512,
+        "grown": 511,
+        "mean_logs": 5.477495107632094
+      }
+    },
+    "azalea:outer_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 5.53125,
+      "plugin": {
+        "total": 512,
+        "grown": 511,
+        "mean_logs": 5.477495107632094
+      }
+    },
+    "azalea:side_clay": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 5.1875,
+      "plugin": {
+        "total": 512,
+        "grown": 0,
+        "mean_logs": null
+      }
+    },
+    "azalea:side_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 5.375,
+      "plugin": {
+        "total": 512,
+        "grown": 511,
+        "mean_logs": 5.477495107632094
+      }
+    },
+    "azalea:side_grass": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 5.5625,
+      "plugin": {
+        "total": 512,
+        "grown": 511,
+        "mean_logs": 5.477495107632094
+      }
+    },
+    "azalea:side_leaves": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 5.59375,
+      "plugin": {
+        "total": 512,
+        "grown": 511,
+        "mean_logs": 5.477495107632094
+      }
+    },
+    "azalea:side_log": {
+      "bds_samples": 32,
+      "bds_trees": 0,
+      "bds_sapling_removed": 0,
+      "bds_mean_logs": 0.0,
+      "plugin": {
+        "total": 512,
+        "grown": 0,
+        "mean_logs": null
+      }
+    },
+    "azalea:side_snow": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 5.4375,
+      "plugin": {
+        "total": 512,
+        "grown": 511,
+        "mean_logs": 5.477495107632094
+      }
+    },
+    "azalea:side_water": {
+      "bds_samples": 32,
+      "bds_trees": 30,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 5.5,
+      "plugin": {
+        "total": 512,
+        "grown": 511,
+        "mean_logs": 5.477495107632094
+      }
+    },
+    "birch:center_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 5.09375,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.041916167664671
+      }
+    },
+    "birch:none": {
+      "bds_samples": 32,
+      "bds_trees": 31,
+      "bds_sapling_removed": 31,
+      "bds_mean_logs": 6.225806451612903,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.041916167664671
+      }
+    },
+    "birch:outer_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 6.1875,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.041916167664671
+      }
+    },
+    "birch:side_clay": {
+      "bds_samples": 32,
+      "bds_trees": 0,
+      "bds_sapling_removed": 0,
+      "bds_mean_logs": 0.0,
+      "plugin": {
+        "total": 512,
+        "grown": 0,
+        "mean_logs": null
+      }
+    },
+    "birch:side_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 6.25,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.041916167664671
+      }
+    },
+    "birch:side_grass": {
+      "bds_samples": 32,
+      "bds_trees": 30,
+      "bds_sapling_removed": 30,
+      "bds_mean_logs": 6.166666666666667,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.041916167664671
+      }
+    },
+    "birch:side_leaves": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 6.0625,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.041916167664671
+      }
+    },
+    "birch:side_log": {
+      "bds_samples": 32,
+      "bds_trees": 0,
+      "bds_sapling_removed": 0,
+      "bds_mean_logs": 0.0,
+      "plugin": {
+        "total": 512,
+        "grown": 0,
+        "mean_logs": null
+      }
+    },
+    "birch:side_snow": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 6.0,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.041916167664671
+      }
+    },
+    "birch:side_water": {
+      "bds_samples": 32,
+      "bds_trees": 0,
+      "bds_sapling_removed": 0,
+      "bds_mean_logs": 0.0,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.041916167664671
+      }
+    },
+    "mangrove:center_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 12,
+      "bds_sapling_removed": 12,
+      "bds_mean_logs": 4.666666666666667,
+      "plugin": {
+        "total": 512,
+        "grown": 213,
+        "mean_logs": 5.328638497652582
+      }
+    },
+    "mangrove:none": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 17.125,
+      "plugin": {
+        "total": 512,
+        "grown": 509,
+        "mean_logs": 16.69941060903733
+      }
+    },
+    "mangrove:outer_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 31,
+      "bds_sapling_removed": 31,
+      "bds_mean_logs": 15.387096774193548,
+      "plugin": {
+        "total": 512,
+        "grown": 504,
+        "mean_logs": 16.1984126984127
+      }
+    },
+    "mangrove:side_clay": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 16.96875,
+      "plugin": {
+        "total": 512,
+        "grown": 0,
+        "mean_logs": null
+      }
+    },
+    "mangrove:side_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 17.375,
+      "plugin": {
+        "total": 512,
+        "grown": 509,
+        "mean_logs": 17.092337917485267
+      }
+    },
+    "mangrove:side_grass": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 18.21875,
+      "plugin": {
+        "total": 512,
+        "grown": 509,
+        "mean_logs": 17.092337917485267
+      }
+    },
+    "mangrove:side_leaves": {
+      "bds_samples": 32,
+      "bds_trees": 31,
+      "bds_sapling_removed": 31,
+      "bds_mean_logs": 19.0,
+      "plugin": {
+        "total": 512,
+        "grown": 509,
+        "mean_logs": 16.69941060903733
+      }
+    },
+    "mangrove:side_log": {
+      "bds_samples": 32,
+      "bds_trees": 0,
+      "bds_sapling_removed": 0,
+      "bds_mean_logs": 0.0,
+      "plugin": {
+        "total": 512,
+        "grown": 0,
+        "mean_logs": null
+      }
+    },
+    "mangrove:side_snow": {
+      "bds_samples": 32,
+      "bds_trees": 31,
+      "bds_sapling_removed": 31,
+      "bds_mean_logs": 15.64516129032258,
+      "plugin": {
+        "total": 512,
+        "grown": 509,
+        "mean_logs": 16.69941060903733
+      }
+    },
+    "mangrove:side_water": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 20.21875,
+      "plugin": {
+        "total": 512,
+        "grown": 509,
+        "mean_logs": 16.69941060903733
+      }
+    },
+    "oak:center_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 4.0,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.602794411177645
+      }
+    },
+    "oak:none": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 5.09375,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.602794411177645
+      }
+    },
+    "oak:outer_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 31,
+      "bds_mean_logs": 6.375,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.602794411177645
+      }
+    },
+    "oak:side_clay": {
+      "bds_samples": 32,
+      "bds_trees": 7,
+      "bds_sapling_removed": 7,
+      "bds_mean_logs": 15.0,
+      "plugin": {
+        "total": 512,
+        "grown": 178,
+        "mean_logs": 17.741573033707866
+      }
+    },
+    "oak:side_dirt": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 7.59375,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.602794411177645
+      }
+    },
+    "oak:side_grass": {
+      "bds_samples": 32,
+      "bds_trees": 31,
+      "bds_sapling_removed": 31,
+      "bds_mean_logs": 4.903225806451613,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.602794411177645
+      }
+    },
+    "oak:side_leaves": {
+      "bds_samples": 32,
+      "bds_trees": 32,
+      "bds_sapling_removed": 32,
+      "bds_mean_logs": 6.28125,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.602794411177645
+      }
+    },
+    "oak:side_log": {
+      "bds_samples": 32,
+      "bds_trees": 5,
+      "bds_sapling_removed": 5,
+      "bds_mean_logs": 18.0,
+      "plugin": {
+        "total": 512,
+        "grown": 178,
+        "mean_logs": 17.741573033707866
+      }
+    },
+    "oak:side_snow": {
+      "bds_samples": 32,
+      "bds_trees": 31,
+      "bds_sapling_removed": 31,
+      "bds_mean_logs": 5.258064516129032,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.602794411177645
+      }
+    },
+    "oak:side_water": {
+      "bds_samples": 32,
+      "bds_trees": 6,
+      "bds_sapling_removed": 7,
+      "bds_mean_logs": 19.333333333333332,
+      "plugin": {
+        "total": 512,
+        "grown": 501,
+        "mean_logs": 6.602794411177645
+      }
+    }
+  }
+}

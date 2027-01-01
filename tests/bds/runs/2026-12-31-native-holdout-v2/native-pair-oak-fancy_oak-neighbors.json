@@ -1,0 +1,58 @@
+{
+    "scope": "Direct fixed-seed comparison with the eight neighboring predicted features included. Overlapping placement order and other feature types are not simulated. Bounds are clipped to the captured volume.",
+    "offset": "native",
+    "results": {
+        "oak": {
+            "development": {
+                "n": 32,
+                "missing_trees": 0,
+                "geometry": 0.41078,
+                "exact_geometry": 0,
+                "full": 0.41078,
+                "exact_full": 0,
+                "wood": 0.65565,
+                "exact_wood": 0,
+                "canopy": 0.41078,
+                "exact_canopy": 0
+            },
+            "holdout": {
+                "n": 32,
+                "missing_trees": 0,
+                "geometry": 0.41004,
+                "exact_geometry": 0,
+                "full": 0.41004,
+                "exact_full": 0,
+                "wood": 0.65923,
+                "exact_wood": 0,
+                "canopy": 0.41004,
+                "exact_canopy": 0
+            }
+        },
+        "fancy_oak": {
+            "development": {
+                "n": 32,
+                "missing_trees": 0,
+                "geometry": 0.53722,
+                "exact_geometry": 0,
+                "full": 0.53722,
+                "exact_full": 0,
+                "wood": 0.36343,
+                "exact_wood": 0,
+                "canopy": 0.53722,
+                "exact_canopy": 0
+            },
+            "holdout": {
+                "n": 32,
+                "missing_trees": 0,
+                "geometry": 0.53909,
+                "exact_geometry": 0,
+                "full": 0.53909,
+                "exact_full": 0,
+                "wood": 0.3759,
+                "exact_wood": 0,
+                "canopy": 0.53909,
+                "exact_canopy": 0
+            }
+        }
+    }
+}

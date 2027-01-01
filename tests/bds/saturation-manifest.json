@@ -1,0 +1,29 @@
+{
+  "bdsVersion": "1.26.71.1",
+  "bdsArchiveSha256": "eb4e3845b3d4bb31b4bbb520fa0c102e4106e2f94df3dd9b17dc57273d2d29ed",
+  "mainVariantModes": 25,
+  "fullSamples": 24855,
+  "woodSamplesIncludingContinuation": 44183,
+  "floweringAzaleaSamples": 1687,
+  "runtimeModelChanged": false,
+  "artifacts": {
+    "saturation-samples.jsonl.gz": "027a86404a08ac72b5ab6d92588c86f9966e1c055052736458ff67588b5d8980",
+    "saturation-wood-samples.jsonl.gz": "8b4fc33bd32266eb69fa1e064823b3f6b123f106aa88e849a255284f15f45497",
+    "oak-wood-continuation.jsonl.gz": "9af8eba4f80a53268a73585c65063f41126344171c7de62ec54b757a147152e9",
+    "flowering-azalea-samples.jsonl.gz": "5bdb4aae1b96a968e1636de9b8e1cf0691c537423dedcabc623bc1f98295442e",
+    "saturation-report.json": "f5d76365c80b1ac44b7f35dec4655c7143f04d07a3b367e1db2d47d5d1bd1e2f",
+    "wood-saturation-report.json": "29c3fa3e8375f9c87a2d841d22a42d7cf0617290b024030d08879c64d382fd00",
+    "wood-rules-report.json": "4ef62f12415e957a45fa17b3687fbb49326c21854f11079a29ad411adf4b2cb2",
+    "canopy-rules-report.json": "675024f96b2e7707d41259995118040baa5f0bb46a53a2c6ffa7543c302adbe8",
+    "wood-rules.json.gz": "b53896f5abd78aa4d05b56f6035af6e9107aa9f78dc48cafb5db71b88951a39b",
+    "canopy-rules.json.gz": "5fa11895db9f97517442bcd4e980e251122c55eb6d5769cad2cd5bcd8d06d66d",
+    "full-novelty.json": "4e4b18436f73e7ab93757295991b94175a1dff16cb92f0fd009131ab3ffd616c",
+    "wood-novelty.json": "b2900b8383bbfee24e7b7fa6c97f4d86a8393e3a6eb139b5936b7c1fdfc93f75",
+    "flowering-azalea-report.json": "6197100db695da67e97cc9bfa30a4180a24aff46f76457ff747dd3e17cf20ad8",
+    "flowering-azalea-wood-rules.json": "69b6b80934f06099507fbe34bb34b9539e62e3dc0326f372b6dfc7ccd78af89c",
+    "flowering-azalea-canopy-rules.json": "b512ddca17ffad5dd5e2e04df970c7543b561cfb43f5462ed97d4e62c09a5ebe",
+    "model-saturation-comparison.json": "4d48b859d92d1efef37abb86847f8e73bdcd1d71f935c282a3d87cc1f8147232"
+  },
+  "runtimeModelSha256": "f64acf1bc232d5df370525dd6a171e79daafd6897017adf643e173b8272209b1",
+  "pharSha256": "ed34e3e6aad0021ce0bc828aec7470f04e42e537c2e620730f058d32ea926c83"
+}

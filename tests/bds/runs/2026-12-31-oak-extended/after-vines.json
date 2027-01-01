@@ -1,0 +1,103 @@
+{
+  "method": "Supplemental directional full-block Jaccard over independent samples. Vine masks rotate with coordinates. Face counts are local support checks only.",
+  "plugin": {
+    "samples": 128,
+    "counts": {
+      "trees_with_vines": 12,
+      "mean_blocks": {
+        "l": 5.344,
+        "f": 61.289,
+        "v": 0.688,
+        "r": 0
+      },
+      "vine_masks": {
+        "1": 22,
+        "4": 22,
+        "2": 22,
+        "8": 22
+      },
+      "vine_faces": {
+        "direct_wood": 88
+      }
+    }
+  },
+  "bds": {
+    "meal": {
+      "samples": 128,
+      "counts": {
+        "trees_with_vines": 7,
+        "mean_blocks": {
+          "l": 6.039,
+          "f": 74.438,
+          "v": 0.406,
+          "r": 0
+        },
+        "vine_masks": {
+          "8": 13,
+          "1": 13,
+          "4": 13,
+          "2": 13
+        },
+        "vine_faces": {
+          "direct_wood": 52
+        }
+      },
+      "scores": {
+        "with_vines": {
+          "mean": 0.9209,
+          "p05": 0.5097,
+          "exact": 9
+        },
+        "without_vines": {
+          "mean": 0.9226,
+          "p05": 0.5097,
+          "exact": 10
+        },
+        "wood": {
+          "mean": 0.9574,
+          "p05": 0.55,
+          "exact": 114
+        }
+      }
+    },
+    "natural": {
+      "samples": 128,
+      "counts": {
+        "trees_with_vines": 11,
+        "mean_blocks": {
+          "l": 6.008,
+          "f": 73.766,
+          "v": 0.695,
+          "r": 0
+        },
+        "vine_masks": {
+          "8": 22,
+          "4": 22,
+          "1": 22,
+          "2": 22,
+          "unknown": 1
+        },
+        "vine_faces": {
+          "direct_wood": 88
+        }
+      },
+      "scores": {
+        "with_vines": {
+          "mean": 0.933,
+          "p05": 0.5561,
+          "exact": 10
+        },
+        "without_vines": {
+          "mean": 0.935,
+          "p05": 0.5561,
+          "exact": 10
+        },
+        "wood": {
+          "mean": 0.9649,
+          "p05": 0.55,
+          "exact": 119
+        }
+      }
+    }
+  }
+}

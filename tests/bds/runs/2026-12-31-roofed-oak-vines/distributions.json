@@ -1,0 +1,118 @@
+{
+  "dark_oak:meal": {
+    "bds_samples": 128,
+    "plugin_samples": 128,
+    "distributions": {
+      "height": {
+        "bds_mean": 7.5546875,
+        "plugin_mean": 7.5546875,
+        "total_variation": 0.0625
+      },
+      "branches": {
+        "bds_mean": 4.0859375,
+        "plugin_mean": 3.9765625,
+        "total_variation": 0.09375
+      },
+      "cap": {
+        "bds_mean": 0.5,
+        "plugin_mean": 0.3984375,
+        "total_variation": 0.1015625
+      },
+      "vines": {
+        "bds_mean": 4.28125,
+        "plugin_mean": 9.375,
+        "total_variation": 0.1171875
+      }
+    },
+    "vine_presence": {
+      "bds": 0.09375,
+      "plugin": 0.203125
+    },
+    "vine_rates": {
+      "top": {
+        "bds": 0.0751953125,
+        "plugin": 0.1826171875
+      },
+      "continue": {
+        "bds": 0.8397291196388262,
+        "plugin": 0.8663883089770354
+      },
+      "start": {
+        "bds": 0.018900343642611683,
+        "plugin": 0.03868103994927077
+      }
+    },
+    "active_vine_rates": {
+      "top": {
+        "bds": 0.8020833333333334,
+        "plugin": 0.8990384615384616
+      },
+      "continue": {
+        "bds": 0.8397291196388262,
+        "plugin": 0.8663883089770354
+      },
+      "start": {
+        "bds": 0.8608695652173913,
+        "plugin": 0.9014778325123153
+      }
+    }
+  },
+  "dark_oak:natural": {
+    "bds_samples": 128,
+    "plugin_samples": 128,
+    "distributions": {
+      "height": {
+        "bds_mean": 7.40625,
+        "plugin_mean": 7.5546875,
+        "total_variation": 0.109375
+      },
+      "branches": {
+        "bds_mean": 4.125,
+        "plugin_mean": 3.9765625,
+        "total_variation": 0.09375
+      },
+      "cap": {
+        "bds_mean": 0.5078125,
+        "plugin_mean": 0.3984375,
+        "total_variation": 0.109375
+      },
+      "vines": {
+        "bds_mean": 6.328125,
+        "plugin_mean": 9.375,
+        "total_variation": 0.1328125
+      }
+    },
+    "vine_presence": {
+      "bds": 0.1484375,
+      "plugin": 0.203125
+    },
+    "vine_rates": {
+      "top": {
+        "bds": 0.123046875,
+        "plugin": 0.1826171875
+      },
+      "continue": {
+        "bds": 0.8502340093603744,
+        "plugin": 0.8663883089770354
+      },
+      "start": {
+        "bds": 0.028471937730438344,
+        "plugin": 0.03868103994927077
+      }
+    },
+    "active_vine_rates": {
+      "top": {
+        "bds": 0.8289473684210527,
+        "plugin": 0.8990384615384616
+      },
+      "continue": {
+        "bds": 0.8502340093603744,
+        "plugin": 0.8663883089770354
+      },
+      "start": {
+        "bds": 0.8224852071005917,
+        "plugin": 0.9014778325123153
+      }
+    }
+  }
+}

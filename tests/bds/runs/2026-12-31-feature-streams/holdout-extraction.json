@@ -1,0 +1,11 @@
+{
+  "world_seed": "827310456723891012",
+  "chunks": 324,
+  "counts": {
+    "cherry_grove": 11,
+    "mangrove_swamp": 40,
+    "pale_garden": 31,
+    "excluded": 19
+  },
+  "scope": "Inferred isolated components at selected chunk centers. Anchor and foliage assignment can be ambiguous."
+}

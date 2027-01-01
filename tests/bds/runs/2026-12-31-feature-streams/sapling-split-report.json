@@ -1,0 +1,318 @@
+{
+  "method": "Even and odd capture rounds are disjoint. Equal-size candidate pools, eight symmetries, and independent PHP seeds. Scores measure nearest-shape coverage and do not establish seed-matched parity.",
+  "batches": 4,
+  "results": {
+    "acacia:1:natural": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.614,
+        "geometry:bds": 0.6269,
+        "wood:plugin": 0.6773,
+        "wood:bds": 0.6329,
+        "oriented:plugin": 0.614,
+        "oriented:bds": 0.6269
+      }
+    },
+    "acacia:1:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.6246,
+        "geometry:bds": 0.575,
+        "wood:plugin": 0.7305,
+        "wood:bds": 0.6998,
+        "oriented:plugin": 0.6246,
+        "oriented:bds": 0.575
+      }
+    },
+    "azalea:1:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.6215,
+        "geometry:bds": 0.6171,
+        "wood:plugin": 1.0,
+        "wood:bds": 1.0,
+        "oriented:plugin": 0.6215,
+        "oriented:bds": 0.6171
+      }
+    },
+    "birch:1:natural": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.9567,
+        "geometry:bds": 0.9603,
+        "wood:plugin": 1.0,
+        "wood:bds": 1.0,
+        "oriented:plugin": 0.9567,
+        "oriented:bds": 0.9603
+      }
+    },
+    "birch:1:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.9569,
+        "geometry:bds": 0.9646,
+        "wood:plugin": 1.0,
+        "wood:bds": 1.0,
+        "oriented:plugin": 0.9569,
+        "oriented:bds": 0.9646
+      }
+    },
+    "cherry:1:natural": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.6401,
+        "geometry:bds": 0.6582,
+        "wood:plugin": 0.5529,
+        "wood:bds": 0.5123,
+        "oriented:plugin": 0.6401,
+        "oriented:bds": 0.6582
+      }
+    },
+    "cherry:1:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.6719,
+        "geometry:bds": 0.6995,
+        "wood:plugin": 0.5805,
+        "wood:bds": 0.5385,
+        "oriented:plugin": 0.6719,
+        "oriented:bds": 0.6995
+      }
+    },
+    "dark_oak:2:natural": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.8289,
+        "geometry:bds": 0.819,
+        "wood:plugin": 0.813,
+        "wood:bds": 0.7979,
+        "oriented:plugin": 0.8306,
+        "oriented:bds": 0.819
+      }
+    },
+    "dark_oak:2:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.8184,
+        "geometry:bds": 0.8407,
+        "wood:plugin": 0.8086,
+        "wood:bds": 0.8323,
+        "oriented:plugin": 0.8186,
+        "oriented:bds": 0.8493
+      }
+    },
+    "flowering_azalea:1:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.6244,
+        "geometry:bds": 0.6117,
+        "wood:plugin": 1.0,
+        "wood:bds": 1.0,
+        "oriented:plugin": 0.6244,
+        "oriented:bds": 0.6117
+      }
+    },
+    "jungle:1:natural": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.905,
+        "geometry:bds": 0.881,
+        "wood:plugin": 0.9909,
+        "wood:bds": 0.9844,
+        "oriented:plugin": 0.905,
+        "oriented:bds": 0.881
+      }
+    },
+    "jungle:1:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.8822,
+        "geometry:bds": 0.9359,
+        "wood:plugin": 0.9836,
+        "wood:bds": 1.0,
+        "oriented:plugin": 0.8822,
+        "oriented:bds": 0.9359
+      }
+    },
+    "jungle:2:natural": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.5056,
+        "geometry:bds": 0.506,
+        "wood:plugin": 0.8396,
+        "wood:bds": 0.8323,
+        "oriented:plugin": 0.5203,
+        "oriented:bds": 0.52
+      }
+    },
+    "jungle:2:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.5033,
+        "geometry:bds": 0.3875,
+        "wood:plugin": 0.847,
+        "wood:bds": 0.8184,
+        "oriented:plugin": 0.5204,
+        "oriented:bds": 0.4077
+      }
+    },
+    "mangrove:1:natural": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.2397,
+        "geometry:bds": 0.2468,
+        "wood:plugin": 0.416,
+        "wood:bds": 0.4641,
+        "oriented:plugin": 0.2655,
+        "oriented:bds": 0.282
+      }
+    },
+    "mangrove:1:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.2431,
+        "geometry:bds": 0.2443,
+        "wood:plugin": 0.4087,
+        "wood:bds": 0.4219,
+        "oriented:plugin": 0.2717,
+        "oriented:bds": 0.2712
+      }
+    },
+    "oak:1:natural": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.918,
+        "geometry:bds": 0.9168,
+        "wood:plugin": 0.9814,
+        "wood:bds": 0.9812,
+        "oriented:plugin": 0.918,
+        "oriented:bds": 0.9168
+      }
+    },
+    "oak:1:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.8726,
+        "geometry:bds": 0.8773,
+        "wood:plugin": 0.9506,
+        "wood:bds": 0.9543,
+        "oriented:plugin": 0.8743,
+        "oriented:bds": 0.8787
+      }
+    },
+    "pale_oak:2:natural": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.8639,
+        "geometry:bds": 0.8791,
+        "wood:plugin": 0.8176,
+        "wood:bds": 0.8136,
+        "oriented:plugin": 0.8639,
+        "oriented:bds": 0.8791
+      }
+    },
+    "pale_oak:2:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.8678,
+        "geometry:bds": 0.8707,
+        "wood:plugin": 0.8209,
+        "wood:bds": 0.8132,
+        "oriented:plugin": 0.8678,
+        "oriented:bds": 0.8707
+      }
+    },
+    "poplar:1:natural": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.8024,
+        "geometry:bds": 0.8114,
+        "wood:plugin": 0.8469,
+        "wood:bds": 0.8431,
+        "oriented:plugin": 0.8024,
+        "oriented:bds": 0.8114
+      }
+    },
+    "poplar:1:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.8152,
+        "geometry:bds": 0.7733,
+        "wood:plugin": 0.8561,
+        "wood:bds": 0.8026,
+        "oriented:plugin": 0.8152,
+        "oriented:bds": 0.7733
+      }
+    },
+    "spruce:1:natural": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.8772,
+        "geometry:bds": 0.9082,
+        "wood:plugin": 0.9714,
+        "wood:bds": 0.9938,
+        "oriented:plugin": 0.8772,
+        "oriented:bds": 0.9082
+      }
+    },
+    "spruce:1:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.8289,
+        "geometry:bds": 0.762,
+        "wood:plugin": 1.0,
+        "wood:bds": 0.9931,
+        "oriented:plugin": 0.8289,
+        "oriented:bds": 0.762
+      }
+    },
+    "spruce:2:natural": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.8265,
+        "geometry:bds": 0.7868,
+        "wood:plugin": 0.9769,
+        "wood:bds": 0.9746,
+        "oriented:plugin": 0.8265,
+        "oriented:bds": 0.7868
+      }
+    },
+    "spruce:2:meal": {
+      "targets_per_half": 16,
+      "pool_size": 16,
+      "means": {
+        "geometry:plugin": 0.8243,
+        "geometry:bds": 0.7951,
+        "wood:plugin": 0.9787,
+        "wood:bds": 0.9764,
+        "oriented:plugin": 0.8243,
+        "oriented:bds": 0.7951
+      }
+    }
+  }
+}

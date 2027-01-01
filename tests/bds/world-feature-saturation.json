@@ -1,0 +1,133 @@
+{
+  "bds": "1.26.71.1",
+  "criterion": {
+    "unseenMass": 0.01,
+    "familywiseConfidence": 0.95,
+    "discoverySamples": 64,
+    "validation": "Zero new local rules in a nonoverlapping window. Window size = ceil(log(0.05 / (30 * round * (round + 1))) / log(0.99)).",
+    "assumptions": "Independent stationary BDS feature samples. Full shapes are not guaranteed to saturate."
+  },
+  "notes": [
+    "Feature placement on flat ground, not natural biome generation.",
+    "Tall mangrove combines independent BDS streams in observation order. Earlier interrupted runs were resumed without discarding samples.",
+    "Local rules include oriented adjacent block pairs and pairs of neighbors around a block. Wood and full shapes remain unresolved for tall mangrove."
+  ],
+  "jobs": [
+    {
+      "key": "super_birch",
+      "n": 770,
+      "full": 758,
+      "wood": 9,
+      "local": 77,
+      "metrics": {
+        "full": {
+          "round": 2,
+          "window": 0,
+          "new": 0,
+          "status": "collecting"
+        },
+        "wood": {
+          "round": 1,
+          "window": 706,
+          "new": 0,
+          "status": "saturated"
+        },
+        "local": {
+          "round": 1,
+          "window": 706,
+          "new": 0,
+          "status": "saturated"
+        }
+      },
+      "status": "wood_local_saturated_full_unresolved",
+      "failures": 0
+    },
+    {
+      "key": "swamp_oak",
+      "n": 1585,
+      "full": 1585,
+      "wood": 4,
+      "local": 565,
+      "metrics": {
+        "full": {
+          "round": 3,
+          "window": 0,
+          "new": 0,
+          "status": "collecting"
+        },
+        "wood": {
+          "round": 1,
+          "window": 706,
+          "new": 0,
+          "status": "saturated"
+        },
+        "local": {
+          "round": 2,
+          "window": 815,
+          "new": 0,
+          "status": "saturated"
+        }
+      },
+      "status": "wood_local_saturated_full_unresolved",
+      "failures": 0
+    },
+    {
+      "key": "jungle_bush",
+      "n": 770,
+      "full": 391,
+      "wood": 1,
+      "local": 61,
+      "metrics": {
+        "full": {
+          "round": 2,
+          "window": 0,
+          "new": 0,
+          "status": "collecting"
+        },
+        "wood": {
+          "round": 1,
+          "window": 706,
+          "new": 0,
+          "status": "saturated"
+        },
+        "local": {
+          "round": 1,
+          "window": 706,
+          "new": 0,
+          "status": "saturated"
+        }
+      },
+      "status": "wood_local_saturated_full_unresolved",
+      "failures": 0
+    },
+    {
+      "key": "tall_mangrove",
+      "n": 73324,
+      "full": 73324,
+      "wood": 61879,
+      "local": 7795,
+      "metrics": {
+        "full": {
+          "round": 59,
+          "window": 0,
+          "new": 0,
+          "status": "collecting"
+        },
+        "wood": {
+          "round": 59,
+          "window": 0,
+          "new": 0,
+          "status": "collecting"
+        },
+        "local": {
+          "round": 58,
+          "window": 1447,
+          "new": 0,
+          "status": "saturated"
+        }
+      },
+      "status": "local_saturated_full_unresolved",
+      "failures": 0
+    }
+  ]
+}

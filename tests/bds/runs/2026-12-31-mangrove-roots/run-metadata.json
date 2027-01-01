@@ -1,0 +1,16 @@
+{
+  "stage": "development",
+  "bds_version": "1.26.71.1",
+  "notes": [
+    "Early experiment with procedural roots and vines omitted from plugin output. Fresh BDS capture revealed vines. Superseded by the mangrove-vines run.",
+    "The baseline is the earlier generator, evaluated on the same BDS samples. This development report predates the multi-digit vine decoder fix."
+  ],
+  "sha256": {
+    "baseline-report.json": "685a34a037cf7819ab793275936de95655225db990fc10d709465c4c0c12a93e",
+    "bds.jsonl.gz": "6332e27ff3b9a175e77257dcc82428eee3584cc09d9a7bf1d999bfba53cd8766",
+    "distributions.json": "5aad0eb578183106ce64d1feaa8c8412b46d03385e0e0b2095b5dba7ad435340",
+    "plugin-shapes.jsonl.gz": "9294e18fbb22c2a5e6b72355b66a74405b245e92aba3cf9cc6b6f7fb4819442e",
+    "report.json": "270ea692a4e139cfbfcfe972c05e4ce5ef137480f8e7a602aaceea3a8239ba03",
+    "runtime-matrix.json": "a43aafa1a558038abb3875e51b8c263e659e15d9d39224a890b95f0390bedc2b"
+  }
+}

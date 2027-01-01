@@ -1,0 +1,13 @@
+{
+  "world_seed": "-692763804518290177",
+  "chunks": 1080,
+  "counts": {
+    "jungle": 157,
+    "taiga": 134,
+    "birch_forest": 118,
+    "forest": 157,
+    "flower_forest": 81,
+    "birch_forest_mutated": 7
+  },
+  "scope": "Isolated inferred anchors and foliage. Biome is read at the anchor."
+}

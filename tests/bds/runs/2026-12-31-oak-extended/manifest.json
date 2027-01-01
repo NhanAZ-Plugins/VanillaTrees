@@ -1,0 +1,27 @@
+{
+  "bds_version": "1.26.71.1",
+  "natural": 128,
+  "meal": 128,
+  "failed_natural": 0,
+  "failed_meal": 13,
+  "collection_status": "sample_limit; full saturation unresolved",
+  "runtime": "Axolotl-PM 5.53.1",
+  "phar_sha256": "5f28a5d39a7bce48ef54f8973f6f31e703b352358a36e1d4e2e8a90bd68aa66b",
+  "export_sha256": "49074d1f3448c8289bf31320182ab5575ed024eab57b80b763cd8b74a7da8d1b",
+  "generator_sha256": "14a682cc77c7ab7f4c46aae67645823a4d0c6a6623cd83f379d5bcd205cd492b",
+  "baseline_commit": "80bc3fe",
+  "files_sha256": {
+    "after-score.json": "25521dbe05d21a810698ce497190c5b41b2f827076d2aeb104c743abd9c9083f",
+    "after-vines.json": "1f818626b2b4743562c83fba8e90214880f125765f4d28587740c407d0d558b0",
+    "after.jsonl.gz": "e3aa4ed27efa7d02232fc526fecc8f643ae701d67a7b80f6d26bcbb3a6aee4fe",
+    "bds.jsonl.gz": "0190d2f28fdd56d9fddc84cb8ba9c994ce4e6df84b74f28a655244143b601a9f",
+    "before-score.json": "679ea8fb081fa94cde0c032af9f2bddfe3346647dace191170a8126ad8a926e7",
+    "before-vines.json": "5408cbe53b007d56d02a43be48c6b470563d55802f54464a30aae36e6f514922",
+    "before.jsonl.gz": "32e9e95e8518c3b90ee449b69832d68ae909fa82dd84eede0e9fd2b29ea3c429",
+    "extended-probe.json": "2babbcc8e32d416a9eb38c393a8deaceb0d1f6dac6dc22a592dc2d0a5b16e7f7",
+    "generated.jsonl.gz": "718c4a15de6dd842549ecddf10cdd393b437abe152a4970b803405d9b48ec510",
+    "readback-report.json": "4f8d9375a25260bfd89da568c671a4eeb63084c513d0cd0add436b034236a4ef",
+    "readback-score.json": "c6248a30a433475f3efeed0ee7c94c20ceaca4ad98ca11042ba53287d55b382b",
+    "README.md": "82da3b981c8f8e72ab10d477dda9b9b94bdf07f3907f6e81277e8a48338aa98c"
+  }
+}

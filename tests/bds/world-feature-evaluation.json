@@ -1,0 +1,303 @@
+{
+  "note": "Descriptive comparison against the collection used to build the model. This is not a held-out parity test.",
+  "bds": {
+    "super_birch": {
+      "samples": 770,
+      "metrics": {
+        "height": {
+          "mean": 9.134,
+          "sd": 2.176
+        },
+        "wood": {
+          "mean": 9.134,
+          "sd": 2.176
+        },
+        "leaves": {
+          "mean": 54.89,
+          "sd": 1.719
+        },
+        "roots": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "vines": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "propagules": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "canopyX": {
+          "mean": 5,
+          "sd": 0.0
+        },
+        "canopyZ": {
+          "mean": 5,
+          "sd": 0.0
+        }
+      }
+    },
+    "swamp_oak": {
+      "samples": 1585,
+      "metrics": {
+        "height": {
+          "mean": 6.43,
+          "sd": 1.11
+        },
+        "wood": {
+          "mean": 6.43,
+          "sd": 1.11
+        },
+        "leaves": {
+          "mean": 134.991,
+          "sd": 1.751
+        },
+        "roots": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "vines": {
+          "mean": 65.972,
+          "sd": 14.828
+        },
+        "propagules": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "canopyX": {
+          "mean": 7,
+          "sd": 0.0
+        },
+        "canopyZ": {
+          "mean": 7,
+          "sd": 0.0
+        }
+      }
+    },
+    "jungle_bush": {
+      "samples": 770,
+      "metrics": {
+        "height": {
+          "mean": 1,
+          "sd": 0.0
+        },
+        "wood": {
+          "mean": 1,
+          "sd": 0.0
+        },
+        "leaves": {
+          "mean": 29.483,
+          "sd": 1.503
+        },
+        "roots": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "vines": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "propagules": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "canopyX": {
+          "mean": 5,
+          "sd": 0.0
+        },
+        "canopyZ": {
+          "mean": 5,
+          "sd": 0.0
+        }
+      }
+    },
+    "tall_mangrove": {
+      "samples": 73324,
+      "metrics": {
+        "height": {
+          "mean": 16.196,
+          "sd": 3.36
+        },
+        "wood": {
+          "mean": 18.93,
+          "sd": 8.26
+        },
+        "leaves": {
+          "mean": 333.917,
+          "sd": 158.887
+        },
+        "roots": {
+          "mean": 40.043,
+          "sd": 5.57
+        },
+        "vines": {
+          "mean": 242.818,
+          "sd": 96.324
+        },
+        "propagules": {
+          "mean": 5.276,
+          "sd": 2.577
+        },
+        "canopyX": {
+          "mean": 8.726,
+          "sd": 2.76
+        },
+        "canopyZ": {
+          "mean": 8.715,
+          "sd": 2.762
+        }
+      }
+    }
+  },
+  "generated": {
+    "super_birch": {
+      "samples": 512,
+      "metrics": {
+        "height": {
+          "mean": 9.168,
+          "sd": 2.132
+        },
+        "wood": {
+          "mean": 9.168,
+          "sd": 2.132
+        },
+        "leaves": {
+          "mean": 55.025,
+          "sd": 1.665
+        },
+        "roots": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "vines": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "propagules": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "canopyX": {
+          "mean": 5,
+          "sd": 0.0
+        },
+        "canopyZ": {
+          "mean": 5,
+          "sd": 0.0
+        }
+      }
+    },
+    "swamp_oak": {
+      "samples": 512,
+      "metrics": {
+        "height": {
+          "mean": 6.471,
+          "sd": 1.104
+        },
+        "wood": {
+          "mean": 6.471,
+          "sd": 1.104
+        },
+        "leaves": {
+          "mean": 135.064,
+          "sd": 1.736
+        },
+        "roots": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "vines": {
+          "mean": 67.338,
+          "sd": 14.896
+        },
+        "propagules": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "canopyX": {
+          "mean": 7,
+          "sd": 0.0
+        },
+        "canopyZ": {
+          "mean": 7,
+          "sd": 0.0
+        }
+      }
+    },
+    "jungle_bush": {
+      "samples": 512,
+      "metrics": {
+        "height": {
+          "mean": 1,
+          "sd": 0.0
+        },
+        "wood": {
+          "mean": 1,
+          "sd": 0.0
+        },
+        "leaves": {
+          "mean": 29.518,
+          "sd": 1.452
+        },
+        "roots": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "vines": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "propagules": {
+          "mean": 0,
+          "sd": 0.0
+        },
+        "canopyX": {
+          "mean": 5,
+          "sd": 0.0
+        },
+        "canopyZ": {
+          "mean": 5,
+          "sd": 0.0
+        }
+      }
+    },
+    "tall_mangrove": {
+      "samples": 512,
+      "metrics": {
+        "height": {
+          "mean": 16.066,
+          "sd": 3.405
+        },
+        "wood": {
+          "mean": 18.229,
+          "sd": 8.594
+        },
+        "leaves": {
+          "mean": 314.445,
+          "sd": 169.583
+        },
+        "roots": {
+          "mean": 39.453,
+          "sd": 5.335
+        },
+        "vines": {
+          "mean": 229.828,
+          "sd": 101.026
+        },
+        "propagules": {
+          "mean": 5.045,
+          "sd": 2.435
+        },
+        "canopyX": {
+          "mean": 8.402,
+          "sd": 2.734
+        },
+        "canopyZ": {
+          "mean": 8.566,
+          "sd": 2.78
+        }
+      }
+    }
+  }
+}

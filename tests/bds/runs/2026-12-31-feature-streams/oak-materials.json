@@ -1,0 +1,4333 @@
+{
+  "source": "BDS bone-meal growth and obstruction probe",
+  "rows": [
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "none",
+        "round": 0,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "none",
+        "round": 1,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "none",
+        "round": 2,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 36,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": null
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "none",
+        "round": 3,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 9,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "none",
+        "round": 4,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 15,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "none",
+        "round": 5,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "none",
+        "round": 6,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 11,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 9,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "none",
+        "round": 7,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 11,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": null
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": null
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_stone",
+        "round": 0,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 25,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 24,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 10,
+            "obstacle": "minecraft:stone"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_stone",
+        "round": 1,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 19,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:stone"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_stone",
+        "round": 2,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 14,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 21,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 25,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 16,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:stone"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_stone",
+        "round": 3,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 41,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 13,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 7,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 16,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 26,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 30,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_stone",
+        "round": 4,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 17,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 10,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_stone",
+        "round": 5,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 32,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 8,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 36,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 26,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_stone",
+        "round": 6,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 10,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 14,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_stone",
+        "round": 7,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 18,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": true,
+            "logs": 34,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:stone"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_clay",
+        "round": 0,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 17,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 8,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 12,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_clay",
+        "round": 1,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 29,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 15,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 32,
+            "obstacle": "minecraft:clay"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_clay",
+        "round": 2,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 14,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 24,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 10,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 41,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 42,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 28,
+            "obstacle": "minecraft:clay"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_clay",
+        "round": 3,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 13,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_clay",
+        "round": 4,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 15,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 12,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 9,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_clay",
+        "round": 5,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 9,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 8,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 12,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 8,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 28,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 33,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_clay",
+        "round": 6,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 10,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_clay",
+        "round": 7,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 9,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 8,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": true,
+            "logs": 35,
+            "obstacle": "minecraft:clay"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:clay"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_water",
+        "round": 0,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 21,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 27,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_water",
+        "round": 1,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 11,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 27,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 39,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 37,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 16,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_water",
+        "round": 2,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 22,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 39,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_water",
+        "round": 3,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 23,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 18,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 19,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 7,
+            "obstacle": "minecraft:water"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_water",
+        "round": 4,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 27,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 24,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 31,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_water",
+        "round": 5,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 22,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 9,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 21,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_water",
+        "round": 6,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 8,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 26,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_water",
+        "round": 7,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 7,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 40,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 16,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 9,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 11,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 31,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:water"
+          },
+          {
+            "removed": true,
+            "logs": 9,
+            "obstacle": "minecraft:water"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_log",
+        "round": 0,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 24,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 25,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 45,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_log",
+        "round": 1,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_log",
+        "round": 2,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 37,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_log",
+        "round": 3,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 42,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 41,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 14,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_log",
+        "round": 4,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 13,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 25,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_log",
+        "round": 5,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 38,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 8,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 31,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 8,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 14,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_log",
+        "round": 6,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 11,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 36,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 34,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 37,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_log",
+        "round": 7,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 25,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 10,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          },
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:oak_log"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_dirt",
+        "round": 0,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 45,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_dirt",
+        "round": 1,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 23,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 28,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_dirt",
+        "round": 2,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 19,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 7,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 10,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_dirt",
+        "round": 3,
+        "plots": [
+          {
+            "removed": false,
+            "logs": 0,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_dirt",
+        "round": 4,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 9,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_dirt",
+        "round": 5,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 20,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 40,
+            "obstacle": "minecraft:dirt"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_dirt",
+        "round": 6,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 24,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          }
+        ]
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "case": "side_dirt",
+        "round": 7,
+        "plots": [
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 35,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 6,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 5,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          },
+          {
+            "removed": true,
+            "logs": 4,
+            "obstacle": "minecraft:dirt"
+          }
+        ]
+      }
+    ],
+    [
+      "DONE",
+      {
+        "rounds": 8,
+        "plots": 16
+      }
+    ]
+  ],
+  "script_sha256": "b0eac3b4b53215717a92f70d1e1d77158dfd58702dc63a7fbe9b0de22cba55eb"
+}

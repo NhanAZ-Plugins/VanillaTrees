@@ -1,0 +1,685 @@
+{
+    "scope": "Controlled feature, direct seed and orientation, clipped to capture bounds. Offsets 0\u201312 are exploratory. Adjacent features may overlap. No per-tree fitting.",
+    "results": {
+        "jungle2": [
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.15453,
+                    "exact_geometry": 0,
+                    "full": 0.15453,
+                    "exact_full": 0,
+                    "wood": 0.61947,
+                    "exact_wood": 0,
+                    "canopy": 0.15675,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.12899,
+                    "exact_geometry": 0,
+                    "full": 0.12899,
+                    "exact_full": 0,
+                    "wood": 0.57177,
+                    "exact_wood": 0,
+                    "canopy": 0.12813,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.15026,
+                    "exact_geometry": 0,
+                    "full": 0.15026,
+                    "exact_full": 0,
+                    "wood": 0.58909,
+                    "exact_wood": 0,
+                    "canopy": 0.15097,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.14011,
+                    "exact_geometry": 0,
+                    "full": 0.14011,
+                    "exact_full": 0,
+                    "wood": 0.60042,
+                    "exact_wood": 0,
+                    "canopy": 0.13653,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.15245,
+                    "exact_geometry": 0,
+                    "full": 0.15245,
+                    "exact_full": 0,
+                    "wood": 0.64321,
+                    "exact_wood": 0,
+                    "canopy": 0.1542,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.12272,
+                    "exact_geometry": 0,
+                    "full": 0.12272,
+                    "exact_full": 0,
+                    "wood": 0.58394,
+                    "exact_wood": 0,
+                    "canopy": 0.12223,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.15566,
+                    "exact_geometry": 0,
+                    "full": 0.15566,
+                    "exact_full": 0,
+                    "wood": 0.60225,
+                    "exact_wood": 0,
+                    "canopy": 0.15654,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.14562,
+                    "exact_geometry": 0,
+                    "full": 0.14562,
+                    "exact_full": 0,
+                    "wood": 0.60811,
+                    "exact_wood": 0,
+                    "canopy": 0.14687,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.76553,
+                    "exact_geometry": 0,
+                    "full": 0.76553,
+                    "exact_full": 0,
+                    "wood": 0.97618,
+                    "exact_wood": 11,
+                    "canopy": 0.74712,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.76636,
+                    "exact_geometry": 0,
+                    "full": 0.76636,
+                    "exact_full": 0,
+                    "wood": 0.97547,
+                    "exact_wood": 13,
+                    "canopy": 0.74841,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.13033,
+                    "exact_geometry": 0,
+                    "full": 0.13033,
+                    "exact_full": 0,
+                    "wood": 0.58379,
+                    "exact_wood": 0,
+                    "canopy": 0.13008,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.13284,
+                    "exact_geometry": 0,
+                    "full": 0.13284,
+                    "exact_full": 0,
+                    "wood": 0.62043,
+                    "exact_wood": 0,
+                    "canopy": 0.13199,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.12912,
+                    "exact_geometry": 0,
+                    "full": 0.12912,
+                    "exact_full": 0,
+                    "wood": 0.6111,
+                    "exact_wood": 0,
+                    "canopy": 0.12938,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.12024,
+                    "exact_geometry": 0,
+                    "full": 0.12024,
+                    "exact_full": 0,
+                    "wood": 0.58352,
+                    "exact_wood": 0,
+                    "canopy": 0.11869,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.16649,
+                    "exact_geometry": 0,
+                    "full": 0.16649,
+                    "exact_full": 0,
+                    "wood": 0.65297,
+                    "exact_wood": 0,
+                    "canopy": 0.16467,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.14498,
+                    "exact_geometry": 0,
+                    "full": 0.14498,
+                    "exact_full": 0,
+                    "wood": 0.58642,
+                    "exact_wood": 0,
+                    "canopy": 0.14544,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.13875,
+                    "exact_geometry": 0,
+                    "full": 0.13875,
+                    "exact_full": 0,
+                    "wood": 0.60178,
+                    "exact_wood": 0,
+                    "canopy": 0.13866,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.17474,
+                    "exact_geometry": 0,
+                    "full": 0.17474,
+                    "exact_full": 0,
+                    "wood": 0.63594,
+                    "exact_wood": 0,
+                    "canopy": 0.17924,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.15699,
+                    "exact_geometry": 0,
+                    "full": 0.15699,
+                    "exact_full": 0,
+                    "wood": 0.59711,
+                    "exact_wood": 0,
+                    "canopy": 0.15883,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.13108,
+                    "exact_geometry": 0,
+                    "full": 0.13108,
+                    "exact_full": 0,
+                    "wood": 0.61654,
+                    "exact_wood": 0,
+                    "canopy": 0.13086,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.14799,
+                    "exact_geometry": 0,
+                    "full": 0.14799,
+                    "exact_full": 0,
+                    "wood": 0.60372,
+                    "exact_wood": 0,
+                    "canopy": 0.14579,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.14954,
+                    "exact_geometry": 0,
+                    "full": 0.14954,
+                    "exact_full": 0,
+                    "wood": 0.60173,
+                    "exact_wood": 0,
+                    "canopy": 0.14733,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.15083,
+                    "exact_geometry": 0,
+                    "full": 0.15083,
+                    "exact_full": 0,
+                    "wood": 0.60929,
+                    "exact_wood": 0,
+                    "canopy": 0.15183,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.16142,
+                    "exact_geometry": 0,
+                    "full": 0.16142,
+                    "exact_full": 0,
+                    "wood": 0.65245,
+                    "exact_wood": 0,
+                    "canopy": 0.16321,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.16614,
+                    "exact_geometry": 0,
+                    "full": 0.16614,
+                    "exact_full": 0,
+                    "wood": 0.64117,
+                    "exact_wood": 0,
+                    "canopy": 0.1656,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.13992,
+                    "exact_geometry": 0,
+                    "full": 0.13992,
+                    "exact_full": 0,
+                    "wood": 0.60022,
+                    "exact_wood": 0,
+                    "canopy": 0.13834,
+                    "exact_canopy": 0
+                }
+            }
+        ],
+        "acacia": [
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.16305,
+                    "exact_geometry": 0,
+                    "full": 0.16305,
+                    "exact_full": 0,
+                    "wood": 0.30987,
+                    "exact_wood": 0,
+                    "canopy": 0.16305,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.12532,
+                    "exact_geometry": 0,
+                    "full": 0.12532,
+                    "exact_full": 0,
+                    "wood": 0.26366,
+                    "exact_wood": 0,
+                    "canopy": 0.12532,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.11236,
+                    "exact_geometry": 0,
+                    "full": 0.11236,
+                    "exact_full": 0,
+                    "wood": 0.3156,
+                    "exact_wood": 0,
+                    "canopy": 0.11236,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.1265,
+                    "exact_geometry": 0,
+                    "full": 0.1265,
+                    "exact_full": 0,
+                    "wood": 0.30882,
+                    "exact_wood": 0,
+                    "canopy": 0.1265,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.13145,
+                    "exact_geometry": 0,
+                    "full": 0.13145,
+                    "exact_full": 0,
+                    "wood": 0.27188,
+                    "exact_wood": 0,
+                    "canopy": 0.13145,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.1163,
+                    "exact_geometry": 0,
+                    "full": 0.1163,
+                    "exact_full": 0,
+                    "wood": 0.30142,
+                    "exact_wood": 0,
+                    "canopy": 0.1163,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.1182,
+                    "exact_geometry": 0,
+                    "full": 0.1182,
+                    "exact_full": 0,
+                    "wood": 0.25406,
+                    "exact_wood": 0,
+                    "canopy": 0.1182,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.15092,
+                    "exact_geometry": 0,
+                    "full": 0.15092,
+                    "exact_full": 0,
+                    "wood": 0.31889,
+                    "exact_wood": 0,
+                    "canopy": 0.15092,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.79448,
+                    "exact_geometry": 1,
+                    "full": 0.79448,
+                    "exact_full": 1,
+                    "wood": 0.96031,
+                    "exact_wood": 27,
+                    "canopy": 0.79448,
+                    "exact_canopy": 1
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.77257,
+                    "exact_geometry": 0,
+                    "full": 0.77257,
+                    "exact_full": 0,
+                    "wood": 0.96493,
+                    "exact_wood": 24,
+                    "canopy": 0.77257,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.15419,
+                    "exact_geometry": 0,
+                    "full": 0.15419,
+                    "exact_full": 0,
+                    "wood": 0.31645,
+                    "exact_wood": 0,
+                    "canopy": 0.15419,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.12744,
+                    "exact_geometry": 0,
+                    "full": 0.12744,
+                    "exact_full": 0,
+                    "wood": 0.35486,
+                    "exact_wood": 0,
+                    "canopy": 0.12744,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.13976,
+                    "exact_geometry": 0,
+                    "full": 0.13976,
+                    "exact_full": 0,
+                    "wood": 0.32427,
+                    "exact_wood": 0,
+                    "canopy": 0.13976,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.08171,
+                    "exact_geometry": 0,
+                    "full": 0.08171,
+                    "exact_full": 0,
+                    "wood": 0.28202,
+                    "exact_wood": 0,
+                    "canopy": 0.08171,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.12895,
+                    "exact_geometry": 0,
+                    "full": 0.12895,
+                    "exact_full": 0,
+                    "wood": 0.28996,
+                    "exact_wood": 0,
+                    "canopy": 0.12895,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.13089,
+                    "exact_geometry": 0,
+                    "full": 0.13089,
+                    "exact_full": 0,
+                    "wood": 0.33044,
+                    "exact_wood": 0,
+                    "canopy": 0.13089,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.09999,
+                    "exact_geometry": 0,
+                    "full": 0.09999,
+                    "exact_full": 0,
+                    "wood": 0.28736,
+                    "exact_wood": 0,
+                    "canopy": 0.09999,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.11562,
+                    "exact_geometry": 0,
+                    "full": 0.11562,
+                    "exact_full": 0,
+                    "wood": 0.29101,
+                    "exact_wood": 0,
+                    "canopy": 0.11562,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.11086,
+                    "exact_geometry": 0,
+                    "full": 0.11086,
+                    "exact_full": 0,
+                    "wood": 0.25766,
+                    "exact_wood": 0,
+                    "canopy": 0.11086,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.10237,
+                    "exact_geometry": 0,
+                    "full": 0.10237,
+                    "exact_full": 0,
+                    "wood": 0.34352,
+                    "exact_wood": 0,
+                    "canopy": 0.10237,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.10829,
+                    "exact_geometry": 0,
+                    "full": 0.10829,
+                    "exact_full": 0,
+                    "wood": 0.23367,
+                    "exact_wood": 0,
+                    "canopy": 0.10829,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.11482,
+                    "exact_geometry": 0,
+                    "full": 0.11482,
+                    "exact_full": 0,
+                    "wood": 0.29724,
+                    "exact_wood": 0,
+                    "canopy": 0.11482,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.10487,
+                    "exact_geometry": 0,
+                    "full": 0.10487,
+                    "exact_full": 0,
+                    "wood": 0.29123,
+                    "exact_wood": 0,
+                    "canopy": 0.10487,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.11463,
+                    "exact_geometry": 0,
+                    "full": 0.11463,
+                    "exact_full": 0,
+                    "wood": 0.29987,
+                    "exact_wood": 0,
+                    "canopy": 0.11463,
+                    "exact_canopy": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.11937,
+                    "exact_geometry": 0,
+                    "full": 0.11937,
+                    "exact_full": 0,
+                    "wood": 0.32011,
+                    "exact_wood": 0,
+                    "canopy": 0.11937,
+                    "exact_canopy": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "missing_trees": 0,
+                    "geometry": 0.12362,
+                    "exact_geometry": 0,
+                    "full": 0.12362,
+                    "exact_full": 0,
+                    "wood": 0.32941,
+                    "exact_wood": 0,
+                    "canopy": 0.12362,
+                    "exact_canopy": 0
+                }
+            }
+        ]
+    }
+}

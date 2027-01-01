@@ -1,0 +1,2033 @@
+{
+  "method": "Actual runtime shape selection, before world clipping, with uniformly sampled 32-bit seeds from a fixed test RNG. KS compares individual structural descriptors. BDS captures are independent. Descriptor agreement is not blockwise parity.",
+  "results": {
+    "oak:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 5.328,
+          "plugin_mean": 5.193,
+          "bds_vs_bds_ks": 0.0156,
+          "plugin_vs_bds_ks": 0.0386
+        },
+        "total_height": {
+          "bds_mean": 6.531,
+          "plugin_mean": 6.301,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0605
+        },
+        "wood_blocks": {
+          "bds_mean": 6.305,
+          "plugin_mean": 5.846,
+          "bds_vs_bds_ks": 0.0156,
+          "plugin_vs_bds_ks": 0.0371
+        },
+        "leaf_blocks": {
+          "bds_mean": 75.203,
+          "plugin_mean": 68.775,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.0557
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 5.297,
+          "plugin_mean": 5.214,
+          "bds_vs_bds_ks": 0.0078,
+          "plugin_vs_bds_ks": 0.0327
+        },
+        "canopy_width_max": {
+          "bds_mean": 5.398,
+          "plugin_mean": 5.264,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0479
+        },
+        "canopy_depth": {
+          "bds_mean": 4.469,
+          "plugin_mean": 4.288,
+          "bds_vs_bds_ks": 0.0078,
+          "plugin_vs_bds_ks": 0.0557
+        },
+        "horizontal_logs": {
+          "bds_mean": 0.977,
+          "plugin_mean": 0.653,
+          "bds_vs_bds_ks": 0.0156,
+          "plugin_vs_bds_ks": 0.0254
+        },
+        "wood_junctions": {
+          "bds_mean": 1.164,
+          "plugin_mean": 0.799,
+          "bds_vs_bds_ks": 0.0156,
+          "plugin_vs_bds_ks": 0.0269
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 3.718,
+          "plugin_mean": 3.594,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0571
+        }
+      }
+    },
+    "oak:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 5.109,
+          "plugin_mean": 5.193,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.063
+        },
+        "total_height": {
+          "bds_mean": 6.195,
+          "plugin_mean": 6.301,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0566
+        },
+        "wood_blocks": {
+          "bds_mean": 5.758,
+          "plugin_mean": 5.846,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0645
+        },
+        "leaf_blocks": {
+          "bds_mean": 67.547,
+          "plugin_mean": 68.775,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.0542
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 5.195,
+          "plugin_mean": 5.214,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0181
+        },
+        "canopy_width_max": {
+          "bds_mean": 5.258,
+          "plugin_mean": 5.264,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0215
+        },
+        "canopy_depth": {
+          "bds_mean": 4.242,
+          "plugin_mean": 4.288,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0225
+        },
+        "horizontal_logs": {
+          "bds_mean": 0.648,
+          "plugin_mean": 0.653,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0225
+        },
+        "wood_junctions": {
+          "bds_mean": 0.734,
+          "plugin_mean": 0.799,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0225
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 3.565,
+          "plugin_mean": 3.594,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0684
+        }
+      }
+    },
+    "spruce:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 6.5,
+          "plugin_mean": 6.504,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0283
+        },
+        "total_height": {
+          "bds_mean": 8.422,
+          "plugin_mean": 8.544,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0439
+        },
+        "wood_blocks": {
+          "bds_mean": 6.5,
+          "plugin_mean": 6.504,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0283
+        },
+        "leaf_blocks": {
+          "bds_mean": 62.047,
+          "plugin_mean": 65.761,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.0752
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 5.344,
+          "plugin_mean": 5.41,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0317
+        },
+        "canopy_width_max": {
+          "bds_mean": 5.344,
+          "plugin_mean": 5.41,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0317
+        },
+        "canopy_depth": {
+          "bds_mean": 6.859,
+          "plugin_mean": 7.045,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0425
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 2.988,
+          "plugin_mean": 3.065,
+          "bds_vs_bds_ks": 0.1172,
+          "plugin_vs_bds_ks": 0.0723
+        }
+      }
+    },
+    "spruce:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 6.625,
+          "plugin_mean": 6.504,
+          "bds_vs_bds_ks": 0.0859,
+          "plugin_vs_bds_ks": 0.0518
+        },
+        "total_height": {
+          "bds_mean": 8.508,
+          "plugin_mean": 8.544,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.0332
+        },
+        "wood_blocks": {
+          "bds_mean": 6.625,
+          "plugin_mean": 6.504,
+          "bds_vs_bds_ks": 0.0859,
+          "plugin_vs_bds_ks": 0.0518
+        },
+        "leaf_blocks": {
+          "bds_mean": 65.477,
+          "plugin_mean": 65.761,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0601
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 5.375,
+          "plugin_mean": 5.41,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.0161
+        },
+        "canopy_width_max": {
+          "bds_mean": 5.375,
+          "plugin_mean": 5.41,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.0161
+        },
+        "canopy_depth": {
+          "bds_mean": 7.109,
+          "plugin_mean": 7.045,
+          "bds_vs_bds_ks": 0.0859,
+          "plugin_vs_bds_ks": 0.0327
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 3.039,
+          "plugin_mean": 3.065,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0815
+        }
+      }
+    },
+    "spruce:2:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 20.898,
+          "plugin_mean": 21.072,
+          "bds_vs_bds_ks": 0.1328,
+          "plugin_vs_bds_ks": 0.0713
+        },
+        "total_height": {
+          "bds_mean": 21.898,
+          "plugin_mean": 22.072,
+          "bds_vs_bds_ks": 0.1328,
+          "plugin_vs_bds_ks": 0.0713
+        },
+        "wood_blocks": {
+          "bds_mean": 80.594,
+          "plugin_mean": 81.287,
+          "bds_vs_bds_ks": 0.1328,
+          "plugin_vs_bds_ks": 0.0713
+        },
+        "leaf_blocks": {
+          "bds_mean": 312.719,
+          "plugin_mean": 315.088,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0522
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 9.75,
+          "plugin_mean": 9.749,
+          "bds_vs_bds_ks": 0.0078,
+          "plugin_vs_bds_ks": 0.0005
+        },
+        "canopy_width_max": {
+          "bds_mean": 9.75,
+          "plugin_mean": 9.749,
+          "bds_vs_bds_ks": 0.0078,
+          "plugin_vs_bds_ks": 0.0005
+        },
+        "canopy_depth": {
+          "bds_mean": 15.734,
+          "plugin_mean": 15.842,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0435
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 80.594,
+          "plugin_mean": 81.287,
+          "bds_vs_bds_ks": 0.1328,
+          "plugin_vs_bds_ks": 0.0713
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 6.772,
+          "plugin_mean": 6.767,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.0625
+        }
+      }
+    },
+    "spruce:2:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 20.867,
+          "plugin_mean": 21.072,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0576
+        },
+        "total_height": {
+          "bds_mean": 21.867,
+          "plugin_mean": 22.072,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0576
+        },
+        "wood_blocks": {
+          "bds_mean": 80.469,
+          "plugin_mean": 81.287,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0576
+        },
+        "leaf_blocks": {
+          "bds_mean": 315.297,
+          "plugin_mean": 315.088,
+          "bds_vs_bds_ks": 0.0859,
+          "plugin_vs_bds_ks": 0.0552
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 9.812,
+          "plugin_mean": 9.749,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0317
+        },
+        "canopy_width_max": {
+          "bds_mean": 9.812,
+          "plugin_mean": 9.749,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0317
+        },
+        "canopy_depth": {
+          "bds_mean": 15.781,
+          "plugin_mean": 15.842,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0356
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 80.469,
+          "plugin_mean": 81.287,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0576
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 6.802,
+          "plugin_mean": 6.767,
+          "bds_vs_bds_ks": 0.0469,
+          "plugin_vs_bds_ks": 0.0737
+        }
+      }
+    },
+    "birch:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 5.93,
+          "plugin_mean": 6.038,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0576
+        },
+        "total_height": {
+          "bds_mean": 6.93,
+          "plugin_mean": 7.038,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0576
+        },
+        "wood_blocks": {
+          "bds_mean": 5.93,
+          "plugin_mean": 6.038,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0576
+        },
+        "leaf_blocks": {
+          "bds_mean": 55.133,
+          "plugin_mean": 55.074,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.0435
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 5,
+          "plugin_mean": 5,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_max": {
+          "bds_mean": 5,
+          "plugin_mean": 5,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_depth": {
+          "bds_mean": 4,
+          "plugin_mean": 4,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 3.273,
+          "plugin_mean": 3.271,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0439
+        }
+      }
+    },
+    "birch:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 5.969,
+          "plugin_mean": 6.038,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.043
+        },
+        "total_height": {
+          "bds_mean": 6.969,
+          "plugin_mean": 7.038,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.043
+        },
+        "wood_blocks": {
+          "bds_mean": 5.969,
+          "plugin_mean": 6.038,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.043
+        },
+        "leaf_blocks": {
+          "bds_mean": 54.844,
+          "plugin_mean": 55.074,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.0737
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 5,
+          "plugin_mean": 5,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_max": {
+          "bds_mean": 5,
+          "plugin_mean": 5,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_depth": {
+          "bds_mean": 4,
+          "plugin_mean": 4,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 3.258,
+          "plugin_mean": 3.271,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.0474
+        }
+      }
+    },
+    "jungle:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 7.211,
+          "plugin_mean": 7.092,
+          "bds_vs_bds_ks": 0.0469,
+          "plugin_vs_bds_ks": 0.0435
+        },
+        "total_height": {
+          "bds_mean": 8.211,
+          "plugin_mean": 8.092,
+          "bds_vs_bds_ks": 0.0469,
+          "plugin_vs_bds_ks": 0.0435
+        },
+        "wood_blocks": {
+          "bds_mean": 7.211,
+          "plugin_mean": 7.092,
+          "bds_vs_bds_ks": 0.0469,
+          "plugin_vs_bds_ks": 0.0435
+        },
+        "leaf_blocks": {
+          "bds_mean": 55.141,
+          "plugin_mean": 55.066,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0293
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 5,
+          "plugin_mean": 5,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_max": {
+          "bds_mean": 5,
+          "plugin_mean": 5,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_depth": {
+          "bds_mean": 4,
+          "plugin_mean": 4,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 3.265,
+          "plugin_mean": 3.271,
+          "bds_vs_bds_ks": 0.0859,
+          "plugin_vs_bds_ks": 0.0576
+        }
+      }
+    },
+    "jungle:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 6.961,
+          "plugin_mean": 7.092,
+          "bds_vs_bds_ks": 0.0312,
+          "plugin_vs_bds_ks": 0.0562
+        },
+        "total_height": {
+          "bds_mean": 7.961,
+          "plugin_mean": 8.092,
+          "bds_vs_bds_ks": 0.0312,
+          "plugin_vs_bds_ks": 0.0562
+        },
+        "wood_blocks": {
+          "bds_mean": 6.961,
+          "plugin_mean": 7.092,
+          "bds_vs_bds_ks": 0.0312,
+          "plugin_vs_bds_ks": 0.0562
+        },
+        "leaf_blocks": {
+          "bds_mean": 54.883,
+          "plugin_mean": 55.066,
+          "bds_vs_bds_ks": 0.1172,
+          "plugin_vs_bds_ks": 0.0625
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 5,
+          "plugin_mean": 5,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_max": {
+          "bds_mean": 5,
+          "plugin_mean": 5,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_depth": {
+          "bds_mean": 4,
+          "plugin_mean": 4,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 3.26,
+          "plugin_mean": 3.271,
+          "bds_vs_bds_ks": 0.1328,
+          "plugin_vs_bds_ks": 0.0703
+        }
+      }
+    },
+    "jungle:2:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 20.281,
+          "plugin_mean": 20.241,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0356
+        },
+        "total_height": {
+          "bds_mean": 21.281,
+          "plugin_mean": 21.241,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0356
+        },
+        "wood_blocks": {
+          "bds_mean": 85.773,
+          "plugin_mean": 85.526,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0303
+        },
+        "leaf_blocks": {
+          "bds_mean": 277.797,
+          "plugin_mean": 278.697,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0376
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 12.203,
+          "plugin_mean": 12.202,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.0088
+        },
+        "canopy_width_max": {
+          "bds_mean": 12.992,
+          "plugin_mean": 13.017,
+          "bds_vs_bds_ks": 0.0938,
+          "plugin_vs_bds_ks": 0.0259
+        },
+        "canopy_depth": {
+          "bds_mean": 10.445,
+          "plugin_mean": 10.445,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.0269
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 81.789,
+          "plugin_mean": 81.6,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0317
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 14.238,
+          "plugin_mean": 14.271,
+          "bds_vs_bds_ks": 0.0938,
+          "plugin_vs_bds_ks": 0.0479
+        }
+      }
+    },
+    "jungle:2:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 20.125,
+          "plugin_mean": 20.241,
+          "bds_vs_bds_ks": 0.0859,
+          "plugin_vs_bds_ks": 0.0703
+        },
+        "total_height": {
+          "bds_mean": 21.125,
+          "plugin_mean": 21.241,
+          "bds_vs_bds_ks": 0.0859,
+          "plugin_vs_bds_ks": 0.0703
+        },
+        "wood_blocks": {
+          "bds_mean": 85.039,
+          "plugin_mean": 85.526,
+          "bds_vs_bds_ks": 0.0938,
+          "plugin_vs_bds_ks": 0.063
+        },
+        "leaf_blocks": {
+          "bds_mean": 280.633,
+          "plugin_mean": 278.697,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0469
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 12.133,
+          "plugin_mean": 12.202,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0537
+        },
+        "canopy_width_max": {
+          "bds_mean": 12.977,
+          "plugin_mean": 13.017,
+          "bds_vs_bds_ks": 0.0312,
+          "plugin_vs_bds_ks": 0.0225
+        },
+        "canopy_depth": {
+          "bds_mean": 10.586,
+          "plugin_mean": 10.445,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0737
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 81.336,
+          "plugin_mean": 81.6,
+          "bds_vs_bds_ks": 0.0938,
+          "plugin_vs_bds_ks": 0.0723
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 14.14,
+          "plugin_mean": 14.271,
+          "bds_vs_bds_ks": 0.0938,
+          "plugin_vs_bds_ks": 0.0825
+        }
+      }
+    },
+    "acacia:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 7.07,
+          "plugin_mean": 6.987,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.0547
+        },
+        "total_height": {
+          "bds_mean": 8.07,
+          "plugin_mean": 7.987,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.0547
+        },
+        "wood_blocks": {
+          "bds_mean": 8.305,
+          "plugin_mean": 8.382,
+          "bds_vs_bds_ks": 0.0312,
+          "plugin_vs_bds_ks": 0.0361
+        },
+        "leaf_blocks": {
+          "bds_mean": 73.781,
+          "plugin_mean": 74.683,
+          "bds_vs_bds_ks": 0.0859,
+          "plugin_vs_bds_ks": 0.0742
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 7.211,
+          "plugin_mean": 7.179,
+          "bds_vs_bds_ks": 0.0078,
+          "plugin_vs_bds_ks": 0.0269
+        },
+        "canopy_width_max": {
+          "bds_mean": 8.016,
+          "plugin_mean": 8.207,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.1084
+        },
+        "canopy_depth": {
+          "bds_mean": 3.406,
+          "plugin_mean": 3.417,
+          "bds_vs_bds_ks": 0.0156,
+          "plugin_vs_bds_ks": 0.0317
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 2.359,
+          "plugin_mean": 2.531,
+          "bds_vs_bds_ks": 0.0859,
+          "plugin_vs_bds_ks": 0.0728
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 9.206,
+          "plugin_mean": 9.029,
+          "bds_vs_bds_ks": 0.1094,
+          "plugin_vs_bds_ks": 0.0566
+        }
+      }
+    },
+    "acacia:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 7.055,
+          "plugin_mean": 6.987,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.0312
+        },
+        "total_height": {
+          "bds_mean": 8.055,
+          "plugin_mean": 7.987,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.0312
+        },
+        "wood_blocks": {
+          "bds_mean": 8.633,
+          "plugin_mean": 8.382,
+          "bds_vs_bds_ks": 0.0938,
+          "plugin_vs_bds_ks": 0.0703
+        },
+        "leaf_blocks": {
+          "bds_mean": 75.242,
+          "plugin_mean": 74.683,
+          "bds_vs_bds_ks": 0.0859,
+          "plugin_vs_bds_ks": 0.0806
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 7.258,
+          "plugin_mean": 7.179,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0503
+        },
+        "canopy_width_max": {
+          "bds_mean": 8.281,
+          "plugin_mean": 8.207,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.0337
+        },
+        "canopy_depth": {
+          "bds_mean": 3.367,
+          "plugin_mean": 3.417,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0386
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 2.664,
+          "plugin_mean": 2.531,
+          "bds_vs_bds_ks": 0.0078,
+          "plugin_vs_bds_ks": 0.0708
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 9.33,
+          "plugin_mean": 9.029,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0903
+        }
+      }
+    },
+    "dark_oak:2:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 7.422,
+          "plugin_mean": 7.539,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.061
+        },
+        "total_height": {
+          "bds_mean": 8.836,
+          "plugin_mean": 9.017,
+          "bds_vs_bds_ks": 0.1094,
+          "plugin_vs_bds_ks": 0.0854
+        },
+        "wood_blocks": {
+          "bds_mean": 42.148,
+          "plugin_mean": 42.033,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.0508
+        },
+        "leaf_blocks": {
+          "bds_mean": 115.781,
+          "plugin_mean": 114.572,
+          "bds_vs_bds_ks": 0.125,
+          "plugin_vs_bds_ks": 0.0923
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 8,
+          "plugin_mean": 7.999,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.001
+        },
+        "canopy_width_max": {
+          "bds_mean": 8,
+          "plugin_mean": 8.008,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0059
+        },
+        "canopy_depth": {
+          "bds_mean": 3.414,
+          "plugin_mean": 3.478,
+          "bds_vs_bds_ks": 0.1328,
+          "plugin_vs_bds_ks": 0.064
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 42.148,
+          "plugin_mean": 42.033,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.0508
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 10.323,
+          "plugin_mean": 10.319,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0581
+        }
+      }
+    },
+    "dark_oak:2:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 7.438,
+          "plugin_mean": 7.539,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0454
+        },
+        "total_height": {
+          "bds_mean": 8.953,
+          "plugin_mean": 9.017,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.0625
+        },
+        "wood_blocks": {
+          "bds_mean": 42.492,
+          "plugin_mean": 42.033,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0508
+        },
+        "leaf_blocks": {
+          "bds_mean": 116.508,
+          "plugin_mean": 114.572,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.1284
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 8,
+          "plugin_mean": 7.999,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.001
+        },
+        "canopy_width_max": {
+          "bds_mean": 8,
+          "plugin_mean": 8.008,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0059
+        },
+        "canopy_depth": {
+          "bds_mean": 3.516,
+          "plugin_mean": 3.478,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.0376
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 42.492,
+          "plugin_mean": 42.033,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0508
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 10.201,
+          "plugin_mean": 10.319,
+          "bds_vs_bds_ks": 0.0938,
+          "plugin_vs_bds_ks": 0.1362
+        }
+      }
+    },
+    "cherry:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 7.195,
+          "plugin_mean": 7.256,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.04
+        },
+        "total_height": {
+          "bds_mean": 10.195,
+          "plugin_mean": 10.256,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.04
+        },
+        "wood_blocks": {
+          "bds_mean": 16.359,
+          "plugin_mean": 16.052,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0508
+        },
+        "leaf_blocks": {
+          "bds_mean": 247.031,
+          "plugin_mean": 240.151,
+          "bds_vs_bds_ks": 0.0469,
+          "plugin_vs_bds_ks": 0.0537
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 7,
+          "plugin_mean": 7,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_max": {
+          "bds_mean": 12.047,
+          "plugin_mean": 11.77,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0605
+        },
+        "canopy_depth": {
+          "bds_mean": 6.938,
+          "plugin_mean": 7.033,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.0674
+        },
+        "horizontal_logs": {
+          "bds_mean": 6.039,
+          "plugin_mean": 5.873,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0605
+        },
+        "wood_junctions": {
+          "bds_mean": 9.961,
+          "plugin_mean": 9.86,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.04
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 17.423,
+          "plugin_mean": 17.365,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.0781
+        }
+      }
+    },
+    "cherry:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 7.258,
+          "plugin_mean": 7.256,
+          "bds_vs_bds_ks": 0.0469,
+          "plugin_vs_bds_ks": 0.0342
+        },
+        "total_height": {
+          "bds_mean": 10.258,
+          "plugin_mean": 10.256,
+          "bds_vs_bds_ks": 0.0469,
+          "plugin_vs_bds_ks": 0.0342
+        },
+        "wood_blocks": {
+          "bds_mean": 16.555,
+          "plugin_mean": 16.052,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0615
+        },
+        "leaf_blocks": {
+          "bds_mean": 248.719,
+          "plugin_mean": 240.151,
+          "bds_vs_bds_ks": 0.1406,
+          "plugin_vs_bds_ks": 0.0762
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 7,
+          "plugin_mean": 7,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_max": {
+          "bds_mean": 12.133,
+          "plugin_mean": 11.77,
+          "bds_vs_bds_ks": 0.0938,
+          "plugin_vs_bds_ks": 0.0615
+        },
+        "canopy_depth": {
+          "bds_mean": 7.016,
+          "plugin_mean": 7.033,
+          "bds_vs_bds_ks": 0.0312,
+          "plugin_vs_bds_ks": 0.0283
+        },
+        "horizontal_logs": {
+          "bds_mean": 6.047,
+          "plugin_mean": 5.873,
+          "bds_vs_bds_ks": 0.0938,
+          "plugin_vs_bds_ks": 0.0615
+        },
+        "wood_junctions": {
+          "bds_mean": 10.078,
+          "plugin_mean": 9.86,
+          "bds_vs_bds_ks": 0.0469,
+          "plugin_vs_bds_ks": 0.0479
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 17.307,
+          "plugin_mean": 17.365,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.064
+        }
+      }
+    },
+    "pale_oak:2:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 7.633,
+          "plugin_mean": 7.456,
+          "bds_vs_bds_ks": 0.2344,
+          "plugin_vs_bds_ks": 0.1309
+        },
+        "total_height": {
+          "bds_mean": 9.109,
+          "plugin_mean": 8.948,
+          "bds_vs_bds_ks": 0.1641,
+          "plugin_vs_bds_ks": 0.1128
+        },
+        "wood_blocks": {
+          "bds_mean": 42.484,
+          "plugin_mean": 41.668,
+          "bds_vs_bds_ks": 0.1094,
+          "plugin_vs_bds_ks": 0.0674
+        },
+        "leaf_blocks": {
+          "bds_mean": 118.148,
+          "plugin_mean": 117.725,
+          "bds_vs_bds_ks": 0.1094,
+          "plugin_vs_bds_ks": 0.0635
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 8,
+          "plugin_mean": 8.0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.001
+        },
+        "canopy_width_max": {
+          "bds_mean": 8,
+          "plugin_mean": 8.004,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0034
+        },
+        "canopy_depth": {
+          "bds_mean": 3.477,
+          "plugin_mean": 3.492,
+          "bds_vs_bds_ks": 0.1094,
+          "plugin_vs_bds_ks": 0.0156
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 42.484,
+          "plugin_mean": 41.668,
+          "bds_vs_bds_ks": 0.1094,
+          "plugin_vs_bds_ks": 0.0674
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 10.14,
+          "plugin_mean": 10.1,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.0742
+        }
+      }
+    },
+    "pale_oak:2:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 7.547,
+          "plugin_mean": 7.456,
+          "bds_vs_bds_ks": 0.1406,
+          "plugin_vs_bds_ks": 0.0728
+        },
+        "total_height": {
+          "bds_mean": 9.023,
+          "plugin_mean": 8.948,
+          "bds_vs_bds_ks": 0.1406,
+          "plugin_vs_bds_ks": 0.0771
+        },
+        "wood_blocks": {
+          "bds_mean": 41.758,
+          "plugin_mean": 41.668,
+          "bds_vs_bds_ks": 0.1484,
+          "plugin_vs_bds_ks": 0.0474
+        },
+        "leaf_blocks": {
+          "bds_mean": 118.219,
+          "plugin_mean": 117.725,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.0581
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 8,
+          "plugin_mean": 8.0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.001
+        },
+        "canopy_width_max": {
+          "bds_mean": 8,
+          "plugin_mean": 8.004,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0034
+        },
+        "canopy_depth": {
+          "bds_mean": 3.477,
+          "plugin_mean": 3.492,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0156
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 41.758,
+          "plugin_mean": 41.668,
+          "bds_vs_bds_ks": 0.1484,
+          "plugin_vs_bds_ks": 0.0474
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 10.096,
+          "plugin_mean": 10.1,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.0835
+        }
+      }
+    },
+    "poplar:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 8.578,
+          "plugin_mean": 8.454,
+          "bds_vs_bds_ks": 0.0234,
+          "plugin_vs_bds_ks": 0.0703
+        },
+        "total_height": {
+          "bds_mean": 10.031,
+          "plugin_mean": 9.98,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.0259
+        },
+        "wood_blocks": {
+          "bds_mean": 14.195,
+          "plugin_mean": 14.311,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0439
+        },
+        "leaf_blocks": {
+          "bds_mean": 229.867,
+          "plugin_mean": 241.557,
+          "bds_vs_bds_ks": 0.1406,
+          "plugin_vs_bds_ks": 0.0845
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 10.461,
+          "plugin_mean": 10.607,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0557
+        },
+        "canopy_width_max": {
+          "bds_mean": 10.523,
+          "plugin_mean": 10.646,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0532
+        },
+        "canopy_depth": {
+          "bds_mean": 6.453,
+          "plugin_mean": 6.526,
+          "bds_vs_bds_ks": 0.1484,
+          "plugin_vs_bds_ks": 0.0732
+        },
+        "horizontal_logs": {
+          "bds_mean": 5.617,
+          "plugin_mean": 5.856,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.0532
+        },
+        "wood_junctions": {
+          "bds_mean": 9.422,
+          "plugin_mean": 9.277,
+          "bds_vs_bds_ks": 0.0781,
+          "plugin_vs_bds_ks": 0.04
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 8.142,
+          "plugin_mean": 8.434,
+          "bds_vs_bds_ks": 0.1094,
+          "plugin_vs_bds_ks": 0.0708
+        }
+      }
+    },
+    "poplar:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 8.523,
+          "plugin_mean": 8.454,
+          "bds_vs_bds_ks": 0.0469,
+          "plugin_vs_bds_ks": 0.0288
+        },
+        "total_height": {
+          "bds_mean": 9.961,
+          "plugin_mean": 9.98,
+          "bds_vs_bds_ks": 0.0312,
+          "plugin_vs_bds_ks": 0.0381
+        },
+        "wood_blocks": {
+          "bds_mean": 14.391,
+          "plugin_mean": 14.311,
+          "bds_vs_bds_ks": 0.0938,
+          "plugin_vs_bds_ks": 0.0591
+        },
+        "leaf_blocks": {
+          "bds_mean": 237.805,
+          "plugin_mean": 241.557,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0913
+        },
+        "root_blocks": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 10.617,
+          "plugin_mean": 10.607,
+          "bds_vs_bds_ks": 0.0312,
+          "plugin_vs_bds_ks": 0.0098
+        },
+        "canopy_width_max": {
+          "bds_mean": 10.656,
+          "plugin_mean": 10.646,
+          "bds_vs_bds_ks": 0.0312,
+          "plugin_vs_bds_ks": 0.0063
+        },
+        "canopy_depth": {
+          "bds_mean": 6.438,
+          "plugin_mean": 6.526,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.0889
+        },
+        "horizontal_logs": {
+          "bds_mean": 5.867,
+          "plugin_mean": 5.856,
+          "bds_vs_bds_ks": 0.0859,
+          "plugin_vs_bds_ks": 0.0532
+        },
+        "wood_junctions": {
+          "bds_mean": 9.266,
+          "plugin_mean": 9.277,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0381
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 8.404,
+          "plugin_mean": 8.434,
+          "bds_vs_bds_ks": 0.125,
+          "plugin_vs_bds_ks": 0.0728
+        }
+      }
+    },
+    "mangrove:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 14.703,
+          "plugin_mean": 14.948,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.0498
+        },
+        "total_height": {
+          "bds_mean": 16.703,
+          "plugin_mean": 16.948,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.0498
+        },
+        "wood_blocks": {
+          "bds_mean": 16.773,
+          "plugin_mean": 17.492,
+          "bds_vs_bds_ks": 0.1172,
+          "plugin_vs_bds_ks": 0.0977
+        },
+        "leaf_blocks": {
+          "bds_mean": 292.406,
+          "plugin_mean": 311.652,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.1021
+        },
+        "root_blocks": {
+          "bds_mean": 36.562,
+          "plugin_mean": 37.598,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.1143
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 6.688,
+          "plugin_mean": 7.038,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.1255
+        },
+        "canopy_width_max": {
+          "bds_mean": 9.672,
+          "plugin_mean": 9.87,
+          "bds_vs_bds_ks": 0.1016,
+          "plugin_vs_bds_ks": 0.0513
+        },
+        "canopy_depth": {
+          "bds_mean": 9.984,
+          "plugin_mean": 10.393,
+          "bds_vs_bds_ks": 0.1094,
+          "plugin_vs_bds_ks": 0.0576
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 8.734,
+          "plugin_mean": 9.176,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0508
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 10.52,
+          "plugin_mean": 10.894,
+          "bds_vs_bds_ks": 0.0547,
+          "plugin_vs_bds_ks": 0.0703
+        }
+      }
+    },
+    "mangrove:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 15.359,
+          "plugin_mean": 14.948,
+          "bds_vs_bds_ks": 0.1406,
+          "plugin_vs_bds_ks": 0.0957
+        },
+        "total_height": {
+          "bds_mean": 17.359,
+          "plugin_mean": 16.948,
+          "bds_vs_bds_ks": 0.1406,
+          "plugin_vs_bds_ks": 0.0957
+        },
+        "wood_blocks": {
+          "bds_mean": 18.039,
+          "plugin_mean": 17.492,
+          "bds_vs_bds_ks": 0.125,
+          "plugin_vs_bds_ks": 0.0825
+        },
+        "leaf_blocks": {
+          "bds_mean": 322.555,
+          "plugin_mean": 311.652,
+          "bds_vs_bds_ks": 0.1641,
+          "plugin_vs_bds_ks": 0.0908
+        },
+        "root_blocks": {
+          "bds_mean": 37.172,
+          "plugin_mean": 37.598,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.0933
+        },
+        "root_depth": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 7.008,
+          "plugin_mean": 7.038,
+          "bds_vs_bds_ks": 0.1094,
+          "plugin_vs_bds_ks": 0.0317
+        },
+        "canopy_width_max": {
+          "bds_mean": 10.141,
+          "plugin_mean": 9.87,
+          "bds_vs_bds_ks": 0.1406,
+          "plugin_vs_bds_ks": 0.0815
+        },
+        "canopy_depth": {
+          "bds_mean": 10.914,
+          "plugin_mean": 10.393,
+          "bds_vs_bds_ks": 0.125,
+          "plugin_vs_bds_ks": 0.0776
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 9.273,
+          "plugin_mean": 9.176,
+          "bds_vs_bds_ks": 0.125,
+          "plugin_vs_bds_ks": 0.0664
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 11.368,
+          "plugin_mean": 10.894,
+          "bds_vs_bds_ks": 0.1797,
+          "plugin_vs_bds_ks": 0.1045
+        }
+      }
+    },
+    "azalea:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 4.562,
+          "plugin_mean": 4.475,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.0879
+        },
+        "total_height": {
+          "bds_mean": 5.562,
+          "plugin_mean": 5.475,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.0879
+        },
+        "wood_blocks": {
+          "bds_mean": 5.562,
+          "plugin_mean": 5.475,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.0879
+        },
+        "leaf_blocks": {
+          "bds_mean": 58.719,
+          "plugin_mean": 56.856,
+          "bds_vs_bds_ks": 0.0859,
+          "plugin_vs_bds_ks": 0.1113
+        },
+        "root_blocks": {
+          "bds_mean": 1,
+          "plugin_mean": 1,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 1,
+          "plugin_mean": 1,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 5,
+          "plugin_mean": 5.0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0005
+        },
+        "canopy_width_max": {
+          "bds_mean": 6.547,
+          "plugin_mean": 6.468,
+          "bds_vs_bds_ks": 0.0469,
+          "plugin_vs_bds_ks": 0.083
+        },
+        "canopy_depth": {
+          "bds_mean": 3.562,
+          "plugin_mean": 3.475,
+          "bds_vs_bds_ks": 0.0391,
+          "plugin_vs_bds_ks": 0.0879
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 9.216,
+          "plugin_mean": 9.335,
+          "bds_vs_bds_ks": 0.0938,
+          "plugin_vs_bds_ks": 0.106
+        }
+      }
+    },
+    "flowering_azalea:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 2048,
+      "features": {
+        "wood_height": {
+          "bds_mean": 4.633,
+          "plugin_mean": 4.473,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.1602
+        },
+        "total_height": {
+          "bds_mean": 5.633,
+          "plugin_mean": 5.473,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.1602
+        },
+        "wood_blocks": {
+          "bds_mean": 5.633,
+          "plugin_mean": 5.473,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.1602
+        },
+        "leaf_blocks": {
+          "bds_mean": 59.625,
+          "plugin_mean": 56.863,
+          "bds_vs_bds_ks": 0.0938,
+          "plugin_vs_bds_ks": 0.1719
+        },
+        "root_blocks": {
+          "bds_mean": 1,
+          "plugin_mean": 1,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "root_depth": {
+          "bds_mean": 1,
+          "plugin_mean": 1,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_min": {
+          "bds_mean": 5,
+          "plugin_mean": 5,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_width_max": {
+          "bds_mean": 6.625,
+          "plugin_mean": 6.469,
+          "bds_vs_bds_ks": 0.0625,
+          "plugin_vs_bds_ks": 0.1533
+        },
+        "canopy_depth": {
+          "bds_mean": 3.633,
+          "plugin_mean": 3.473,
+          "bds_vs_bds_ks": 0.0703,
+          "plugin_vs_bds_ks": 0.1602
+        },
+        "horizontal_logs": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "wood_junctions": {
+          "bds_mean": 0,
+          "plugin_mean": 0,
+          "bds_vs_bds_ks": 0.0,
+          "plugin_vs_bds_ks": 0.0
+        },
+        "canopy_radial_moment": {
+          "bds_mean": 9.109,
+          "plugin_mean": 9.355,
+          "bds_vs_bds_ks": 0.1094,
+          "plugin_vs_bds_ks": 0.1733
+        }
+      }
+    }
+  }
+}

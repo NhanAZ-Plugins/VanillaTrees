@@ -1,0 +1,21 @@
+{
+  "method": "Use BDS wood to isolate crown errors. Predict with the current acacia crown formula at the inferred main and branch tips. Separate development and held-out samples. Positions are folded around the main tip and include branch effects.",
+  "results": {
+    "development": {
+      "samples": 1899,
+      "mean_leaves": 74.902,
+      "missing_per_tree": 0,
+      "extra_per_tree": 0,
+      "missing_positions": [],
+      "extra_positions": []
+    },
+    "heldout": {
+      "samples": 609,
+      "mean_leaves": 75.376,
+      "missing_per_tree": 0,
+      "extra_per_tree": 0,
+      "missing_positions": [],
+      "extra_positions": []
+    }
+  }
+}

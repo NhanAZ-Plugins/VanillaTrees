@@ -1,0 +1,309 @@
+{
+  "flat": {
+    "sha256": "465daef6e197fd07b9450d04b76f9dd7486c907e4924c27b2d6198804a45743c",
+    "samples": 252,
+    "results": {
+      "acacia:1": {
+        "samples": 18,
+        "mean_jaccard": 0.1933,
+        "exact": 0,
+        "category_mean": {
+          "leaves": 0.1782,
+          "wood": 0.3077
+        }
+      },
+      "azalea:1": {
+        "samples": 18,
+        "mean_jaccard": 0.1928,
+        "exact": 0,
+        "category_mean": {
+          "leaves": 0.169,
+          "roots": 1.0,
+          "wood": 0.3302
+        }
+      },
+      "birch:1": {
+        "samples": 18,
+        "mean_jaccard": 0.4646,
+        "exact": 0,
+        "category_mean": {
+          "leaves": 0.4327,
+          "wood": 0.8439
+        }
+      },
+      "cherry:1": {
+        "samples": 18,
+        "mean_jaccard": 0.3255,
+        "exact": 0,
+        "category_mean": {
+          "leaves": 0.3268,
+          "wood": 0.2293
+        }
+      },
+      "dark_oak:2": {
+        "samples": 18,
+        "mean_jaccard": 0.4842,
+        "exact": 0,
+        "category_mean": {
+          "decoration": 0.0,
+          "leaves": 0.4523,
+          "wood": 0.587
+        }
+      },
+      "flowering_azalea:1": {
+        "samples": 18,
+        "mean_jaccard": 0.258,
+        "exact": 0,
+        "category_mean": {
+          "leaves": 0.2334,
+          "roots": 1.0,
+          "wood": 0.4367
+        }
+      },
+      "jungle:1": {
+        "samples": 18,
+        "mean_jaccard": 0.155,
+        "exact": 0,
+        "category_mean": {
+          "decoration": 0.0073,
+          "leaves": 0.2109,
+          "wood": 0.72
+        }
+      },
+      "jungle:2": {
+        "samples": 18,
+        "mean_jaccard": 0.2021,
+        "exact": 0,
+        "category_mean": {
+          "decoration": 0.1495,
+          "leaves": 0.1164,
+          "wood": 0.665
+        }
+      },
+      "mangrove:1": {
+        "samples": 18,
+        "mean_jaccard": 0.0716,
+        "exact": 0,
+        "category_mean": {
+          "decoration": 0.0268,
+          "leaves": 0.0894,
+          "roots": 0.1416,
+          "wood": 0.0759
+        }
+      },
+      "oak:1": {
+        "samples": 18,
+        "mean_jaccard": 0.4428,
+        "exact": 0,
+        "category_mean": {
+          "leaves": 0.4204,
+          "wood": 0.7545
+        }
+      },
+      "pale_oak:2": {
+        "samples": 18,
+        "mean_jaccard": 0.306,
+        "exact": 0,
+        "category_mean": {
+          "decoration": 0.0,
+          "leaves": 0.2461,
+          "wood": 0.5566
+        }
+      },
+      "poplar:1": {
+        "samples": 18,
+        "mean_jaccard": 0.4251,
+        "exact": 0,
+        "category_mean": {
+          "leaves": 0.4126,
+          "wood": 0.4778
+        }
+      },
+      "spruce:1": {
+        "samples": 18,
+        "mean_jaccard": 0.4333,
+        "exact": 0,
+        "category_mean": {
+          "leaves": 0.3975,
+          "wood": 0.7999
+        }
+      },
+      "spruce:2": {
+        "samples": 18,
+        "mean_jaccard": 0.3839,
+        "exact": 0,
+        "category_mean": {
+          "leaves": 0.3008,
+          "wood": 0.8175
+        }
+      }
+    }
+  },
+  "natural": {
+    "natural-development.jsonl.gz": {
+      "sha256": "61a47d4a0d6c277950f4fb1cbad47b79a2e50f03b46c86c45a85260b0c0a9810",
+      "samples": 102,
+      "world_seeds": [
+        "236621124415672384"
+      ],
+      "results": {
+        "acacia:1": {
+          "samples": 1,
+          "mean_jaccard": 0.1608,
+          "exact": 0
+        },
+        "birch:1": {
+          "samples": 25,
+          "mean_jaccard": 0.5162,
+          "exact": 0
+        },
+        "cherry:1": {
+          "samples": 4,
+          "mean_jaccard": 0.2222,
+          "exact": 0
+        },
+        "dark_oak:2": {
+          "samples": 3,
+          "mean_jaccard": 0.4402,
+          "exact": 0
+        },
+        "jungle:1": {
+          "samples": 9,
+          "mean_jaccard": 0.238,
+          "exact": 0
+        },
+        "jungle:2": {
+          "samples": 2,
+          "mean_jaccard": 0.3123,
+          "exact": 0
+        },
+        "mangrove:1": {
+          "samples": 6,
+          "mean_jaccard": 0.1371,
+          "exact": 0
+        },
+        "oak:1": {
+          "samples": 37,
+          "mean_jaccard": 0.3737,
+          "exact": 0
+        },
+        "pale_oak:2": {
+          "samples": 3,
+          "mean_jaccard": 0.4867,
+          "exact": 0
+        },
+        "spruce:1": {
+          "samples": 12,
+          "mean_jaccard": 0.3,
+          "exact": 0
+        }
+      }
+    },
+    "natural-frozen-holdout.jsonl.gz": {
+      "sha256": "3be494636b6a661c489316a583d18cea1fd503b3480a67b88810279d27d59102",
+      "samples": 82,
+      "world_seeds": [
+        "827310456723891012"
+      ],
+      "results": {
+        "cherry:1": {
+          "samples": 11,
+          "mean_jaccard": 0.3656,
+          "exact": 0
+        },
+        "mangrove:1": {
+          "samples": 40,
+          "mean_jaccard": 0.1192,
+          "exact": 0
+        },
+        "pale_oak:2": {
+          "samples": 31,
+          "mean_jaccard": 0.4018,
+          "exact": 0
+        }
+      }
+    },
+    "natural-holdout-low.jsonl.gz": {
+      "sha256": "a65c23dafba18816a21522fb98c29ebc9a5b48ab2bfb22fd54529ce9bc986c47",
+      "samples": 19,
+      "world_seeds": [
+        "638125741903561254"
+      ],
+      "results": {
+        "mangrove:1": {
+          "samples": 1,
+          "mean_jaccard": 0.0,
+          "exact": 0
+        },
+        "oak:1": {
+          "samples": 1,
+          "mean_jaccard": 0.1619,
+          "exact": 0
+        },
+        "pale_oak:2": {
+          "samples": 17,
+          "mean_jaccard": 0.3422,
+          "exact": 0
+        }
+      }
+    },
+    "natural-holdout.jsonl.gz": {
+      "sha256": "cc4751d69557679d11df3775bdec9dbe643dfbe76808da408126832307650400",
+      "samples": 11,
+      "world_seeds": [
+        "638125741903561254"
+      ],
+      "results": {
+        "cherry:1": {
+          "samples": 11,
+          "mean_jaccard": 0.3481,
+          "exact": 0
+        }
+      }
+    },
+    "natural-validation.jsonl.gz": {
+      "sha256": "1c3bd17f22fc0fedfe0c3e82aa6ec5a8e16e81a01dc90a25d60eb5fb2811e736",
+      "samples": 76,
+      "world_seeds": [
+        "782496372195183206"
+      ],
+      "results": {
+        "birch:1": {
+          "samples": 1,
+          "mean_jaccard": 0.8939,
+          "exact": 0
+        },
+        "cherry:1": {
+          "samples": 7,
+          "mean_jaccard": 0.2062,
+          "exact": 0
+        },
+        "dark_oak:2": {
+          "samples": 8,
+          "mean_jaccard": 0.4417,
+          "exact": 0
+        },
+        "mangrove:1": {
+          "samples": 41,
+          "mean_jaccard": 0.1357,
+          "exact": 0
+        },
+        "pale_oak:2": {
+          "samples": 16,
+          "mean_jaccard": 0.5071,
+          "exact": 0
+        },
+        "poplar:1": {
+          "samples": 2,
+          "mean_jaccard": 0.4058,
+          "exact": 0
+        },
+        "spruce:1": {
+          "samples": 1,
+          "mean_jaccard": 0.4186,
+          "exact": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "scope": "256 identical input seeds per variant, no obstacles; pure shape output",
+  "results": {
+    "oak:1": {
+      "identical": true,
+      "sha256_v3": "0e73c6befa9824a64937d219f29a1e25165d8bb86f87bd35865807c579c4b47f",
+      "sha256_v4": "0e73c6befa9824a64937d219f29a1e25165d8bb86f87bd35865807c579c4b47f"
+    },
+    "spruce:1": {
+      "identical": true,
+      "sha256_v3": "8ea74975bab7ee16155285283f134e13e03d574f3bb3643e91b1fb6ea521426e",
+      "sha256_v4": "8ea74975bab7ee16155285283f134e13e03d574f3bb3643e91b1fb6ea521426e"
+    },
+    "spruce:2": {
+      "identical": true,
+      "sha256_v3": "2ffef4afd69fe9e24d978bc209e802e4103304e9af61fa2cd4359f07ff88236b",
+      "sha256_v4": "2ffef4afd69fe9e24d978bc209e802e4103304e9af61fa2cd4359f07ff88236b"
+    },
+    "birch:1": {
+      "identical": true,
+      "sha256_v3": "18b159d3356e403b49fb17f732ba20f0eb75c30d9984a835a2fa4d8256469061",
+      "sha256_v4": "18b159d3356e403b49fb17f732ba20f0eb75c30d9984a835a2fa4d8256469061"
+    },
+    "jungle:1": {
+      "identical": true,
+      "sha256_v3": "bdfa699f534102f6aad2c8330e9178bc0a55e3f2fda5135f5756f5ce2c9dfb21",
+      "sha256_v4": "bdfa699f534102f6aad2c8330e9178bc0a55e3f2fda5135f5756f5ce2c9dfb21"
+    },
+    "jungle:2": {
+      "identical": true,
+      "sha256_v3": "6746c64d4c45cfb2bceee31ff5253548277f086cf1acc3d26244f30c89d3ff4c",
+      "sha256_v4": "6746c64d4c45cfb2bceee31ff5253548277f086cf1acc3d26244f30c89d3ff4c"
+    },
+    "acacia:1": {
+      "identical": true,
+      "sha256_v3": "36e9ae138d83d41d2cb2b79bfc02b676c99fc9321f3eca61f0cc80cafa8024af",
+      "sha256_v4": "36e9ae138d83d41d2cb2b79bfc02b676c99fc9321f3eca61f0cc80cafa8024af"
+    },
+    "dark_oak:2": {
+      "identical": true,
+      "sha256_v3": "3794d6768a9f9b95cc9b2e8559b9c1fdc2cceb46a96639d2e8cc7263648e49c4",
+      "sha256_v4": "3794d6768a9f9b95cc9b2e8559b9c1fdc2cceb46a96639d2e8cc7263648e49c4"
+    },
+    "cherry:1": {
+      "identical": true,
+      "sha256_v3": "bc64c32c5e8e380492c7c66a8fbee91ee257928e9ff563568253140f36c95b61",
+      "sha256_v4": "bc64c32c5e8e380492c7c66a8fbee91ee257928e9ff563568253140f36c95b61"
+    },
+    "pale_oak:2": {
+      "identical": true,
+      "sha256_v3": "7347bc4b040c6c4f1c22565ed49b14cc943e42087bd8564094640b9550766b58",
+      "sha256_v4": "7347bc4b040c6c4f1c22565ed49b14cc943e42087bd8564094640b9550766b58"
+    },
+    "poplar:1": {
+      "identical": true,
+      "sha256_v3": "687d0f445b0853b3a6ec61f881963ce0a591e2fa55a924ef209e93be66304f93",
+      "sha256_v4": "687d0f445b0853b3a6ec61f881963ce0a591e2fa55a924ef209e93be66304f93"
+    },
+    "mangrove:1": {
+      "identical": true,
+      "sha256_v3": "c711e170ce237e9cd3c80acdefcf037466d087c0793f27bcf0053b33975a1b01",
+      "sha256_v4": "c711e170ce237e9cd3c80acdefcf037466d087c0793f27bcf0053b33975a1b01"
+    },
+    "azalea:1": {
+      "identical": true,
+      "sha256_v3": "86f5c35588ca7fa43cc3b77facd39fe6f14a0af994c38c62746bfae091f09a15",
+      "sha256_v4": "86f5c35588ca7fa43cc3b77facd39fe6f14a0af994c38c62746bfae091f09a15"
+    },
+    "flowering_azalea:1": {
+      "identical": true,
+      "sha256_v3": "186401dc72916b2102097b54c4abdc7f73d82313ee8fac330d446478ed75e7c4",
+      "sha256_v4": "186401dc72916b2102097b54c4abdc7f73d82313ee8fac330d446478ed75e7c4"
+    }
+  }
+}

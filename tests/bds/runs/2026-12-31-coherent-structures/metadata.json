@@ -1,0 +1,18 @@
+{
+  "bds_version": "1.26.71.1",
+  "bds_archive_sha256": "eb4e3845b3d4bb31b4bbb520fa0c102e4106e2f94df3dd9b17dc57273d2d29ed",
+  "suite_commit": "188e442b33a573d79a24f33b0dcbc019900e25cd",
+  "axolotl_pm": "5.53.1",
+  "plugin_version": "2.2.0",
+  "bds_shards": 2,
+  "bds_samples_per_variant_mode": 128,
+  "plugin_seeds": "0..127 per variant",
+  "bds_world_seed": "unspecified; samples are not paired with plugin seeds",
+  "collection_limit": "128 per variant and growth mode; this is not a saturation claim",
+  "sha256": {
+    "resources/native-coherent-model.json.gz": "0045ae77c042ae0642334d729473438f0a49f0a3926eb9508d6709ac22e14c52",
+    "build/VanillaTrees.phar": "f74cb3f740b82f41b77cc02ce1f52870d76e41a7619b4a1a5547ceb2a6c27a64",
+    "tests\\bds\\runs\\2026-12-31-coherent-structures\\bds-events.jsonl.gz": "2746cf1ec2917a7fafe4b4da5f62f9eef63445cac6741604099c6b08510331cf",
+    "tests\\bds\\runs\\2026-12-31-coherent-structures\\plugin-shapes.jsonl.gz": "22c8eac0d477cb31459191aa3b465f0f341a81067eeb61d27e17508797e7900f"
+  }
+}

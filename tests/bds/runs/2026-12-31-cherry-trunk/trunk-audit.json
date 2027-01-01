@@ -1,0 +1,100 @@
+{
+  "method": "Compare PHP-generated wood with all archived BDS cherry wood, allowing horizontal reflection and rotation. Exact support is conditional on sample size and ignores leaves. This diagnostic does not replace the geometry acceptance metric.",
+  "generated_samples": 30000,
+  "bds_samples": 3374,
+  "generated_distinct": 9853,
+  "bds_distinct": 2198,
+  "bds_exact_wood_support": 0.838767,
+  "histograms": {
+    "height": {
+      "bds": {
+        "6": 431,
+        "7": 1647,
+        "8": 1296
+      },
+      "generated": {
+        "6": 3722,
+        "7": 14956,
+        "8": 11322
+      }
+    },
+    "logs": {
+      "bds": {
+        "8": 87,
+        "9": 266,
+        "10": 392,
+        "11": 294,
+        "12": 90,
+        "14": 14,
+        "15": 67,
+        "16": 172,
+        "17": 304,
+        "18": 308,
+        "19": 267,
+        "20": 277,
+        "21": 290,
+        "22": 286,
+        "23": 182,
+        "24": 59,
+        "25": 19
+      },
+      "generated": {
+        "8": 807,
+        "9": 2545,
+        "10": 3331,
+        "11": 2574,
+        "12": 860,
+        "14": 156,
+        "15": 668,
+        "16": 1653,
+        "17": 2469,
+        "18": 2666,
+        "19": 2256,
+        "20": 2309,
+        "21": 2686,
+        "22": 2551,
+        "23": 1648,
+        "24": 677,
+        "25": 144
+      }
+    },
+    "horizontal_logs": {
+      "bds": {
+        "2": 362,
+        "3": 363,
+        "4": 404,
+        "5": 100,
+        "6": 388,
+        "7": 642,
+        "8": 654,
+        "9": 349,
+        "10": 112
+      },
+      "generated": {
+        "2": 3398,
+        "3": 3262,
+        "4": 3457,
+        "5": 1096,
+        "6": 3313,
+        "7": 5497,
+        "8": 5479,
+        "9": 3371,
+        "10": 1127
+      }
+    },
+    "reach": {
+      "bds": {
+        "2": 362,
+        "3": 723,
+        "4": 1317,
+        "5": 972
+      },
+      "generated": {
+        "2": 3398,
+        "3": 6568,
+        "4": 11066,
+        "5": 8968
+      }
+    }
+  }
+}

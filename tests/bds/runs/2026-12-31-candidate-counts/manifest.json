@@ -1,0 +1,8 @@
+{
+  "phar_sha256": "e934e4364ed1e446c5a0319b387f087f9c8b118fd2c015296de8a22ea82ddb02",
+  "readback_score": "../2026-12-31-poplar-jungle-rules/readback-score.json",
+  "files_sha256": {
+    "README.md": "7fa9972d00f668ba62752ef05fc20865a7e85c97941638e435ce9ae6e4e04c64",
+    "report.json": "9ecfada57450e4b5ef41a3657e3798495c44b5d1707d9e08f1cf241cce97d4f5"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "definition": "Directed wood/root edges and unordered pairs of adjacent wood/root neighbors at a center, modulo horizontal rotations and reflections. This measures local rules, not complete trees.",
+  "confidenceFamilywise": 0.95,
+  "unseenTreeMass": 0.01,
+  "discoverySamples": 64,
+  "jobs": {
+    "flowering_azalea:1:meal": {
+      "n": 1687,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 7,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 5,
+          "windowTarget": 757
+        }
+      }
+    }
+  },
+  "allSaturated": true
+}

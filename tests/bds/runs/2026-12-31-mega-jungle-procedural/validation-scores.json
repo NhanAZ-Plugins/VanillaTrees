@@ -1,0 +1,31 @@
+{
+  "method": "Mean nearest geometry Jaccard, 128 world readbacks and eight horizontal symmetries, using the historical projection for this variant. The BDS targets are independent of the plugin seeds and positions.",
+  "variant": "jungle:2",
+  "historical_vine_projection": true,
+  "scores": {
+    "before": {
+      "natural": {
+        "mean": 0.6881,
+        "p05": 0.5819,
+        "exact": 0
+      },
+      "meal": {
+        "mean": 0.6968,
+        "p05": 0.586,
+        "exact": 0
+      }
+    },
+    "after": {
+      "natural": {
+        "mean": 0.6889,
+        "p05": 0.5846,
+        "exact": 0
+      },
+      "meal": {
+        "mean": 0.6954,
+        "p05": 0.5881,
+        "exact": 0
+      }
+    }
+  }
+}

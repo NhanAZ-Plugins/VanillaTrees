@@ -1,0 +1,295 @@
+{
+  "metric": "Mean nearest geometry Jaccard, 128 BDS trees and 128 plugin shapes per mode, with eight horizontal symmetries. Independent samples do not establish seed parity.",
+  "target": 0.99,
+  "variants_meeting_target_in_all_modes": 1,
+  "variants": {
+    "acacia:1": {
+      "natural": {
+        "geometry": {
+          "mean": 0.8434,
+          "p05": 0.6316,
+          "exact": 49
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-acacia-grammar/report.json"
+      },
+      "meal": {
+        "geometry": {
+          "mean": 0.8547,
+          "p05": 0.6559,
+          "exact": 47
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-acacia-grammar/report.json"
+      }
+    },
+    "azalea:1": {
+      "meal": {
+        "geometry": {
+          "mean": 0.6556,
+          "p05": 0.6212,
+          "exact": 0
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-azalea-wood/report.json"
+      }
+    },
+    "birch:1": {
+      "natural": {
+        "geometry": {
+          "mean": 0.9777,
+          "p05": 0.9661,
+          "exact": 11
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      },
+      "meal": {
+        "geometry": {
+          "mean": 0.9766,
+          "p05": 0.9552,
+          "exact": 9
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      }
+    },
+    "cherry:1": {
+      "natural": {
+        "geometry": {
+          "mean": 0.7785,
+          "p05": 0.6862,
+          "exact": 0
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      },
+      "meal": {
+        "geometry": {
+          "mean": 0.7794,
+          "p05": 0.7065,
+          "exact": 0
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      }
+    },
+    "dark_oak:2": {
+      "natural": {
+        "geometry": {
+          "mean": 0.8917,
+          "p05": 0.7778,
+          "exact": 0
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-roofed-oak-vines/report.json"
+      },
+      "meal": {
+        "geometry": {
+          "mean": 0.8983,
+          "p05": 0.7956,
+          "exact": 1
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-roofed-oak-vines/report.json"
+      }
+    },
+    "flowering_azalea:1": {
+      "meal": {
+        "geometry": {
+          "mean": 0.6535,
+          "p05": 0.6087,
+          "exact": 0
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-azalea-wood/report.json"
+      }
+    },
+    "jungle:1": {
+      "natural": {
+        "geometry": {
+          "mean": 0.9653,
+          "p05": 0.9468,
+          "exact": 2
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      },
+      "meal": {
+        "geometry": {
+          "mean": 0.9658,
+          "p05": 0.9375,
+          "exact": 4
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      }
+    },
+    "jungle:2": {
+      "natural": {
+        "geometry": {
+          "mean": 0.6926,
+          "p05": 0.5814,
+          "exact": 0
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      },
+      "meal": {
+        "geometry": {
+          "mean": 0.703,
+          "p05": 0.5833,
+          "exact": 0
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      }
+    },
+    "mangrove:1": {
+      "natural": {
+        "geometry": {
+          "mean": 0.2783,
+          "p05": 0.2092,
+          "exact": 0
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-mangrove-vines/report.json"
+      },
+      "meal": {
+        "geometry": {
+          "mean": 0.2783,
+          "p05": 0.2005,
+          "exact": 0
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-mangrove-vines/report.json"
+      }
+    },
+    "oak:1": {
+      "natural": {
+        "geometry": {
+          "mean": 0.9259,
+          "p05": 0.4419,
+          "exact": 6
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      },
+      "meal": {
+        "geometry": {
+          "mean": 0.9517,
+          "p05": 0.6322,
+          "exact": 8
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      }
+    },
+    "pale_oak:2": {
+      "natural": {
+        "geometry": {
+          "mean": 0.919,
+          "p05": 0.8735,
+          "exact": 1
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-roofed-oak/report.json"
+      },
+      "meal": {
+        "geometry": {
+          "mean": 0.9138,
+          "p05": 0.8734,
+          "exact": 0
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-roofed-oak/report.json"
+      }
+    },
+    "poplar:1": {
+      "natural": {
+        "geometry": {
+          "mean": 0.9081,
+          "p05": 0.8742,
+          "exact": 0
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      },
+      "meal": {
+        "geometry": {
+          "mean": 0.9063,
+          "p05": 0.8679,
+          "exact": 0
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      }
+    },
+    "spruce:1": {
+      "natural": {
+        "geometry": {
+          "mean": 0.9904,
+          "p05": 0.9706,
+          "exact": 88
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      },
+      "meal": {
+        "geometry": {
+          "mean": 0.9937,
+          "p05": 0.9677,
+          "exact": 96
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-procedural/report.json"
+      }
+    },
+    "spruce:2": {
+      "natural": {
+        "geometry": {
+          "mean": 0.9778,
+          "p05": 0.876,
+          "exact": 103
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-mega-spruce/report.json"
+      },
+      "meal": {
+        "geometry": {
+          "mean": 0.9836,
+          "p05": 0.876,
+          "exact": 108
+        },
+        "bds_samples": 128,
+        "plugin_samples": 128,
+        "source": "2026-12-31-mega-spruce/report.json"
+      }
+    }
+  }
+}

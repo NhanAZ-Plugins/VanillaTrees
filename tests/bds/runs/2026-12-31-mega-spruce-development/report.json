@@ -1,0 +1,43 @@
+{
+  "method": "Mean nearest Jaccard over independent BDS samples and actual plugin transactions, allowing 8 horizontal symmetries. Geometry merges leaf varieties; full retains block kind, wood retains logs and roots. Log axes are compared. Samples are not seed/position paired. Nearest scores depend on candidate count and do not establish vanilla parity.",
+  "results": {
+    "spruce:2:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "geometry": {
+        "mean": 0.9552,
+        "p05": 0.8261,
+        "exact": 76
+      },
+      "full": {
+        "mean": 0.9552,
+        "p05": 0.8261,
+        "exact": 76
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128
+      }
+    },
+    "spruce:2:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "geometry": {
+        "mean": 0.9565,
+        "p05": 0.81,
+        "exact": 78
+      },
+      "full": {
+        "mean": 0.9565,
+        "p05": 0.81,
+        "exact": 78
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "readback": "../2026-12-31-poplar-jungle-rules/generated.jsonl.gz",
+  "source": "capacity-report.json historical BDS sources",
+  "candidates_per_fold": 64,
+  "files_sha256": {
+    "bds-reference-comparison.json": "23a6de131a2640d2abd46adc2b4f4ae64964c3ddf8abb5dec0495da721f9b3b6",
+    "README.md": "63f8afd72ea0b1f7f422366cbbba654e259bec8c6b9577f1ddcc82b921181441"
+  }
+}

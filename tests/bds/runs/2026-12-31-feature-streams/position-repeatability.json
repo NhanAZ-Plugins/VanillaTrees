@@ -1,0 +1,416 @@
+{
+  "world_seed": "637424090103842119",
+  "scope": "Exact relative blocks and axes at the same position across separate growth trials. Leaf species colors are merged. Server RNG state and time are uncontrolled.",
+  "results": {
+    "acacia:1:meal:158,100,196": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "5": 3,
+        "6": 7,
+        "7": 13,
+        "8": 3,
+        "9": 6
+      },
+      "mean_height": 7.062
+    },
+    "acacia:1:natural:158,100,196": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "5": 6,
+        "6": 6,
+        "7": 6,
+        "8": 6,
+        "9": 8
+      },
+      "mean_height": 7.125
+    },
+    "azalea:1:meal:234,100,120": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "4": 17,
+        "5": 15
+      },
+      "mean_height": 4.469
+    },
+    "birch:1:meal:120,100,234": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "5": 6,
+        "6": 12,
+        "7": 14
+      },
+      "mean_height": 6.25
+    },
+    "birch:1:natural:120,100,234": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "5": 10,
+        "6": 13,
+        "7": 9
+      },
+      "mean_height": 5.969
+    },
+    "cherry:1:meal:196,100,120": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "6": 4,
+        "7": 17,
+        "8": 11
+      },
+      "mean_height": 7.219
+    },
+    "cherry:1:natural:196,100,120": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "6": 3,
+        "7": 16,
+        "8": 13
+      },
+      "mean_height": 7.312
+    },
+    "dark_oak:2:meal:158,100,234": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "6": 6,
+        "7": 11,
+        "8": 11,
+        "9": 4
+      },
+      "mean_height": 7.406
+    },
+    "dark_oak:2:natural:158,100,234": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "6": 7,
+        "7": 12,
+        "8": 6,
+        "9": 7
+      },
+      "mean_height": 7.406
+    },
+    "flowering_azalea:1:meal:234,100,158": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "4": 14,
+        "5": 18
+      },
+      "mean_height": 4.562
+    },
+    "jungle:1:meal:158,100,120": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "4": 4,
+        "5": 2,
+        "6": 7,
+        "7": 6,
+        "8": 4,
+        "9": 5,
+        "10": 4
+      },
+      "mean_height": 7.094
+    },
+    "jungle:1:natural:158,100,120": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "4": 6,
+        "5": 4,
+        "6": 6,
+        "7": 4,
+        "8": 3,
+        "9": 4,
+        "10": 5
+      },
+      "mean_height": 6.812
+    },
+    "jungle:2:meal:158,100,158": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "11": 1,
+        "12": 2,
+        "13": 1,
+        "14": 1,
+        "16": 1,
+        "18": 4,
+        "20": 2,
+        "21": 3,
+        "22": 1,
+        "23": 2,
+        "24": 2,
+        "25": 1,
+        "26": 2,
+        "27": 2,
+        "29": 5,
+        "30": 2
+      },
+      "mean_height": 22.031
+    },
+    "jungle:2:natural:158,100,158": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "11": 1,
+        "12": 3,
+        "13": 1,
+        "14": 5,
+        "15": 2,
+        "16": 2,
+        "17": 1,
+        "18": 2,
+        "20": 1,
+        "21": 2,
+        "22": 2,
+        "23": 2,
+        "24": 2,
+        "25": 1,
+        "26": 1,
+        "29": 3,
+        "31": 1
+      },
+      "mean_height": 19.188
+    },
+    "mangrove:1:meal:196,100,234": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "6": 1,
+        "7": 2,
+        "9": 1,
+        "11": 2,
+        "12": 1,
+        "13": 1,
+        "15": 2,
+        "16": 1,
+        "17": 7,
+        "18": 5,
+        "19": 4,
+        "20": 2,
+        "21": 2,
+        "22": 1
+      },
+      "mean_height": 15.969
+    },
+    "mangrove:1:natural:196,100,234": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 2,
+        "10": 2,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 4,
+        "15": 4,
+        "16": 3,
+        "17": 7,
+        "18": 1,
+        "20": 2
+      },
+      "mean_height": 13.875
+    },
+    "oak:1:meal:120,100,120": {
+      "samples": 32,
+      "distinct_exact_shapes": 31,
+      "identical_pairs": 1,
+      "possible_pairs": 496,
+      "height_counts": {
+        "4": 13,
+        "5": 9,
+        "6": 8,
+        "9": 1,
+        "11": 1
+      },
+      "mean_height": 5.156
+    },
+    "oak:1:natural:120,100,120": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "4": 9,
+        "5": 12,
+        "6": 10,
+        "9": 1
+      },
+      "mean_height": 5.156
+    },
+    "pale_oak:2:meal:196,100,158": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "6": 5,
+        "7": 11,
+        "8": 11,
+        "9": 5
+      },
+      "mean_height": 7.5
+    },
+    "pale_oak:2:natural:196,100,158": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "6": 6,
+        "7": 12,
+        "8": 7,
+        "9": 7
+      },
+      "mean_height": 7.469
+    },
+    "poplar:1:meal:196,100,196": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "7": 9,
+        "8": 6,
+        "9": 10,
+        "10": 7
+      },
+      "mean_height": 8.469
+    },
+    "poplar:1:natural:196,100,196": {
+      "samples": 32,
+      "distinct_exact_shapes": 32,
+      "identical_pairs": 0,
+      "possible_pairs": 496,
+      "height_counts": {
+        "7": 12,
+        "8": 8,
+        "9": 7,
+        "10": 5
+      },
+      "mean_height": 8.156
+    },
+    "spruce:1:meal:120,100,158": {
+      "samples": 32,
+      "distinct_exact_shapes": 25,
+      "identical_pairs": 8,
+      "possible_pairs": 496,
+      "height_counts": {
+        "4": 3,
+        "5": 7,
+        "6": 3,
+        "7": 12,
+        "8": 2,
+        "9": 5
+      },
+      "mean_height": 6.562
+    },
+    "spruce:1:natural:120,100,158": {
+      "samples": 32,
+      "distinct_exact_shapes": 25,
+      "identical_pairs": 14,
+      "possible_pairs": 496,
+      "height_counts": {
+        "4": 1,
+        "5": 8,
+        "6": 11,
+        "7": 4,
+        "8": 5,
+        "9": 3
+      },
+      "mean_height": 6.406
+    },
+    "spruce:2:meal:120,100,196": {
+      "samples": 32,
+      "distinct_exact_shapes": 28,
+      "identical_pairs": 4,
+      "possible_pairs": 496,
+      "height_counts": {
+        "15": 2,
+        "16": 2,
+        "17": 1,
+        "18": 2,
+        "19": 4,
+        "20": 3,
+        "21": 4,
+        "22": 1,
+        "23": 1,
+        "24": 3,
+        "25": 2,
+        "26": 5,
+        "27": 1,
+        "28": 1
+      },
+      "mean_height": 21.469
+    },
+    "spruce:2:natural:120,100,196": {
+      "samples": 32,
+      "distinct_exact_shapes": 29,
+      "identical_pairs": 3,
+      "possible_pairs": 496,
+      "height_counts": {
+        "13": 2,
+        "14": 2,
+        "15": 1,
+        "16": 2,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 3,
+        "21": 3,
+        "22": 1,
+        "23": 2,
+        "24": 4,
+        "25": 1,
+        "26": 3,
+        "27": 1,
+        "29": 2
+      },
+      "mean_height": 20.875
+    }
+  }
+}

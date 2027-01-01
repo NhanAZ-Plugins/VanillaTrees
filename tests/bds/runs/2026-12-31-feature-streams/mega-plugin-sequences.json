@@ -1,0 +1,106 @@
+{
+    "spruce:none": {
+        "total": 1024,
+        "grown": 1015
+    },
+    "spruce:inside2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "spruce:base_west": {
+        "total": 1024,
+        "grown": 0
+    },
+    "spruce:base_north": {
+        "total": 1024,
+        "grown": 0
+    },
+    "spruce:base_east": {
+        "total": 1024,
+        "grown": 1015
+    },
+    "spruce:base_south": {
+        "total": 1024,
+        "grown": 1015
+    },
+    "spruce:base_diag": {
+        "total": 1024,
+        "grown": 0
+    },
+    "spruce:west2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "spruce:east2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "spruce:east3": {
+        "total": 1024,
+        "grown": 1015
+    },
+    "spruce:east2y14": {
+        "total": 1024,
+        "grown": 0
+    },
+    "spruce:center14": {
+        "total": 1024,
+        "grown": 0
+    },
+    "spruce:center25": {
+        "total": 1024,
+        "grown": 976
+    },
+    "jungle:none": {
+        "total": 1024,
+        "grown": 1015
+    },
+    "jungle:inside2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "jungle:base_west": {
+        "total": 1024,
+        "grown": 0
+    },
+    "jungle:base_north": {
+        "total": 1024,
+        "grown": 0
+    },
+    "jungle:base_east": {
+        "total": 1024,
+        "grown": 1015
+    },
+    "jungle:base_south": {
+        "total": 1024,
+        "grown": 1015
+    },
+    "jungle:base_diag": {
+        "total": 1024,
+        "grown": 0
+    },
+    "jungle:west2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "jungle:east2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "jungle:east3": {
+        "total": 1024,
+        "grown": 1015
+    },
+    "jungle:east2y14": {
+        "total": 1024,
+        "grown": 344
+    },
+    "jungle:center14": {
+        "total": 1024,
+        "grown": 344
+    },
+    "jungle:center25": {
+        "total": 1024,
+        "grown": 975
+    }
+}

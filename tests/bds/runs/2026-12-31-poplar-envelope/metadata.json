@@ -1,0 +1,30 @@
+{
+  "bds_version": "1.26.71.1",
+  "suite_commit": "188e442b33a573d79a24f33b0dcbc019900e25cd",
+  "scope": "Independent BDS poplar trial after freezing the envelope hypothesis. Development probe only. No plugin generation rules changed.",
+  "counts": {
+    "natural": 128,
+    "meal": 128,
+    "natural_failures": 0,
+    "meal_failed_attempts": 10
+  },
+  "settings": {
+    "shards": 1,
+    "lanes": 1,
+    "simulated_meal": true,
+    "structure_audit": true,
+    "natural_random_tick_speed": 400
+  },
+  "sha256": {
+    "tests/bds/repeat-growth.json.gz": "b1785933c440f40c4605ce06833b8510dd41f89c5fb1f9e9334c75931d996aa0",
+    "tests/bds/readback-baseline.json": "08df62b0f040b63077b395987a207905b89bf1a43636416103053435fba39ceb",
+    "tests/bds/capacity-report.json": "796d06ee0fb8d020dbdf9b461f09f3753bec1eb4aba1c5119000a94241632687",
+    "tests/bds/probe-poplar-wood.py": "a93066bf54eef857e892bb0defe3fcf7e69eac48354227a21c0fe7fceba7883b",
+    "tests/bds/probe-vine-paths.php": "0c817e1b615d731c01962b8376691778b7847a2781d59e1b3ca12bf785bc8fad",
+    "tests/bds/vine-path-development.json": "c284410d804695e78cb68f684aefd58f2f3bf07ec550af3560178f491b26ada5"
+  },
+  "run_sha256": {
+    "bds.jsonl.gz": "85baa37be90fce9ee409a7a3c27db2c02274addeca188190cfade71524c8544a",
+    "envelope.json": "60022963682647eec164d89587b7dcadc3cb2f83acf9d48e73d995b01719f092"
+  }
+}

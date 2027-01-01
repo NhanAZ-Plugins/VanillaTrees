@@ -1,0 +1,15 @@
+{
+  "seed": "-720048168315924711",
+  "status": "Hypothesis derived from development seed 916275410187423901. Holdout capture has started, results not inspected.",
+  "hypothesis": {
+    "birch_forest": 1,
+    "flower_forest": 0,
+    "taiga": 0
+  },
+  "utc": "2026-12-31T21:51:48.131692+00:00",
+  "files": {
+    "tests/bds/trace-forest-stream.php": "5f506b95665f809b04ad6989bee9da06b59b0d9cb76cfc361dc2cffb05bae1e9",
+    "tests/bds/trace-forest-stream.py": "8003b7f8b17213c2fbd468d70a8c974b790726e2122b816946f27b23ec3269f3",
+    "tests/bds/evaluate-stream-offsets.py": "a5f4c83f1675945ae1735dbfe35c44c45c7fcd7ece60c315fa459ebd9b8da14c"
+  }
+}

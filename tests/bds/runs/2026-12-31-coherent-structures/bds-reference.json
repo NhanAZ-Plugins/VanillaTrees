@@ -1,0 +1,421 @@
+{
+  "method": "Two independent BDS captures compared with the same nearest Jaccard metric and eight symmetries used for plugin evaluation. This is an empirical reference, not a bound. Samples are not paired by seed or position.",
+  "results": {
+    "acacia:1:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.8361,
+        "p05": 0.6174,
+        "exact": 38,
+        "at_least_99": 38
+      },
+      "wood": {
+        "mean": 0.8893,
+        "p05": 0.7273,
+        "exact": 38,
+        "at_least_99": 38
+      }
+    },
+    "acacia:1:natural": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.8707,
+        "p05": 0.6701,
+        "exact": 51,
+        "at_least_99": 51
+      },
+      "wood": {
+        "mean": 0.9077,
+        "p05": 0.75,
+        "exact": 51,
+        "at_least_99": 51
+      }
+    },
+    "azalea:1:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.6588,
+        "p05": 0.6143,
+        "exact": 0,
+        "at_least_99": 0
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128,
+        "at_least_99": 128
+      }
+    },
+    "birch:1:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9768,
+        "p05": 0.9531,
+        "exact": 12,
+        "at_least_99": 12
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128,
+        "at_least_99": 128
+      }
+    },
+    "birch:1:natural": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9783,
+        "p05": 0.9667,
+        "exact": 9,
+        "at_least_99": 9
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128,
+        "at_least_99": 128
+      }
+    },
+    "cherry:1:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.7813,
+        "p05": 0.6707,
+        "exact": 0,
+        "at_least_99": 0
+      },
+      "wood": {
+        "mean": 0.7734,
+        "p05": 0.5862,
+        "exact": 13,
+        "at_least_99": 13
+      }
+    },
+    "cherry:1:natural": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.786,
+        "p05": 0.6973,
+        "exact": 0,
+        "at_least_99": 0
+      },
+      "wood": {
+        "mean": 0.7426,
+        "p05": 0.5833,
+        "exact": 9,
+        "at_least_99": 9
+      }
+    },
+    "dark_oak:2:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.904,
+        "p05": 0.8533,
+        "exact": 1,
+        "at_least_99": 1
+      },
+      "wood": {
+        "mean": 0.8829,
+        "p05": 0.8,
+        "exact": 2,
+        "at_least_99": 2
+      }
+    },
+    "dark_oak:2:natural": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9006,
+        "p05": 0.8466,
+        "exact": 0,
+        "at_least_99": 1
+      },
+      "wood": {
+        "mean": 0.8796,
+        "p05": 0.814,
+        "exact": 1,
+        "at_least_99": 1
+      }
+    },
+    "flowering_azalea:1:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.649,
+        "p05": 0.6094,
+        "exact": 0,
+        "at_least_99": 0
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128,
+        "at_least_99": 128
+      }
+    },
+    "jungle:1:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9657,
+        "p05": 0.9492,
+        "exact": 1,
+        "at_least_99": 1
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128,
+        "at_least_99": 128
+      }
+    },
+    "jungle:1:natural": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9728,
+        "p05": 0.9524,
+        "exact": 4,
+        "at_least_99": 4
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128,
+        "at_least_99": 128
+      }
+    },
+    "jungle:2:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.6936,
+        "p05": 0.5719,
+        "exact": 0,
+        "at_least_99": 0
+      },
+      "wood": {
+        "mean": 0.8876,
+        "p05": 0.8357,
+        "exact": 2,
+        "at_least_99": 2
+      }
+    },
+    "jungle:2:natural": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.6899,
+        "p05": 0.5614,
+        "exact": 0,
+        "at_least_99": 0
+      },
+      "wood": {
+        "mean": 0.8845,
+        "p05": 0.8376,
+        "exact": 0,
+        "at_least_99": 0
+      }
+    },
+    "mangrove:1:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.4469,
+        "p05": 0.3798,
+        "exact": 0,
+        "at_least_99": 0
+      },
+      "wood": {
+        "mean": 0.5148,
+        "p05": 0.4158,
+        "exact": 0,
+        "at_least_99": 0
+      }
+    },
+    "mangrove:1:natural": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.4514,
+        "p05": 0.3222,
+        "exact": 0,
+        "at_least_99": 0
+      },
+      "wood": {
+        "mean": 0.5321,
+        "p05": 0.4321,
+        "exact": 0,
+        "at_least_99": 0
+      }
+    },
+    "oak:1:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9581,
+        "p05": 0.9516,
+        "exact": 6,
+        "at_least_99": 6
+      },
+      "wood": {
+        "mean": 0.9809,
+        "p05": 1.0,
+        "exact": 124,
+        "at_least_99": 124
+      }
+    },
+    "oak:1:natural": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9444,
+        "p05": 0.659,
+        "exact": 9,
+        "at_least_99": 9
+      },
+      "wood": {
+        "mean": 0.9655,
+        "p05": 0.5882,
+        "exact": 118,
+        "at_least_99": 118
+      }
+    },
+    "pale_oak:2:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9172,
+        "p05": 0.8743,
+        "exact": 1,
+        "at_least_99": 1
+      },
+      "wood": {
+        "mean": 0.8873,
+        "p05": 0.8033,
+        "exact": 4,
+        "at_least_99": 4
+      }
+    },
+    "pale_oak:2:natural": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9155,
+        "p05": 0.8715,
+        "exact": 1,
+        "at_least_99": 1
+      },
+      "wood": {
+        "mean": 0.8843,
+        "p05": 0.8095,
+        "exact": 4,
+        "at_least_99": 4
+      }
+    },
+    "poplar:1:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9124,
+        "p05": 0.871,
+        "exact": 0,
+        "at_least_99": 0
+      },
+      "wood": {
+        "mean": 0.9781,
+        "p05": 0.8889,
+        "exact": 97,
+        "at_least_99": 97
+      }
+    },
+    "poplar:1:natural": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9171,
+        "p05": 0.8854,
+        "exact": 0,
+        "at_least_99": 0
+      },
+      "wood": {
+        "mean": 0.981,
+        "p05": 0.9,
+        "exact": 98,
+        "at_least_99": 98
+      }
+    },
+    "spruce:1:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9927,
+        "p05": 0.9697,
+        "exact": 90,
+        "at_least_99": 95
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128,
+        "at_least_99": 128
+      }
+    },
+    "spruce:1:natural": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9579,
+        "p05": 0.5135,
+        "exact": 92,
+        "at_least_99": 94
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128,
+        "at_least_99": 128
+      }
+    },
+    "spruce:2:meal": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9836,
+        "p05": 0.876,
+        "exact": 103,
+        "at_least_99": 103
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128,
+        "at_least_99": 128
+      }
+    },
+    "spruce:2:natural": {
+      "reference_samples": 128,
+      "target_samples": 128,
+      "geometry": {
+        "mean": 0.9805,
+        "p05": 0.8696,
+        "exact": 96,
+        "at_least_99": 96
+      },
+      "wood": {
+        "mean": 1.0,
+        "p05": 1.0,
+        "exact": 128,
+        "at_least_99": 128
+      }
+    }
+  }
+}

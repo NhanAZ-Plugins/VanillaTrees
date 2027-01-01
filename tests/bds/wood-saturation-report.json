@@ -1,0 +1,587 @@
+{
+  "criterion": {
+    "confidence": 0.95,
+    "unseenMass": 0.01,
+    "discoverySamples": 64,
+    "maxSamples": 2048,
+    "note": "Full shapes are measured only in TREE samples; WOOD samples contain wood and roots only."
+  },
+  "jobs": {
+    "acacia:1:meal": {
+      "n": 2048,
+      "fullN": 272,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 208,
+          "new": 126,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 18,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 184,
+      "uniqueWood": 434
+    },
+    "acacia:1:natural": {
+      "n": 2048,
+      "fullN": 266,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 202,
+          "new": 120,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 19,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 178,
+      "uniqueWood": 450
+    },
+    "azalea:1:meal": {
+      "n": 821,
+      "fullN": 288,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 224,
+          "new": 224,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "windowTarget": 757
+        }
+      },
+      "status": "wood_saturated",
+      "uniqueFull": 288,
+      "uniqueWood": 2
+    },
+    "birch:1:meal": {
+      "n": 821,
+      "fullN": 304,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 240,
+          "new": 211,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "windowTarget": 757
+        }
+      },
+      "status": "wood_saturated",
+      "uniqueFull": 274,
+      "uniqueWood": 3
+    },
+    "birch:1:natural": {
+      "n": 821,
+      "fullN": 292,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 228,
+          "new": 207,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "windowTarget": 757
+        }
+      },
+      "status": "wood_saturated",
+      "uniqueFull": 271,
+      "uniqueWood": 3
+    },
+    "cherry:1:meal": {
+      "n": 2048,
+      "fullN": 288,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 224,
+          "new": 224,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 216,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 288,
+      "uniqueWood": 1467
+    },
+    "cherry:1:natural": {
+      "n": 2048,
+      "fullN": 288,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 224,
+          "new": 224,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 231,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 288,
+      "uniqueWood": 1484
+    },
+    "dark_oak:2:meal": {
+      "n": 2048,
+      "fullN": 304,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 240,
+          "new": 240,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 308,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 304,
+      "uniqueWood": 1858
+    },
+    "dark_oak:2:natural": {
+      "n": 2048,
+      "fullN": 307,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 243,
+          "new": 243,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 306,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 307,
+      "uniqueWood": 1837
+    },
+    "jungle:1:meal": {
+      "n": 821,
+      "fullN": 288,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 224,
+          "new": 214,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "windowTarget": 757
+        }
+      },
+      "status": "wood_saturated",
+      "uniqueFull": 278,
+      "uniqueWood": 7
+    },
+    "jungle:1:natural": {
+      "n": 821,
+      "fullN": 321,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 257,
+          "new": 250,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "windowTarget": 757
+        }
+      },
+      "status": "wood_saturated",
+      "uniqueFull": 314,
+      "uniqueWood": 7
+    },
+    "jungle:2:meal": {
+      "n": 2048,
+      "fullN": 288,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 224,
+          "new": 224,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 325,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 288,
+      "uniqueWood": 1904
+    },
+    "jungle:2:natural": {
+      "n": 2048,
+      "fullN": 303,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 239,
+          "new": 239,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 330,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 303,
+      "uniqueWood": 1931
+    },
+    "mangrove:1:meal": {
+      "n": 2048,
+      "fullN": 304,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 240,
+          "new": 240,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 361,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 304,
+      "uniqueWood": 2047
+    },
+    "mangrove:1:natural": {
+      "n": 2048,
+      "fullN": 433,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 369,
+          "new": 369,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 361,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 433,
+      "uniqueWood": 2048
+    },
+    "oak:1:meal": {
+      "n": 2048,
+      "fullN": 288,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 224,
+          "new": 204,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 22,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 268,
+      "uniqueWood": 156
+    },
+    "oak:1:natural": {
+      "n": 2048,
+      "fullN": 290,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 226,
+          "new": 210,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 17,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 274,
+      "uniqueWood": 127
+    },
+    "pale_oak:2:meal": {
+      "n": 2048,
+      "fullN": 272,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 208,
+          "new": 208,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 299,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 272,
+      "uniqueWood": 1847
+    },
+    "pale_oak:2:natural": {
+      "n": 2048,
+      "fullN": 316,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 252,
+          "new": 252,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 305,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 316,
+      "uniqueWood": 1824
+    },
+    "poplar:1:meal": {
+      "n": 2048,
+      "fullN": 256,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 192,
+          "new": 192,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 2,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 256,
+      "uniqueWood": 137
+    },
+    "poplar:1:natural": {
+      "n": 2048,
+      "fullN": 268,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 204,
+          "new": 204,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 3,
+          "window": 361,
+          "new": 2,
+          "status": "collecting",
+          "windowTarget": 935
+        }
+      },
+      "status": "sample_limit",
+      "uniqueFull": 268,
+      "uniqueWood": 137
+    },
+    "spruce:1:meal": {
+      "n": 821,
+      "fullN": 272,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 208,
+          "new": 50,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "windowTarget": 757
+        }
+      },
+      "status": "wood_saturated",
+      "uniqueFull": 94,
+      "uniqueWood": 6
+    },
+    "spruce:1:natural": {
+      "n": 821,
+      "fullN": 261,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 197,
+          "new": 45,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "windowTarget": 757
+        }
+      },
+      "status": "wood_saturated",
+      "uniqueFull": 87,
+      "uniqueWood": 6
+    },
+    "spruce:2:meal": {
+      "n": 821,
+      "fullN": 256,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 192,
+          "new": 37,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "windowTarget": 757
+        }
+      },
+      "status": "wood_saturated",
+      "uniqueFull": 79,
+      "uniqueWood": 17
+    },
+    "spruce:2:natural": {
+      "n": 1687,
+      "fullN": 363,
+      "metrics": {
+        "full": {
+          "round": 1,
+          "window": 299,
+          "new": 39,
+          "status": "collecting",
+          "windowTarget": 757
+        },
+        "wood": {
+          "round": 2,
+          "window": 866,
+          "new": 0,
+          "status": "saturated",
+          "windowTarget": 866
+        }
+      },
+      "status": "wood_saturated",
+      "uniqueFull": 79,
+      "uniqueWood": 17
+    }
+  },
+  "allWoodSaturated": false
+}

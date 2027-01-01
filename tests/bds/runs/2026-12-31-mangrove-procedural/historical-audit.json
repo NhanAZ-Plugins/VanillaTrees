@@ -1,0 +1,215 @@
+{
+  "method": "Independent nearest Jaccard on 128 actual plugin trees and 128 BDS targets per mode. Historical is the unchanged acceptance metric. Directional rotates vine face masks as well as positions. Other projections omit the named block kinds. These diagnostics do not establish seed-paired parity.",
+  "scores": {
+    "historical": {
+      "before": {
+        "natural": {
+          "mean": 0.2784,
+          "p05": 0.2121,
+          "exact": 0
+        },
+        "meal": {
+          "mean": 0.2783,
+          "p05": 0.2005,
+          "exact": 0
+        }
+      },
+      "after": {
+        "natural": {
+          "mean": 0.2828,
+          "p05": 0.2208,
+          "exact": 0
+        },
+        "meal": {
+          "mean": 0.28,
+          "p05": 0.2014,
+          "exact": 0
+        }
+      }
+    },
+    "directional": {
+      "before": {
+        "natural": {
+          "mean": 0.3082,
+          "p05": 0.2339,
+          "exact": 0
+        },
+        "meal": {
+          "mean": 0.3062,
+          "p05": 0.204,
+          "exact": 0
+        }
+      },
+      "after": {
+        "natural": {
+          "mean": 0.312,
+          "p05": 0.2483,
+          "exact": 0
+        },
+        "meal": {
+          "mean": 0.3132,
+          "p05": 0.2299,
+          "exact": 0
+        }
+      }
+    },
+    "no_vines": {
+      "before": {
+        "natural": {
+          "mean": 0.448,
+          "p05": 0.325,
+          "exact": 0
+        },
+        "meal": {
+          "mean": 0.443,
+          "p05": 0.3088,
+          "exact": 0
+        }
+      },
+      "after": {
+        "natural": {
+          "mean": 0.4533,
+          "p05": 0.3502,
+          "exact": 0
+        },
+        "meal": {
+          "mean": 0.4501,
+          "p05": 0.3228,
+          "exact": 0
+        }
+      }
+    },
+    "wood_and_leaves": {
+      "before": {
+        "natural": {
+          "mean": 0.5002,
+          "p05": 0.3419,
+          "exact": 0
+        },
+        "meal": {
+          "mean": 0.4969,
+          "p05": 0.3239,
+          "exact": 0
+        }
+      },
+      "after": {
+        "natural": {
+          "mean": 0.5084,
+          "p05": 0.3872,
+          "exact": 0
+        },
+        "meal": {
+          "mean": 0.5138,
+          "p05": 0.3854,
+          "exact": 0
+        }
+      }
+    }
+  },
+  "counts": {
+    "natural": {
+      "tall": {
+        "samples": 103,
+        "mean_blocks": {
+          "l": 19.699,
+          "f": 346.757,
+          "r": 40.097,
+          "m": 0,
+          "g": 5.252,
+          "s": 5.243,
+          "v": 247.068
+        }
+      },
+      "regular": {
+        "samples": 25,
+        "mean_blocks": {
+          "l": 7.16,
+          "f": 128.36,
+          "r": 19.96,
+          "m": 0,
+          "g": 3.8,
+          "s": 3.96,
+          "v": 104.28
+        }
+      }
+    },
+    "meal": {
+      "tall": {
+        "samples": 98,
+        "mean_blocks": {
+          "l": 18.469,
+          "f": 327.622,
+          "r": 39.765,
+          "m": 0,
+          "g": 4.837,
+          "s": 5.357,
+          "v": 238.969
+        }
+      },
+      "regular": {
+        "samples": 30,
+        "mean_blocks": {
+          "l": 6.733,
+          "f": 123.9,
+          "r": 20.433,
+          "m": 0,
+          "g": 3.533,
+          "s": 3.3,
+          "v": 103.3
+        }
+      }
+    },
+    "before": {
+      "tall": {
+        "samples": 117,
+        "mean_blocks": {
+          "l": 18.513,
+          "f": 332.59,
+          "r": 39.838,
+          "m": 0,
+          "g": 5.162,
+          "s": 5.299,
+          "v": 237.701
+        }
+      },
+      "regular": {
+        "samples": 11,
+        "mean_blocks": {
+          "l": 6.909,
+          "f": 140.545,
+          "r": 18.909,
+          "m": 0,
+          "g": 3.182,
+          "s": 4.909,
+          "v": 107.636
+        }
+      }
+    },
+    "after": {
+      "tall": {
+        "samples": 109,
+        "mean_blocks": {
+          "l": 16.752,
+          "f": 290.55,
+          "r": 40.119,
+          "m": 0,
+          "g": 6.22,
+          "s": 4.927,
+          "v": 215.569
+        }
+      },
+      "regular": {
+        "samples": 19,
+        "mean_blocks": {
+          "l": 7.632,
+          "f": 144.263,
+          "r": 18.947,
+          "m": 0,
+          "g": 4.316,
+          "s": 4.579,
+          "v": 111.947
+        }
+      }
+    }
+  }
+}

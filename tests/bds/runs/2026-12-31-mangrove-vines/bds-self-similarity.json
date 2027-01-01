@@ -1,0 +1,15 @@
+{
+  "method": "Existing nearest geometry Jaccard, 128 separate BDS reference shapes and 128 BDS targets per mode, eight symmetries. Reference selection uses fixed random seed 0. Capture scope depends on the supplied files. Historical captures can omit vines. This measures sample variability and is not a mathematical ceiling.",
+  "results": {
+    "mangrove:1:meal": {
+      "mean": 0.2794,
+      "p05": 0.2081,
+      "exact": 0
+    },
+    "mangrove:1:natural": {
+      "mean": 0.2833,
+      "p05": 0.2324,
+      "exact": 0
+    }
+  }
+}

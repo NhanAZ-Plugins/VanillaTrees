@@ -1,0 +1,23 @@
+{
+  "bds_version": "1.26.71.1",
+  "natural": 128,
+  "meal": 128,
+  "failed_natural": 0,
+  "failed_meal": 8,
+  "status": "sample_limit; full saturation unresolved",
+  "plugin_readback": "../2026-12-31-poplar-jungle-rules/generated.jsonl.gz",
+  "reference_sources": [
+    "../2026-12-31-cherry/bds-events.jsonl.gz",
+    "../2026-12-31-clean-meal/clean-meal.jsonl.gz"
+  ],
+  "files_sha256": {
+    "bds-crown.json": "d3d2af7109f1a6aba3b5c26b643b7338355eed29d21cb3d583b5e7c6e2dfb9fd",
+    "bds.jsonl.gz": "c205af8cbdb96352c9f0e76b48bff8b19d10a8463a875188b7a54f0a9d113790",
+    "branch-experiment.json": "5b94544b8a73bedb5d7b220911fa7c2d59d68e94531e435e3573c310ab3d2351",
+    "distributions.json": "f2a1a458e5b3225bf06e7ea2d43ef56c64ddd1bc0d6ff05e997b98ac08e924a6",
+    "plugin-crown.json": "57bb0165ef3170eb6f0497f33f8acc29a3d7b702fe171e839a782139ee083846",
+    "README.md": "3e98d7e087622f4d37c317bef62900aa9b706fc976774e4cc869744720d9508e",
+    "reference-bds.jsonl.gz": "1dfda06e6fe0ee5ffc0574034331b6801b55f57d7f5fa7b41572a937aaae4bd1",
+    "vine-diagnostic.json": "bdeba295473b2546451eff75df8daa956e2aeac7b206edbe4a24378bab3bd48d"
+  }
+}

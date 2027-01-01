@@ -1,0 +1,37 @@
+{
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    }
+  ],
+  "header": {
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "uuid": "c9f08790-0878-46f6-a44a-37e54d008c52",
+    "min_engine_version": [
+      1,
+      21,
+      80
+    ],
+    "name": "Oak verification",
+    "description": "Disposable native oak measurement"
+  },
+  "modules": [
+    {
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "uuid": "eb0d3bfc-32cf-4657-8e34-97ed8c81fbe1",
+      "language": "javascript",
+      "type": "script",
+      "entry": "scripts/main.js"
+    }
+  ],
+  "format_version": 2
+}

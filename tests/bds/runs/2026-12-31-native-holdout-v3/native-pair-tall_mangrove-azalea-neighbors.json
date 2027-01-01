@@ -1,0 +1,59 @@
+{
+    "scope": "Direct fixed-seed comparison with the eight neighboring predicted features included. Overlapping placement order and other feature types are not simulated. Bounds are clipped to the captured volume.",
+    "offset": "native",
+    "results": {
+        "tall_mangrove": {
+            "development": {
+                "n": 28,
+                "missing_trees": 5,
+                "geometry": 0.99725,
+                "exact_geometry": 15,
+                "full": 0.99718,
+                "exact_full": 14,
+                "wood": 1,
+                "exact_wood": 28,
+                "canopy": 0.99832,
+                "exact_canopy": 25
+            },
+            "holdout": {
+                "n": 31,
+                "missing_trees": 5,
+                "geometry": 0.99485,
+                "exact_geometry": 16,
+                "full": 0.99473,
+                "exact_full": 15,
+                "wood": 1,
+                "exact_wood": 31,
+                "canopy": 0.99827,
+                "exact_canopy": 27
+            },
+            "missing_trees": 5
+        },
+        "azalea": {
+            "development": {
+                "n": 32,
+                "missing_trees": 0,
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 32,
+                "missing_trees": 0,
+                "geometry": 1,
+                "exact_geometry": 32,
+                "full": 1,
+                "exact_full": 32,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            }
+        }
+    }
+}

@@ -1,0 +1,500 @@
+{
+  "scope": "First candidate only. Anchors are inferred from BDS blocks. A mismatch can be a later attempt, a different rule, or an incorrect RNG hypothesis.",
+  "summary": {
+    "savanna": {
+      "anchors": 20,
+      "position_hits": 0,
+      "position_and_species_hits": 0
+    },
+    "savanna_plateau": {
+      "anchors": 3,
+      "position_hits": 0,
+      "position_and_species_hits": 0
+    }
+  },
+  "anchors": [
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        -5756,
+        87,
+        -1998
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          -5747,
+          -2000
+        ],
+        "species": "oak",
+        "count": 1,
+        "rule_seed": 1766815701,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        -5496,
+        63,
+        -4999
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          -5491,
+          -4998
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 869095230,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        -4509,
+        68,
+        -4511
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          -4508,
+          -4497
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 1316388166,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        -4502,
+        69,
+        -4505
+      ],
+      "biome": "savanna",
+      "observed": "oak",
+      "candidate": {
+        "position": [
+          -4508,
+          -4497
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 1316388166,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        -4504,
+        65,
+        3495
+      ],
+      "biome": "savanna",
+      "observed": "oak",
+      "candidate": {
+        "position": [
+          -4507,
+          3492
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 107449353,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        -3989,
+        126,
+        -5002
+      ],
+      "biome": "savanna_plateau",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          -3985,
+          -4999
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 4112301151,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        -3993,
+        109,
+        -4506
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          -3991,
+          -4508
+        ],
+        "species": "oak",
+        "count": 1,
+        "rule_seed": 1472754830,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        -3753,
+        95,
+        -4998
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          -3746,
+          -4999
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 2887940599,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        -3754,
+        78,
+        -4749
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          -3756,
+          -4739
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 2567826427,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        1256,
+        126,
+        -4740
+      ],
+      "biome": "savanna_plateau",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          1256,
+          -4743
+        ],
+        "species": "acacia",
+        "count": 2,
+        "rule_seed": 3887251465,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        1254,
+        64,
+        2742
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          1258,
+          2741
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 2268011902,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        2008,
+        64,
+        -1490
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          2008,
+          -1493
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 261927974,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        2012,
+        66,
+        1002
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          2011,
+          993
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 4060354725,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        2007,
+        64,
+        1002
+      ],
+      "biome": "savanna",
+      "observed": "oak",
+      "candidate": {
+        "position": [
+          2011,
+          993
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 4060354725,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        2009,
+        64,
+        998
+      ],
+      "biome": "savanna",
+      "observed": "oak",
+      "candidate": {
+        "position": [
+          2011,
+          993
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 4060354725,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        2250,
+        117,
+        -4738
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          2246,
+          -4740
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 2933104053,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        2242,
+        110,
+        2997
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          2243,
+          3001
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 2691199306,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        2252,
+        107,
+        3000
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          2243,
+          3001
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 2691199306,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        2248,
+        64,
+        3255
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          2243,
+          3258
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 4098893294,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        2253,
+        90,
+        3494
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          2244,
+          3493
+        ],
+        "species": "acacia",
+        "count": 2,
+        "rule_seed": 1156873170,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        2498,
+        73,
+        -1999
+      ],
+      "biome": "savanna_plateau",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          2511,
+          -1994
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 410663524,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        3002,
+        74,
+        3494
+      ],
+      "biome": "savanna",
+      "observed": "oak",
+      "candidate": {
+        "position": [
+          3001,
+          3495
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 3444148840,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    },
+    {
+      "seed": "236621124415672384",
+      "plot": [
+        3249,
+        107,
+        1751
+      ],
+      "biome": "savanna",
+      "observed": "acacia",
+      "candidate": {
+        "position": [
+          3256,
+          1753
+        ],
+        "species": "acacia",
+        "count": 1,
+        "rule_seed": 3307423503,
+        "feature_offset": 4
+      },
+      "position_hit": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "bdsVersion": "1.26.71.1",
+  "uniqueOriented": 502,
+  "bds": {
+    "samples": 512,
+    "metrics": {
+      "height": {
+        "mean": 12.814,
+        "min": 5,
+        "max": 20
+      },
+      "blocks": {
+        "mean": 30.887,
+        "min": 6,
+        "max": 75
+      },
+      "flowers": {
+        "mean": 4.326,
+        "min": 1,
+        "max": 12
+      },
+      "radius": {
+        "mean": 2.365,
+        "min": 0,
+        "max": 5
+      }
+    }
+  },
+  "generated": {
+    "samples": 512,
+    "metrics": {
+      "height": {
+        "mean": 13.492,
+        "min": 5,
+        "max": 21
+      },
+      "blocks": {
+        "mean": 33.613,
+        "min": 6,
+        "max": 81
+      },
+      "flowers": {
+        "mean": 4.303,
+        "min": 1,
+        "max": 12
+      },
+      "radius": {
+        "mean": 2.283,
+        "min": 1,
+        "max": 4
+      }
+    }
+  },
+  "note": "BDS flowers grown on end stone at random tick speed 1000. The model is an inferred seeded algorithm."
+}

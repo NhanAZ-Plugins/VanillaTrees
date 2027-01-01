@@ -1,0 +1,202 @@
+{
+  "scope": "Only extracted BDS trees at candidate index zero. The offset is fixed at one weighted-selection draw. No offset or rotation is fitted to the target. This conditional subset does not measure detection, later attempts, decorations or whole-world parity. Shared foliage and inferred anchors may affect scores.",
+  "extracted_trees": 42,
+  "summary": {
+    "cherry": {
+      "first_candidates": 2,
+      "mean_jaccard": 0.7266,
+      "wood_mean": 1.0,
+      "exact": 0
+    },
+    "pale_oak": {
+      "first_candidates": 5,
+      "mean_jaccard": 0.6604,
+      "wood_mean": 0.7591,
+      "exact": 0
+    }
+  },
+  "results": [
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "plot": [
+        -21905,
+        126,
+        13772
+      ],
+      "jaccard": 0.8452380952380952,
+      "first_difference": {
+        "position": [
+          -21903,
+          132,
+          13771
+        ],
+        "bds": [
+          "f",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.7903225806451613,
+        "wood": 1.0
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "plot": [
+        -19825,
+        104,
+        23365
+      ],
+      "jaccard": 0.7590361445783133,
+      "first_difference": {
+        "position": [
+          -19823,
+          108,
+          23368
+        ],
+        "bds": [
+          "f",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.68,
+        "wood": 1.0
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "plot": [
+        -19200,
+        87,
+        20008
+      ],
+      "jaccard": 0.36904761904761907,
+      "first_difference": {
+        "position": [
+          -19203,
+          88,
+          20010
+        ],
+        "bds": [
+          "l",
+          "y"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.38009049773755654,
+        "wood": 0.34782608695652173
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "plot": [
+        -16956,
+        101,
+        -6879
+      ],
+      "jaccard": 0.8471337579617835,
+      "first_difference": {
+        "position": [
+          -16957,
+          106,
+          -6875
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.8,
+        "wood": 1.0
+      }
+    },
+    {
+      "species": "cherry",
+      "world_seed": "827310456723891012",
+      "plot": [
+        -10877,
+        107,
+        8641
+      ],
+      "jaccard": 0.6853582554517134,
+      "first_difference": {
+        "position": [
+          -10876,
+          106,
+          8639
+        ],
+        "bds": [
+          "f",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.6677631578947368,
+        "wood": 1.0
+      }
+    },
+    {
+      "species": "cherry",
+      "world_seed": "827310456723891012",
+      "plot": [
+        -10560,
+        102,
+        7855
+      ],
+      "jaccard": 0.7677725118483413,
+      "first_difference": {
+        "position": [
+          -10563,
+          104,
+          7856
+        ],
+        "bds": [
+          "f",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.7543859649122807,
+        "wood": 1.0
+      }
+    },
+    {
+      "species": "pale_oak",
+      "world_seed": "827310456723891012",
+      "plot": [
+        9921,
+        104,
+        6246
+      ],
+      "jaccard": 0.4813753581661891,
+      "first_difference": {
+        "position": [
+          9917,
+          106,
+          6243
+        ],
+        "bds": [
+          "l",
+          "y"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.49387755102040815,
+        "wood": 0.44761904761904764
+      }
+    }
+  ]
+}

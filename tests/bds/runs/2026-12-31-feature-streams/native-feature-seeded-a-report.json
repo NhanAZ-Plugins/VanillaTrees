@@ -1,0 +1,261 @@
+{
+    "scope": "Controlled native tree feature in BDS. Offsets 0\u20138 are exploratory. Coordinates and axes are compared directly, without rotations. Missing trees are excluded.",
+    "results": {
+        "azalea": [
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.2074,
+                    "full": 0.1217,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.191,
+                    "full": 0.1188,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 1,
+                    "full": 1,
+                    "exact_geometry": 32
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 1,
+                    "full": 1,
+                    "exact_geometry": 32
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.2531,
+                    "full": 0.1467,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.1795,
+                    "full": 0.113,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.1599,
+                    "full": 0.1018,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.3068,
+                    "full": 0.1825,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.1944,
+                    "full": 0.1172,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.1962,
+                    "full": 0.1178,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.1102,
+                    "full": 0.0738,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.2153,
+                    "full": 0.144,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.2131,
+                    "full": 0.1257,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.203,
+                    "full": 0.1264,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.1616,
+                    "full": 0.1015,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.188,
+                    "full": 0.1144,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.3486,
+                    "full": 0.3091,
+                    "exact_geometry": 3
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.2007,
+                    "full": 0.1625,
+                    "exact_geometry": 2
+                }
+            }
+        ],
+        "cherry": [
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.2779,
+                    "full": 0.2779,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.2352,
+                    "full": 0.2352,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.9927,
+                    "full": 0.9927,
+                    "exact_geometry": 23
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.9901,
+                    "full": 0.9901,
+                    "exact_geometry": 21
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.2653,
+                    "full": 0.2653,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.294,
+                    "full": 0.294,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.2568,
+                    "full": 0.2568,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.2306,
+                    "full": 0.2306,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.256,
+                    "full": 0.256,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.2373,
+                    "full": 0.2373,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.211,
+                    "full": 0.211,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.2664,
+                    "full": 0.2664,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.2247,
+                    "full": 0.2247,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.2586,
+                    "full": 0.2586,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.2364,
+                    "full": 0.2364,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.2725,
+                    "full": 0.2725,
+                    "exact_geometry": 0
+                }
+            },
+            {
+                "development": {
+                    "n": 32,
+                    "geometry": 0.2457,
+                    "full": 0.2457,
+                    "exact_geometry": 0
+                },
+                "holdout": {
+                    "n": 32,
+                    "geometry": 0.2749,
+                    "full": 0.2749,
+                    "exact_geometry": 0
+                }
+            }
+        ]
+    }
+}

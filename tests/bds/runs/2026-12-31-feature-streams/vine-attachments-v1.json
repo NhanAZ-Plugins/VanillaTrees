@@ -1,0 +1,680 @@
+{
+  "scope": "Compare vine attachment geometry in BDS and independent plugin trees.\n\nThe direction masks are measured as recorded. The four offsets are reported\nwithout assuming which bit represents which direction.\n",
+  "results": {
+    "dark_oak:2:meal": {
+      "bds": {
+        "trees": 32,
+        "counts": {
+          "mask_1": 81,
+          "mask_1_support_east": 17,
+          "mask_1_support_north": 14,
+          "mask_1_support_south": 81,
+          "mask_1_support_west": 17,
+          "mask_2": 85,
+          "mask_2_support_east": 22,
+          "mask_2_support_north": 16,
+          "mask_2_support_south": 17,
+          "mask_2_support_west": 85,
+          "mask_4": 68,
+          "mask_4_support_east": 22,
+          "mask_4_support_north": 68,
+          "mask_4_support_south": 18,
+          "mask_4_support_west": 21,
+          "mask_8": 75,
+          "mask_8_support_east": 75,
+          "mask_8_support_north": 22,
+          "mask_8_support_south": 24,
+          "mask_8_support_west": 15,
+          "support_east": 136,
+          "support_north": 120,
+          "support_south": 140,
+          "support_west": 138,
+          "top_segments": 97,
+          "vine_above": 212,
+          "vines": 309
+        }
+      },
+      "plugin": {
+        "trees": 512,
+        "counts": {
+          "mask_1": 952,
+          "mask_1_support_east": 218,
+          "mask_1_support_north": 192,
+          "mask_1_support_south": 952,
+          "mask_1_support_west": 229,
+          "mask_2": 971,
+          "mask_2_support_east": 246,
+          "mask_2_support_north": 221,
+          "mask_2_support_south": 231,
+          "mask_2_support_west": 971,
+          "mask_4": 1005,
+          "mask_4_support_east": 246,
+          "mask_4_support_north": 1005,
+          "mask_4_support_south": 260,
+          "mask_4_support_west": 230,
+          "mask_8": 994,
+          "mask_8_support_east": 994,
+          "mask_8_support_north": 243,
+          "mask_8_support_south": 240,
+          "mask_8_support_west": 203,
+          "support_east": 1704,
+          "support_north": 1661,
+          "support_south": 1683,
+          "support_west": 1633,
+          "top_segments": 1280,
+          "vine_above": 2642,
+          "vines": 3922
+        }
+      }
+    },
+    "dark_oak:2:natural": {
+      "bds": {
+        "trees": 32,
+        "counts": {
+          "mask_1": 71,
+          "mask_1_support_east": 13,
+          "mask_1_support_north": 13,
+          "mask_1_support_south": 71,
+          "mask_1_support_west": 16,
+          "mask_2": 64,
+          "mask_2_support_east": 19,
+          "mask_2_support_north": 15,
+          "mask_2_support_south": 17,
+          "mask_2_support_west": 64,
+          "mask_4": 66,
+          "mask_4_support_east": 24,
+          "mask_4_support_north": 66,
+          "mask_4_support_south": 17,
+          "mask_4_support_west": 15,
+          "mask_8": 68,
+          "mask_8_support_east": 68,
+          "mask_8_support_north": 18,
+          "mask_8_support_south": 16,
+          "mask_8_support_west": 16,
+          "support_east": 124,
+          "support_north": 112,
+          "support_south": 121,
+          "support_west": 111,
+          "top_segments": 90,
+          "vine_above": 179,
+          "vines": 269
+        }
+      },
+      "plugin": {
+        "trees": 512,
+        "counts": {
+          "mask_1": 952,
+          "mask_1_support_east": 218,
+          "mask_1_support_north": 192,
+          "mask_1_support_south": 952,
+          "mask_1_support_west": 229,
+          "mask_2": 971,
+          "mask_2_support_east": 246,
+          "mask_2_support_north": 221,
+          "mask_2_support_south": 231,
+          "mask_2_support_west": 971,
+          "mask_4": 1005,
+          "mask_4_support_east": 246,
+          "mask_4_support_north": 1005,
+          "mask_4_support_south": 260,
+          "mask_4_support_west": 230,
+          "mask_8": 994,
+          "mask_8_support_east": 994,
+          "mask_8_support_north": 243,
+          "mask_8_support_south": 240,
+          "mask_8_support_west": 203,
+          "support_east": 1704,
+          "support_north": 1661,
+          "support_south": 1683,
+          "support_west": 1633,
+          "top_segments": 1280,
+          "vine_above": 2642,
+          "vines": 3922
+        }
+      }
+    },
+    "jungle:1:meal": {
+      "bds": {
+        "trees": 32,
+        "counts": {
+          "mask_1": 15,
+          "mask_1_support_south": 15,
+          "mask_2": 15,
+          "mask_2_support_west": 15,
+          "mask_4": 15,
+          "mask_4_support_north": 15,
+          "mask_8": 15,
+          "mask_8_support_east": 15,
+          "support_east": 15,
+          "support_north": 15,
+          "support_south": 15,
+          "support_west": 15,
+          "top_segments": 16,
+          "vine_above": 44,
+          "vines": 60
+        }
+      },
+      "plugin": {
+        "trees": 512,
+        "counts": {
+          "mask_1": 168,
+          "mask_1_support_south": 168,
+          "mask_2": 168,
+          "mask_2_support_west": 168,
+          "mask_4": 168,
+          "mask_4_support_north": 168,
+          "mask_8": 168,
+          "mask_8_support_east": 168,
+          "support_east": 168,
+          "support_north": 168,
+          "support_south": 168,
+          "support_west": 168,
+          "top_segments": 184,
+          "vine_above": 488,
+          "vines": 672
+        }
+      }
+    },
+    "jungle:1:natural": {
+      "bds": {
+        "trees": 32,
+        "counts": {
+          "mask_1": 13,
+          "mask_1_support_south": 13,
+          "mask_2": 13,
+          "mask_2_support_west": 13,
+          "mask_4": 13,
+          "mask_4_support_north": 13,
+          "mask_8": 13,
+          "mask_8_support_east": 13,
+          "support_east": 13,
+          "support_north": 13,
+          "support_south": 13,
+          "support_west": 13,
+          "top_segments": 20,
+          "vine_above": 32,
+          "vines": 52
+        }
+      },
+      "plugin": {
+        "trees": 512,
+        "counts": {
+          "mask_1": 168,
+          "mask_1_support_south": 168,
+          "mask_2": 168,
+          "mask_2_support_west": 168,
+          "mask_4": 168,
+          "mask_4_support_north": 168,
+          "mask_8": 168,
+          "mask_8_support_east": 168,
+          "support_east": 168,
+          "support_north": 168,
+          "support_south": 168,
+          "support_west": 168,
+          "top_segments": 184,
+          "vine_above": 488,
+          "vines": 672
+        }
+      }
+    },
+    "jungle:2:meal": {
+      "bds": {
+        "trees": 32,
+        "counts": {
+          "mask_1": 367,
+          "mask_1_support_east": 6,
+          "mask_1_support_north": 5,
+          "mask_1_support_south": 367,
+          "mask_1_support_west": 4,
+          "mask_2": 356,
+          "mask_2_support_east": 12,
+          "mask_2_support_north": 10,
+          "mask_2_support_south": 8,
+          "mask_2_support_west": 356,
+          "mask_4": 340,
+          "mask_4_support_east": 13,
+          "mask_4_support_north": 340,
+          "mask_4_support_south": 15,
+          "mask_4_support_west": 20,
+          "mask_8": 380,
+          "mask_8_support_east": 380,
+          "mask_8_support_north": 7,
+          "mask_8_support_south": 8,
+          "mask_8_support_west": 4,
+          "support_east": 411,
+          "support_north": 362,
+          "support_south": 398,
+          "support_west": 384,
+          "top_segments": 1011,
+          "vine_above": 432,
+          "vines": 1443
+        }
+      },
+      "plugin": {
+        "trees": 512,
+        "counts": {
+          "mask_1": 5446,
+          "mask_1_support_east": 113,
+          "mask_1_support_north": 63,
+          "mask_1_support_south": 5446,
+          "mask_1_support_west": 101,
+          "mask_2": 5414,
+          "mask_2_support_east": 159,
+          "mask_2_support_north": 164,
+          "mask_2_support_south": 118,
+          "mask_2_support_west": 5414,
+          "mask_4": 5241,
+          "mask_4_support_east": 131,
+          "mask_4_support_north": 5241,
+          "mask_4_support_south": 195,
+          "mask_4_support_west": 205,
+          "mask_8": 5434,
+          "mask_8_support_east": 5434,
+          "mask_8_support_north": 95,
+          "mask_8_support_south": 144,
+          "mask_8_support_west": 89,
+          "support_east": 5837,
+          "support_north": 5563,
+          "support_south": 5903,
+          "support_west": 5809,
+          "top_segments": 15195,
+          "vine_above": 6340,
+          "vines": 21535
+        }
+      }
+    },
+    "jungle:2:natural": {
+      "bds": {
+        "trees": 32,
+        "counts": {
+          "mask_1": 319,
+          "mask_1_support_east": 8,
+          "mask_1_support_north": 5,
+          "mask_1_support_south": 319,
+          "mask_1_support_west": 3,
+          "mask_2": 330,
+          "mask_2_support_east": 12,
+          "mask_2_support_north": 9,
+          "mask_2_support_south": 3,
+          "mask_2_support_west": 330,
+          "mask_4": 309,
+          "mask_4_support_east": 10,
+          "mask_4_support_north": 309,
+          "mask_4_support_south": 14,
+          "mask_4_support_west": 6,
+          "mask_8": 365,
+          "mask_8_support_east": 365,
+          "mask_8_support_north": 9,
+          "mask_8_support_south": 7,
+          "mask_8_support_west": 6,
+          "support_east": 395,
+          "support_north": 332,
+          "support_south": 343,
+          "support_west": 345,
+          "top_segments": 942,
+          "vine_above": 381,
+          "vines": 1323
+        }
+      },
+      "plugin": {
+        "trees": 512,
+        "counts": {
+          "mask_1": 5446,
+          "mask_1_support_east": 113,
+          "mask_1_support_north": 63,
+          "mask_1_support_south": 5446,
+          "mask_1_support_west": 101,
+          "mask_2": 5414,
+          "mask_2_support_east": 159,
+          "mask_2_support_north": 164,
+          "mask_2_support_south": 118,
+          "mask_2_support_west": 5414,
+          "mask_4": 5241,
+          "mask_4_support_east": 131,
+          "mask_4_support_north": 5241,
+          "mask_4_support_south": 195,
+          "mask_4_support_west": 205,
+          "mask_8": 5434,
+          "mask_8_support_east": 5434,
+          "mask_8_support_north": 95,
+          "mask_8_support_south": 144,
+          "mask_8_support_west": 89,
+          "support_east": 5837,
+          "support_north": 5563,
+          "support_south": 5903,
+          "support_west": 5809,
+          "top_segments": 15195,
+          "vine_above": 6340,
+          "vines": 21535
+        }
+      }
+    },
+    "mangrove:1:meal": {
+      "bds": {
+        "trees": 32,
+        "counts": {
+          "mask_1": 1772,
+          "mask_1_support_east": 227,
+          "mask_1_support_north": 129,
+          "mask_1_support_south": 876,
+          "mask_1_support_west": 232,
+          "mask_2": 2076,
+          "mask_2_support_east": 131,
+          "mask_2_support_north": 227,
+          "mask_2_support_south": 242,
+          "mask_2_support_west": 1083,
+          "mask_4": 1838,
+          "mask_4_support_east": 216,
+          "mask_4_support_north": 939,
+          "mask_4_support_south": 129,
+          "mask_4_support_west": 234,
+          "mask_8": 1832,
+          "mask_8_support_east": 966,
+          "mask_8_support_north": 210,
+          "mask_8_support_south": 196,
+          "mask_8_support_west": 100,
+          "support_east": 1540,
+          "support_north": 1505,
+          "support_south": 1443,
+          "support_west": 1649,
+          "top_segments": 2066,
+          "vine_above": 5452,
+          "vines": 7518
+        }
+      },
+      "plugin": {
+        "trees": 439,
+        "counts": {
+          "mask_1": 24054,
+          "mask_1_support_east": 2887,
+          "mask_1_support_north": 1489,
+          "mask_1_support_south": 12425,
+          "mask_1_support_west": 2858,
+          "mask_2": 24541,
+          "mask_2_support_east": 1403,
+          "mask_2_support_north": 2764,
+          "mask_2_support_south": 2890,
+          "mask_2_support_west": 12743,
+          "mask_4": 24176,
+          "mask_4_support_east": 2760,
+          "mask_4_support_north": 12658,
+          "mask_4_support_south": 1554,
+          "mask_4_support_west": 2784,
+          "mask_8": 24311,
+          "mask_8_support_east": 12673,
+          "mask_8_support_north": 2747,
+          "mask_8_support_south": 2776,
+          "mask_8_support_west": 1394,
+          "support_east": 19723,
+          "support_north": 19658,
+          "support_south": 19645,
+          "support_west": 19779,
+          "top_segments": 26272,
+          "vine_above": 70810,
+          "vines": 97082
+        }
+      }
+    },
+    "mangrove:1:natural": {
+      "bds": {
+        "trees": 32,
+        "counts": {
+          "mask_1": 1837,
+          "mask_12": 1,
+          "mask_12_support_north": 1,
+          "mask_12_support_south": 1,
+          "mask_12_support_west": 1,
+          "mask_1_support_east": 213,
+          "mask_1_support_north": 113,
+          "mask_1_support_south": 934,
+          "mask_1_support_west": 219,
+          "mask_2": 1712,
+          "mask_2_support_east": 110,
+          "mask_2_support_north": 191,
+          "mask_2_support_south": 202,
+          "mask_2_support_west": 901,
+          "mask_4": 1661,
+          "mask_4_support_east": 172,
+          "mask_4_support_north": 860,
+          "mask_4_support_south": 104,
+          "mask_4_support_west": 198,
+          "mask_5": 1,
+          "mask_5_support_north": 1,
+          "mask_5_support_south": 1,
+          "mask_5_support_west": 1,
+          "mask_8": 1721,
+          "mask_8_support_east": 861,
+          "mask_8_support_north": 192,
+          "mask_8_support_south": 181,
+          "mask_8_support_west": 103,
+          "support_east": 1356,
+          "support_north": 1358,
+          "support_south": 1423,
+          "support_west": 1423,
+          "top_segments": 1873,
+          "vine_above": 5060,
+          "vines": 6933
+        }
+      },
+      "plugin": {
+        "trees": 439,
+        "counts": {
+          "mask_1": 24054,
+          "mask_1_support_east": 2887,
+          "mask_1_support_north": 1489,
+          "mask_1_support_south": 12425,
+          "mask_1_support_west": 2858,
+          "mask_2": 24541,
+          "mask_2_support_east": 1403,
+          "mask_2_support_north": 2764,
+          "mask_2_support_south": 2890,
+          "mask_2_support_west": 12743,
+          "mask_4": 24176,
+          "mask_4_support_east": 2760,
+          "mask_4_support_north": 12658,
+          "mask_4_support_south": 1554,
+          "mask_4_support_west": 2784,
+          "mask_8": 24311,
+          "mask_8_support_east": 12673,
+          "mask_8_support_north": 2747,
+          "mask_8_support_south": 2776,
+          "mask_8_support_west": 1394,
+          "support_east": 19723,
+          "support_north": 19658,
+          "support_south": 19645,
+          "support_west": 19779,
+          "top_segments": 26272,
+          "vine_above": 70810,
+          "vines": 97082
+        }
+      }
+    },
+    "oak:1:meal": {
+      "bds": {
+        "trees": 32,
+        "counts": {
+          "mask_1": 3,
+          "mask_1_support_south": 3,
+          "mask_2": 3,
+          "mask_2_support_west": 3,
+          "mask_4": 3,
+          "mask_4_support_north": 3,
+          "mask_8": 3,
+          "mask_8_support_east": 3,
+          "support_east": 3,
+          "support_north": 3,
+          "support_south": 3,
+          "support_west": 3,
+          "top_segments": 4,
+          "vine_above": 8,
+          "vines": 12
+        }
+      },
+      "plugin": {
+        "trees": 512,
+        "counts": {
+          "mask_1": 79,
+          "mask_1_support_south": 79,
+          "mask_2": 79,
+          "mask_2_support_west": 79,
+          "mask_4": 79,
+          "mask_4_support_north": 79,
+          "mask_8": 79,
+          "mask_8_support_east": 79,
+          "support_east": 79,
+          "support_north": 79,
+          "support_south": 79,
+          "support_west": 79,
+          "top_segments": 148,
+          "vine_above": 168,
+          "vines": 316
+        }
+      }
+    },
+    "oak:1:natural": {
+      "bds": {
+        "trees": 32,
+        "counts": {
+          "mask_1": 5,
+          "mask_1_support_south": 5,
+          "mask_2": 5,
+          "mask_2_support_west": 5,
+          "mask_4": 5,
+          "mask_4_support_north": 5,
+          "mask_8": 5,
+          "mask_8_support_east": 5,
+          "support_east": 5,
+          "support_north": 5,
+          "support_south": 5,
+          "support_west": 5,
+          "top_segments": 12,
+          "vine_above": 8,
+          "vines": 20
+        }
+      },
+      "plugin": {
+        "trees": 512,
+        "counts": {
+          "mask_1": 79,
+          "mask_1_support_south": 79,
+          "mask_2": 79,
+          "mask_2_support_west": 79,
+          "mask_4": 79,
+          "mask_4_support_north": 79,
+          "mask_8": 79,
+          "mask_8_support_east": 79,
+          "support_east": 79,
+          "support_north": 79,
+          "support_south": 79,
+          "support_west": 79,
+          "top_segments": 148,
+          "vine_above": 168,
+          "vines": 316
+        }
+      }
+    },
+    "spruce:1:meal": {
+      "bds": {
+        "trees": 32,
+        "counts": {
+          "mask_1": 3,
+          "mask_1_support_south": 3,
+          "mask_2": 3,
+          "mask_2_support_west": 3,
+          "mask_4": 3,
+          "mask_4_support_north": 3,
+          "mask_8": 3,
+          "mask_8_support_east": 3,
+          "support_east": 3,
+          "support_north": 3,
+          "support_south": 3,
+          "support_west": 3,
+          "top_segments": 8,
+          "vine_above": 4,
+          "vines": 12
+        }
+      },
+      "plugin": {
+        "trees": 512,
+        "counts": {
+          "mask_1": 106,
+          "mask_1_support_south": 106,
+          "mask_2": 106,
+          "mask_2_support_west": 106,
+          "mask_4": 106,
+          "mask_4_support_north": 106,
+          "mask_8": 106,
+          "mask_8_support_east": 106,
+          "support_east": 106,
+          "support_north": 106,
+          "support_south": 106,
+          "support_west": 106,
+          "top_segments": 300,
+          "vine_above": 124,
+          "vines": 424
+        }
+      }
+    },
+    "spruce:1:natural": {
+      "bds": {
+        "trees": 32,
+        "counts": {
+          "mask_1": 2,
+          "mask_1_support_south": 2,
+          "mask_2": 2,
+          "mask_2_support_west": 2,
+          "mask_4": 2,
+          "mask_4_support_north": 2,
+          "mask_8": 2,
+          "mask_8_support_east": 2,
+          "support_east": 2,
+          "support_north": 2,
+          "support_south": 2,
+          "support_west": 2,
+          "top_segments": 8,
+          "vines": 8
+        }
+      },
+      "plugin": {
+        "trees": 512,
+        "counts": {
+          "mask_1": 106,
+          "mask_1_support_south": 106,
+          "mask_2": 106,
+          "mask_2_support_west": 106,
+          "mask_4": 106,
+          "mask_4_support_north": 106,
+          "mask_8": 106,
+          "mask_8_support_east": 106,
+          "support_east": 106,
+          "support_north": 106,
+          "support_south": 106,
+          "support_west": 106,
+          "top_segments": 300,
+          "vine_above": 124,
+          "vines": 424
+        }
+      }
+    },
+    "spruce:2:meal": {
+      "bds": {
+        "trees": 32,
+        "counts": {}
+      },
+      "plugin": {
+        "trees": 512,
+        "counts": {}
+      }
+    },
+    "spruce:2:natural": {
+      "bds": {
+        "trees": 32,
+        "counts": {}
+      },
+      "plugin": {
+        "trees": 512,
+        "counts": {}
+      }
+    }
+  }
+}

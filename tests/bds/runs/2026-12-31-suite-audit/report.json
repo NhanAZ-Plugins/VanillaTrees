@@ -1,0 +1,1163 @@
+{
+  "bds_version": "1.26.71.1",
+  "suite_commit": "188e442b33a573d79a24f33b0dcbc019900e25cd",
+  "bds_archive_sha256": "eb4e3845b3d4bb31b4bbb520fa0c102e4106e2f94df3dd9b17dc57273d2d29ed",
+  "axolotl_pm": "5.53.1",
+  "plugin": "2.2.0",
+  "method": "Fresh BDS plots vs actual plugin transactions for seeds 0..127 per variant. Nearest Jaccard permits 8 horizontal rotations/reflections, including log axes. Non-log block states are not compared. Samples are not paired by seed or position. Rooted dirt and dirt_with_roots are mapped to the same kind. BDS growth matrix uses forced placement; growth detection is the existing probe's criterion. Finite samples do not establish parity or saturation.",
+  "runtime_probe": "PASS",
+  "growth_matrix": [
+    {
+      "s": "spruce",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 76
+    },
+    {
+      "s": "spruce",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "birch",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 15,
+      "consumed": 73
+    },
+    {
+      "s": "birch",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "jungle",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 69
+    },
+    {
+      "s": "jungle",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "acacia",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 79
+    },
+    {
+      "s": "acacia",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "dark_oak",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 62
+    },
+    {
+      "s": "dark_oak",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "cherry",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 70
+    },
+    {
+      "s": "cherry",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "pale_oak",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 83
+    },
+    {
+      "s": "pale_oak",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "poplar",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 15,
+      "consumed": 79
+    },
+    {
+      "s": "poplar",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "flowering_azalea",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 32
+    },
+    {
+      "s": "flowering_azalea",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 38
+    },
+    {
+      "s": "spruce",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "birch",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "jungle",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "acacia",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "dark_oak",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "cherry",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "pale_oak",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "poplar",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "flowering_azalea",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "spruce",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 62
+    },
+    {
+      "s": "spruce",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "birch",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 15,
+      "consumed": 76
+    },
+    {
+      "s": "birch",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "jungle",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 74
+    },
+    {
+      "s": "jungle",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "acacia",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 70
+    },
+    {
+      "s": "acacia",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "dark_oak",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 80
+    },
+    {
+      "s": "dark_oak",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "cherry",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 66
+    },
+    {
+      "s": "cherry",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "pale_oak",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 72
+    },
+    {
+      "s": "pale_oak",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "poplar",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 81
+    },
+    {
+      "s": "poplar",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "flowering_azalea",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 35
+    },
+    {
+      "s": "flowering_azalea",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "spruce",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "birch",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "jungle",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "acacia",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "dark_oak",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "cherry",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "pale_oak",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "poplar",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "flowering_azalea",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    }
+  ],
+  "fungal_rules": [
+    {
+      "plant": "red_mushroom",
+      "test": "crimson_nylium",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "crimson_nylium",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 2,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "crimson_nylium",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_stem",
+      "grown": true,
+      "attempts": 4,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "crimson_nylium",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "warped_nylium",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "warped_nylium",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "warped_nylium",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_stem",
+      "grown": true,
+      "attempts": 3,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "warped_nylium",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "dirt",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 8,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "dirt",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 8,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "dirt",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "dirt",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "mycelium",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "mycelium",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 5,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "mycelium",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "mycelium",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "stone",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:air",
+      "grown": false,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "stone",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:air",
+      "grown": false,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "stone",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:red_mushroom",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "stone",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:brown_mushroom",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "podzol",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 5,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "podzol",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 5,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "podzol",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "podzol",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "soul_soil",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "soul_soil",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "soul_soil",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:red_mushroom",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "soul_soil",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:brown_mushroom",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "farmland",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:air",
+      "grown": false,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "farmland",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:air",
+      "grown": false,
+      "attempts": 1,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "farmland",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "farmland",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_fungus",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": null
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "stem_obstacle",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "stem_obstacle",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "stem_obstacle",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:red_mushroom",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "stem_obstacle",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:brown_mushroom",
+      "grown": false,
+      "attempts": 16,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "red_mushroom",
+      "test": "side_obstacle",
+      "initial": "minecraft:red_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "brown_mushroom",
+      "test": "side_obstacle",
+      "initial": "minecraft:brown_mushroom",
+      "origin": "minecraft:mushroom_stem",
+      "grown": true,
+      "attempts": 1,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "warped_fungus",
+      "test": "side_obstacle",
+      "initial": "minecraft:warped_fungus",
+      "origin": "minecraft:warped_stem",
+      "grown": true,
+      "attempts": 3,
+      "obstacle": "minecraft:stone"
+    },
+    {
+      "plant": "crimson_fungus",
+      "test": "side_obstacle",
+      "initial": "minecraft:crimson_fungus",
+      "origin": "minecraft:crimson_stem",
+      "grown": true,
+      "attempts": 9,
+      "obstacle": "minecraft:stone"
+    }
+  ],
+  "structure_comparison": {
+    "acacia:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.7683,
+      "exact_full": 7,
+      "mean_nearest_wood_roots_jaccard": 0.8589,
+      "exact_wood_roots": 28
+    },
+    "acacia:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.7513,
+      "exact_full": 15,
+      "mean_nearest_wood_roots_jaccard": 0.8545,
+      "exact_wood_roots": 28
+    },
+    "azalea:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.3654,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 1.0,
+      "exact_wood_roots": 128
+    },
+    "birch:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.9735,
+      "exact_full": 9,
+      "mean_nearest_wood_roots_jaccard": 1.0,
+      "exact_wood_roots": 128
+    },
+    "birch:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.9738,
+      "exact_full": 6,
+      "mean_nearest_wood_roots_jaccard": 1.0,
+      "exact_wood_roots": 128
+    },
+    "cherry:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.5826,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 0.5198,
+      "exact_wood_roots": 0
+    },
+    "cherry:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.5997,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 0.5348,
+      "exact_wood_roots": 0
+    },
+    "dark_oak:2:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.7988,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 0.8298,
+      "exact_wood_roots": 2
+    },
+    "dark_oak:2:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.7971,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 0.8409,
+      "exact_wood_roots": 2
+    },
+    "flowering_azalea:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.3659,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 1.0,
+      "exact_wood_roots": 128
+    },
+    "jungle:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.9612,
+      "exact_full": 6,
+      "mean_nearest_wood_roots_jaccard": 1.0,
+      "exact_wood_roots": 128
+    },
+    "jungle:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.9596,
+      "exact_full": 1,
+      "mean_nearest_wood_roots_jaccard": 1.0,
+      "exact_wood_roots": 128
+    },
+    "jungle:2:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.634,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 0.8886,
+      "exact_wood_roots": 1
+    },
+    "jungle:2:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.6204,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 0.886,
+      "exact_wood_roots": 0
+    },
+    "mangrove:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.3692,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 0.4986,
+      "exact_wood_roots": 0
+    },
+    "mangrove:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.3608,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 0.4752,
+      "exact_wood_roots": 0
+    },
+    "oak:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.9213,
+      "exact_full": 6,
+      "mean_nearest_wood_roots_jaccard": 0.959,
+      "exact_wood_roots": 118
+    },
+    "oak:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.9515,
+      "exact_full": 7,
+      "mean_nearest_wood_roots_jaccard": 0.9871,
+      "exact_wood_roots": 125
+    },
+    "pale_oak:2:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.8322,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 0.7876,
+      "exact_wood_roots": 0
+    },
+    "pale_oak:2:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.8287,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 0.7956,
+      "exact_wood_roots": 0
+    },
+    "poplar:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.8602,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 0.9641,
+      "exact_wood_roots": 80
+    },
+    "poplar:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.8686,
+      "exact_full": 0,
+      "mean_nearest_wood_roots_jaccard": 0.9663,
+      "exact_wood_roots": 87
+    },
+    "spruce:1:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.9374,
+      "exact_full": 27,
+      "mean_nearest_wood_roots_jaccard": 1.0,
+      "exact_wood_roots": 128
+    },
+    "spruce:1:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.9208,
+      "exact_full": 27,
+      "mean_nearest_wood_roots_jaccard": 1.0,
+      "exact_wood_roots": 128
+    },
+    "spruce:2:natural": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.7864,
+      "exact_full": 5,
+      "mean_nearest_wood_roots_jaccard": 0.9983,
+      "exact_wood_roots": 122
+    },
+    "spruce:2:meal": {
+      "bds_samples": 128,
+      "plugin_samples": 128,
+      "mean_nearest_full_jaccard": 0.8039,
+      "exact_full": 6,
+      "mean_nearest_wood_roots_jaccard": 0.9997,
+      "exact_wood_roots": 127
+    }
+  },
+  "structure_events": {
+    "TREE": 3328,
+    "DONE": 2
+  },
+  "runtime_matrix": {
+    "method": "BDS observed growth vs plugin transaction feasibility over seeds 0..63. This compares any success, not growth probabilities or legal placement.",
+    "results": {
+      "trees": {
+        "cases": 54,
+        "different_feasibility": 0,
+        "differences": []
+      },
+      "fungi": {
+        "cases": 40,
+        "different_feasibility": 0,
+        "differences": []
+      }
+    }
+  },
+  "run_metadata": {
+    "date_utc": "2026-12-31",
+    "plugin_git_head": "f2377e710c71bfd90eb1d44ad5c2138974c49ccd",
+    "plugin_phar_sha256": "338e9824b77fb56943366e95f5c626bc49fef445b239ba4c05b88abe3643fd93",
+    "suite_url": "https://github.com/NhanAZ/BedrockEngineeringSuite",
+    "suite_commit": "188e442b33a573d79a24f33b0dcbc019900e25cd",
+    "bds_version": "1.26.71.1",
+    "axolotl_pm": "5.53.1",
+    "structure_samples_per_group": 128,
+    "plugin_seeds": "0..127",
+    "feasibility_seeds": "0..63",
+    "bds_growth_matrix": "16 forced plots per case, up to 12 dispenser uses",
+    "bds_fungal_rules": "one forced plot per case, up to 16 dispenser uses",
+    "bds_structures": "natural at randomtickspeed 400, bone meal via dispenser at 0",
+    "limitations": [
+      "No shared BDS/plugin random seed or world position",
+      "Growth feasibility is not an exact probability comparison",
+      "Structure Jaccard ignores non-log block states and permits horizontal rotations and reflections",
+      "No full biome/worldgen parity test"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "method": "Compare 128 actual runtime trees with 128 independently sampled unmodified development templates. Three sampling seeds, historical BDS targets, unchanged nearest geometry metric. Templates are not a procedural generator or fresh validation. Sampling uses replacement as in the runtime.",
+  "results": {
+    "20261231": {
+      "meal": {
+        "runtime": {
+          "mean": 0.7794,
+          "p05": 0.7065,
+          "exact": 0
+        },
+        "templates": {
+          "mean": 0.7762,
+          "p05": 0.6855,
+          "exact": 0
+        }
+      },
+      "natural": {
+        "runtime": {
+          "mean": 0.7785,
+          "p05": 0.6862,
+          "exact": 0
+        },
+        "templates": {
+          "mean": 0.7808,
+          "p05": 0.6748,
+          "exact": 0
+        }
+      }
+    },
+    "20261232": {
+      "meal": {
+        "runtime": {
+          "mean": 0.7794,
+          "p05": 0.7065,
+          "exact": 0
+        },
+        "templates": {
+          "mean": 0.781,
+          "p05": 0.7063,
+          "exact": 0
+        }
+      },
+      "natural": {
+        "runtime": {
+          "mean": 0.7785,
+          "p05": 0.6862,
+          "exact": 0
+        },
+        "templates": {
+          "mean": 0.7731,
+          "p05": 0.6921,
+          "exact": 0
+        }
+      }
+    },
+    "20261233": {
+      "meal": {
+        "runtime": {
+          "mean": 0.7794,
+          "p05": 0.7065,
+          "exact": 0
+        },
+        "templates": {
+          "mean": 0.784,
+          "p05": 0.693,
+          "exact": 0
+        }
+      },
+      "natural": {
+        "runtime": {
+          "mean": 0.7785,
+          "p05": 0.6862,
+          "exact": 0
+        },
+        "templates": {
+          "mean": 0.7831,
+          "p05": 0.6787,
+          "exact": 0
+        }
+      }
+    }
+  }
+}

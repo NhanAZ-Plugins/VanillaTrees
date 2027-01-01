@@ -1,0 +1,21 @@
+{
+  "date_utc": "2026-12-31",
+  "plugin_git_head": "f2377e710c71bfd90eb1d44ad5c2138974c49ccd",
+  "plugin_phar_sha256": "338e9824b77fb56943366e95f5c626bc49fef445b239ba4c05b88abe3643fd93",
+  "suite_url": "https://github.com/NhanAZ/BedrockEngineeringSuite",
+  "suite_commit": "188e442b33a573d79a24f33b0dcbc019900e25cd",
+  "bds_version": "1.26.71.1",
+  "axolotl_pm": "5.53.1",
+  "structure_samples_per_group": 128,
+  "plugin_seeds": "0..127",
+  "feasibility_seeds": "0..63",
+  "bds_growth_matrix": "16 forced plots per case, up to 12 dispenser uses",
+  "bds_fungal_rules": "one forced plot per case, up to 16 dispenser uses",
+  "bds_structures": "natural at randomtickspeed 400, bone meal via dispenser at 0",
+  "limitations": [
+    "No shared BDS/plugin random seed or world position",
+    "Growth feasibility is not an exact probability comparison",
+    "Structure Jaccard ignores non-log block states and permits horizontal rotations and reflections",
+    "No full biome/worldgen parity test"
+  ]
+}

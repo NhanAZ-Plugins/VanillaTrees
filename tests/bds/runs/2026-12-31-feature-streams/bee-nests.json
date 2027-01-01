@@ -1,0 +1,10461 @@
+{
+  "source": "BDS bone meal, independent reset plots",
+  "rows": [
+    [
+      "TREE",
+      {
+        "wave": 0,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 0,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": [
+          [
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 0,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 0,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 0,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 0,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 0,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 0,
+        "s": "birch",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 1,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 1,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 1,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 1,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 1,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 1,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 1,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 1,
+        "s": "birch",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 2,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 2,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 2,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 2,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 2,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 2,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 2,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 2,
+        "s": "birch",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 3,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 3,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 3,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 3,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 3,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 3,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 3,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 3,
+        "s": "birch",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 4,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 4,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 4,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 4,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 4,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 4,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 4,
+        "s": "oak",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 4,
+        "s": "oak",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 5,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 5,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 5,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 5,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 5,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 5,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 5,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 5,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 6,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 6,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 6,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 6,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 6,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 6,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 6,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 6,
+        "s": "oak",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 7,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 7,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 7,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 7,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 7,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 7,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 7,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 7,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 11,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 8,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 8,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 8,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 8,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 8,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 8,
+        "s": "oak",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 8,
+        "s": "oak",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 8,
+        "s": "birch",
+        "flower": true,
+        "attempts": 7,
+        "nests": [
+          [
+            -1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 9,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 9,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 9,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 9,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 9,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 9,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 9,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 9,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": [
+          [
+            1,
+            3,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 10,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 10,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 10,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 10,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 10,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 10,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 10,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 10,
+        "s": "oak",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 11,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 11,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 11,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 11,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 11,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 11,
+        "s": "oak",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 11,
+        "s": "birch",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 11,
+        "s": "birch",
+        "flower": false,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 12,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 12,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 12,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 12,
+        "s": "oak",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 12,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 12,
+        "s": "birch",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 12,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 12,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 13,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 13,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 13,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 13,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 13,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 13,
+        "s": "oak",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 13,
+        "s": "oak",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 13,
+        "s": "birch",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 14,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 14,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 14,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 14,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 14,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 14,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 14,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 14,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 15,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 15,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 15,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 15,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 15,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 15,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 15,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 15,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 16,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 16,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 16,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 16,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 16,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 16,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 16,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 16,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 17,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 17,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 17,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 17,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 17,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 17,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 17,
+        "s": "oak",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 17,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 18,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 18,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 18,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 18,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 18,
+        "s": "oak",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 18,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 18,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 18,
+        "s": "birch",
+        "flower": false,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 19,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 19,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 19,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": [
+          [
+            1,
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 19,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 19,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 19,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 19,
+        "s": "oak",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 19,
+        "s": "birch",
+        "flower": true,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 20,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 20,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 20,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 20,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 20,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 20,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 20,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": [
+          [
+            -1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 20,
+        "s": "oak",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 21,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 21,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 21,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 21,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 21,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 21,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 21,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 21,
+        "s": "birch",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 22,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 22,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 22,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 22,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 22,
+        "s": "oak",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 22,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 22,
+        "s": "oak",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 22,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 23,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 23,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 23,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 23,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 23,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 23,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 23,
+        "s": "oak",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 23,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 24,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 24,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 24,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 24,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 24,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 24,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 24,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 24,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 25,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 25,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 25,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 25,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 25,
+        "s": "oak",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 25,
+        "s": "oak",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 25,
+        "s": "birch",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 25,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 26,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 26,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 26,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 26,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 26,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 26,
+        "s": "oak",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 26,
+        "s": "birch",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 26,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 14,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 27,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 27,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 27,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 27,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 27,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 27,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": [
+          [
+            1,
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 27,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 27,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 28,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 28,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 28,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 28,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 28,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 28,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 28,
+        "s": "oak",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 28,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 29,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 29,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 29,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 29,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 29,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 29,
+        "s": "oak",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 29,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 29,
+        "s": "birch",
+        "flower": false,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 30,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 30,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 30,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 30,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 30,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 30,
+        "s": "oak",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 30,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 30,
+        "s": "oak",
+        "flower": true,
+        "attempts": 11,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 31,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 31,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 31,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 31,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 31,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 31,
+        "s": "oak",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 31,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 31,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 32,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 32,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 32,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 32,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 32,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 32,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 32,
+        "s": "birch",
+        "flower": true,
+        "attempts": 6,
+        "nests": [
+          [
+            -1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 32,
+        "s": "oak",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 33,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 33,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 33,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 33,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 33,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 33,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 33,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 33,
+        "s": "birch",
+        "flower": false,
+        "attempts": 11,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 34,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 34,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 34,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 34,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 34,
+        "s": "birch",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 34,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 34,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 34,
+        "s": "oak",
+        "flower": false,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 35,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 35,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 35,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": [
+          [
+            0,
+            2,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 35,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 35,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 35,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 35,
+        "s": "oak",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 35,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 36,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 36,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 36,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 36,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 36,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 36,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 36,
+        "s": "oak",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 36,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 37,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 37,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 37,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 37,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 37,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 37,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 37,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 37,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 38,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 38,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 38,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 38,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 38,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 38,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 38,
+        "s": "birch",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 38,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 39,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 39,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 39,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 39,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 39,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 39,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 39,
+        "s": "oak",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 39,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 11,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 40,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 40,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 40,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 40,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 40,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 40,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 40,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 40,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 12,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 41,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 41,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 41,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 41,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 41,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 41,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 41,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 41,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 42,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 42,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 42,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 42,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 42,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 42,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": [
+          [
+            1,
+            4,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 42,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 42,
+        "s": "birch",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 43,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 43,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 43,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 43,
+        "s": "oak",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 43,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 43,
+        "s": "oak",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 43,
+        "s": "birch",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 43,
+        "s": "birch",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 44,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 44,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 44,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 44,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 44,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 44,
+        "s": "birch",
+        "flower": true,
+        "attempts": 7,
+        "nests": [
+          [
+            1,
+            3,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 44,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 44,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 45,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 45,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 45,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 45,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 45,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 45,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 45,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 45,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 46,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 46,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 46,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 46,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 46,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 46,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 46,
+        "s": "birch",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 46,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 47,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 47,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 47,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 47,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": [
+          [
+            -1,
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 47,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 47,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 47,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 47,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 48,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 48,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 48,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 48,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 48,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 48,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 48,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 48,
+        "s": "oak",
+        "flower": true,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 49,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 49,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": [
+          [
+            -1,
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 49,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 49,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 49,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 49,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 49,
+        "s": "birch",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 49,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 50,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 50,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 50,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 50,
+        "s": "oak",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 50,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 50,
+        "s": "birch",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 50,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 50,
+        "s": "oak",
+        "flower": true,
+        "attempts": 11,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 51,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 51,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 51,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 51,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 51,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 51,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 51,
+        "s": "oak",
+        "flower": false,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 51,
+        "s": "oak",
+        "flower": true,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 52,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 52,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 52,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 52,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 52,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 52,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 52,
+        "s": "oak",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 52,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 12,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 53,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 53,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 53,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 53,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": [
+          [
+            -1,
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 53,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 53,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 53,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 53,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 54,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 54,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 54,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 54,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 54,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 54,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 54,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 54,
+        "s": "oak",
+        "flower": true,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 55,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 55,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 55,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 55,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 55,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 55,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 55,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 55,
+        "s": "birch",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 56,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 56,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 56,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 56,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 56,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": [
+          [
+            0,
+            2,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 56,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 56,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 56,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 57,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 57,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 57,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": [
+          [
+            -1,
+            5,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 57,
+        "s": "oak",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 57,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 57,
+        "s": "oak",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 57,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 57,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 58,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 58,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 58,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 58,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 58,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 58,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 58,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 58,
+        "s": "oak",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 59,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 59,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 59,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 59,
+        "s": "oak",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 59,
+        "s": "birch",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 59,
+        "s": "birch",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 59,
+        "s": "oak",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 59,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 11,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 60,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 60,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 60,
+        "s": "oak",
+        "flower": true,
+        "attempts": 5,
+        "nests": [
+          [
+            -1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 60,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 60,
+        "s": "birch",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 60,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 60,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 60,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 61,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 61,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 61,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 61,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 61,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 61,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 61,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 61,
+        "s": "birch",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 62,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 62,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 62,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 62,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 62,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 62,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 62,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 62,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 63,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 63,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 63,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 63,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 63,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 63,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 63,
+        "s": "oak",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 63,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 64,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 64,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 64,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": [
+          [
+            1,
+            3,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 64,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 64,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 64,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 64,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 64,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 65,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 65,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 65,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": [
+          [
+            -1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 65,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 65,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 65,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 65,
+        "s": "birch",
+        "flower": true,
+        "attempts": 6,
+        "nests": [
+          [
+            0,
+            2,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 65,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 66,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 66,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 66,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 66,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 66,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 66,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 66,
+        "s": "birch",
+        "flower": false,
+        "attempts": 12,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 66,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 13,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 67,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 67,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 67,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 67,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 67,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 67,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 67,
+        "s": "birch",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 67,
+        "s": "oak",
+        "flower": false,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 68,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 68,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 68,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 68,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 68,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 68,
+        "s": "birch",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 68,
+        "s": "birch",
+        "flower": false,
+        "attempts": 11,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 68,
+        "s": "oak",
+        "flower": false,
+        "attempts": 16,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 69,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 69,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 69,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 69,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 69,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 69,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": [
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 69,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 69,
+        "s": "oak",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 70,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 70,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 70,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 70,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 70,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 70,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 70,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 70,
+        "s": "oak",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 71,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 71,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 71,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 71,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 71,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 71,
+        "s": "birch",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 71,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 71,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 72,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 72,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 72,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 72,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 72,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 72,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 72,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 72,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 73,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 73,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 73,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 73,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 73,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 73,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 73,
+        "s": "oak",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 73,
+        "s": "oak",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 74,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 74,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 74,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 74,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 74,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 74,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 74,
+        "s": "birch",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 74,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 75,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 75,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 75,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 75,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 75,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 75,
+        "s": "oak",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 75,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 75,
+        "s": "birch",
+        "flower": false,
+        "attempts": 19,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 76,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 76,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 76,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 76,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 76,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 76,
+        "s": "oak",
+        "flower": false,
+        "attempts": 6,
+        "nests": [
+          [
+            1,
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 76,
+        "s": "oak",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 76,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 17,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 77,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 77,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 77,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 77,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 77,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 77,
+        "s": "birch",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 77,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 77,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 11,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 78,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 78,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 78,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 78,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 78,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 78,
+        "s": "oak",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 78,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 78,
+        "s": "oak",
+        "flower": true,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 79,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 79,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 79,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 79,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 79,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 79,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 79,
+        "s": "oak",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 79,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 12,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 80,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 80,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 80,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 80,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 80,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 80,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 80,
+        "s": "oak",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 80,
+        "s": "birch",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 81,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 81,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 81,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 81,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 81,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 81,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 81,
+        "s": "birch",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 81,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 82,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 82,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 82,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 82,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 82,
+        "s": "oak",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 82,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": [
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 82,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 82,
+        "s": "birch",
+        "flower": false,
+        "attempts": 12,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 83,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 83,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 83,
+        "s": "oak",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 83,
+        "s": "oak",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 83,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 83,
+        "s": "birch",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 83,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 83,
+        "s": "birch",
+        "flower": false,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 84,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 84,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 84,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 84,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 84,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 84,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 84,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 84,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 85,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 85,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 85,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 85,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 85,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 85,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 85,
+        "s": "birch",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 85,
+        "s": "oak",
+        "flower": true,
+        "attempts": 17,
+        "nests": [
+          [
+            1,
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 86,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 86,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 86,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 86,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 86,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 86,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 86,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 86,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 87,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 87,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 87,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 87,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 87,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 87,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 87,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 87,
+        "s": "birch",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 88,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 88,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 88,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 88,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 88,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 88,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 88,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 88,
+        "s": "birch",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 89,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 89,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 89,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 89,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 89,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 89,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 89,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 89,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 90,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 90,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 90,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 90,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 90,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 90,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 90,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 90,
+        "s": "oak",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 91,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 91,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 91,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 91,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 91,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 91,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 91,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 91,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 92,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 92,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 92,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 92,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 92,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 92,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 92,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 92,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 93,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 93,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": [
+          [
+            -1,
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 93,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 93,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 93,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 93,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 93,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 93,
+        "s": "oak",
+        "flower": false,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 94,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 94,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 94,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 94,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 94,
+        "s": "birch",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 94,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 94,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 94,
+        "s": "birch",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 95,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": [
+          [
+            -1,
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 95,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 95,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 95,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 95,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 95,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 95,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 95,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 96,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 96,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 96,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 96,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 96,
+        "s": "oak",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 96,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 96,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 96,
+        "s": "oak",
+        "flower": true,
+        "attempts": 13,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 97,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 97,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 97,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 97,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 97,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 97,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": [
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 97,
+        "s": "oak",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 97,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 98,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 98,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 98,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 98,
+        "s": "birch",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 98,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 98,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 98,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 98,
+        "s": "oak",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 99,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 99,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 99,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 99,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": [
+          [
+            -1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 99,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 99,
+        "s": "oak",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 99,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 99,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 100,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 100,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 100,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 100,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 100,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": [
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 100,
+        "s": "birch",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 100,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 100,
+        "s": "oak",
+        "flower": false,
+        "attempts": 11,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 101,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 101,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 101,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 101,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 101,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 101,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 101,
+        "s": "birch",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 101,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 102,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 102,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 102,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 102,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 102,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 102,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 102,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 102,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 13,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 103,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 103,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 103,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 103,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 103,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 103,
+        "s": "oak",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 103,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 103,
+        "s": "oak",
+        "flower": false,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 104,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 104,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 104,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 104,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 104,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 104,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 104,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 104,
+        "s": "oak",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 105,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 105,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 105,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 105,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 105,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 105,
+        "s": "oak",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 105,
+        "s": "oak",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 105,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 106,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 106,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 106,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 106,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 106,
+        "s": "oak",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 106,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 106,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 106,
+        "s": "oak",
+        "flower": false,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 107,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 107,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 107,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 107,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": [
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 107,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 107,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 107,
+        "s": "oak",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 107,
+        "s": "oak",
+        "flower": false,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 108,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 108,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 108,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 108,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": [
+          [
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 108,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 108,
+        "s": "oak",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 108,
+        "s": "birch",
+        "flower": false,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 108,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 10,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 109,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 109,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 109,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 109,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 109,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 109,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 109,
+        "s": "oak",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 109,
+        "s": "birch",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 110,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 110,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 110,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 110,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 110,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 110,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 110,
+        "s": "birch",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 110,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 111,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 111,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 111,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 111,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": [
+          [
+            1,
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 111,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 111,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 111,
+        "s": "birch",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 111,
+        "s": "oak",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 112,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 112,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 112,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 112,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 112,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 112,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 112,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 112,
+        "s": "oak",
+        "flower": false,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 113,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 113,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 113,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 113,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 113,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 113,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 113,
+        "s": "birch",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 113,
+        "s": "oak",
+        "flower": true,
+        "attempts": 11,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 114,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 114,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 114,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": [
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 114,
+        "s": "birch",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 114,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 114,
+        "s": "birch",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 114,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 114,
+        "s": "oak",
+        "flower": false,
+        "attempts": 11,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 115,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 115,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 115,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 115,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 115,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 115,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 115,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 115,
+        "s": "birch",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 116,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 116,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 116,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 116,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 116,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 116,
+        "s": "birch",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 116,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 116,
+        "s": "oak",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 117,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 117,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 117,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 117,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 117,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 117,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 117,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 117,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 118,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 118,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 118,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 118,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 118,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 118,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 118,
+        "s": "oak",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 118,
+        "s": "birch",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 119,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 119,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 119,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 119,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 119,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 119,
+        "s": "birch",
+        "flower": true,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 119,
+        "s": "oak",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 119,
+        "s": "oak",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 120,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 120,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 120,
+        "s": "birch",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 120,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 120,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 120,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 120,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 120,
+        "s": "oak",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 121,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 121,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 121,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 121,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 4,
+        "nests": [
+          [
+            -1,
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 121,
+        "s": "birch",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 121,
+        "s": "oak",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 121,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 121,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 14,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 122,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 122,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 122,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 122,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 122,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 122,
+        "s": "birch",
+        "flower": false,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 122,
+        "s": "birch",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 122,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 7,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 123,
+        "s": "oak",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 123,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 123,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 123,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 3,
+        "nests": [
+          [
+            -1,
+            4,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 123,
+        "s": "birch",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 123,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 123,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 123,
+        "s": "oak",
+        "flower": true,
+        "attempts": 9,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 124,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 124,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 124,
+        "s": "birch",
+        "flower": true,
+        "attempts": 2,
+        "nests": [
+          [
+            -1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 124,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 124,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 124,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 124,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 124,
+        "s": "oak",
+        "flower": false,
+        "attempts": 11,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 125,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 1,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 125,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 125,
+        "s": "oak",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 125,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 125,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 125,
+        "s": "oak",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 125,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 125,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 8,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 126,
+        "s": "oak",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 126,
+        "s": "birch",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 126,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 126,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 126,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 126,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 126,
+        "s": "oak",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 126,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 127,
+        "s": "cherry",
+        "flower": true,
+        "attempts": 2,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 127,
+        "s": "oak",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 127,
+        "s": "birch",
+        "flower": true,
+        "attempts": 3,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 127,
+        "s": "oak",
+        "flower": false,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 127,
+        "s": "mangrove",
+        "flower": true,
+        "attempts": 4,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 127,
+        "s": "cherry",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 127,
+        "s": "mangrove",
+        "flower": false,
+        "attempts": 5,
+        "nests": []
+      }
+    ],
+    [
+      "TREE",
+      {
+        "wave": 127,
+        "s": "birch",
+        "flower": false,
+        "attempts": 6,
+        "nests": []
+      }
+    ],
+    [
+      "DONE",
+      {
+        "wave": 128
+      }
+    ]
+  ]
+}

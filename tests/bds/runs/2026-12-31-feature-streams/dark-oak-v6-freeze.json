@@ -1,0 +1,20 @@
+{
+  "seed": "-583926410782653901",
+  "rounds_per_mode": 32,
+  "plots_per_round": 8,
+  "hypotheses": {
+    "baseline_vines": "1/12",
+    "candidate_vines": "1/6"
+  },
+  "endpoint": "Fraction of successfully captured trees with at least one vine; report per mode and pooled. Compare fixed binomial hypotheses by log likelihood. No tuning on this capture.",
+  "files_sha256": {
+    "src/VanillaTrees/SaplingFeatureSelector.php": "e527988e7cf8fa7988a58f5e8a84699acad0962774afcc6ffd2592d02c158e94",
+    "src/VanillaTrees/RoofedFeatureGenerator.php": "3e44db23091b82232b813e5e839faa7ff344ae14124978d76bac939cd36ced64",
+    "src/VanillaTrees/FeatureRandom.php": "7ed522a3b3cfe78a2b0d82691312d15f919972b65169ea76dfced42eada41f48",
+    "tests/bds/native-capture.js": "c3c2f0ade3e7bc367c49991704fd444707d54de8c56515ca82e6056ac880d19d",
+    "tests/bds/probe-dark-oak-v6.js": "56fb301b6e8ca6527f5f38b14143154e9ba2c3f3cdf3e950908ef996b145b35e",
+    "tests/bds/run-dark-oak-v6.py": "022b159b7a5e54b80e73635fe31f0bb0109e33cd7b634e686adac5620abe61dc",
+    "tests/bds/evaluate-dark-oak-v6.py": "b81943f5401e298cdb181dce650689371a04e21044747474d8ba1cf09248c00c",
+    "tests/bds/gametest-level.dat": "6ab8cc37e6a2317cf024148aac8d1ad376e740b8d089e44054060c9e71b0ec01"
+  }
+}

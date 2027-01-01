@@ -1,0 +1,61 @@
+{
+    "scope": "Direct seed comparison including the eight adjacent trees and capture bounds.",
+    "results": {
+        "azalea": {
+            "exact": 64,
+            "missing": 0,
+            "extra": 0,
+            "changed": 0,
+            "examples": []
+        },
+        "cherry": {
+            "exact": 61,
+            "missing": 0,
+            "extra": 11,
+            "changed": 0,
+            "examples": [
+                {
+                    "chunk": [
+                        128,
+                        128
+                    ],
+                    "missing": [],
+                    "extra": {
+                        "1:18:-9": "f:_"
+                    },
+                    "changed": []
+                },
+                {
+                    "chunk": [
+                        131,
+                        128
+                    ],
+                    "missing": [],
+                    "extra": {
+                        "-2:18:-12": "f:_"
+                    },
+                    "changed": []
+                },
+                {
+                    "chunk": [
+                        135,
+                        129
+                    ],
+                    "missing": [],
+                    "extra": {
+                        "8:8:-2": "f:_",
+                        "8:8:-1": "f:_",
+                        "8:8:0": "f:_",
+                        "8:8:1": "f:_",
+                        "8:7:-1": "f:_",
+                        "8:7:1": "f:_",
+                        "8:7:2": "f:_",
+                        "8:6:-1": "f:_",
+                        "8:6:2": "f:_"
+                    },
+                    "changed": []
+                }
+            ]
+        }
+    }
+}

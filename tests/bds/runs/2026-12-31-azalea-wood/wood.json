@@ -1,0 +1,13 @@
+{
+    "method": "Trunk and rooted dirt only, allowing cardinal turns.",
+    "results": {
+        "azalea": {
+            "trees": 128,
+            "matching_wood": 128
+        },
+        "flowering_azalea": {
+            "trees": 128,
+            "matching_wood": 128
+        }
+    }
+}

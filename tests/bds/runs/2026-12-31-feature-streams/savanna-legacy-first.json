@@ -1,0 +1,25 @@
+{
+  "scope": "First candidate only. The selector and coordinate order follow the pinned Helix legacy implementation. Later candidates require replaying tree and grass feature draws. The alternate seed identifiers are fixed hypotheses.",
+  "results": {
+    "surface_rule": {
+      "anchors": 23,
+      "position_hits": 19,
+      "species_and_position_hits": 19
+    },
+    "legacy_id": {
+      "anchors": 23,
+      "position_hits": 1,
+      "species_and_position_hits": 0
+    },
+    "feature_id": {
+      "anchors": 23,
+      "position_hits": 0,
+      "species_and_position_hits": 0
+    },
+    "population": {
+      "anchors": 23,
+      "position_hits": 0,
+      "species_and_position_hits": 0
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "bds": "1.26.71.1",
+  "criterion": {
+    "unseenMass": 0.01,
+    "familywiseConfidence": 0.95,
+    "assumption": "Independent stationary samples; local rules include oriented neighbors and junctions."
+  },
+  "jobs": {
+    "crimson_fungus": {
+      "samples": 1024,
+      "uniqueFull": 1024,
+      "uniqueWood": 72,
+      "localRules": 1445,
+      "localSaturated": false,
+      "round": 2,
+      "window": 254,
+      "newInWindow": 23,
+      "runtimeTemplates": 256,
+      "runtimeMode": "sampled templates"
+    },
+    "warped_fungus": {
+      "samples": 1025,
+      "uniqueFull": 1025,
+      "uniqueWood": 71,
+      "localRules": 418,
+      "localSaturated": false,
+      "round": 2,
+      "window": 255,
+      "newInWindow": 4,
+      "runtimeTemplates": 256,
+      "runtimeMode": "sampled templates"
+    },
+    "red_mushroom": {
+      "samples": 1025,
+      "uniqueFull": 6,
+      "uniqueWood": 6,
+      "localRules": 112,
+      "localSaturated": true,
+      "round": 1,
+      "window": 706,
+      "newInWindow": 0,
+      "runtimeTemplates": 0,
+      "runtimeMode": "procedural"
+    },
+    "brown_mushroom": {
+      "samples": 1024,
+      "uniqueFull": 6,
+      "uniqueWood": 6,
+      "localRules": 136,
+      "localSaturated": true,
+      "round": 1,
+      "window": 706,
+      "newInWindow": 0,
+      "runtimeTemplates": 0,
+      "runtimeMode": "procedural"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "criterion": {
+    "familywiseConfidence": 0.95,
+    "unseenMass": 0.01,
+    "discoverySamples": 64,
+    "maxSamples": 8192,
+    "validation": "Two metrics x 25 jobs; independent windows with alpha spending 1/(50*round*(round+1))"
+  },
+  "jobs": {
+    "flowering_azalea:1:meal": {
+      "n": 1687,
+      "metrics": {
+        "full": {
+          "round": 3,
+          "window": 0,
+          "new": 0,
+          "status": "collecting",
+          "windowTarget": 935
+        },
+        "wood": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "windowTarget": 757
+        }
+      },
+      "status": "not_saturated",
+      "uniqueFull": 1687,
+      "uniqueWood": 2
+    }
+  },
+  "allSaturated": false
+}

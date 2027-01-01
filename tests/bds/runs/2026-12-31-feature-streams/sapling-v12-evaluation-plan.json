@@ -1,0 +1,12 @@
+{
+  "freeze": "sapling-v12-freeze.json",
+  "capture": "sapling-holdout-v12.json.gz",
+  "world_seed": "-714937205168403992",
+  "plot_axes": [1028, 1066, 1104, 1142],
+  "evaluator": "tests/bds/evaluate-saplings.py",
+  "candidates": 128,
+  "salt": "frozen-v12-714937205168403992",
+  "metrics": ["geometry", "full", "wood", "oriented"],
+  "selection": "All successfully captured trees, split by variant and growth mode. Report failed captures separately from the structure score.",
+  "scope": "Nearest Jaccard with horizontal symmetries over independent plugin candidates. This measures coverage and cannot establish seed-matched parity. No tuning on this capture before reporting."
+}

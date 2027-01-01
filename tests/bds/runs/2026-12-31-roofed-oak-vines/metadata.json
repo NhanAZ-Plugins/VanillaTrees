@@ -1,0 +1,14 @@
+{
+  "bds_version": "1.26.71.1",
+  "suite_commit": "188e442b33a573d79a24f33b0dcbc019900e25cd",
+  "axolotl_pm": "5.53.1",
+  "bds_samples_per_mode": 128,
+  "runtime_matrix": "PASS",
+  "notes": "Independent BDS run after replacing the vine transition model with whole-tree feature selection. BDS capture includes dark oak vines. Plugin shapes are actual Axolotl-PM transactions, seeds 0..127 at Y=200. No BDS seed pairing.",
+  "sha256": {
+    "build/VanillaTrees.phar": "a4c81292f6a7c1ae096d9ac457d62e9d0a01af38e8eb8bb921f44a4a18abf1e6",
+    "src/VanillaTrees/CoherentShapeGenerator.php": "3ebfc16c8acb3dfd8fe700257348824eff69007488f5c3526cb3b4b4fa375beb",
+    "tests/bds/runs/2026-12-31-roofed-oak-vines/bds.jsonl.gz": "f8139bc60d4a4de06a42b5f0afc1a6960f5ede69f1e16cb3fd02d6dbeb56421b",
+    "tests/bds/runs/2026-12-31-roofed-oak-vines/plugin-shapes.jsonl.gz": "d74234394c7e8b37a3d48e502bcc981395657b64f11d5c376d631c3c2409cd1d"
+  }
+}

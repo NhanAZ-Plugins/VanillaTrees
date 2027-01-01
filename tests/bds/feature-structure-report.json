@@ -1,0 +1,48 @@
+{
+  "samples": {
+    "oak_vines": 803,
+    "spruce_vines": 1585,
+    "jungle_vines": 803,
+    "dark_oak_vines": 1585,
+    "fallen_oak": 3404,
+    "fallen_spruce": 2469,
+    "fallen_birch": 4379,
+    "fallen_super_birch": 6426,
+    "fallen_jungle": 2469,
+    "fallen_poplar": 1726,
+    "poplar_red": 1505,
+    "poplar_orange": 1505,
+    "poplar_yellow": 1505
+  },
+  "uniqueOriented": {
+    "oak_vines": 787,
+    "spruce_vines": 108,
+    "jungle_vines": 791,
+    "dark_oak_vines": 1585,
+    "fallen_oak": 995,
+    "fallen_spruce": 570,
+    "fallen_birch": 430,
+    "fallen_super_birch": 1861,
+    "fallen_jungle": 1419,
+    "fallen_poplar": 173,
+    "poplar_red": 1505,
+    "poplar_orange": 1505,
+    "poplar_yellow": 1505
+  },
+  "runtimeTemplates": {
+    "oak_vines": 256,
+    "spruce_vines": 256,
+    "jungle_vines": 256,
+    "dark_oak_vines": 256,
+    "fallen_oak": 256,
+    "fallen_spruce": 256,
+    "fallen_birch": 256,
+    "fallen_super_birch": 256,
+    "fallen_jungle": 256,
+    "fallen_poplar": 256,
+    "poplar_red": 256,
+    "poplar_orange": 256,
+    "poplar_yellow": 256
+  },
+  "note": "BDS feature placement on flat ground. Shelf orientation is read when available and otherwise inferred from adjacent logs."
+}

@@ -1,0 +1,81 @@
+{
+  "world_seed": "7599073253599778537",
+  "scope": "Repeated Dimension.placeFeature calls at the same coordinates. The API does not expose its random stream. This does not establish how natural chunk generation seeds features.",
+  "results": {
+    "azalea:0,100,0": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    },
+    "azalea:0,100,48": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    },
+    "azalea:48,100,0": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    },
+    "birch:0,100,0": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    },
+    "birch:0,100,48": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    },
+    "birch:48,100,0": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    },
+    "cherry:0,100,0": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    },
+    "cherry:0,100,48": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    },
+    "cherry:48,100,0": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    },
+    "mangrove:0,100,0": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    },
+    "mangrove:0,100,48": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    },
+    "mangrove:48,100,0": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    },
+    "oak:0,100,0": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    },
+    "oak:0,100,48": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 30
+    },
+    "oak:48,100,0": {
+      "attempts": 32,
+      "valid": 32,
+      "distinct_exact_shapes": 32
+    }
+  }
+}

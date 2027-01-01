@@ -1,0 +1,25 @@
+{
+  "bds_version": "1.26.71.1",
+  "suite_commit": "188e442b33a573d79a24f33b0dcbc019900e25cd",
+  "axolotl_pm": "5.53.1",
+  "fresh_bds_variants": [
+    "cherry"
+  ],
+  "other_bds_samples": "Reused from 2026-12-31-scatter",
+  "bds_samples_per_mode": 128,
+  "plugin_seeds": "0..127 per variant, actual runtime transactions",
+  "unchanged_variants_verified": 13,
+  "comparison": "Independent shapes, nearest geometry Jaccard over eight symmetries, no seed/position pairing",
+  "cherry_baseline_geometry_mean": 0.78105,
+  "cherry_new_geometry_mean": 0.77895,
+  "runtime_matrix": "PASS",
+  "sha256": {
+    "build/VanillaTrees.phar": "f01d64d71656f5957c349a217ee301e82b82b93bb543367a0b8cd1cbcc795111",
+    "src/VanillaTrees/CoherentShapeGenerator.php": "b096b4e316dd677daa3a9d15ba6cbe83bdd138bd594e1a66b7c8ac2b8fe78517",
+    "resources/native-coherent-model.json.gz": "3926151272901b647d7b3e710282d38d9c34decfe0222f1d59a183c1a58b182c",
+    "tests/bds/runs/2026-12-31-cherry/bds-cherry.jsonl.gz": "138f63bf1ec1348712049219ebe646f6ba74452e01d1fd9da9617f3693ec77d0",
+    "tests/bds/runs/2026-12-31-cherry/bds-events.jsonl.gz": "dbedc9c0522b9f0d42149ea379a3ce70c45cd14fe79a8dd03fcca5e7eb1f4af8",
+    "tests/bds/runs/2026-12-31-cherry/plugin-cherry.jsonl.gz": "9177266d934a69f166d2d77dcc2c05f214872cda3e5b19cc97301073e596a5b0",
+    "tests/bds/runs/2026-12-31-cherry/plugin-shapes.jsonl.gz": "a8efdf49ed5849af890ff643ea8c1f715a7dc4795cb34b550af2ff9a117a2765"
+  }
+}

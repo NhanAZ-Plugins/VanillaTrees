@@ -1,0 +1,150 @@
+{
+  "scope": "Test whether observed BDS wood skeletons occur in a plugin sample pool.\n\nThis is a support diagnostic on inspected data, not a parity measurement.\nAn absent skeleton may simply be rare. Horizontal rotations and reflections\nare allowed, with log axes transformed along with the coordinates.\n",
+  "results": {
+    "cherry:1": {
+      "plugin_attempts": 2048,
+      "plugin_failed": 0,
+      "plugin_unique_skeletons": 1457,
+      "bds_samples": 3374,
+      "bds_unique_skeletons": 2198,
+      "bds_samples_in_pool": 1393,
+      "bds_unique_in_pool": 458,
+      "equal_pool_comparisons": [
+        {
+          "pool_size": 1687,
+          "targets": 1687,
+          "bds_exact": 635,
+          "plugin_exact": 661
+        },
+        {
+          "pool_size": 1687,
+          "targets": 1687,
+          "bds_exact": 623,
+          "plugin_exact": 653
+        },
+        {
+          "pool_size": 1687,
+          "targets": 1687,
+          "bds_exact": 648,
+          "plugin_exact": 662
+        }
+      ]
+    },
+    "acacia:1": {
+      "plugin_attempts": 2048,
+      "plugin_failed": 0,
+      "plugin_unique_skeletons": 450,
+      "bds_samples": 2508,
+      "bds_unique_skeletons": 461,
+      "bds_samples_in_pool": 2399,
+      "bds_unique_in_pool": 414,
+      "equal_pool_comparisons": [
+        {
+          "pool_size": 1254,
+          "targets": 1254,
+          "bds_exact": 1125,
+          "plugin_exact": 1128
+        },
+        {
+          "pool_size": 1254,
+          "targets": 1254,
+          "bds_exact": 1131,
+          "plugin_exact": 1138
+        },
+        {
+          "pool_size": 1254,
+          "targets": 1254,
+          "bds_exact": 1109,
+          "plugin_exact": 1106
+        }
+      ]
+    },
+    "jungle:2": {
+      "plugin_attempts": 2048,
+      "plugin_failed": 0,
+      "plugin_unique_skeletons": 1901,
+      "bds_samples": 1642,
+      "bds_unique_skeletons": 1558,
+      "bds_samples_in_pool": 175,
+      "bds_unique_in_pool": 118,
+      "equal_pool_comparisons": [
+        {
+          "pool_size": 821,
+          "targets": 821,
+          "bds_exact": 46,
+          "plugin_exact": 46
+        },
+        {
+          "pool_size": 821,
+          "targets": 821,
+          "bds_exact": 50,
+          "plugin_exact": 48
+        },
+        {
+          "pool_size": 821,
+          "targets": 821,
+          "bds_exact": 39,
+          "plugin_exact": 41
+        }
+      ]
+    },
+    "dark_oak:2": {
+      "plugin_attempts": 2048,
+      "plugin_failed": 0,
+      "plugin_unique_skeletons": 1858,
+      "bds_samples": 1642,
+      "bds_unique_skeletons": 1500,
+      "bds_samples_in_pool": 289,
+      "bds_unique_in_pool": 183,
+      "equal_pool_comparisons": [
+        {
+          "pool_size": 821,
+          "targets": 821,
+          "bds_exact": 81,
+          "plugin_exact": 94
+        },
+        {
+          "pool_size": 821,
+          "targets": 821,
+          "bds_exact": 84,
+          "plugin_exact": 99
+        },
+        {
+          "pool_size": 821,
+          "targets": 821,
+          "bds_exact": 83,
+          "plugin_exact": 93
+        }
+      ]
+    },
+    "pale_oak:2": {
+      "plugin_attempts": 2048,
+      "plugin_failed": 0,
+      "plugin_unique_skeletons": 1838,
+      "bds_samples": 1642,
+      "bds_unique_skeletons": 1499,
+      "bds_samples_in_pool": 246,
+      "bds_unique_in_pool": 158,
+      "equal_pool_comparisons": [
+        {
+          "pool_size": 821,
+          "targets": 821,
+          "bds_exact": 82,
+          "plugin_exact": 79
+        },
+        {
+          "pool_size": 821,
+          "targets": 821,
+          "bds_exact": 89,
+          "plugin_exact": 74
+        },
+        {
+          "pool_size": 821,
+          "targets": 821,
+          "bds_exact": 75,
+          "plugin_exact": 80
+        }
+      ]
+    }
+  }
+}

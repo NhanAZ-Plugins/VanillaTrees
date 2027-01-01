@@ -1,0 +1,34 @@
+{
+  "scope": "Research diagnostics. The 90% target for all 14 variants is not met.",
+  "flat": {
+    "bds_version": "1.26.71.1",
+    "world_seed": "236621124415672385",
+    "samples": 252,
+    "method": "18 isolated placeFeature samples per variant at the same origins as the plugin. BDS feature RNG is not controlled."
+  },
+  "natural": {
+    "bds_version": "1.26.60.6",
+    "method": "Inferred isolated tree components in natural BDS chunks. Previously inspected sets are diagnostic and are not a new blind holdout. Shapes are compared without rotation, using the plugin seedAt mapping. Only wood, foliage and mangrove roots are compared."
+  },
+  "savanna": {
+    "bds_version": "1.26.60.6",
+    "world_seed": "236621124415672384",
+    "method": "24 target regions selected using Helix biome predictions, separated by at least 128 blocks. BDS 3x3 chunk windows were loaded, marked at Y=319 and cleared before saving. 23 isolated inferred acacia/oak anchors in savanna biomes. First-candidate hypothesis failed."
+  },
+  "runtime": {
+    "axolotl_pm": "5.53.1",
+    "cases": 34,
+    "readback_mismatches": 0,
+    "errors": 0,
+    "phar_sha256": "85b9868184f972d82372ab8c94d2913b6197a7b704c5b50e4e4e9f14a3b54f08",
+    "scope": "Placement readback including terrain and clearance; not a BDS parity measurement."
+  },
+  "helix": {
+    "revision": "2be8265daf8d051fa14e57d03a3e536b8415b123",
+    "scope": "Flat feature stream checks, independent of BDS parity."
+  },
+  "unastar": {
+    "revision": "10f564c7040404c1dee1b435fd281c242815c1be",
+    "scope": "Research hypothesis only."
+  }
+}

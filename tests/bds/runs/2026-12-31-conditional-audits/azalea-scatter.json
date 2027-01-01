@@ -1,0 +1,160 @@
+{
+  "method": "Align wood and rooted dirt by horizontal symmetry. Compare azalea leaf occupancy and pair covariance within each wood group. Finite sample noise affects both comparisons. This is a conditional diagnostic, not the geometry acceptance score.",
+  "groups": [
+    {
+      "wood": [
+        [
+          -3,
+          3,
+          0,
+          "l",
+          "y"
+        ],
+        [
+          -2,
+          3,
+          0,
+          "l",
+          "y"
+        ],
+        [
+          -1,
+          2,
+          0,
+          "l",
+          "y"
+        ],
+        [
+          0,
+          -1,
+          0,
+          "d",
+          "_"
+        ],
+        [
+          0,
+          0,
+          0,
+          "l",
+          "y"
+        ],
+        [
+          0,
+          1,
+          0,
+          "l",
+          "y"
+        ]
+      ],
+      "groups": {
+        "development": {
+          "samples": 331,
+          "mean_leaves": 47.5801,
+          "variance_leaves": 9.3191,
+          "flower_fraction": 0.2509
+        },
+        "heldout": {
+          "samples": 84,
+          "mean_leaves": 47.8571,
+          "variance_leaves": 11.0986,
+          "flower_fraction": 0.254
+        },
+        "runtime": {
+          "samples": 2070,
+          "mean_leaves": 47.8918,
+          "variance_leaves": 10.11,
+          "flower_fraction": 0.2482
+        }
+      },
+      "heldout_vs_development": {
+        "voxel_probability_mae": 0.04019,
+        "pair_covariance_mae": 0.0177
+      },
+      "heldout_vs_runtime": {
+        "voxel_probability_mae": 0.03462,
+        "pair_covariance_mae": 0.01628
+      }
+    },
+    {
+      "wood": [
+        [
+          -3,
+          4,
+          0,
+          "l",
+          "y"
+        ],
+        [
+          -2,
+          4,
+          0,
+          "l",
+          "y"
+        ],
+        [
+          -1,
+          3,
+          0,
+          "l",
+          "y"
+        ],
+        [
+          0,
+          -1,
+          0,
+          "d",
+          "_"
+        ],
+        [
+          0,
+          0,
+          0,
+          "l",
+          "y"
+        ],
+        [
+          0,
+          1,
+          0,
+          "l",
+          "y"
+        ],
+        [
+          0,
+          2,
+          0,
+          "l",
+          "y"
+        ]
+      ],
+      "groups": {
+        "heldout": {
+          "samples": 104,
+          "mean_leaves": 66.9519,
+          "variance_leaves": 21.9304,
+          "flower_fraction": 0.2414
+        },
+        "development": {
+          "samples": 302,
+          "mean_leaves": 66.8245,
+          "variance_leaves": 12.4361,
+          "flower_fraction": 0.2458
+        },
+        "runtime": {
+          "samples": 2026,
+          "mean_leaves": 66.8164,
+          "variance_leaves": 14.1499,
+          "flower_fraction": 0.2505
+        }
+      },
+      "heldout_vs_development": {
+        "voxel_probability_mae": 0.03763,
+        "pair_covariance_mae": 0.01474
+      },
+      "heldout_vs_runtime": {
+        "voxel_probability_mae": 0.03509,
+        "pair_covariance_mae": 0.01319
+      }
+    }
+  ]
+}

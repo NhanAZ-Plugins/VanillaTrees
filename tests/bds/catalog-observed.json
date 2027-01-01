@@ -1,0 +1,17 @@
+{
+  "schema": "bedrock-engineering-suite.bds-catalog.v1",
+  "builds": [
+    {
+      "expected_size": 92979311,
+      "download_url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.71.1.zip",
+      "version": "1.26.71.1",
+      "platform": "windows",
+      "source": {
+        "url": "https://net-secondary.web.minecraft-services.net/api/v1.0/download/links",
+        "kind": "official_links",
+        "revision": "c515dcc713687e89326f5645a8cb9d2aeb14e5cd75c7bf40c5f2c2cce95c45f0"
+      },
+      "channel": "stable"
+    }
+  ]
+}

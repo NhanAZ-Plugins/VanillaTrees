@@ -1,0 +1,534 @@
+{
+  "definition": "Directed wood/root edges and unordered pairs of adjacent wood/root neighbors at a center, modulo horizontal rotations and reflections. This measures local rules, not complete trees.",
+  "confidenceFamilywise": 0.95,
+  "unseenTreeMass": 0.01,
+  "discoverySamples": 64,
+  "jobs": {
+    "acacia:1:meal": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 8,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 2,
+          "window": 866,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 27,
+          "windowTarget": 866
+        }
+      }
+    },
+    "acacia:1:natural": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 2,
+          "window": 866,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 8,
+          "windowTarget": 866
+        },
+        "junctions": {
+          "round": 2,
+          "window": 866,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 27,
+          "windowTarget": 866
+        }
+      }
+    },
+    "azalea:1:meal": {
+      "n": 821,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 7,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 5,
+          "windowTarget": 757
+        }
+      }
+    },
+    "birch:1:meal": {
+      "n": 821,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 2,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 1,
+          "windowTarget": 757
+        }
+      }
+    },
+    "birch:1:natural": {
+      "n": 821,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 2,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 1,
+          "windowTarget": 757
+        }
+      }
+    },
+    "cherry:1:meal": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 15,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 46,
+          "windowTarget": 757
+        }
+      }
+    },
+    "cherry:1:natural": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 15,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 46,
+          "windowTarget": 757
+        }
+      }
+    },
+    "dark_oak:2:meal": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 8,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 61,
+          "windowTarget": 757
+        }
+      }
+    },
+    "dark_oak:2:natural": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 8,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 61,
+          "windowTarget": 757
+        }
+      }
+    },
+    "jungle:1:meal": {
+      "n": 821,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 2,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 1,
+          "windowTarget": 757
+        }
+      }
+    },
+    "jungle:1:natural": {
+      "n": 821,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 2,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 1,
+          "windowTarget": 757
+        }
+      }
+    },
+    "jungle:2:meal": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 8,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 61,
+          "windowTarget": 757
+        }
+      }
+    },
+    "jungle:2:natural": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 8,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 61,
+          "windowTarget": 757
+        }
+      }
+    },
+    "mangrove:1:meal": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 23,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 159,
+          "windowTarget": 757
+        }
+      }
+    },
+    "mangrove:1:natural": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 23,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 2,
+          "window": 866,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 159,
+          "windowTarget": 866
+        }
+      }
+    },
+    "oak:1:meal": {
+      "n": 2622,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 34,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 3,
+          "window": 935,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 524,
+          "windowTarget": 935
+        }
+      }
+    },
+    "oak:1:natural": {
+      "n": 4634,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 34,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 5,
+          "window": 1026,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 524,
+          "windowTarget": 1026
+        }
+      }
+    },
+    "pale_oak:2:meal": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 8,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 61,
+          "windowTarget": 757
+        }
+      }
+    },
+    "pale_oak:2:natural": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 8,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 61,
+          "windowTarget": 757
+        }
+      }
+    },
+    "poplar:1:meal": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 10,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 28,
+          "windowTarget": 757
+        }
+      }
+    },
+    "poplar:1:natural": {
+      "n": 2048,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 10,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 28,
+          "windowTarget": 757
+        }
+      }
+    },
+    "spruce:1:meal": {
+      "n": 821,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 2,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 1,
+          "windowTarget": 757
+        }
+      }
+    },
+    "spruce:1:natural": {
+      "n": 821,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 2,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 1,
+          "windowTarget": 757
+        }
+      }
+    },
+    "spruce:2:meal": {
+      "n": 821,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 8,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 34,
+          "windowTarget": 757
+        }
+      }
+    },
+    "spruce:2:natural": {
+      "n": 1687,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 8,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 34,
+          "windowTarget": 757
+        }
+      }
+    }
+  },
+  "allSaturated": true
+}

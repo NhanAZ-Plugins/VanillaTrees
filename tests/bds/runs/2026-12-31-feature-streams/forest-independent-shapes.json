@@ -1,0 +1,869 @@
+{
+  "scope": "First candidate in chunks with inferred anchors. Only standing supported features are scored. Wood and foliage are compared without rotation; decorations and later attempts are excluded.",
+  "counts": {
+    "chunks_with_anchors": 59,
+    "first_species_position_hits": 40
+  },
+  "shape_samples": 35,
+  "mean_jaccard": 0.8552,
+  "exact": 8,
+  "results": [
+    {
+      "world_seed": "916275410187423901",
+      "biome": "birch_forest",
+      "plot": [
+        -23506,
+        79,
+        -20631
+      ],
+      "feature": "birch",
+      "jaccard": 0.7741935483870968,
+      "first_difference": {
+        "position": [
+          -23508,
+          81,
+          -20633
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.7543859649122807,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "flower_forest",
+      "plot": [
+        -22708,
+        66,
+        9763
+      ],
+      "feature": "oak",
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "taiga",
+      "plot": [
+        -21279,
+        69,
+        -11832
+      ],
+      "feature": "spruce",
+      "jaccard": 0.76,
+      "first_difference": {
+        "position": [
+          -21281,
+          70,
+          -11834
+        ],
+        "bds": [
+          "f",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.7391304347826086,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "taiga",
+      "plot": [
+        -20950,
+        68,
+        -11672
+      ],
+      "feature": "pine",
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "forest",
+      "plot": [
+        -19518,
+        89,
+        2886
+      ],
+      "feature": "oak",
+      "jaccard": 0.71875,
+      "first_difference": {
+        "position": [
+          -19517,
+          90,
+          2884
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.7,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "forest",
+      "plot": [
+        -18706,
+        78,
+        -306
+      ],
+      "feature": "birch",
+      "jaccard": 0.953125,
+      "first_difference": {
+        "position": [
+          -18708,
+          82,
+          -304
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.9473684210526315,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "taiga",
+      "plot": [
+        -18230,
+        71,
+        -13116
+      ],
+      "feature": "spruce",
+      "jaccard": 0.96875,
+      "first_difference": {
+        "position": [
+          -18229,
+          73,
+          -13114
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.9649122807017544,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "jungle",
+      "plot": [
+        -17750,
+        79,
+        -23034
+      ],
+      "feature": "jungle",
+      "jaccard": 0.6190476190476191,
+      "first_difference": {
+        "position": [
+          -17752,
+          82,
+          -23036
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.5789473684210527,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "birch_forest",
+      "plot": [
+        -17277,
+        104,
+        -10072
+      ],
+      "feature": "birch",
+      "jaccard": 0.8615384615384616,
+      "first_difference": {
+        "position": [
+          -17276,
+          108,
+          -10074
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.8448275862068966,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "flower_forest",
+      "plot": [
+        -16312,
+        68,
+        -20791
+      ],
+      "feature": "oak",
+      "jaccard": 0.6666666666666666,
+      "first_difference": {
+        "position": [
+          -16313,
+          70,
+          -20790
+        ],
+        "bds": [
+          "f",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.6349206349206349,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "taiga",
+      "plot": [
+        -14232,
+        64,
+        -5437
+      ],
+      "feature": "spruce",
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "forest",
+      "plot": [
+        -13906,
+        95,
+        -19990
+      ],
+      "feature": "oak",
+      "jaccard": 0.8253968253968254,
+      "first_difference": {
+        "position": [
+          -13904,
+          98,
+          -19990
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.8070175438596491,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "jungle",
+      "plot": [
+        -13273,
+        66,
+        21925
+      ],
+      "feature": "mega_jungle",
+      "jaccard": 0.8713768115942029,
+      "first_difference": {
+        "position": [
+          -13274,
+          77,
+          21927
+        ],
+        "bds": [
+          "f",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.829736211031175,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "flower_forest",
+      "plot": [
+        -8477,
+        107,
+        -21437
+      ],
+      "feature": "birch",
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "birch_forest",
+      "plot": [
+        -8470,
+        72,
+        -10228
+      ],
+      "feature": "birch",
+      "jaccard": 0.9090909090909091,
+      "first_difference": {
+        "position": [
+          -8472,
+          76,
+          -10230
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.8983050847457628,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "birch_forest",
+      "plot": [
+        -4152,
+        67,
+        14411
+      ],
+      "feature": "birch",
+      "jaccard": 0.8208955223880597,
+      "first_difference": {
+        "position": [
+          -4152,
+          70,
+          14409
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.8032786885245902,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "taiga",
+      "plot": [
+        -3034,
+        67,
+        14889
+      ],
+      "feature": "spruce",
+      "jaccard": 0.8048780487804879,
+      "first_difference": {
+        "position": [
+          -3034,
+          68,
+          14887
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.7913043478260869,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "birch_forest",
+      "plot": [
+        -795,
+        72,
+        20802
+      ],
+      "feature": "birch",
+      "jaccard": 0.6825396825396826,
+      "first_difference": {
+        "position": [
+          -797,
+          74,
+          20802
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.6551724137931034,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "taiga",
+      "plot": [
+        328,
+        72,
+        -10398
+      ],
+      "feature": "spruce",
+      "jaccard": 0.8,
+      "first_difference": {
+        "position": [
+          326,
+          73,
+          -10399
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.7868852459016393,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "flower_forest",
+      "plot": [
+        326,
+        80,
+        -7517
+      ],
+      "feature": "oak",
+      "jaccard": 0.9137931034482759,
+      "first_difference": {
+        "position": [
+          328,
+          82,
+          -7517
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.9056603773584906,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "taiga",
+      "plot": [
+        653,
+        50,
+        -2877
+      ],
+      "feature": "spruce",
+      "jaccard": 0.7481481481481481,
+      "first_difference": {
+        "position": [
+          651,
+          51,
+          -2876
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.7322834645669292,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "flower_forest",
+      "plot": [
+        1771,
+        65,
+        2563
+      ],
+      "feature": "oak",
+      "jaccard": 0.6721311475409836,
+      "first_difference": {
+        "position": [
+          1772,
+          68,
+          2561
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.6363636363636364,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "forest",
+      "plot": [
+        3203,
+        64,
+        22083
+      ],
+      "feature": "oak",
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "flower_forest",
+      "plot": [
+        8325,
+        64,
+        19844
+      ],
+      "feature": "oak",
+      "jaccard": 0.847457627118644,
+      "first_difference": {
+        "position": [
+          8325,
+          68,
+          19842
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.8301886792452831,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "birch_forest",
+      "plot": [
+        11692,
+        75,
+        -7826
+      ],
+      "feature": "birch",
+      "jaccard": 0.7741935483870968,
+      "first_difference": {
+        "position": [
+          11691,
+          77,
+          -7828
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.7543859649122807,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "jungle",
+      "plot": [
+        11682,
+        80,
+        22564
+      ],
+      "feature": "jungle",
+      "jaccard": 0.95,
+      "first_difference": {
+        "position": [
+          11684,
+          82,
+          22563
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.9454545454545454,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "forest",
+      "plot": [
+        13441,
+        86,
+        2888
+      ],
+      "feature": "oak",
+      "jaccard": 0.9,
+      "first_difference": {
+        "position": [
+          13439,
+          88,
+          2887
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.8909090909090909,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "taiga",
+      "plot": [
+        16324,
+        66,
+        -8153
+      ],
+      "feature": "spruce",
+      "jaccard": 0.6666666666666666,
+      "first_difference": {
+        "position": [
+          16323,
+          68,
+          -8155
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.6434108527131783,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "birch_forest",
+      "plot": [
+        16651,
+        64,
+        -23993
+      ],
+      "feature": "birch",
+      "jaccard": 0.8412698412698413,
+      "first_difference": {
+        "position": [
+          16649,
+          67,
+          -23995
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.8245614035087719,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "forest",
+      "plot": [
+        16645,
+        64,
+        -12628
+      ],
+      "feature": "oak",
+      "jaccard": 0.8461538461538461,
+      "first_difference": {
+        "position": [
+          16643,
+          67,
+          -12628
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.8305084745762712,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "flower_forest",
+      "plot": [
+        17289,
+        72,
+        -7186
+      ],
+      "feature": "oak",
+      "jaccard": 0.8852459016393442,
+      "first_difference": {
+        "position": [
+          17288,
+          74,
+          -7188
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.875,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "flower_forest",
+      "plot": [
+        17442,
+        65,
+        20014
+      ],
+      "feature": "birch",
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "birch_forest",
+      "plot": [
+        17768,
+        64,
+        -9435
+      ],
+      "feature": "birch",
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "forest",
+      "plot": [
+        17921,
+        67,
+        -16794
+      ],
+      "feature": "oak",
+      "jaccard": 0.8507462686567164,
+      "first_difference": {
+        "position": [
+          17921,
+          69,
+          -16796
+        ],
+        "bds": [
+          "f",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.8360655737704918,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "biome": "birch_forest",
+      "plot": [
+        23051,
+        91,
+        -15355
+      ],
+      "feature": "birch",
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    }
+  ]
+}

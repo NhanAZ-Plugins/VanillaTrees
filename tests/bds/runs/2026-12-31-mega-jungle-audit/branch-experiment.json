@@ -1,0 +1,52 @@
+{
+  "method": "Development split only. Resample trunk height and branch count jointly, then independently sample connected branch components at that height, rotating each. Crown uses the current rule. No vines or actual world placement in the trial. Compare independent held-out BDS with 128 candidates and 8 symmetries.",
+  "training_trees": 1208,
+  "results": {
+    "meal": {
+      "targets": 213,
+      "baseline": {
+        "wood": {
+          "mean": 0.8862,
+          "exact": 2
+        },
+        "without_vines": {
+          "mean": 0.7668,
+          "exact": 2
+        }
+      },
+      "trial": {
+        "wood": {
+          "mean": 0.8841,
+          "exact": 0
+        },
+        "without_vines": {
+          "mean": 0.7605,
+          "exact": 0
+        }
+      }
+    },
+    "natural": {
+      "targets": 221,
+      "baseline": {
+        "wood": {
+          "mean": 0.8877,
+          "exact": 2
+        },
+        "without_vines": {
+          "mean": 0.7671,
+          "exact": 1
+        }
+      },
+      "trial": {
+        "wood": {
+          "mean": 0.8833,
+          "exact": 0
+        },
+        "without_vines": {
+          "mean": 0.7658,
+          "exact": 0
+        }
+      }
+    }
+  }
+}

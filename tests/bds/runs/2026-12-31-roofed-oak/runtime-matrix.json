@@ -1,0 +1,1282 @@
+{
+    "trees": [
+        {
+            "case": {
+                "s": "spruce",
+                "soil": "grass_block",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 76
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "spruce",
+                "soil": "clay",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "birch",
+                "soil": "grass_block",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 15,
+                "consumed": 73
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "birch",
+                "soil": "clay",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "jungle",
+                "soil": "grass_block",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 69
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "jungle",
+                "soil": "clay",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "acacia",
+                "soil": "grass_block",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 79
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "acacia",
+                "soil": "clay",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "dark_oak",
+                "soil": "grass_block",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 62
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "dark_oak",
+                "soil": "clay",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "cherry",
+                "soil": "grass_block",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 70
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "cherry",
+                "soil": "clay",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "pale_oak",
+                "soil": "grass_block",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 83
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "pale_oak",
+                "soil": "clay",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "poplar",
+                "soil": "grass_block",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 15,
+                "consumed": 79
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "poplar",
+                "soil": "clay",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "flowering_azalea",
+                "soil": "grass_block",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 32
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "flowering_azalea",
+                "soil": "clay",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 38
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "spruce",
+                "soil": "grass_block",
+                "obstacle": "center_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "birch",
+                "soil": "grass_block",
+                "obstacle": "center_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "jungle",
+                "soil": "grass_block",
+                "obstacle": "center_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "acacia",
+                "soil": "grass_block",
+                "obstacle": "center_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "dark_oak",
+                "soil": "grass_block",
+                "obstacle": "center_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "cherry",
+                "soil": "grass_block",
+                "obstacle": "center_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "pale_oak",
+                "soil": "grass_block",
+                "obstacle": "center_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "poplar",
+                "soil": "grass_block",
+                "obstacle": "center_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "flowering_azalea",
+                "soil": "grass_block",
+                "obstacle": "center_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "spruce",
+                "soil": "mud",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 62
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "spruce",
+                "soil": "stone",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "birch",
+                "soil": "mud",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 15,
+                "consumed": 76
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "birch",
+                "soil": "stone",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "jungle",
+                "soil": "mud",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 74
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "jungle",
+                "soil": "stone",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "acacia",
+                "soil": "mud",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 70
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "acacia",
+                "soil": "stone",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "dark_oak",
+                "soil": "mud",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 80
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "dark_oak",
+                "soil": "stone",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "cherry",
+                "soil": "mud",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 66
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "cherry",
+                "soil": "stone",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "pale_oak",
+                "soil": "mud",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 72
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "pale_oak",
+                "soil": "stone",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "poplar",
+                "soil": "mud",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 81
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "poplar",
+                "soil": "stone",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "flowering_azalea",
+                "soil": "mud",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 16,
+                "consumed": 35
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "flowering_azalea",
+                "soil": "stone",
+                "obstacle": "none",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 0
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "spruce",
+                "soil": "grass_block",
+                "obstacle": "side_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "birch",
+                "soil": "grass_block",
+                "obstacle": "side_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "jungle",
+                "soil": "grass_block",
+                "obstacle": "side_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "acacia",
+                "soil": "grass_block",
+                "obstacle": "side_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "dark_oak",
+                "soil": "grass_block",
+                "obstacle": "side_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "cherry",
+                "soil": "grass_block",
+                "obstacle": "side_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "pale_oak",
+                "soil": "grass_block",
+                "obstacle": "side_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "poplar",
+                "soil": "grass_block",
+                "obstacle": "side_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "s": "flowering_azalea",
+                "soil": "grass_block",
+                "obstacle": "side_above",
+                "attempts": 12,
+                "total": 16,
+                "valid": 16,
+                "grown": 0,
+                "consumed": 192
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        }
+    ],
+    "fungi": [
+        {
+            "case": {
+                "plant": "red_mushroom",
+                "test": "crimson_nylium",
+                "initial": "minecraft:red_mushroom",
+                "origin": "minecraft:mushroom_stem",
+                "grown": true,
+                "attempts": 1,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "brown_mushroom",
+                "test": "crimson_nylium",
+                "initial": "minecraft:brown_mushroom",
+                "origin": "minecraft:mushroom_stem",
+                "grown": true,
+                "attempts": 2,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "crimson_fungus",
+                "test": "crimson_nylium",
+                "initial": "minecraft:crimson_fungus",
+                "origin": "minecraft:crimson_stem",
+                "grown": true,
+                "attempts": 4,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "warped_fungus",
+                "test": "crimson_nylium",
+                "initial": "minecraft:warped_fungus",
+                "origin": "minecraft:warped_fungus",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "red_mushroom",
+                "test": "warped_nylium",
+                "initial": "minecraft:red_mushroom",
+                "origin": "minecraft:mushroom_stem",
+                "grown": true,
+                "attempts": 1,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "brown_mushroom",
+                "test": "warped_nylium",
+                "initial": "minecraft:brown_mushroom",
+                "origin": "minecraft:mushroom_stem",
+                "grown": true,
+                "attempts": 1,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "warped_fungus",
+                "test": "warped_nylium",
+                "initial": "minecraft:warped_fungus",
+                "origin": "minecraft:warped_stem",
+                "grown": true,
+                "attempts": 3,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "crimson_fungus",
+                "test": "warped_nylium",
+                "initial": "minecraft:crimson_fungus",
+                "origin": "minecraft:crimson_fungus",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "red_mushroom",
+                "test": "dirt",
+                "initial": "minecraft:red_mushroom",
+                "origin": "minecraft:mushroom_stem",
+                "grown": true,
+                "attempts": 8,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "brown_mushroom",
+                "test": "dirt",
+                "initial": "minecraft:brown_mushroom",
+                "origin": "minecraft:mushroom_stem",
+                "grown": true,
+                "attempts": 8,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "crimson_fungus",
+                "test": "dirt",
+                "initial": "minecraft:crimson_fungus",
+                "origin": "minecraft:crimson_fungus",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "warped_fungus",
+                "test": "dirt",
+                "initial": "minecraft:warped_fungus",
+                "origin": "minecraft:warped_fungus",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "brown_mushroom",
+                "test": "mycelium",
+                "initial": "minecraft:brown_mushroom",
+                "origin": "minecraft:mushroom_stem",
+                "grown": true,
+                "attempts": 1,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "red_mushroom",
+                "test": "mycelium",
+                "initial": "minecraft:red_mushroom",
+                "origin": "minecraft:mushroom_stem",
+                "grown": true,
+                "attempts": 5,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "crimson_fungus",
+                "test": "mycelium",
+                "initial": "minecraft:crimson_fungus",
+                "origin": "minecraft:crimson_fungus",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "warped_fungus",
+                "test": "mycelium",
+                "initial": "minecraft:warped_fungus",
+                "origin": "minecraft:warped_fungus",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "crimson_fungus",
+                "test": "stone",
+                "initial": "minecraft:crimson_fungus",
+                "origin": "minecraft:air",
+                "grown": false,
+                "attempts": 1,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "warped_fungus",
+                "test": "stone",
+                "initial": "minecraft:warped_fungus",
+                "origin": "minecraft:air",
+                "grown": false,
+                "attempts": 1,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "red_mushroom",
+                "test": "stone",
+                "initial": "minecraft:red_mushroom",
+                "origin": "minecraft:red_mushroom",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "brown_mushroom",
+                "test": "stone",
+                "initial": "minecraft:brown_mushroom",
+                "origin": "minecraft:brown_mushroom",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "red_mushroom",
+                "test": "podzol",
+                "initial": "minecraft:red_mushroom",
+                "origin": "minecraft:mushroom_stem",
+                "grown": true,
+                "attempts": 5,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "brown_mushroom",
+                "test": "podzol",
+                "initial": "minecraft:brown_mushroom",
+                "origin": "minecraft:mushroom_stem",
+                "grown": true,
+                "attempts": 5,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "crimson_fungus",
+                "test": "podzol",
+                "initial": "minecraft:crimson_fungus",
+                "origin": "minecraft:crimson_fungus",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "warped_fungus",
+                "test": "podzol",
+                "initial": "minecraft:warped_fungus",
+                "origin": "minecraft:warped_fungus",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "crimson_fungus",
+                "test": "soul_soil",
+                "initial": "minecraft:crimson_fungus",
+                "origin": "minecraft:crimson_fungus",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "warped_fungus",
+                "test": "soul_soil",
+                "initial": "minecraft:warped_fungus",
+                "origin": "minecraft:warped_fungus",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "red_mushroom",
+                "test": "soul_soil",
+                "initial": "minecraft:red_mushroom",
+                "origin": "minecraft:red_mushroom",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "brown_mushroom",
+                "test": "soul_soil",
+                "initial": "minecraft:brown_mushroom",
+                "origin": "minecraft:brown_mushroom",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "red_mushroom",
+                "test": "farmland",
+                "initial": "minecraft:red_mushroom",
+                "origin": "minecraft:air",
+                "grown": false,
+                "attempts": 1,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "brown_mushroom",
+                "test": "farmland",
+                "initial": "minecraft:brown_mushroom",
+                "origin": "minecraft:air",
+                "grown": false,
+                "attempts": 1,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "crimson_fungus",
+                "test": "farmland",
+                "initial": "minecraft:crimson_fungus",
+                "origin": "minecraft:crimson_fungus",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "warped_fungus",
+                "test": "farmland",
+                "initial": "minecraft:warped_fungus",
+                "origin": "minecraft:warped_fungus",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": null
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "crimson_fungus",
+                "test": "stem_obstacle",
+                "initial": "minecraft:crimson_fungus",
+                "origin": "minecraft:crimson_stem",
+                "grown": true,
+                "attempts": 1,
+                "obstacle": "minecraft:stone"
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "warped_fungus",
+                "test": "stem_obstacle",
+                "initial": "minecraft:warped_fungus",
+                "origin": "minecraft:warped_stem",
+                "grown": true,
+                "attempts": 1,
+                "obstacle": "minecraft:stone"
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "red_mushroom",
+                "test": "stem_obstacle",
+                "initial": "minecraft:red_mushroom",
+                "origin": "minecraft:red_mushroom",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": "minecraft:stone"
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "brown_mushroom",
+                "test": "stem_obstacle",
+                "initial": "minecraft:brown_mushroom",
+                "origin": "minecraft:brown_mushroom",
+                "grown": false,
+                "attempts": 16,
+                "obstacle": "minecraft:stone"
+            },
+            "plugin_valid_seeds": 0,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "red_mushroom",
+                "test": "side_obstacle",
+                "initial": "minecraft:red_mushroom",
+                "origin": "minecraft:mushroom_stem",
+                "grown": true,
+                "attempts": 1,
+                "obstacle": "minecraft:stone"
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "brown_mushroom",
+                "test": "side_obstacle",
+                "initial": "minecraft:brown_mushroom",
+                "origin": "minecraft:mushroom_stem",
+                "grown": true,
+                "attempts": 1,
+                "obstacle": "minecraft:stone"
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "warped_fungus",
+                "test": "side_obstacle",
+                "initial": "minecraft:warped_fungus",
+                "origin": "minecraft:warped_stem",
+                "grown": true,
+                "attempts": 3,
+                "obstacle": "minecraft:stone"
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        },
+        {
+            "case": {
+                "plant": "crimson_fungus",
+                "test": "side_obstacle",
+                "initial": "minecraft:crimson_fungus",
+                "origin": "minecraft:crimson_stem",
+                "grown": true,
+                "attempts": 9,
+                "obstacle": "minecraft:stone"
+            },
+            "plugin_valid_seeds": 64,
+            "seeds_tested": 64
+        }
+    ]
+}

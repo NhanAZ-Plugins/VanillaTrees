@@ -1,0 +1,32 @@
+{
+  "method": "Nearest Jaccard of block positions and names across eight horizontal symmetries. States are excluded. Fungal samples matching any stored template are excluded. Chorus is an exploratory comparison against the original capture set, not an independent holdout. Shapes are not seed-paired.",
+  "results": {
+    "chorus": {
+      "bds_samples": 512,
+      "generated_samples": 512,
+      "geometry": {
+        "mean": 0.5539,
+        "p05": 0.3483,
+        "exact": 61
+      }
+    },
+    "crimson_fungus": {
+      "bds_samples": 768,
+      "generated_samples": 128,
+      "geometry": {
+        "mean": 0.5582,
+        "p05": 0.3377,
+        "exact": 0
+      }
+    },
+    "warped_fungus": {
+      "bds_samples": 769,
+      "generated_samples": 128,
+      "geometry": {
+        "mean": 0.6179,
+        "p05": 0.4,
+        "exact": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "definition": "Leaf-centered face-adjacent edges and three-voxel junctions, modulo horizontal rotations and reflections. Local coverage does not imply whole-canopy saturation.",
+  "confidenceFamilywise": 0.95,
+  "unseenTreeMass": 0.01,
+  "discoverySamples": 64,
+  "jobs": {
+    "flowering_azalea:1:meal": {
+      "n": 1687,
+      "metrics": {
+        "edges": {
+          "round": 1,
+          "window": 757,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 18,
+          "windowTarget": 757
+        },
+        "junctions": {
+          "round": 2,
+          "window": 866,
+          "new": 0,
+          "status": "saturated",
+          "uniqueRules": 72,
+          "windowTarget": 866
+        }
+      }
+    }
+  },
+  "allSaturated": true
+}

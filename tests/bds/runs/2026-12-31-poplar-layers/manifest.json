@@ -1,0 +1,25 @@
+{
+  "files_sha256": {
+    "after-score.json": "56e7c59f8e39e80e98bf3ef9722df8d8440fe60f8d08a7ca80b425e5802aeba2",
+    "after.jsonl.gz": "9053f76548ed8e3d825a3411b992632c09146f626131a8ea151ad71cd894fe0b",
+    "bds.jsonl.gz": "44c30bfc5f6eac820148bf15f55970910873305dc205893791c891e6512eee49",
+    "before-score.json": "16175e49802c1a4c2a71f1888de314c0645ded87f5b1b960423f41903e596370",
+    "before.jsonl.gz": "080f85642ee02f4dc8b1a54630a22d954c1c136ee1e7c9b3e732bac9cd1e6245",
+    "generated.jsonl.gz": "5a7c54b377f0a16a2bc2bb98faa19405447f826d6bd9e72399a865a7fc6f6e8b",
+    "poplar-bds.json": "2bb31d1940522f490c740ebd7c1d41dfb0008dc7a3f973240525e4643675379c",
+    "poplar-readback.json": "a88f708e2dcd86c6e387cb8f41e04d1500d846ac50bd802ddaec657d243c91da",
+    "readback-report.json": "9d76aae08062a1c8b3ddc4cb8f806ded74701fd784afd63de271a1d9d9562972",
+    "readback-score.json": "06ff7d8fbae51d7fc53f50c94f799cf0dd1be95b929456655c2800dbc1818265",
+    "README.md": "8e5af5abc43995395a9c720746dbe69fa85e42a5a51d0d4edb00b83114bfcdcd"
+  },
+  "bds_version": "1.26.71.1",
+  "runtime": "Axolotl-PM 5.53.1",
+  "natural": 128,
+  "meal": 128,
+  "failed_natural": 0,
+  "failed_meal": 9,
+  "collection_status": "sample_limit; full saturation unresolved",
+  "phar_sha256": "90767013834a98e660053b1dc02841702005397433b07969151b41819024808b",
+  "generator_git_blob_sha256": "79997ad55eb859aff53431ffc5d3b058c5b537ef5953a69968bf9a4054860fa8",
+  "generator_worktree_sha256": "79997ad55eb859aff53431ffc5d3b058c5b537ef5953a69968bf9a4054860fa8"
+}

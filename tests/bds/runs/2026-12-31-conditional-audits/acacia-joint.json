@@ -1,0 +1,122 @@
+{
+  "method": "Sample joint height, lean, steps, branch offset, length and direction from development-only BDS parameter counts. Reconstruct wood and the exactly observed crown formula. Compare 128 samples against held-out and historical BDS using the existing geometry metric. This is an offline simulation.",
+  "development_samples": 1899,
+  "exact_reconstructed_trees": 2508,
+  "parameter_combinations": 438,
+  "results": {
+    "20261231": {
+      "heldout": {
+        "runtime": {
+          "mean": 0.8357,
+          "p05": 0.6348,
+          "exact": 201
+        },
+        "joint": {
+          "mean": 0.8521,
+          "p05": 0.6531,
+          "exact": 202
+        }
+      },
+      "meal": {
+        "runtime": {
+          "mean": 0.8547,
+          "p05": 0.6559,
+          "exact": 47
+        },
+        "joint": {
+          "mean": 0.8737,
+          "p05": 0.6703,
+          "exact": 46
+        }
+      },
+      "natural": {
+        "runtime": {
+          "mean": 0.8434,
+          "p05": 0.6316,
+          "exact": 49
+        },
+        "joint": {
+          "mean": 0.8756,
+          "p05": 0.6667,
+          "exact": 56
+        }
+      }
+    },
+    "20261232": {
+      "heldout": {
+        "runtime": {
+          "mean": 0.8357,
+          "p05": 0.6348,
+          "exact": 201
+        },
+        "joint": {
+          "mean": 0.8327,
+          "p05": 0.6186,
+          "exact": 180
+        }
+      },
+      "meal": {
+        "runtime": {
+          "mean": 0.8547,
+          "p05": 0.6559,
+          "exact": 47
+        },
+        "joint": {
+          "mean": 0.8496,
+          "p05": 0.6068,
+          "exact": 44
+        }
+      },
+      "natural": {
+        "runtime": {
+          "mean": 0.8434,
+          "p05": 0.6316,
+          "exact": 49
+        },
+        "joint": {
+          "mean": 0.8332,
+          "p05": 0.6348,
+          "exact": 41
+        }
+      }
+    },
+    "20261233": {
+      "heldout": {
+        "runtime": {
+          "mean": 0.8357,
+          "p05": 0.6348,
+          "exact": 201
+        },
+        "joint": {
+          "mean": 0.8546,
+          "p05": 0.6364,
+          "exact": 212
+        }
+      },
+      "meal": {
+        "runtime": {
+          "mean": 0.8547,
+          "p05": 0.6559,
+          "exact": 47
+        },
+        "joint": {
+          "mean": 0.851,
+          "p05": 0.6348,
+          "exact": 44
+        }
+      },
+      "natural": {
+        "runtime": {
+          "mean": 0.8434,
+          "p05": 0.6316,
+          "exact": 49
+        },
+        "joint": {
+          "mean": 0.8536,
+          "p05": 0.6486,
+          "exact": 40
+        }
+      }
+    }
+  }
+}

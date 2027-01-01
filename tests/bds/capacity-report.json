@@ -1,0 +1,216 @@
+{
+  "scope": "Fixed archived BDS targets, one shared pool of 128 candidate geometries per variant. Modes weighted equally. Each source reproduces the archived geometry mean, p05 and exact count. Historical procedural inputs are reconstructed following prepare-structure-evaluation.py. Paths are relative to tests/bds.",
+  "interpretation": "An upper bound below 0.99 rules out both modes reaching 0.99 together on these targets. Other bounds do not prove feasibility. Single-mode azaleas have as many targets as candidates. These are not population limits, plugin scores or seed-paired results.",
+  "shared_candidates": 128,
+  "scale": 1000000000,
+  "results": {
+    "acacia:1": {
+      "bds": {
+        "meal": "runs/2026-12-31-acacia-grammar/bds.jsonl.gz",
+        "natural": "runs/2026-12-31-acacia-grammar/bds.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-acacia-grammar/plugin.jsonl.gz",
+      "historical_vine_projection": false,
+      "geometry_reproduced": true,
+      "targets": 256,
+      "distinct_target_geometries": 167,
+      "lambda_scaled": 141414104,
+      "pooled_similarity_upper_bound": 0.988921416,
+      "rules_out_99_percent": true,
+      "rules_out_exact_match_for_all": true
+    },
+    "azalea:1": {
+      "bds": {
+        "meal": "runs/2026-12-31-azalea-wood/bds.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-azalea-wood/plugin.jsonl.gz",
+      "historical_vine_projection": false,
+      "geometry_reproduced": true,
+      "targets": 128,
+      "distinct_target_geometries": 128,
+      "lambda_scaled": 0,
+      "pooled_similarity_upper_bound": 1.0,
+      "rules_out_99_percent": false,
+      "rules_out_exact_match_for_all": false
+    },
+    "birch:1": {
+      "bds": {
+        "meal": "runs/2026-12-31-cherry/bds-events.jsonl.gz",
+        "natural": "runs/2026-12-31-cherry/bds-events.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-procedural/plugin-shapes.jsonl.gz",
+      "historical_vine_projection": true,
+      "geometry_reproduced": true,
+      "targets": 256,
+      "distinct_target_geometries": 235,
+      "lambda_scaled": 17361996,
+      "pooled_similarity_upper_bound": 0.994271041,
+      "rules_out_99_percent": false,
+      "rules_out_exact_match_for_all": true
+    },
+    "cherry:1": {
+      "bds": {
+        "meal": "runs/2026-12-31-cherry/bds-events.jsonl.gz",
+        "natural": "runs/2026-12-31-cherry/bds-events.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-procedural/plugin-shapes.jsonl.gz",
+      "historical_vine_projection": true,
+      "geometry_reproduced": true,
+      "targets": 256,
+      "distinct_target_geometries": 256,
+      "lambda_scaled": 137110290,
+      "pooled_similarity_upper_bound": 0.938936895,
+      "rules_out_99_percent": true,
+      "rules_out_exact_match_for_all": true
+    },
+    "dark_oak:2": {
+      "bds": {
+        "meal": "runs/2026-12-31-roofed-oak-vines/bds.jsonl.gz",
+        "natural": "runs/2026-12-31-roofed-oak-vines/bds.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-roofed-oak-vines/plugin-shapes.jsonl.gz",
+      "historical_vine_projection": false,
+      "geometry_reproduced": true,
+      "targets": 256,
+      "distinct_target_geometries": 256,
+      "lambda_scaled": 64979790,
+      "pooled_similarity_upper_bound": 0.973552684,
+      "rules_out_99_percent": true,
+      "rules_out_exact_match_for_all": true
+    },
+    "flowering_azalea:1": {
+      "bds": {
+        "meal": "runs/2026-12-31-azalea-wood/bds.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-azalea-wood/plugin.jsonl.gz",
+      "historical_vine_projection": false,
+      "geometry_reproduced": true,
+      "targets": 128,
+      "distinct_target_geometries": 128,
+      "lambda_scaled": 0,
+      "pooled_similarity_upper_bound": 1.0,
+      "rules_out_99_percent": false,
+      "rules_out_exact_match_for_all": false
+    },
+    "jungle:1": {
+      "bds": {
+        "meal": "runs/2026-12-31-clean-meal/clean-meal.jsonl.gz",
+        "natural": "runs/2026-12-31-cherry/bds-events.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-procedural/plugin-shapes.jsonl.gz",
+      "historical_vine_projection": true,
+      "geometry_reproduced": true,
+      "targets": 256,
+      "distinct_target_geometries": 249,
+      "lambda_scaled": 22598860,
+      "pooled_similarity_upper_bound": 0.991819342,
+      "rules_out_99_percent": false,
+      "rules_out_exact_match_for_all": true
+    },
+    "jungle:2": {
+      "bds": {
+        "meal": "runs/2026-12-31-clean-meal/clean-meal.jsonl.gz",
+        "natural": "runs/2026-12-31-cherry/bds-events.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-procedural/plugin-shapes.jsonl.gz",
+      "historical_vine_projection": true,
+      "geometry_reproduced": true,
+      "targets": 256,
+      "distinct_target_geometries": 256,
+      "lambda_scaled": 199057755,
+      "pooled_similarity_upper_bound": 0.923123613,
+      "rules_out_99_percent": true,
+      "rules_out_exact_match_for_all": true
+    },
+    "mangrove:1": {
+      "bds": {
+        "meal": "runs/2026-12-31-mangrove-vines/bds.jsonl.gz",
+        "natural": "runs/2026-12-31-mangrove-vines/bds.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-mangrove-vines/plugin-shapes.jsonl.gz",
+      "historical_vine_projection": false,
+      "geometry_reproduced": true,
+      "targets": 256,
+      "distinct_target_geometries": 256,
+      "lambda_scaled": 397311148,
+      "pooled_similarity_upper_bound": 0.805894816,
+      "rules_out_99_percent": true,
+      "rules_out_exact_match_for_all": true
+    },
+    "oak:1": {
+      "bds": {
+        "meal": "runs/2026-12-31-cherry/bds-events.jsonl.gz",
+        "natural": "runs/2026-12-31-cherry/bds-events.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-procedural/plugin-shapes.jsonl.gz",
+      "historical_vine_projection": true,
+      "geometry_reproduced": true,
+      "targets": 256,
+      "distinct_target_geometries": 242,
+      "lambda_scaled": 18103836,
+      "pooled_similarity_upper_bound": 0.993683329,
+      "rules_out_99_percent": false,
+      "rules_out_exact_match_for_all": true
+    },
+    "pale_oak:2": {
+      "bds": {
+        "meal": "runs/2026-12-31-roofed-oak/bds.jsonl.gz",
+        "natural": "runs/2026-12-31-roofed-oak/bds.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-roofed-oak/plugin-shapes.jsonl.gz",
+      "historical_vine_projection": false,
+      "geometry_reproduced": true,
+      "targets": 256,
+      "distinct_target_geometries": 254,
+      "lambda_scaled": 59284088,
+      "pooled_similarity_upper_bound": 0.977350479,
+      "rules_out_99_percent": true,
+      "rules_out_exact_match_for_all": true
+    },
+    "poplar:1": {
+      "bds": {
+        "meal": "runs/2026-12-31-cherry/bds-events.jsonl.gz",
+        "natural": "runs/2026-12-31-cherry/bds-events.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-procedural/plugin-shapes.jsonl.gz",
+      "historical_vine_projection": true,
+      "geometry_reproduced": true,
+      "targets": 256,
+      "distinct_target_geometries": 256,
+      "lambda_scaled": 52858352,
+      "pooled_similarity_upper_bound": 0.97649429,
+      "rules_out_99_percent": true,
+      "rules_out_exact_match_for_all": true
+    },
+    "spruce:1": {
+      "bds": {
+        "meal": "runs/2026-12-31-cherry/bds-events.jsonl.gz",
+        "natural": "runs/2026-12-31-cherry/bds-events.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-procedural/plugin-shapes.jsonl.gz",
+      "historical_vine_projection": true,
+      "geometry_reproduced": true,
+      "targets": 256,
+      "distinct_target_geometries": 88,
+      "lambda_scaled": 0,
+      "pooled_similarity_upper_bound": 1.0,
+      "rules_out_99_percent": false,
+      "rules_out_exact_match_for_all": false
+    },
+    "spruce:2": {
+      "bds": {
+        "meal": "runs/2026-12-31-mega-spruce/bds.jsonl.gz",
+        "natural": "runs/2026-12-31-mega-spruce/bds.jsonl.gz"
+      },
+      "runtime": "runs/2026-12-31-mega-spruce/plugin.jsonl.gz",
+      "historical_vine_projection": false,
+      "geometry_reproduced": true,
+      "targets": 256,
+      "distinct_target_geometries": 78,
+      "lambda_scaled": 0,
+      "pooled_similarity_upper_bound": 1.0,
+      "rules_out_99_percent": false,
+      "rules_out_exact_match_for_all": false
+    }
+  }
+}

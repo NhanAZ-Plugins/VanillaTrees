@@ -1,0 +1,58 @@
+{
+    "scope": "Direct fixed-seed comparison with the eight neighboring predicted features included. Overlapping placement order and other feature types are not simulated. Bounds are clipped to the captured volume.",
+    "offset": 4,
+    "results": {
+        "flowering_azalea": {
+            "development": {
+                "n": 32,
+                "missing_trees": 0,
+                "geometry": 0.95567,
+                "exact_geometry": 0,
+                "full": 0.95567,
+                "exact_full": 0,
+                "wood": 0.8443,
+                "exact_wood": 0,
+                "canopy": 0.96865,
+                "exact_canopy": 29
+            },
+            "holdout": {
+                "n": 32,
+                "missing_trees": 0,
+                "geometry": 0.98559,
+                "exact_geometry": 0,
+                "full": 0.98559,
+                "exact_full": 0,
+                "wood": 0.85361,
+                "exact_wood": 0,
+                "canopy": 1,
+                "exact_canopy": 32
+            }
+        },
+        "cherry": {
+            "development": {
+                "n": 32,
+                "missing_trees": 0,
+                "geometry": 0.94176,
+                "exact_geometry": 18,
+                "full": 0.94176,
+                "exact_full": 18,
+                "wood": 0.97056,
+                "exact_wood": 26,
+                "canopy": 0.94176,
+                "exact_canopy": 18
+            },
+            "holdout": {
+                "n": 32,
+                "missing_trees": 0,
+                "geometry": 0.98516,
+                "exact_geometry": 21,
+                "full": 0.98516,
+                "exact_full": 21,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 0.98516,
+                "exact_canopy": 21
+            }
+        }
+    }
+}

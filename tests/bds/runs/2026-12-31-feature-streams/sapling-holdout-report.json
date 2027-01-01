@@ -1,0 +1,2530 @@
+{
+  "method": "Independent nearest Jaccard over a fixed candidate pool and eight symmetries. This is coverage, not seed-matched parity. The archive was used in development.",
+  "capture_scope": "Shelf mushrooms are excluded. Oriented scores rotate vine attachments.",
+  "candidates": 128,
+  "salt": "holdout-20261231",
+  "results": {
+    "acacia:1:natural": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 8.125,
+          "min": 6,
+          "max": 10
+        },
+        "logs": {
+          "mean": 8.531,
+          "min": 5,
+          "max": 12
+        },
+        "leaves": {
+          "mean": 75.5,
+          "min": 57,
+          "max": 86
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 8.125,
+          "min": 6,
+          "max": 10
+        },
+        "logs": {
+          "mean": 8.523,
+          "min": 5,
+          "max": 12
+        },
+        "leaves": {
+          "mean": 75.109,
+          "min": 57,
+          "max": 86
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.863,
+          "p05": 0.6531,
+          "exact": 10
+        },
+        "full": {
+          "mean": 0.863,
+          "p05": 0.6531,
+          "exact": 10
+        },
+        "wood": {
+          "mean": 0.8798,
+          "p05": 0.7273,
+          "exact": 10
+        },
+        "oriented": {
+          "mean": 0.863,
+          "p05": 0.6531,
+          "exact": 10
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.8566,
+            "p05": 0.6701,
+            "exact": 12
+          },
+          "full": {
+            "mean": 0.8566,
+            "p05": 0.6701,
+            "exact": 12
+          },
+          "wood": {
+            "mean": 0.8806,
+            "p05": 0.7143,
+            "exact": 12
+          },
+          "oriented": {
+            "mean": 0.8566,
+            "p05": 0.6701,
+            "exact": 12
+          }
+        }
+      }
+    },
+    "acacia:1:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 8.062,
+          "min": 6,
+          "max": 10
+        },
+        "logs": {
+          "mean": 8.656,
+          "min": 5,
+          "max": 12
+        },
+        "leaves": {
+          "mean": 76,
+          "min": 57,
+          "max": 86
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 8.125,
+          "min": 6,
+          "max": 10
+        },
+        "logs": {
+          "mean": 8.523,
+          "min": 5,
+          "max": 12
+        },
+        "leaves": {
+          "mean": 75.109,
+          "min": 57,
+          "max": 86
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.8611,
+          "p05": 0.6559,
+          "exact": 11
+        },
+        "full": {
+          "mean": 0.8611,
+          "p05": 0.6559,
+          "exact": 11
+        },
+        "wood": {
+          "mean": 0.8761,
+          "p05": 0.7,
+          "exact": 11
+        },
+        "oriented": {
+          "mean": 0.8611,
+          "p05": 0.6559,
+          "exact": 11
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.8202,
+            "p05": 0.6316,
+            "exact": 8
+          },
+          "full": {
+            "mean": 0.8202,
+            "p05": 0.6316,
+            "exact": 8
+          },
+          "wood": {
+            "mean": 0.8793,
+            "p05": 0.7,
+            "exact": 8
+          },
+          "oriented": {
+            "mean": 0.8202,
+            "p05": 0.6316,
+            "exact": 8
+          }
+        }
+      }
+    },
+    "azalea:1:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 5.469,
+          "min": 5,
+          "max": 6
+        },
+        "logs": {
+          "mean": 5.469,
+          "min": 5,
+          "max": 6
+        },
+        "leaves": {
+          "mean": 56.375,
+          "min": 44,
+          "max": 73
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 5.539,
+          "min": 5,
+          "max": 6
+        },
+        "logs": {
+          "mean": 5.539,
+          "min": 5,
+          "max": 6
+        },
+        "leaves": {
+          "mean": 58.055,
+          "min": 39,
+          "max": 75
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.6527,
+          "p05": 0.617,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.4409,
+          "p05": 0.3913,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 1.0,
+          "p05": 1.0,
+          "exact": 32
+        },
+        "oriented": {
+          "mean": 0.6527,
+          "p05": 0.617,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.6576,
+            "p05": 0.6119,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.4412,
+            "p05": 0.3786,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 1.0,
+            "p05": 1.0,
+            "exact": 32
+          },
+          "oriented": {
+            "mean": 0.6576,
+            "p05": 0.6119,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "birch:1:natural": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 6.969,
+          "min": 6,
+          "max": 8
+        },
+        "logs": {
+          "mean": 5.969,
+          "min": 5,
+          "max": 7
+        },
+        "leaves": {
+          "mean": 55.062,
+          "min": 52,
+          "max": 60
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 6.938,
+          "min": 6,
+          "max": 8
+        },
+        "logs": {
+          "mean": 5.938,
+          "min": 5,
+          "max": 7
+        },
+        "leaves": {
+          "mean": 55.094,
+          "min": 50,
+          "max": 60
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.9777,
+          "p05": 0.9661,
+          "exact": 3
+        },
+        "full": {
+          "mean": 0.9777,
+          "p05": 0.9661,
+          "exact": 3
+        },
+        "wood": {
+          "mean": 1.0,
+          "p05": 1.0,
+          "exact": 32
+        },
+        "oriented": {
+          "mean": 0.9777,
+          "p05": 0.9661,
+          "exact": 3
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.9754,
+            "p05": 0.9667,
+            "exact": 2
+          },
+          "full": {
+            "mean": 0.9754,
+            "p05": 0.9667,
+            "exact": 2
+          },
+          "wood": {
+            "mean": 1.0,
+            "p05": 1.0,
+            "exact": 32
+          },
+          "oriented": {
+            "mean": 0.9754,
+            "p05": 0.9667,
+            "exact": 2
+          }
+        }
+      }
+    },
+    "birch:1:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 7.25,
+          "min": 6,
+          "max": 8
+        },
+        "logs": {
+          "mean": 6.25,
+          "min": 5,
+          "max": 7
+        },
+        "leaves": {
+          "mean": 55,
+          "min": 52,
+          "max": 60
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 6.938,
+          "min": 6,
+          "max": 8
+        },
+        "logs": {
+          "mean": 5.938,
+          "min": 5,
+          "max": 7
+        },
+        "leaves": {
+          "mean": 55.094,
+          "min": 50,
+          "max": 60
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.9754,
+          "p05": 0.9667,
+          "exact": 1
+        },
+        "full": {
+          "mean": 0.9754,
+          "p05": 0.9667,
+          "exact": 1
+        },
+        "wood": {
+          "mean": 1.0,
+          "p05": 1.0,
+          "exact": 32
+        },
+        "oriented": {
+          "mean": 0.9754,
+          "p05": 0.9667,
+          "exact": 1
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.9755,
+            "p05": 0.9661,
+            "exact": 1
+          },
+          "full": {
+            "mean": 0.9755,
+            "p05": 0.9661,
+            "exact": 1
+          },
+          "wood": {
+            "mean": 1.0,
+            "p05": 1.0,
+            "exact": 32
+          },
+          "oriented": {
+            "mean": 0.9755,
+            "p05": 0.9661,
+            "exact": 1
+          }
+        }
+      }
+    },
+    "cherry:1:natural": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 10.312,
+          "min": 9,
+          "max": 11
+        },
+        "logs": {
+          "mean": 16.156,
+          "min": 8,
+          "max": 24
+        },
+        "leaves": {
+          "mean": 242.219,
+          "min": 128,
+          "max": 376
+        },
+        "horizontal_logs": {
+          "mean": 5.812,
+          "min": 2,
+          "max": 10
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 10.109,
+          "min": 9,
+          "max": 11
+        },
+        "logs": {
+          "mean": 16.195,
+          "min": 8,
+          "max": 25
+        },
+        "leaves": {
+          "mean": 248.594,
+          "min": 121,
+          "max": 378
+        },
+        "horizontal_logs": {
+          "mean": 6.062,
+          "min": 2,
+          "max": 10
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.7761,
+          "p05": 0.6539,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.7761,
+          "p05": 0.6539,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 0.7384,
+          "p05": 0.4783,
+          "exact": 2
+        },
+        "oriented": {
+          "mean": 0.7761,
+          "p05": 0.6539,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.779,
+            "p05": 0.6657,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.779,
+            "p05": 0.6657,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 0.7654,
+            "p05": 0.5714,
+            "exact": 4
+          },
+          "oriented": {
+            "mean": 0.779,
+            "p05": 0.6657,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "cherry:1:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 10.219,
+          "min": 9,
+          "max": 11
+        },
+        "logs": {
+          "mean": 15.875,
+          "min": 8,
+          "max": 24
+        },
+        "leaves": {
+          "mean": 234.25,
+          "min": 127,
+          "max": 375
+        },
+        "horizontal_logs": {
+          "mean": 5.719,
+          "min": 2,
+          "max": 10
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 10.109,
+          "min": 9,
+          "max": 11
+        },
+        "logs": {
+          "mean": 16.195,
+          "min": 8,
+          "max": 25
+        },
+        "leaves": {
+          "mean": 248.594,
+          "min": 121,
+          "max": 378
+        },
+        "horizontal_logs": {
+          "mean": 6.062,
+          "min": 2,
+          "max": 10
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.7868,
+          "p05": 0.6601,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.7868,
+          "p05": 0.6601,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 0.7654,
+          "p05": 0.5833,
+          "exact": 3
+        },
+        "oriented": {
+          "mean": 0.7868,
+          "p05": 0.6601,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.793,
+            "p05": 0.7275,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.793,
+            "p05": 0.7275,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 0.7698,
+            "p05": 0.5417,
+            "exact": 5
+          },
+          "oriented": {
+            "mean": 0.793,
+            "p05": 0.7275,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "dark_oak:2:natural": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 8.75,
+          "min": 7,
+          "max": 11
+        },
+        "logs": {
+          "mean": 41.844,
+          "min": 32,
+          "max": 56
+        },
+        "leaves": {
+          "mean": 115.875,
+          "min": 99,
+          "max": 127
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 9.031,
+          "min": 7,
+          "max": 11
+        },
+        "logs": {
+          "mean": 42.023,
+          "min": 29,
+          "max": 63
+        },
+        "leaves": {
+          "mean": 116.867,
+          "min": 99,
+          "max": 130
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.8984,
+          "p05": 0.7523,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.8984,
+          "p05": 0.7523,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 0.8905,
+          "p05": 0.8,
+          "exact": 1
+        },
+        "oriented": {
+          "mean": 0.9034,
+          "p05": 0.7989,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.8837,
+            "p05": 0.6432,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.8837,
+            "p05": 0.6432,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 0.886,
+            "p05": 0.82,
+            "exact": 1
+          },
+          "oriented": {
+            "mean": 0.8837,
+            "p05": 0.6432,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "dark_oak:2:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 8.906,
+          "min": 7,
+          "max": 11
+        },
+        "logs": {
+          "mean": 42.5,
+          "min": 30,
+          "max": 53
+        },
+        "leaves": {
+          "mean": 116.969,
+          "min": 104,
+          "max": 128
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 9.031,
+          "min": 7,
+          "max": 11
+        },
+        "logs": {
+          "mean": 42.023,
+          "min": 29,
+          "max": 63
+        },
+        "leaves": {
+          "mean": 116.867,
+          "min": 99,
+          "max": 130
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.8925,
+          "p05": 0.78,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.8925,
+          "p05": 0.78,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 0.8756,
+          "p05": 0.8108,
+          "exact": 2
+        },
+        "oriented": {
+          "mean": 0.893,
+          "p05": 0.7968,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.8808,
+            "p05": 0.7051,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.8808,
+            "p05": 0.7051,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 0.8883,
+            "p05": 0.8333,
+            "exact": 0
+          },
+          "oriented": {
+            "mean": 0.8808,
+            "p05": 0.7051,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "flowering_azalea:1:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 5.562,
+          "min": 5,
+          "max": 6
+        },
+        "logs": {
+          "mean": 5.562,
+          "min": 5,
+          "max": 6
+        },
+        "leaves": {
+          "mean": 58.469,
+          "min": 44,
+          "max": 73
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 5.438,
+          "min": 5,
+          "max": 6
+        },
+        "logs": {
+          "mean": 5.438,
+          "min": 5,
+          "max": 6
+        },
+        "leaves": {
+          "mean": 56.516,
+          "min": 39,
+          "max": 75
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.6557,
+          "p05": 0.6087,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.4362,
+          "p05": 0.375,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 1.0,
+          "p05": 1.0,
+          "exact": 32
+        },
+        "oriented": {
+          "mean": 0.6557,
+          "p05": 0.6087,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.6657,
+            "p05": 0.6232,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.4348,
+            "p05": 0.3826,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 1.0,
+            "p05": 1.0,
+            "exact": 32
+          },
+          "oriented": {
+            "mean": 0.6657,
+            "p05": 0.6232,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "jungle:1:natural": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 7.812,
+          "min": 5,
+          "max": 11
+        },
+        "logs": {
+          "mean": 6.812,
+          "min": 4,
+          "max": 10
+        },
+        "leaves": {
+          "mean": 54.938,
+          "min": 51,
+          "max": 57
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 8.18,
+          "min": 5,
+          "max": 11
+        },
+        "logs": {
+          "mean": 7.18,
+          "min": 4,
+          "max": 10
+        },
+        "leaves": {
+          "mean": 55.211,
+          "min": 52,
+          "max": 59
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.9722,
+          "p05": 0.9508,
+          "exact": 2
+        },
+        "full": {
+          "mean": 0.9722,
+          "p05": 0.9508,
+          "exact": 2
+        },
+        "wood": {
+          "mean": 1.0,
+          "p05": 1.0,
+          "exact": 32
+        },
+        "oriented": {
+          "mean": 0.9722,
+          "p05": 0.9508,
+          "exact": 2
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.969,
+            "p05": 0.9516,
+            "exact": 1
+          },
+          "full": {
+            "mean": 0.969,
+            "p05": 0.9516,
+            "exact": 1
+          },
+          "wood": {
+            "mean": 1.0,
+            "p05": 1.0,
+            "exact": 32
+          },
+          "oriented": {
+            "mean": 0.969,
+            "p05": 0.9516,
+            "exact": 1
+          }
+        }
+      }
+    },
+    "jungle:1:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 8.094,
+          "min": 5,
+          "max": 11
+        },
+        "logs": {
+          "mean": 7.094,
+          "min": 4,
+          "max": 10
+        },
+        "leaves": {
+          "mean": 55.062,
+          "min": 49,
+          "max": 59
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 8.18,
+          "min": 5,
+          "max": 11
+        },
+        "logs": {
+          "mean": 7.18,
+          "min": 4,
+          "max": 10
+        },
+        "leaves": {
+          "mean": 55.211,
+          "min": 52,
+          "max": 59
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.9663,
+          "p05": 0.9186,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.9663,
+          "p05": 0.9186,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 1.0,
+          "p05": 1.0,
+          "exact": 32
+        },
+        "oriented": {
+          "mean": 0.9692,
+          "p05": 0.9524,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.9576,
+            "p05": 0.759,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.9576,
+            "p05": 0.759,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 1.0,
+            "p05": 1.0,
+            "exact": 32
+          },
+          "oriented": {
+            "mean": 0.9576,
+            "p05": 0.759,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "jungle:2:natural": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 20.188,
+          "min": 12,
+          "max": 32
+        },
+        "logs": {
+          "mean": 81.062,
+          "min": 47,
+          "max": 138
+        },
+        "leaves": {
+          "mean": 271.344,
+          "min": 227,
+          "max": 367
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 21.445,
+          "min": 11,
+          "max": 31
+        },
+        "logs": {
+          "mean": 86.336,
+          "min": 38,
+          "max": 134
+        },
+        "leaves": {
+          "mean": 278.938,
+          "min": 224,
+          "max": 377
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.6833,
+          "p05": 0.5412,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.6833,
+          "p05": 0.5412,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 0.8841,
+          "p05": 0.8416,
+          "exact": 0
+        },
+        "oriented": {
+          "mean": 0.6976,
+          "p05": 0.5881,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.6652,
+            "p05": 0.5464,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.6652,
+            "p05": 0.5464,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 0.8868,
+            "p05": 0.8417,
+            "exact": 0
+          },
+          "oriented": {
+            "mean": 0.6652,
+            "p05": 0.5464,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "jungle:2:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 23.031,
+          "min": 12,
+          "max": 31
+        },
+        "logs": {
+          "mean": 93.312,
+          "min": 47,
+          "max": 130
+        },
+        "leaves": {
+          "mean": 289.406,
+          "min": 222,
+          "max": 402
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 21.445,
+          "min": 11,
+          "max": 31
+        },
+        "logs": {
+          "mean": 86.336,
+          "min": 38,
+          "max": 134
+        },
+        "leaves": {
+          "mean": 278.938,
+          "min": 224,
+          "max": 377
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.6471,
+          "p05": 0.5466,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.6471,
+          "p05": 0.5466,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 0.8838,
+          "p05": 0.8406,
+          "exact": 0
+        },
+        "oriented": {
+          "mean": 0.6658,
+          "p05": 0.5561,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.6219,
+            "p05": 0.5053,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.6219,
+            "p05": 0.5053,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 0.8858,
+            "p05": 0.8283,
+            "exact": 0
+          },
+          "oriented": {
+            "mean": 0.6219,
+            "p05": 0.5053,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "mangrove:1:natural": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 153,
+      "failed_generation": 25,
+      "bds_features": {
+        "height": {
+          "mean": 15.875,
+          "min": 8,
+          "max": 22
+        },
+        "logs": {
+          "mean": 15.844,
+          "min": 6,
+          "max": 31
+        },
+        "leaves": {
+          "mean": 268.844,
+          "min": 39,
+          "max": 552
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 16.922,
+          "min": 6,
+          "max": 25
+        },
+        "logs": {
+          "mean": 17.875,
+          "min": 2,
+          "max": 39
+        },
+        "leaves": {
+          "mean": 318.562,
+          "min": 36,
+          "max": 751
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.2798,
+          "p05": 0.241,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.2798,
+          "p05": 0.241,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 0.536,
+          "p05": 0.4324,
+          "exact": 0
+        },
+        "oriented": {
+          "mean": 0.308,
+          "p05": 0.2479,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.3219,
+            "p05": 0.2535,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.3219,
+            "p05": 0.2535,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 0.5273,
+            "p05": 0.4267,
+            "exact": 0
+          },
+          "oriented": {
+            "mean": 0.3219,
+            "p05": 0.2535,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "mangrove:1:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 153,
+      "failed_generation": 25,
+      "bds_features": {
+        "height": {
+          "mean": 17.969,
+          "min": 8,
+          "max": 24
+        },
+        "logs": {
+          "mean": 18.5,
+          "min": 3,
+          "max": 35
+        },
+        "leaves": {
+          "mean": 338.812,
+          "min": 43,
+          "max": 629
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 16.922,
+          "min": 6,
+          "max": 25
+        },
+        "logs": {
+          "mean": 17.875,
+          "min": 2,
+          "max": 39
+        },
+        "leaves": {
+          "mean": 318.562,
+          "min": 36,
+          "max": 751
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.2867,
+          "p05": 0.2403,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.2867,
+          "p05": 0.2403,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 0.5354,
+          "p05": 0.4526,
+          "exact": 0
+        },
+        "oriented": {
+          "mean": 0.3111,
+          "p05": 0.2686,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.3124,
+            "p05": 0.2706,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.3124,
+            "p05": 0.2706,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 0.5046,
+            "p05": 0.4318,
+            "exact": 0
+          },
+          "oriented": {
+            "mean": 0.3124,
+            "p05": 0.2706,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "oak:1:natural": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 6.25,
+          "min": 5,
+          "max": 12
+        },
+        "logs": {
+          "mean": 5.344,
+          "min": 4,
+          "max": 15
+        },
+        "leaves": {
+          "mean": 63,
+          "min": 51,
+          "max": 307
+        },
+        "horizontal_logs": {
+          "mean": 0.188,
+          "min": 0,
+          "max": 6
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 6.367,
+          "min": 5,
+          "max": 16
+        },
+        "logs": {
+          "mean": 5.68,
+          "min": 4,
+          "max": 36
+        },
+        "leaves": {
+          "mean": 65.031,
+          "min": 49,
+          "max": 518
+        },
+        "horizontal_logs": {
+          "mean": 0.422,
+          "min": 0,
+          "max": 23
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.9557,
+          "p05": 0.71,
+          "exact": 7
+        },
+        "full": {
+          "mean": 0.9557,
+          "p05": 0.71,
+          "exact": 7
+        },
+        "wood": {
+          "mean": 0.9872,
+          "p05": 1.0,
+          "exact": 31
+        },
+        "oriented": {
+          "mean": 0.9573,
+          "p05": 0.71,
+          "exact": 7
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.9529,
+            "p05": 0.7872,
+            "exact": 1
+          },
+          "full": {
+            "mean": 0.9529,
+            "p05": 0.7872,
+            "exact": 1
+          },
+          "wood": {
+            "mean": 0.9875,
+            "p05": 1.0,
+            "exact": 31
+          },
+          "oriented": {
+            "mean": 0.9529,
+            "p05": 0.7872,
+            "exact": 1
+          }
+        }
+      }
+    },
+    "oak:1:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 6.312,
+          "min": 5,
+          "max": 14
+        },
+        "logs": {
+          "mean": 5.969,
+          "min": 4,
+          "max": 27
+        },
+        "leaves": {
+          "mean": 73.906,
+          "min": 49,
+          "max": 389
+        },
+        "horizontal_logs": {
+          "mean": 0.812,
+          "min": 0,
+          "max": 16
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 6.367,
+          "min": 5,
+          "max": 16
+        },
+        "logs": {
+          "mean": 5.68,
+          "min": 4,
+          "max": 36
+        },
+        "leaves": {
+          "mean": 65.031,
+          "min": 49,
+          "max": 518
+        },
+        "horizontal_logs": {
+          "mean": 0.422,
+          "min": 0,
+          "max": 23
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.9373,
+          "p05": 0.6198,
+          "exact": 2
+        },
+        "full": {
+          "mean": 0.9373,
+          "p05": 0.6198,
+          "exact": 2
+        },
+        "wood": {
+          "mean": 0.9644,
+          "p05": 0.4444,
+          "exact": 30
+        },
+        "oriented": {
+          "mean": 0.9404,
+          "p05": 0.6198,
+          "exact": 2
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.9199,
+            "p05": 0.5089,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.9199,
+            "p05": 0.5089,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 0.9618,
+            "p05": 0.4118,
+            "exact": 30
+          },
+          "oriented": {
+            "mean": 0.9199,
+            "p05": 0.5089,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "pale_oak:2:natural": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 9.031,
+          "min": 7,
+          "max": 11
+        },
+        "logs": {
+          "mean": 41.094,
+          "min": 30,
+          "max": 61
+        },
+        "leaves": {
+          "mean": 117.844,
+          "min": 107,
+          "max": 128
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 8.93,
+          "min": 7,
+          "max": 11
+        },
+        "logs": {
+          "mean": 41.289,
+          "min": 24,
+          "max": 58
+        },
+        "leaves": {
+          "mean": 118.273,
+          "min": 107,
+          "max": 131
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.9165,
+          "p05": 0.8743,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.9165,
+          "p05": 0.8743,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 0.8879,
+          "p05": 0.8,
+          "exact": 0
+        },
+        "oriented": {
+          "mean": 0.9165,
+          "p05": 0.8743,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.9154,
+            "p05": 0.8639,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.9154,
+            "p05": 0.8639,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 0.8892,
+            "p05": 0.8182,
+            "exact": 2
+          },
+          "oriented": {
+            "mean": 0.9154,
+            "p05": 0.8639,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "pale_oak:2:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 9.062,
+          "min": 7,
+          "max": 11
+        },
+        "logs": {
+          "mean": 42.125,
+          "min": 29,
+          "max": 55
+        },
+        "leaves": {
+          "mean": 118.969,
+          "min": 109,
+          "max": 128
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 8.93,
+          "min": 7,
+          "max": 11
+        },
+        "logs": {
+          "mean": 41.289,
+          "min": 24,
+          "max": 58
+        },
+        "leaves": {
+          "mean": 118.273,
+          "min": 107,
+          "max": 131
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.9167,
+          "p05": 0.8908,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.9167,
+          "p05": 0.8908,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 0.8892,
+          "p05": 0.8235,
+          "exact": 0
+        },
+        "oriented": {
+          "mean": 0.9167,
+          "p05": 0.8908,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.9167,
+            "p05": 0.8626,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.9167,
+            "p05": 0.8626,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 0.8902,
+            "p05": 0.807,
+            "exact": 1
+          },
+          "oriented": {
+            "mean": 0.9167,
+            "p05": 0.8626,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "poplar:1:natural": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 9.625,
+          "min": 8,
+          "max": 12
+        },
+        "logs": {
+          "mean": 14.25,
+          "min": 8,
+          "max": 23
+        },
+        "leaves": {
+          "mean": 250.344,
+          "min": 133,
+          "max": 561
+        },
+        "horizontal_logs": {
+          "mean": 6.094,
+          "min": 1,
+          "max": 16
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 9.992,
+          "min": 8,
+          "max": 12
+        },
+        "logs": {
+          "mean": 13.945,
+          "min": 8,
+          "max": 24
+        },
+        "leaves": {
+          "mean": 225.406,
+          "min": 130,
+          "max": 556
+        },
+        "horizontal_logs": {
+          "mean": 5.438,
+          "min": 1,
+          "max": 14
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.8767,
+          "p05": 0.5663,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.833,
+          "p05": 0.5636,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 0.9569,
+          "p05": 0.6818,
+          "exact": 25
+        },
+        "oriented": {
+          "mean": 0.8767,
+          "p05": 0.5663,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.8982,
+            "p05": 0.71,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.8456,
+            "p05": 0.686,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 0.9516,
+            "p05": 0.7778,
+            "exact": 18
+          },
+          "oriented": {
+            "mean": 0.8982,
+            "p05": 0.71,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "poplar:1:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 9.812,
+          "min": 8,
+          "max": 12
+        },
+        "logs": {
+          "mean": 14.844,
+          "min": 10,
+          "max": 24
+        },
+        "leaves": {
+          "mean": 235,
+          "min": 128,
+          "max": 435
+        },
+        "horizontal_logs": {
+          "mean": 6.375,
+          "min": 1,
+          "max": 16
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 9.992,
+          "min": 8,
+          "max": 12
+        },
+        "logs": {
+          "mean": 13.945,
+          "min": 8,
+          "max": 24
+        },
+        "leaves": {
+          "mean": 225.406,
+          "min": 130,
+          "max": 556
+        },
+        "horizontal_logs": {
+          "mean": 5.438,
+          "min": 1,
+          "max": 14
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.8961,
+          "p05": 0.6956,
+          "exact": 0
+        },
+        "full": {
+          "mean": 0.8548,
+          "p05": 0.6061,
+          "exact": 0
+        },
+        "wood": {
+          "mean": 0.9607,
+          "p05": 0.6667,
+          "exact": 25
+        },
+        "oriented": {
+          "mean": 0.8961,
+          "p05": 0.6956,
+          "exact": 0
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.9192,
+            "p05": 0.8978,
+            "exact": 0
+          },
+          "full": {
+            "mean": 0.897,
+            "p05": 0.7459,
+            "exact": 0
+          },
+          "wood": {
+            "mean": 0.9866,
+            "p05": 0.9333,
+            "exact": 24
+          },
+          "oriented": {
+            "mean": 0.9192,
+            "p05": 0.8978,
+            "exact": 0
+          }
+        }
+      }
+    },
+    "spruce:1:natural": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 8.625,
+          "min": 6,
+          "max": 11
+        },
+        "logs": {
+          "mean": 6.406,
+          "min": 4,
+          "max": 9
+        },
+        "leaves": {
+          "mean": 65.719,
+          "min": 29,
+          "max": 123
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 8.68,
+          "min": 5,
+          "max": 12
+        },
+        "logs": {
+          "mean": 6.57,
+          "min": 4,
+          "max": 9
+        },
+        "leaves": {
+          "mean": 67.266,
+          "min": 9,
+          "max": 171
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.9859,
+          "p05": 0.9143,
+          "exact": 25
+        },
+        "full": {
+          "mean": 0.9859,
+          "p05": 0.9143,
+          "exact": 25
+        },
+        "wood": {
+          "mean": 1.0,
+          "p05": 1.0,
+          "exact": 32
+        },
+        "oriented": {
+          "mean": 0.9859,
+          "p05": 0.9143,
+          "exact": 25
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.9862,
+            "p05": 0.8943,
+            "exact": 23
+          },
+          "full": {
+            "mean": 0.9862,
+            "p05": 0.8943,
+            "exact": 23
+          },
+          "wood": {
+            "mean": 1.0,
+            "p05": 1.0,
+            "exact": 32
+          },
+          "oriented": {
+            "mean": 0.9862,
+            "p05": 0.8943,
+            "exact": 23
+          }
+        }
+      }
+    },
+    "spruce:1:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 8.438,
+          "min": 5,
+          "max": 11
+        },
+        "logs": {
+          "mean": 6.562,
+          "min": 4,
+          "max": 9
+        },
+        "leaves": {
+          "mean": 58.875,
+          "min": 5,
+          "max": 123
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 8.68,
+          "min": 5,
+          "max": 12
+        },
+        "logs": {
+          "mean": 6.57,
+          "min": 4,
+          "max": 9
+        },
+        "leaves": {
+          "mean": 67.266,
+          "min": 9,
+          "max": 171
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.9831,
+          "p05": 0.9286,
+          "exact": 22
+        },
+        "full": {
+          "mean": 0.9831,
+          "p05": 0.9286,
+          "exact": 22
+        },
+        "wood": {
+          "mean": 1.0,
+          "p05": 1.0,
+          "exact": 32
+        },
+        "oriented": {
+          "mean": 0.9831,
+          "p05": 0.9286,
+          "exact": 22
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.9785,
+            "p05": 0.9286,
+            "exact": 22
+          },
+          "full": {
+            "mean": 0.9785,
+            "p05": 0.9286,
+            "exact": 22
+          },
+          "wood": {
+            "mean": 1.0,
+            "p05": 1.0,
+            "exact": 32
+          },
+          "oriented": {
+            "mean": 0.9785,
+            "p05": 0.9286,
+            "exact": 22
+          }
+        }
+      }
+    },
+    "spruce:2:natural": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 21.875,
+          "min": 14,
+          "max": 30
+        },
+        "logs": {
+          "mean": 80.5,
+          "min": 49,
+          "max": 113
+        },
+        "leaves": {
+          "mean": 311.75,
+          "min": 207,
+          "max": 371
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 22.414,
+          "min": 14,
+          "max": 30
+        },
+        "logs": {
+          "mean": 82.656,
+          "min": 49,
+          "max": 113
+        },
+        "leaves": {
+          "mean": 311.688,
+          "min": 207,
+          "max": 371
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.9823,
+          "p05": 0.872,
+          "exact": 26
+        },
+        "full": {
+          "mean": 0.9823,
+          "p05": 0.872,
+          "exact": 26
+        },
+        "wood": {
+          "mean": 1.0,
+          "p05": 1.0,
+          "exact": 32
+        },
+        "oriented": {
+          "mean": 0.9823,
+          "p05": 0.872,
+          "exact": 26
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.9719,
+            "p05": 0.8718,
+            "exact": 22
+          },
+          "full": {
+            "mean": 0.9719,
+            "p05": 0.8718,
+            "exact": 22
+          },
+          "wood": {
+            "mean": 1.0,
+            "p05": 1.0,
+            "exact": 32
+          },
+          "oriented": {
+            "mean": 0.9719,
+            "p05": 0.8718,
+            "exact": 22
+          }
+        }
+      }
+    },
+    "spruce:2:meal": {
+      "bds_samples": 32,
+      "generated": 128,
+      "attempted": 128,
+      "failed_generation": 0,
+      "bds_features": {
+        "height": {
+          "mean": 22.469,
+          "min": 16,
+          "max": 29
+        },
+        "logs": {
+          "mean": 82.875,
+          "min": 57,
+          "max": 109
+        },
+        "leaves": {
+          "mean": 321.75,
+          "min": 239,
+          "max": 371
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "plugin_features": {
+        "height": {
+          "mean": 22.414,
+          "min": 14,
+          "max": 30
+        },
+        "logs": {
+          "mean": 82.656,
+          "min": 49,
+          "max": 113
+        },
+        "leaves": {
+          "mean": 311.688,
+          "min": 207,
+          "max": 371
+        },
+        "horizontal_logs": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "scores": {
+        "geometry": {
+          "mean": 0.9865,
+          "p05": 0.9074,
+          "exact": 24
+        },
+        "full": {
+          "mean": 0.9865,
+          "p05": 0.9074,
+          "exact": 24
+        },
+        "wood": {
+          "mean": 1.0,
+          "p05": 1.0,
+          "exact": 32
+        },
+        "oriented": {
+          "mean": 0.9865,
+          "p05": 0.9074,
+          "exact": 24
+        }
+      },
+      "bds_reference": {
+        "candidates": 128,
+        "scores": {
+          "geometry": {
+            "mean": 0.9883,
+            "p05": 0.9386,
+            "exact": 25
+          },
+          "full": {
+            "mean": 0.9883,
+            "p05": 0.9386,
+            "exact": 25
+          },
+          "wood": {
+            "mean": 1.0,
+            "p05": 1.0,
+            "exact": 32
+          },
+          "oriented": {
+            "mean": 0.9883,
+            "p05": 0.9386,
+            "exact": 25
+          }
+        }
+      }
+    }
+  }
+}

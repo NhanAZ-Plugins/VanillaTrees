@@ -1,0 +1,32 @@
+{
+    "scope": "Direct fixed-seed comparison with the eight neighboring predicted features included. Overlapping placement order and other feature types are not simulated. Bounds are clipped to the captured volume.",
+    "offset": 4,
+    "results": {
+        "poplar": {
+            "development": {
+                "n": 32,
+                "missing_trees": 0,
+                "geometry": 0.96694,
+                "exact_geometry": 9,
+                "full": 0.96694,
+                "exact_full": 9,
+                "wood": 0.99816,
+                "exact_wood": 31,
+                "canopy": 0.97229,
+                "exact_canopy": 19
+            },
+            "holdout": {
+                "n": 32,
+                "missing_trees": 0,
+                "geometry": 0.9743,
+                "exact_geometry": 8,
+                "full": 0.9743,
+                "exact_full": 8,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 0.98079,
+                "exact_canopy": 24
+            }
+        }
+    }
+}

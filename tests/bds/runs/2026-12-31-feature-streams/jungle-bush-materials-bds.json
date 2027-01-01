@@ -1,0 +1,716 @@
+{
+  "source": "BDS bone-meal growth and obstruction probe",
+  "rows": [
+    [
+      "TREE",
+      {
+        "index": 0,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 31,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 1,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 2,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 3,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 32,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 4,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 5,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 6,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 28,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 7,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 8,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 9,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 31,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 10,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 31,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 11,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 12,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 13,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 14,
+        "placed": true,
+        "counts": {
+          "minecraft:jungle_log": 1,
+          "minecraft:oak_leaves": 32
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 15,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 16,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 31,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 17,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 18,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 19,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 28,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 20,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 28,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 21,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 31,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 22,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 31,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 23,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 28,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 24,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 25,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 26,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 27,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 32,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 28,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 29,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 30,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 31,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 31,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 32,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 33,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 34,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 35,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 28,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 36,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 37,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 33,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 38,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 31,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 39,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 31,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 40,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 31,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 41,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 42,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 31,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 43,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 44,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 26,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 45,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 32,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 46,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 47,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 28,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 48,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 27,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 49,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 28,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 50,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 51,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 52,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 53,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 31,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 54,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 55,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 28,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 56,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 32,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 57,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 58,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 29,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 59,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 28,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 60,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 61,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 28,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 62,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 31,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "TREE",
+      {
+        "index": 63,
+        "placed": true,
+        "counts": {
+          "minecraft:oak_leaves": 30,
+          "minecraft:jungle_log": 1
+        }
+      }
+    ],
+    [
+      "DONE",
+      {
+        "count": 64
+      }
+    ]
+  ],
+  "script_sha256": "692f47ef471ed22ea160fb51c40adaf58604c1777ede851170db3ce471c9841f"
+}

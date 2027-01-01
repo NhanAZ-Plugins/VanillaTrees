@@ -1,0 +1,122 @@
+{
+    "dark_oak:none": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "dark_oak:center2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "dark_oak:inside2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "dark_oak:east1": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "dark_oak:east2": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "dark_oak:west2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "dark_oak:south2": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "dark_oak:north2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "dark_oak:diagonal2": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "dark_oak:east4": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "dark_oak:east6": {
+        "total": 1024,
+        "grown": 900
+    },
+    "dark_oak:east8": {
+        "total": 1024,
+        "grown": 525
+    },
+    "dark_oak:two4": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "dark_oak:center6": {
+        "total": 1024,
+        "grown": 0
+    },
+    "dark_oak:center9": {
+        "total": 1024,
+        "grown": 917
+    },
+    "pale_oak:none": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "pale_oak:center2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "pale_oak:inside2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "pale_oak:east1": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "pale_oak:east2": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "pale_oak:west2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "pale_oak:south2": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "pale_oak:north2": {
+        "total": 1024,
+        "grown": 0
+    },
+    "pale_oak:diagonal2": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "pale_oak:east4": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "pale_oak:east6": {
+        "total": 1024,
+        "grown": 902
+    },
+    "pale_oak:east8": {
+        "total": 1024,
+        "grown": 499
+    },
+    "pale_oak:two4": {
+        "total": 1024,
+        "grown": 1013
+    },
+    "pale_oak:center6": {
+        "total": 1024,
+        "grown": 0
+    },
+    "pale_oak:center9": {
+        "total": 1024,
+        "grown": 888
+    }
+}

@@ -1,0 +1,37 @@
+{
+  "method": "Finite-sample upper bound for one shared pool of candidates, using the existing geometry Jaccard and eight symmetries. Modes are pooled with equal weight per tree. This is not a population bound or a replacement score.",
+  "candidates": 128,
+  "results": {
+    "mangrove:1": {
+      "targets": 256,
+      "minimum_pairwise_distance": 0.614359,
+      "bounds": [
+        {
+          "epsilon": 0.02,
+          "packed_targets": 256,
+          "mean_similarity_upper_bound": 0.99
+        },
+        {
+          "epsilon": 0.05,
+          "packed_targets": 256,
+          "mean_similarity_upper_bound": 0.975
+        },
+        {
+          "epsilon": 0.1,
+          "packed_targets": 256,
+          "mean_similarity_upper_bound": 0.95
+        },
+        {
+          "epsilon": 0.15,
+          "packed_targets": 256,
+          "mean_similarity_upper_bound": 0.925
+        },
+        {
+          "epsilon": 0.2,
+          "packed_targets": 256,
+          "mean_similarity_upper_bound": 0.9
+        }
+      ]
+    }
+  }
+}

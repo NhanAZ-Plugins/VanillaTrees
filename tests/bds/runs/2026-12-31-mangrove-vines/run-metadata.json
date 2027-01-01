@@ -1,0 +1,26 @@
+{
+  "stage": "validation",
+  "bds_version": "1.26.71.1",
+  "notes": [
+    "Fresh BDS collection after root and vine rules were frozen. 128 natural and 128 bone-meal trees. One failed attempt was retried before collecting 128 valid trees per mode.",
+    "128 actual Axolotl-PM transactions are shared across both modes. The rebuilt final PHAR exported identical shapes and passed the runtime matrix.",
+    "The baseline is the previous generator on the same BDS collection. Its geometry score is slightly higher. The new vine frequency is closer to BDS in the recorded distributions.",
+    "The packing bound applies only to this fixed collection and a shared pool of 128 candidates, not to population or seed-paired similarity."
+  ],
+  "sha256": {
+    "baseline-distributions.json": "d3b22a4606537254bd4e9cade4df380ddd7b7087ad40552cd1d18ff4534eac4d",
+    "baseline-report.json": "8596c0039486fcdcb95eb812515ef48326f25d33a7cab18becc7b9466672be11",
+    "bds-self-similarity.json": "8b35462b24758ec0122d4b167a71e6d3026c73ee1934f917fa45f1387bc4d035",
+    "bds.jsonl.gz": "a5cd0f4194329aea32cfe094381cac31f5db4cb80a3c9aa3aea3acc5883bab83",
+    "distributions.json": "a22306121ed6c48990a607cbab687595bdfac52b61b5104987ec321dd2f7909d",
+    "packing-bound.json": "96aa880a2683ed0ec81e5867035e8a1d1933a87cd4a38a5bf751a45782b18d73",
+    "plugin-shapes.jsonl.gz": "b08e9c39adc34b17d74b54dd31ea459175ead7e11b4175b2632ca0631dbab289",
+    "report.json": "b267672aafc4c272aeab7e370d20f15cba9d181b6c00f31bec1ae5753cd62302",
+    "runtime-matrix.json": "a43aafa1a558038abb3875e51b8c263e659e15d9d39224a890b95f0390bedc2b"
+  },
+  "implementation_sha256": {
+    "src/VanillaTrees/CoherentShapeGenerator.php": "8be44eebabd5293a31d6fe735fc5d52498ca689c5840cdccbd15aa7f9720cc0e",
+    "src/VanillaTrees/MangroveRootGenerator.php": "28a8a19219c10b828025e84f428371d1befac90b75e68a1a184517e20d72b4fb",
+    "build/VanillaTrees.phar": "949915ea63c2ba9958e80229409ef15181d5c9c0ab629bb26dbe3a4a2f026dcf"
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "method": "For each historical BDS target, use the same 128 world readbacks and eight symmetries as the original geometry evaluator. Count missing and extra tokens by kind at the nearest match. Ties use the first candidate. Historical vine projection is preserved. This is an error diagnostic.",
+  "results": {
+    "acacia:1:meal": {
+      "mean": 0.8547,
+      "missing_per_tree": {
+        "f": 8.07,
+        "l": 1.352
+      },
+      "extra_per_tree": {
+        "f": 4.164,
+        "l": 0.969
+      }
+    },
+    "acacia:1:natural": {
+      "mean": 0.8434,
+      "missing_per_tree": {
+        "f": 9.359,
+        "l": 1.312
+      },
+      "extra_per_tree": {
+        "f": 4.016,
+        "l": 0.742
+      }
+    },
+    "azalea:1:meal": {
+      "mean": 0.6556,
+      "missing_per_tree": {
+        "f": 12.75
+      },
+      "extra_per_tree": {
+        "f": 13.656
+      }
+    },
+    "birch:1:meal": {
+      "mean": 0.9766,
+      "missing_per_tree": {
+        "f": 0.477
+      },
+      "extra_per_tree": {
+        "f": 0.977
+      }
+    },
+    "birch:1:natural": {
+      "mean": 0.9777,
+      "missing_per_tree": {
+        "f": 0.422
+      },
+      "extra_per_tree": {
+        "f": 0.961
+      }
+    },
+    "cherry:1:meal": {
+      "mean": 0.7794,
+      "missing_per_tree": {
+        "f": 29.445,
+        "l": 5.461
+      },
+      "extra_per_tree": {
+        "f": 27.141,
+        "l": 5.484
+      }
+    },
+    "cherry:1:natural": {
+      "mean": 0.7785,
+      "missing_per_tree": {
+        "f": 28.086,
+        "l": 5.719
+      },
+      "extra_per_tree": {
+        "f": 28.312,
+        "l": 5.805
+      }
+    },
+    "dark_oak:2:meal": {
+      "mean": 0.8983,
+      "missing_per_tree": {
+        "f": 4.281,
+        "l": 4.859,
+        "v": 1.047
+      },
+      "extra_per_tree": {
+        "f": 3.344,
+        "l": 3.648,
+        "v": 0.883
+      }
+    },
+    "dark_oak:2:natural": {
+      "mean": 0.8917,
+      "missing_per_tree": {
+        "f": 4.375,
+        "l": 4.562,
+        "v": 1.328
+      },
+      "extra_per_tree": {
+        "f": 3.789,
+        "l": 4.133,
+        "v": 1.352
+      }
+    },
+    "flowering_azalea:1:meal": {
+      "mean": 0.6535,
+      "missing_per_tree": {
+        "f": 13.43
+      },
+      "extra_per_tree": {
+        "f": 13.898
+      }
+    },
+    "jungle:1:meal": {
+      "mean": 0.9683,
+      "missing_per_tree": {
+        "f": 0.75
+      },
+      "extra_per_tree": {
+        "f": 1.297
+      }
+    },
+    "jungle:1:natural": {
+      "mean": 0.9676,
+      "missing_per_tree": {
+        "f": 0.914
+      },
+      "extra_per_tree": {
+        "f": 1.211
+      }
+    },
+    "jungle:2:meal": {
+      "mean": 0.703,
+      "missing_per_tree": {
+        "f": 48.156,
+        "l": 6.539,
+        "v": 25.211
+      },
+      "extra_per_tree": {
+        "f": 31.328,
+        "l": 5.336,
+        "v": 27.656
+      }
+    },
+    "jungle:2:natural": {
+      "mean": 0.6926,
+      "missing_per_tree": {
+        "f": 49.375,
+        "l": 7.0,
+        "v": 27.703
+      },
+      "extra_per_tree": {
+        "f": 33.93,
+        "l": 5.844,
+        "v": 28.766
+      }
+    },
+    "mangrove:1:meal": {
+      "mean": 0.2783,
+      "missing_per_tree": {
+        "f": 97.359,
+        "g": 4.109,
+        "l": 6.219,
+        "r": 20.617,
+        "s": 4.766,
+        "v": 167.094
+      },
+      "extra_per_tree": {
+        "f": 117.07,
+        "g": 4.5,
+        "l": 6.766,
+        "r": 20.656,
+        "s": 4.922,
+        "v": 170.422
+      }
+    },
+    "mangrove:1:natural": {
+      "mean": 0.2784,
+      "missing_per_tree": {
+        "f": 109.195,
+        "g": 4.602,
+        "l": 6.859,
+        "r": 20.945,
+        "s": 4.93,
+        "v": 180.125
+      },
+      "extra_per_tree": {
+        "f": 119.883,
+        "g": 4.383,
+        "l": 6.852,
+        "r": 21.102,
+        "s": 5.148,
+        "v": 178.57
+      }
+    },
+    "oak:1:meal": {
+      "mean": 0.9535,
+      "missing_per_tree": {
+        "f": 7.617,
+        "l": 0.531
+      },
+      "extra_per_tree": {
+        "f": 3.977,
+        "l": 0.398
+      }
+    },
+    "oak:1:natural": {
+      "mean": 0.9358,
+      "missing_per_tree": {
+        "f": 9.859,
+        "l": 0.867
+      },
+      "extra_per_tree": {
+        "f": 7.633,
+        "l": 0.609
+      }
+    },
+    "pale_oak:2:meal": {
+      "mean": 0.9138,
+      "missing_per_tree": {
+        "f": 3.336,
+        "l": 4.07
+      },
+      "extra_per_tree": {
+        "f": 3.586,
+        "l": 3.461
+      }
+    },
+    "pale_oak:2:natural": {
+      "mean": 0.919,
+      "missing_per_tree": {
+        "f": 3.125,
+        "l": 4.367
+      },
+      "extra_per_tree": {
+        "f": 3.008,
+        "l": 3.172
+      }
+    },
+    "poplar:1:meal": {
+      "mean": 0.9066,
+      "missing_per_tree": {
+        "f": 11.844,
+        "l": 0.43
+      },
+      "extra_per_tree": {
+        "f": 12.648,
+        "l": 0.727
+      }
+    },
+    "poplar:1:natural": {
+      "mean": 0.9085,
+      "missing_per_tree": {
+        "f": 11.312,
+        "l": 0.445
+      },
+      "extra_per_tree": {
+        "f": 11.508,
+        "l": 0.703
+      }
+    },
+    "spruce:1:meal": {
+      "mean": 0.9937,
+      "missing_per_tree": {
+        "f": 0.156,
+        "l": 0.086
+      },
+      "extra_per_tree": {
+        "f": 0.141,
+        "l": 0.062
+      }
+    },
+    "spruce:1:natural": {
+      "mean": 0.9904,
+      "missing_per_tree": {
+        "f": 0.734,
+        "l": 0.078
+      },
+      "extra_per_tree": {
+        "f": 0.141,
+        "l": 0.062
+      }
+    },
+    "spruce:2:meal": {
+      "mean": 0.9836,
+      "missing_per_tree": {
+        "f": 2.141,
+        "l": 0.25
+      },
+      "extra_per_tree": {
+        "f": 4.391,
+        "l": 0.25
+      }
+    },
+    "spruce:2:natural": {
+      "mean": 0.9778,
+      "missing_per_tree": {
+        "f": 3.289,
+        "l": 0.344
+      },
+      "extra_per_tree": {
+        "f": 5.664,
+        "l": 0.344
+      }
+    }
+  }
+}

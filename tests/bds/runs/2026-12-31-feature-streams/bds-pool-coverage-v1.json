@@ -1,0 +1,267 @@
+{
+  "scope": "Independent nearest Jaccard on wood, roots and merged leaves, eight symmetries. Both reference pools have the same number of trees. BDS pool scores are empirical comparators, not a theoretical ceiling. Decorations are excluded.",
+  "pool_size": 128,
+  "repeats": 3,
+  "results": {
+    "acacia:1:meal": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.87186,
+      "bds_pool_means": [
+        0.83674,
+        0.84288,
+        0.85373
+      ]
+    },
+    "acacia:1:natural": {
+      "targets": 32,
+      "reference_available": 1687,
+      "plugin_mean": 0.86337,
+      "bds_pool_means": [
+        0.88165,
+        0.90167,
+        0.88599
+      ]
+    },
+    "azalea:1:meal": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.66094,
+      "bds_pool_means": [
+        0.66011,
+        0.65805,
+        0.66081
+      ]
+    },
+    "birch:1:meal": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.97983,
+      "bds_pool_means": [
+        0.97494,
+        0.97984,
+        0.97925
+      ]
+    },
+    "birch:1:natural": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.976,
+      "bds_pool_means": [
+        0.97888,
+        0.9789,
+        0.97542
+      ]
+    },
+    "cherry:1:meal": {
+      "targets": 32,
+      "reference_available": 1687,
+      "plugin_mean": 0.76634,
+      "bds_pool_means": [
+        0.77455,
+        0.77651,
+        0.77897
+      ]
+    },
+    "cherry:1:natural": {
+      "targets": 32,
+      "reference_available": 1687,
+      "plugin_mean": 0.77458,
+      "bds_pool_means": [
+        0.77397,
+        0.77232,
+        0.78448
+      ]
+    },
+    "dark_oak:2:meal": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.9061,
+      "bds_pool_means": [
+        0.91018,
+        0.90642,
+        0.9039
+      ]
+    },
+    "dark_oak:2:natural": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.90483,
+      "bds_pool_means": [
+        0.90059,
+        0.91095,
+        0.90213
+      ]
+    },
+    "flowering_azalea:1:meal": {
+      "targets": 32,
+      "reference_available": 1687,
+      "plugin_mean": 0.65557,
+      "bds_pool_means": [
+        0.65651,
+        0.66035,
+        0.66246
+      ]
+    },
+    "jungle:1:meal": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.97087,
+      "bds_pool_means": [
+        0.97126,
+        0.9732,
+        0.9723
+      ]
+    },
+    "jungle:1:natural": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.97213,
+      "bds_pool_means": [
+        0.97234,
+        0.97001,
+        0.97259
+      ]
+    },
+    "jungle:2:meal": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.73467,
+      "bds_pool_means": [
+        0.74202,
+        0.74982,
+        0.76283
+      ]
+    },
+    "jungle:2:natural": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.78845,
+      "bds_pool_means": [
+        0.77052,
+        0.77642,
+        0.77977
+      ]
+    },
+    "mangrove:1:meal": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.48327,
+      "bds_pool_means": [
+        0.4742,
+        0.48152,
+        0.4893
+      ]
+    },
+    "mangrove:1:natural": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.49625,
+      "bds_pool_means": [
+        0.47852,
+        0.47673,
+        0.48313
+      ]
+    },
+    "oak:1:meal": {
+      "targets": 32,
+      "reference_available": 1687,
+      "plugin_mean": 0.92927,
+      "bds_pool_means": [
+        0.9336,
+        0.93732,
+        0.94309
+      ]
+    },
+    "oak:1:natural": {
+      "targets": 32,
+      "reference_available": 1687,
+      "plugin_mean": 0.91728,
+      "bds_pool_means": [
+        0.91892,
+        0.92641,
+        0.92097
+      ]
+    },
+    "pale_oak:2:meal": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.92995,
+      "bds_pool_means": [
+        0.92903,
+        0.9227,
+        0.91436
+      ]
+    },
+    "pale_oak:2:natural": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.91619,
+      "bds_pool_means": [
+        0.9269,
+        0.92411,
+        0.92236
+      ]
+    },
+    "poplar:1:meal": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.91525,
+      "bds_pool_means": [
+        0.90591,
+        0.90731,
+        0.91313
+      ]
+    },
+    "poplar:1:natural": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.91189,
+      "bds_pool_means": [
+        0.91816,
+        0.90742,
+        0.91635
+      ]
+    },
+    "spruce:1:meal": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.97249,
+      "bds_pool_means": [
+        0.98942,
+        0.99131,
+        0.99563
+      ]
+    },
+    "spruce:1:natural": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.98763,
+      "bds_pool_means": [
+        0.99499,
+        0.97019,
+        0.98586
+      ]
+    },
+    "spruce:2:meal": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.99033,
+      "bds_pool_means": [
+        0.98412,
+        0.96705,
+        0.98965
+      ]
+    },
+    "spruce:2:natural": {
+      "targets": 32,
+      "reference_available": 821,
+      "plugin_mean": 0.98222,
+      "bds_pool_means": [
+        0.97907,
+        0.96662,
+        0.96608
+      ]
+    }
+  }
+}

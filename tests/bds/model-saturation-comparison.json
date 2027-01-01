@@ -1,0 +1,353 @@
+{
+  "definition": "Unweighted mean across variants of absolute relative error in the metric mean; 128 generated trees per variant.",
+  "models": {
+    "current": {
+      "meanAbsoluteRelativeErrorPercent": {
+        "height": 2.662,
+        "wood": 3.457,
+        "leaves": 3.908,
+        "canopy_x": 7.393,
+        "canopy_z": 7.731,
+        "canopy_depth": 4.088
+      },
+      "byVariant": {
+        "acacia:1": {
+          "height": 1.291,
+          "wood": 1.308,
+          "leaves": 1.761,
+          "canopy_x": 0.13,
+          "canopy_z": 1.312,
+          "canopy_depth": 9.726
+        },
+        "azalea:1": {
+          "height": 4.605,
+          "wood": 3.777,
+          "leaves": 6.31,
+          "canopy_x": 15.532,
+          "canopy_z": 13.379,
+          "canopy_depth": 5.899
+        },
+        "birch:1": {
+          "height": 5.229,
+          "wood": 5.229,
+          "leaves": 0.217,
+          "canopy_x": 0.0,
+          "canopy_z": 0.0,
+          "canopy_depth": 0.0
+        },
+        "cherry:1": {
+          "height": 2.18,
+          "wood": 4.399,
+          "leaves": 6.599,
+          "canopy_x": 22.097,
+          "canopy_z": 29.014,
+          "canopy_depth": 2.722
+        },
+        "dark_oak:2": {
+          "height": 0.812,
+          "wood": 2.265,
+          "leaves": 4.083,
+          "canopy_x": 5.625,
+          "canopy_z": 6.625,
+          "canopy_depth": 2.817
+        },
+        "jungle:1": {
+          "height": 3.048,
+          "wood": 3.048,
+          "leaves": 0.238,
+          "canopy_x": 0.0,
+          "canopy_z": 0.0,
+          "canopy_depth": 0.0
+        },
+        "jungle:2": {
+          "height": 2.4,
+          "wood": 2.397,
+          "leaves": 2.599,
+          "canopy_x": 0.32,
+          "canopy_z": 0.555,
+          "canopy_depth": 5.072
+        },
+        "mangrove:1": {
+          "height": 12.357,
+          "wood": 5.523,
+          "leaves": 13.74,
+          "canopy_x": 36.074,
+          "canopy_z": 34.099,
+          "canopy_depth": 14.894
+        },
+        "oak:1": {
+          "height": 0.377,
+          "wood": 4.746,
+          "leaves": 1.632,
+          "canopy_x": 3.002,
+          "canopy_z": 2.809,
+          "canopy_depth": 3.189
+        },
+        "pale_oak:2": {
+          "height": 1.752,
+          "wood": 3.524,
+          "leaves": 3.19,
+          "canopy_x": 7.0,
+          "canopy_z": 6.0,
+          "canopy_depth": 1.416
+        },
+        "poplar:1": {
+          "height": 0.119,
+          "wood": 8.252,
+          "leaves": 1.1,
+          "canopy_x": 2.493,
+          "canopy_z": 2.865,
+          "canopy_depth": 0.765
+        },
+        "spruce:1": {
+          "height": 0.158,
+          "wood": 0.158,
+          "leaves": 0.939,
+          "canopy_x": 0.574,
+          "canopy_z": 0.574,
+          "canopy_depth": 5.882
+        },
+        "spruce:2": {
+          "height": 0.284,
+          "wood": 0.319,
+          "leaves": 8.398,
+          "canopy_x": 3.269,
+          "canopy_z": 3.269,
+          "canopy_depth": 0.768
+        }
+      }
+    },
+    "full": {
+      "meanAbsoluteRelativeErrorPercent": {
+        "height": 1.983,
+        "wood": 4.04,
+        "leaves": 4.159,
+        "canopy_x": 7.909,
+        "canopy_z": 8.354,
+        "canopy_depth": 2.131
+      },
+      "byVariant": {
+        "acacia:1": {
+          "height": 1.148,
+          "wood": 1.07,
+          "leaves": 0.312,
+          "canopy_x": 2.477,
+          "canopy_z": 0.262,
+          "canopy_depth": 0.608
+        },
+        "azalea:1": {
+          "height": 1.535,
+          "wood": 1.259,
+          "leaves": 1.56,
+          "canopy_x": 15.358,
+          "canopy_z": 17.667,
+          "canopy_depth": 1.966
+        },
+        "birch:1": {
+          "height": 0.163,
+          "wood": 0.163,
+          "leaves": 0.344,
+          "canopy_x": 0.0,
+          "canopy_z": 0.0,
+          "canopy_depth": 0.0
+        },
+        "cherry:1": {
+          "height": 2.861,
+          "wood": 17.038,
+          "leaves": 8.371,
+          "canopy_x": 29.702,
+          "canopy_z": 41.86,
+          "canopy_depth": 0.573
+        },
+        "dark_oak:2": {
+          "height": 3.383,
+          "wood": 1.638,
+          "leaves": 4.254,
+          "canopy_x": 5.5,
+          "canopy_z": 6.0,
+          "canopy_depth": 1.408
+        },
+        "jungle:1": {
+          "height": 2.322,
+          "wood": 2.322,
+          "leaves": 1.448,
+          "canopy_x": 0.0,
+          "canopy_z": 0.0,
+          "canopy_depth": 0.0
+        },
+        "jungle:2": {
+          "height": 6.8,
+          "wood": 7.143,
+          "leaves": 0.137,
+          "canopy_x": 1.361,
+          "canopy_z": 0.159,
+          "canopy_depth": 7.56
+        },
+        "mangrove:1": {
+          "height": 0.878,
+          "wood": 4.929,
+          "leaves": 4.123,
+          "canopy_x": 35.215,
+          "canopy_z": 28.174,
+          "canopy_depth": 1.838
+        },
+        "oak:1": {
+          "height": 2.83,
+          "wood": 4.092,
+          "leaves": 13.411,
+          "canopy_x": 1.876,
+          "canopy_z": 2.434,
+          "canopy_depth": 3.417
+        },
+        "pale_oak:2": {
+          "height": 0.0,
+          "wood": 2.932,
+          "leaves": 3.292,
+          "canopy_x": 6.0,
+          "canopy_z": 7.0,
+          "canopy_depth": 2.266
+        },
+        "poplar:1": {
+          "height": 1.429,
+          "wood": 7.49,
+          "leaves": 7.297,
+          "canopy_x": 0.369,
+          "canopy_z": 0.092,
+          "canopy_depth": 0.306
+        },
+        "spruce:1": {
+          "height": 1.577,
+          "wood": 1.577,
+          "leaves": 3.0,
+          "canopy_x": 0.765,
+          "canopy_z": 0.765,
+          "canopy_depth": 5.581
+        },
+        "spruce:2": {
+          "height": 0.851,
+          "wood": 0.87,
+          "leaves": 6.516,
+          "canopy_x": 4.188,
+          "canopy_z": 4.188,
+          "canopy_depth": 2.177
+        }
+      }
+    },
+    "wood": {
+      "meanAbsoluteRelativeErrorPercent": {
+        "height": 1.946,
+        "wood": 3.633,
+        "leaves": 4.317,
+        "canopy_x": 8.027,
+        "canopy_z": 8.307,
+        "canopy_depth": 2.12
+      },
+      "byVariant": {
+        "acacia:1": {
+          "height": 1.148,
+          "wood": 0.832,
+          "leaves": 0.339,
+          "canopy_x": 2.608,
+          "canopy_z": 0.656,
+          "canopy_depth": 0.608
+        },
+        "azalea:1": {
+          "height": 1.535,
+          "wood": 1.259,
+          "leaves": 1.63,
+          "canopy_x": 16.23,
+          "canopy_z": 17.324,
+          "canopy_depth": 1.966
+        },
+        "birch:1": {
+          "height": 0.163,
+          "wood": 0.163,
+          "leaves": 0.344,
+          "canopy_x": 0.0,
+          "canopy_z": 0.0,
+          "canopy_depth": 0.0
+        },
+        "cherry:1": {
+          "height": 2.589,
+          "wood": 13.755,
+          "leaves": 8.643,
+          "canopy_x": 29.085,
+          "canopy_z": 43.189,
+          "canopy_depth": 0.43
+        },
+        "dark_oak:2": {
+          "height": 3.383,
+          "wood": 1.735,
+          "leaves": 4.596,
+          "canopy_x": 6.5,
+          "canopy_z": 5.625,
+          "canopy_depth": 1.408
+        },
+        "jungle:1": {
+          "height": 2.322,
+          "wood": 2.322,
+          "leaves": 1.448,
+          "canopy_x": 0.0,
+          "canopy_z": 0.0,
+          "canopy_depth": 0.0
+        },
+        "jungle:2": {
+          "height": 6.8,
+          "wood": 7.095,
+          "leaves": 0.875,
+          "canopy_x": 1.922,
+          "canopy_z": 0.476,
+          "canopy_depth": 7.56
+        },
+        "mangrove:1": {
+          "height": 0.675,
+          "wood": 3.682,
+          "leaves": 4.177,
+          "canopy_x": 35.215,
+          "canopy_z": 25.998,
+          "canopy_depth": 1.838
+        },
+        "oak:1": {
+          "height": 2.83,
+          "wood": 3.601,
+          "leaves": 13.452,
+          "canopy_x": 2.439,
+          "canopy_z": 2.622,
+          "canopy_depth": 3.417
+        },
+        "pale_oak:2": {
+          "height": 0.0,
+          "wood": 3.13,
+          "leaves": 3.769,
+          "canopy_x": 5.125,
+          "canopy_z": 6.875,
+          "canopy_depth": 2.266
+        },
+        "poplar:1": {
+          "height": 1.429,
+          "wood": 7.212,
+          "leaves": 7.329,
+          "canopy_x": 0.277,
+          "canopy_z": 0.277,
+          "canopy_depth": 0.306
+        },
+        "spruce:1": {
+          "height": 1.577,
+          "wood": 1.577,
+          "leaves": 3.0,
+          "canopy_x": 0.765,
+          "canopy_z": 0.765,
+          "canopy_depth": 5.581
+        },
+        "spruce:2": {
+          "height": 0.851,
+          "wood": 0.87,
+          "leaves": 6.516,
+          "canopy_x": 4.188,
+          "canopy_z": 4.188,
+          "canopy_depth": 2.177
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "method": "Conditional on BDS wood and root blocks, reconstruct the trunk and branch crown positions. Compute exact per-voxel occupancy probabilities for 70 independent triangular scatter attempts per position. This is a canopy diagnostic, not the full-tree acceptance score.",
+  "groups": {
+    "meal:regular": {
+      "samples": 124,
+      "observed_leaves": 125.4032,
+      "expected_leaves": 125.7739,
+      "leaves_outside_predicted_support": 0,
+      "mean_voxel_brier": 0.145645
+    },
+    "meal:tall": {
+      "samples": 697,
+      "observed_leaves": 337.3085,
+      "expected_leaves": 336.4304,
+      "leaves_outside_predicted_support": 0,
+      "mean_voxel_brier": 0.129701
+    },
+    "natural:regular": {
+      "samples": 118,
+      "observed_leaves": 136.9576,
+      "expected_leaves": 135.9735,
+      "leaves_outside_predicted_support": 0,
+      "mean_voxel_brier": 0.14242
+    },
+    "natural:tall": {
+      "samples": 703,
+      "observed_leaves": 339.3414,
+      "expected_leaves": 338.7106,
+      "leaves_outside_predicted_support": 0,
+      "mean_voxel_brier": 0.128154
+    }
+  }
+}

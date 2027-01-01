@@ -1,0 +1,15 @@
+{
+  "variant": "mangrove:1",
+  "capture": "tests/bds/runs/2026-12-31-mangrove-vines/bds.jsonl.gz",
+  "targets_by_mode": {
+    "meal": 128,
+    "natural": 128
+  },
+  "shared_candidates": 128,
+  "historical_vine_projection": false,
+  "pooled_similarity_upper_bound": 0.805894816,
+  "lambda_scaled": 397311148,
+  "scale": 1000000000,
+  "rules_out_99_percent_in_all_modes": true,
+  "method": "Finite-target Jaccard distance bound from diagnose-capacity.py. Modes have equal weight per target. The bound applies to any shared candidate pool on these targets and is not a population bound."
+}

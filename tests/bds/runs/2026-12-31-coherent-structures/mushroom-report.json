@@ -1,0 +1,23 @@
+{
+  "bdsVersion": "1.26.71.1",
+  "allObservedFormsMatch": true,
+  "heightCounts": {
+    "brown_mushroom": {
+      "5": 312,
+      "6": 293,
+      "7": 314,
+      "9": 39,
+      "11": 37,
+      "13": 29
+    },
+    "red_mushroom": {
+      "5": 331,
+      "6": 307,
+      "7": 301,
+      "9": 37,
+      "11": 31,
+      "13": 18
+    }
+  },
+  "note": "Exact block and state comparison for observed forms. Height selection uses the wiki's 1-in-12 tall chance."
+}

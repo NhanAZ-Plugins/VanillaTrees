@@ -1,0 +1,17 @@
+{
+    "method": "Conditional crown reconstruction from BDS wood using the actual PHP rule. This diagnostic excludes wood-generation errors and does not measure independent tree parity.",
+    "modes": {
+        "meal": {
+            "trees": 128,
+            "exact_crowns": 128,
+            "false_leaves": 0,
+            "missing_leaves": 0
+        },
+        "natural": {
+            "trees": 128,
+            "exact_crowns": 128,
+            "false_leaves": 0,
+            "missing_leaves": 0
+        }
+    }
+}

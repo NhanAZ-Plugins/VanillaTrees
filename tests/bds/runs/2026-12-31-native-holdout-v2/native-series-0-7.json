@@ -1,0 +1,29 @@
+{
+  "offsets": {
+    "standard": 4,
+    "mangrove": 1083
+  },
+  "scope": "Controlled native features, including predicted neighboring trees.",
+  "pairs": [
+    {
+      "pair": [
+        "oak",
+        "fancy_oak"
+      ],
+      "seed": "617230491852017331",
+      "status": "measured",
+      "capture": "native-pair-oak-fancy_oak.json.gz",
+      "report": "native-pair-oak-fancy_oak-neighbors.json"
+    },
+    {
+      "pair": [
+        "birch",
+        "spruce"
+      ],
+      "seed": "617230491852122060",
+      "status": "measured",
+      "capture": "native-pair-birch-spruce.json.gz",
+      "report": "native-pair-birch-spruce-neighbors.json"
+    }
+  ]
+}

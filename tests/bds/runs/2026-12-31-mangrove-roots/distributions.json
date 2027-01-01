@@ -1,0 +1,640 @@
+{
+  "meal": {
+    "bds_samples": 128,
+    "plugin_samples": 128,
+    "by_trunk_lift": {
+      "1": {
+        "bds_trees": 7,
+        "plugin_trees": 3,
+        "histograms": {
+          "f": {
+            "bds_mean": 123.42857142857143,
+            "plugin_mean": 181.0,
+            "total_variation": 0.8571428571428571
+          },
+          "g": {
+            "bds_mean": 2.4285714285714284,
+            "plugin_mean": 1.6666666666666667,
+            "total_variation": 0.5714285714285714
+          },
+          "l": {
+            "bds_mean": 7.714285714285714,
+            "plugin_mean": 8.666666666666666,
+            "total_variation": 0.7142857142857142
+          },
+          "m": {
+            "bds_mean": 0.0,
+            "plugin_mean": 0.0,
+            "total_variation": 0.0
+          },
+          "r": {
+            "bds_mean": 13.0,
+            "plugin_mean": 8.666666666666666,
+            "total_variation": 0.7142857142857142
+          },
+          "ray_extent": {
+            "bds_mean": 2.0,
+            "plugin_mean": 1.4166666666666667,
+            "total_variation": 0.20238095238095233
+          },
+          "ray_size": {
+            "bds_mean": 3.0,
+            "plugin_mean": 1.9166666666666667,
+            "total_variation": 0.4166666666666667
+          },
+          "s": {
+            "bds_mean": 3.7142857142857144,
+            "plugin_mean": 5.333333333333333,
+            "total_variation": 0.5714285714285714
+          },
+          "v": {
+            "bds_mean": 106.28571428571429,
+            "plugin_mean": 0.0,
+            "total_variation": 1.0
+          }
+        },
+        "root_occupancy_l1_per_ray": 1.0833333333333335
+      },
+      "2": {
+        "bds_trees": 7,
+        "plugin_trees": 5,
+        "histograms": {
+          "f": {
+            "bds_mean": 102.14285714285714,
+            "plugin_mean": 124.6,
+            "total_variation": 1.0
+          },
+          "g": {
+            "bds_mean": 3.0,
+            "plugin_mean": 4.4,
+            "total_variation": 0.7999999999999999
+          },
+          "l": {
+            "bds_mean": 5.714285714285714,
+            "plugin_mean": 6.0,
+            "total_variation": 0.7142857142857143
+          },
+          "m": {
+            "bds_mean": 0.0,
+            "plugin_mean": 0.0,
+            "total_variation": 0.0
+          },
+          "r": {
+            "bds_mean": 18.142857142857142,
+            "plugin_mean": 20.2,
+            "total_variation": 0.8571428571428572
+          },
+          "ray_extent": {
+            "bds_mean": 2.2857142857142856,
+            "plugin_mean": 3.05,
+            "total_variation": 0.2357142857142857
+          },
+          "ray_size": {
+            "bds_mean": 4.285714285714286,
+            "plugin_mean": 4.8,
+            "total_variation": 0.37142857142857144
+          },
+          "s": {
+            "bds_mean": 3.5714285714285716,
+            "plugin_mean": 4.2,
+            "total_variation": 0.4285714285714286
+          },
+          "v": {
+            "bds_mean": 84.85714285714286,
+            "plugin_mean": 0.0,
+            "total_variation": 1.0
+          }
+        },
+        "root_occupancy_l1_per_ray": 1.6571428571428573
+      },
+      "3": {
+        "bds_trees": 7,
+        "plugin_trees": 3,
+        "histograms": {
+          "f": {
+            "bds_mean": 127.57142857142857,
+            "plugin_mean": 126.66666666666667,
+            "total_variation": 0.8571428571428571
+          },
+          "g": {
+            "bds_mean": 4.0,
+            "plugin_mean": 2.6666666666666665,
+            "total_variation": 0.5714285714285714
+          },
+          "l": {
+            "bds_mean": 6.142857142857143,
+            "plugin_mean": 6.666666666666667,
+            "total_variation": 0.7142857142857142
+          },
+          "m": {
+            "bds_mean": 0.0,
+            "plugin_mean": 0.0,
+            "total_variation": 0.0
+          },
+          "r": {
+            "bds_mean": 25.428571428571427,
+            "plugin_mean": 23.333333333333332,
+            "total_variation": 0.8571428571428571
+          },
+          "ray_extent": {
+            "bds_mean": 3.107142857142857,
+            "plugin_mean": 2.5833333333333335,
+            "total_variation": 0.20238095238095236
+          },
+          "ray_size": {
+            "bds_mean": 6.107142857142857,
+            "plugin_mean": 5.583333333333333,
+            "total_variation": 0.20238095238095236
+          },
+          "s": {
+            "bds_mean": 4.285714285714286,
+            "plugin_mean": 5.666666666666667,
+            "total_variation": 0.38095238095238093
+          },
+          "v": {
+            "bds_mean": 105.0,
+            "plugin_mean": 0.0,
+            "total_variation": 1.0
+          }
+        },
+        "root_occupancy_l1_per_ray": 2.3333333333333335
+      },
+      "5": {
+        "bds_trees": 40,
+        "plugin_trees": 43,
+        "histograms": {
+          "f": {
+            "bds_mean": 386.25,
+            "plugin_mean": 331.2325581395349,
+            "total_variation": 0.9534883720930233
+          },
+          "g": {
+            "bds_mean": 4.825,
+            "plugin_mean": 4.72093023255814,
+            "total_variation": 0.29069767441860467
+          },
+          "l": {
+            "bds_mean": 21.025,
+            "plugin_mean": 18.627906976744185,
+            "total_variation": 0.4296511627906977
+          },
+          "m": {
+            "bds_mean": 0.0,
+            "plugin_mean": 0.0,
+            "total_variation": 0.0
+          },
+          "r": {
+            "bds_mean": 35.275,
+            "plugin_mean": 34.97674418604651,
+            "total_variation": 0.46569767441860466
+          },
+          "ray_extent": {
+            "bds_mean": 3.35625,
+            "plugin_mean": 3.261627906976744,
+            "total_variation": 0.042151162790697694
+          },
+          "ray_size": {
+            "bds_mean": 8.56875,
+            "plugin_mean": 8.494186046511627,
+            "total_variation": 0.07616279069767443
+          },
+          "s": {
+            "bds_mean": 5.0,
+            "plugin_mean": 5.255813953488372,
+            "total_variation": 0.21686046511627907
+          },
+          "v": {
+            "bds_mean": 272.3,
+            "plugin_mean": 0.0,
+            "total_variation": 1.0
+          }
+        },
+        "root_occupancy_l1_per_ray": 1.0364825581395347
+      },
+      "6": {
+        "bds_trees": 31,
+        "plugin_trees": 45,
+        "histograms": {
+          "f": {
+            "bds_mean": 308.8709677419355,
+            "plugin_mean": 350.2,
+            "total_variation": 0.9111111111111111
+          },
+          "g": {
+            "bds_mean": 5.032258064516129,
+            "plugin_mean": 5.311111111111111,
+            "total_variation": 0.36845878136200716
+          },
+          "l": {
+            "bds_mean": 17.580645161290324,
+            "plugin_mean": 19.244444444444444,
+            "total_variation": 0.5519713261648745
+          },
+          "m": {
+            "bds_mean": 0.0,
+            "plugin_mean": 0.0,
+            "total_variation": 0.0
+          },
+          "r": {
+            "bds_mean": 41.03225806451613,
+            "plugin_mean": 40.577777777777776,
+            "total_variation": 0.37060931899641575
+          },
+          "ray_extent": {
+            "bds_mean": 3.4516129032258065,
+            "plugin_mean": 3.433333333333333,
+            "total_variation": 0.046236559139784965
+          },
+          "ray_size": {
+            "bds_mean": 10.008064516129032,
+            "plugin_mean": 9.894444444444444,
+            "total_variation": 0.15412186379928314
+          },
+          "s": {
+            "bds_mean": 4.806451612903226,
+            "plugin_mean": 5.533333333333333,
+            "total_variation": 0.18853046594982079
+          },
+          "v": {
+            "bds_mean": 228.32258064516128,
+            "plugin_mean": 0.0,
+            "total_variation": 1.0
+          }
+        },
+        "root_occupancy_l1_per_ray": 0.8974910394265233
+      },
+      "7": {
+        "bds_trees": 36,
+        "plugin_trees": 29,
+        "histograms": {
+          "f": {
+            "bds_mean": 320.02777777777777,
+            "plugin_mean": 307.2758620689655,
+            "total_variation": 0.9166666666666666
+          },
+          "g": {
+            "bds_mean": 5.083333333333333,
+            "plugin_mean": 5.586206896551724,
+            "total_variation": 0.2883141762452107
+          },
+          "l": {
+            "bds_mean": 18.27777777777778,
+            "plugin_mean": 17.20689655172414,
+            "total_variation": 0.564176245210728
+          },
+          "m": {
+            "bds_mean": 0.0,
+            "plugin_mean": 0.0,
+            "total_variation": 0.0
+          },
+          "r": {
+            "bds_mean": 46.333333333333336,
+            "plugin_mean": 45.310344827586206,
+            "total_variation": 0.32088122605363983
+          },
+          "ray_extent": {
+            "bds_mean": 3.326388888888889,
+            "plugin_mean": 3.3879310344827585,
+            "total_variation": 0.11613984674329501
+          },
+          "ray_size": {
+            "bds_mean": 11.333333333333334,
+            "plugin_mean": 11.077586206896552,
+            "total_variation": 0.1879789272030651
+          },
+          "s": {
+            "bds_mean": 5.305555555555555,
+            "plugin_mean": 5.0,
+            "total_variation": 0.4731800766283525
+          },
+          "v": {
+            "bds_mean": 235.91666666666666,
+            "plugin_mean": 0.0,
+            "total_variation": 1.0
+          }
+        },
+        "root_occupancy_l1_per_ray": 1.2145593869731799
+      }
+    },
+    "missing_plugin_lifts": []
+  },
+  "natural": {
+    "bds_samples": 128,
+    "plugin_samples": 128,
+    "by_trunk_lift": {
+      "1": {
+        "bds_trees": 12,
+        "plugin_trees": 3,
+        "histograms": {
+          "f": {
+            "bds_mean": 120.91666666666667,
+            "plugin_mean": 181.0,
+            "total_variation": 1.0
+          },
+          "g": {
+            "bds_mean": 2.25,
+            "plugin_mean": 1.6666666666666667,
+            "total_variation": 0.5
+          },
+          "l": {
+            "bds_mean": 6.25,
+            "plugin_mean": 8.666666666666666,
+            "total_variation": 0.75
+          },
+          "m": {
+            "bds_mean": 0.0,
+            "plugin_mean": 0.0,
+            "total_variation": 0.0
+          },
+          "r": {
+            "bds_mean": 13.166666666666666,
+            "plugin_mean": 8.666666666666666,
+            "total_variation": 0.8333333333333333
+          },
+          "ray_extent": {
+            "bds_mean": 2.0416666666666665,
+            "plugin_mean": 1.4166666666666667,
+            "total_variation": 0.22916666666666666
+          },
+          "ray_size": {
+            "bds_mean": 3.0416666666666665,
+            "plugin_mean": 1.9166666666666667,
+            "total_variation": 0.4166666666666667
+          },
+          "s": {
+            "bds_mean": 3.1666666666666665,
+            "plugin_mean": 5.333333333333333,
+            "total_variation": 0.8333333333333333
+          },
+          "v": {
+            "bds_mean": 84.0,
+            "plugin_mean": 0.0,
+            "total_variation": 1.0
+          }
+        },
+        "root_occupancy_l1_per_ray": 1.125
+      },
+      "2": {
+        "bds_trees": 5,
+        "plugin_trees": 5,
+        "histograms": {
+          "f": {
+            "bds_mean": 91.0,
+            "plugin_mean": 124.6,
+            "total_variation": 1.0
+          },
+          "g": {
+            "bds_mean": 3.0,
+            "plugin_mean": 4.4,
+            "total_variation": 0.6
+          },
+          "l": {
+            "bds_mean": 6.2,
+            "plugin_mean": 6.0,
+            "total_variation": 0.8
+          },
+          "m": {
+            "bds_mean": 0.0,
+            "plugin_mean": 0.0,
+            "total_variation": 0.0
+          },
+          "r": {
+            "bds_mean": 19.0,
+            "plugin_mean": 20.2,
+            "total_variation": 0.8
+          },
+          "ray_extent": {
+            "bds_mean": 2.5,
+            "plugin_mean": 3.05,
+            "total_variation": 0.15
+          },
+          "ray_size": {
+            "bds_mean": 4.5,
+            "plugin_mean": 4.8,
+            "total_variation": 0.35
+          },
+          "s": {
+            "bds_mean": 3.8,
+            "plugin_mean": 4.2,
+            "total_variation": 0.4
+          },
+          "v": {
+            "bds_mean": 74.0,
+            "plugin_mean": 0.0,
+            "total_variation": 1.0
+          }
+        },
+        "root_occupancy_l1_per_ray": 2.0
+      },
+      "3": {
+        "bds_trees": 10,
+        "plugin_trees": 3,
+        "histograms": {
+          "f": {
+            "bds_mean": 87.5,
+            "plugin_mean": 126.66666666666667,
+            "total_variation": 1.0
+          },
+          "g": {
+            "bds_mean": 5.6,
+            "plugin_mean": 2.6666666666666665,
+            "total_variation": 0.7999999999999999
+          },
+          "l": {
+            "bds_mean": 5.8,
+            "plugin_mean": 6.666666666666667,
+            "total_variation": 0.4666666666666667
+          },
+          "m": {
+            "bds_mean": 0.0,
+            "plugin_mean": 0.0,
+            "total_variation": 0.0
+          },
+          "r": {
+            "bds_mean": 25.9,
+            "plugin_mean": 23.333333333333332,
+            "total_variation": 0.8999999999999999
+          },
+          "ray_extent": {
+            "bds_mean": 3.2,
+            "plugin_mean": 2.5833333333333335,
+            "total_variation": 0.26666666666666666
+          },
+          "ray_size": {
+            "bds_mean": 6.225,
+            "plugin_mean": 5.583333333333333,
+            "total_variation": 0.26666666666666666
+          },
+          "s": {
+            "bds_mean": 3.8,
+            "plugin_mean": 5.666666666666667,
+            "total_variation": 0.8
+          },
+          "v": {
+            "bds_mean": 80.4,
+            "plugin_mean": 0.0,
+            "total_variation": 1.0
+          }
+        },
+        "root_occupancy_l1_per_ray": 2.091666666666667
+      },
+      "5": {
+        "bds_trees": 35,
+        "plugin_trees": 43,
+        "histograms": {
+          "f": {
+            "bds_mean": 330.8857142857143,
+            "plugin_mean": 331.2325581395349,
+            "total_variation": 0.9767441860465116
+          },
+          "g": {
+            "bds_mean": 5.228571428571429,
+            "plugin_mean": 4.72093023255814,
+            "total_variation": 0.3568106312292359
+          },
+          "l": {
+            "bds_mean": 18.82857142857143,
+            "plugin_mean": 18.627906976744185,
+            "total_variation": 0.5156146179401994
+          },
+          "m": {
+            "bds_mean": 0.0,
+            "plugin_mean": 0.0,
+            "total_variation": 0.0
+          },
+          "r": {
+            "bds_mean": 35.6,
+            "plugin_mean": 34.97674418604651,
+            "total_variation": 0.4478405315614618
+          },
+          "ray_extent": {
+            "bds_mean": 3.3285714285714287,
+            "plugin_mean": 3.261627906976744,
+            "total_variation": 0.16578073089700995
+          },
+          "ray_size": {
+            "bds_mean": 8.65,
+            "plugin_mean": 8.494186046511627,
+            "total_variation": 0.19352159468438537
+          },
+          "s": {
+            "bds_mean": 5.714285714285714,
+            "plugin_mean": 5.255813953488372,
+            "total_variation": 0.22790697674418603
+          },
+          "v": {
+            "bds_mean": 238.94285714285715,
+            "plugin_mean": 0.0,
+            "total_variation": 1.0
+          }
+        },
+        "root_occupancy_l1_per_ray": 1.9096345514950166
+      },
+      "6": {
+        "bds_trees": 33,
+        "plugin_trees": 45,
+        "histograms": {
+          "f": {
+            "bds_mean": 336.1818181818182,
+            "plugin_mean": 350.2,
+            "total_variation": 0.9111111111111111
+          },
+          "g": {
+            "bds_mean": 5.151515151515151,
+            "plugin_mean": 5.311111111111111,
+            "total_variation": 0.27474747474747474
+          },
+          "l": {
+            "bds_mean": 18.545454545454547,
+            "plugin_mean": 19.244444444444444,
+            "total_variation": 0.501010101010101
+          },
+          "m": {
+            "bds_mean": 0.0,
+            "plugin_mean": 0.0,
+            "total_variation": 0.0
+          },
+          "r": {
+            "bds_mean": 39.93939393939394,
+            "plugin_mean": 40.577777777777776,
+            "total_variation": 0.37575757575757573
+          },
+          "ray_extent": {
+            "bds_mean": 3.3106060606060606,
+            "plugin_mean": 3.433333333333333,
+            "total_variation": 0.06313131313131315
+          },
+          "ray_size": {
+            "bds_mean": 9.734848484848484,
+            "plugin_mean": 9.894444444444444,
+            "total_variation": 0.11313131313131312
+          },
+          "s": {
+            "bds_mean": 5.393939393939394,
+            "plugin_mean": 5.533333333333333,
+            "total_variation": 0.18585858585858586
+          },
+          "v": {
+            "bds_mean": 244.6060606060606,
+            "plugin_mean": 0.0,
+            "total_variation": 1.0
+          }
+        },
+        "root_occupancy_l1_per_ray": 1.305050505050505
+      },
+      "7": {
+        "bds_trees": 33,
+        "plugin_trees": 29,
+        "histograms": {
+          "f": {
+            "bds_mean": 359.6969696969697,
+            "plugin_mean": 307.2758620689655,
+            "total_variation": 0.9393939393939394
+          },
+          "g": {
+            "bds_mean": 5.2727272727272725,
+            "plugin_mean": 5.586206896551724,
+            "total_variation": 0.33542319749216304
+          },
+          "l": {
+            "bds_mean": 20.060606060606062,
+            "plugin_mean": 17.20689655172414,
+            "total_variation": 0.5245559038662487
+          },
+          "m": {
+            "bds_mean": 0.0,
+            "plugin_mean": 0.0,
+            "total_variation": 0.0
+          },
+          "r": {
+            "bds_mean": 46.21212121212121,
+            "plugin_mean": 45.310344827586206,
+            "total_variation": 0.26959247648902823
+          },
+          "ray_extent": {
+            "bds_mean": 3.4318181818181817,
+            "plugin_mean": 3.3879310344827585,
+            "total_variation": 0.08594566353187046
+          },
+          "ray_size": {
+            "bds_mean": 11.303030303030303,
+            "plugin_mean": 11.077586206896552,
+            "total_variation": 0.14968652037617555
+          },
+          "s": {
+            "bds_mean": 5.9393939393939394,
+            "plugin_mean": 5.0,
+            "total_variation": 0.38662486938349006
+          },
+          "v": {
+            "bds_mean": 257.06060606060606,
+            "plugin_mean": 0.0,
+            "total_variation": 1.0
+          }
+        },
+        "root_occupancy_l1_per_ray": 1.505485893416928
+      }
+    },
+    "missing_plugin_lifts": []
+  }
+}

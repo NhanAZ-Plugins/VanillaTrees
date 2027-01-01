@@ -1,0 +1,161 @@
+{
+  "method": "Counts of captured blocks at the old dispenser and redstone positions and reflected controls. The old meal collector occupied device cells during growth and cleared them before capture. Counts are per cell, not per tree.",
+  "results": {
+    "acacia:1:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "acacia:1:natural": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "azalea:1:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "birch:1:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "birch:1:natural": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "cherry:1:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "cherry:1:natural": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "dark_oak:2:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "dark_oak:2:natural": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "flowering_azalea:1:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "jungle:1:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 13,
+      "side": 13
+    },
+    "jungle:1:natural": {
+      "samples": 128,
+      "device": 11,
+      "reflected": 11,
+      "side": 11
+    },
+    "jungle:2:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "jungle:2:natural": {
+      "samples": 128,
+      "device": 2,
+      "reflected": 1,
+      "side": 1
+    },
+    "mangrove:1:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 54,
+      "side": 47
+    },
+    "mangrove:1:natural": {
+      "samples": 128,
+      "device": 51,
+      "reflected": 53,
+      "side": 58
+    },
+    "oak:1:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "oak:1:natural": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "pale_oak:2:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "pale_oak:2:natural": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "poplar:1:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "poplar:1:natural": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "spruce:1:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "spruce:1:natural": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 0,
+      "side": 0
+    },
+    "spruce:2:meal": {
+      "samples": 128,
+      "device": 0,
+      "reflected": 42,
+      "side": 42
+    },
+    "spruce:2:natural": {
+      "samples": 128,
+      "device": 40,
+      "reflected": 40,
+      "side": 40
+    }
+  }
+}

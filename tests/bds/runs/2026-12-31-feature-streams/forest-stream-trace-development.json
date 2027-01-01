@@ -1,0 +1,3292 @@
+{
+  "scope": "Exploratory search over 512 offsets. No inferred offsets are used by the plugin. Mega jungle does not advance the trace stream after its shape. Anchors may be incomplete.",
+  "chunks": 59,
+  "counts": {
+    "first_position_species": 40,
+    "first_wood_match": 38,
+    "has_next_wood_match": 34,
+    "has_unique_next_wood_match": 6,
+    "unexplained_draws:354": 1,
+    "unexplained_draws:17": 1,
+    "unexplained_draws:0": 1,
+    "unexplained_draws:252": 1,
+    "unexplained_draws:13": 1,
+    "unexplained_draws:172": 1
+  },
+  "traces": [
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1470,
+        -1290
+      ],
+      "biome": "birch_forest",
+      "trace": {
+        "first": [
+          -23506,
+          -20631,
+          "birch"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          57
+        ],
+        "after_choice": 4,
+        "after_shape": 18,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              -23506,
+              -20637
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 36,
+            "position": [
+              -23512,
+              -20636
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 42,
+            "position": [
+              -23509,
+              -20631
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 53,
+            "position": [
+              -23518,
+              -20626
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 74,
+            "position": [
+              -23518,
+              -20632
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              53
+            ]
+          },
+          {
+            "offset": 95,
+            "position": [
+              -23509,
+              -20631
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              53
+            ]
+          },
+          {
+            "offset": 112,
+            "position": [
+              -23517,
+              -20637
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 129,
+            "position": [
+              -23512,
+              -20630
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 281,
+            "position": [
+              -23518,
+              -20626
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              0,
+              53
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1420,
+        610
+      ],
+      "biome": "flower_forest",
+      "trace": {
+        "first": [
+          -22708,
+          9763,
+          "oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          55
+        ],
+        "after_choice": 6,
+        "after_shape": 19,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              -22716,
+              9765
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 37,
+            "position": [
+              -22716,
+              9773
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              54
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1330,
+        -740
+      ],
+      "biome": "taiga",
+      "trace": {
+        "first": [
+          -21279,
+          -11832,
+          "spruce"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          2,
+          57
+        ],
+        "after_choice": 5,
+        "after_shape": 13,
+        "next_matches": [
+          {
+            "offset": 13,
+            "position": [
+              -21267,
+              -11836
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              35
+            ]
+          },
+          {
+            "offset": 24,
+            "position": [
+              -21277,
+              -11832
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              9
+            ]
+          },
+          {
+            "offset": 46,
+            "position": [
+              -21276,
+              -11830
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              2,
+              88
+            ]
+          },
+          {
+            "offset": 52,
+            "position": [
+              -21272,
+              -11835
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              53
+            ]
+          },
+          {
+            "offset": 63,
+            "position": [
+              -21267,
+              -11830
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              3,
+              87
+            ]
+          },
+          {
+            "offset": 69,
+            "position": [
+              -21278,
+              -11836
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              14
+            ]
+          },
+          {
+            "offset": 75,
+            "position": [
+              -21269,
+              -11829
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              50
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1310,
+        -730
+      ],
+      "biome": "taiga",
+      "trace": {
+        "first": [
+          -20950,
+          -11672,
+          "pine"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          10
+        ],
+        "after_choice": 5,
+        "after_shape": 8,
+        "next_matches": [
+          {
+            "offset": 7,
+            "position": [
+              -20959,
+              -11679
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              33
+            ]
+          },
+          {
+            "offset": 8,
+            "position": [
+              -20959,
+              -11679
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              34
+            ]
+          },
+          {
+            "offset": 19,
+            "position": [
+              -20947,
+              -11678
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              30
+            ]
+          },
+          {
+            "offset": 25,
+            "position": [
+              -20958,
+              -11667
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              10
+            ]
+          },
+          {
+            "offset": 29,
+            "position": [
+              -20954,
+              -11667
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              29
+            ]
+          },
+          {
+            "offset": 35,
+            "position": [
+              -20957,
+              -11676
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              30
+            ]
+          },
+          {
+            "offset": 47,
+            "position": [
+              -20954,
+              -11667
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              33
+            ]
+          },
+          {
+            "offset": 58,
+            "position": [
+              -20955,
+              -11672
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              59
+            ]
+          },
+          {
+            "offset": 69,
+            "position": [
+              -20959,
+              -11671
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              30
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1220,
+        180
+      ],
+      "biome": "forest",
+      "trace": {
+        "first": [
+          -19518,
+          2886,
+          "oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          7,
+          2,
+          47
+        ],
+        "after_choice": 6,
+        "after_shape": 21,
+        "next_matches": [
+          {
+            "offset": 375,
+            "position": [
+              -19512,
+              2892
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              1,
+              0,
+              54
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1170,
+        -20
+      ],
+      "biome": "forest",
+      "trace": {
+        "first": [
+          -18706,
+          -306,
+          "birch"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          57
+        ],
+        "after_choice": 5,
+        "after_shape": 19,
+        "next_matches": [
+          {
+            "offset": 36,
+            "position": [
+              -18719,
+              -310
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              1,
+              7,
+              48
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1140,
+        -820
+      ],
+      "biome": "taiga",
+      "trace": {
+        "first": [
+          -18230,
+          -13116,
+          "spruce"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          57
+        ],
+        "after_choice": 5,
+        "after_shape": 13,
+        "next_matches": [
+          {
+            "offset": 13,
+            "position": [
+              -18239,
+              -13118
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              30
+            ]
+          },
+          {
+            "offset": 19,
+            "position": [
+              -18229,
+              -13108
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              30
+            ]
+          },
+          {
+            "offset": 25,
+            "position": [
+              -18232,
+              -13112
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              30
+            ]
+          },
+          {
+            "offset": 41,
+            "position": [
+              -18228,
+              -13113
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 52,
+            "position": [
+              -18232,
+              -13108
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              34
+            ]
+          },
+          {
+            "offset": 69,
+            "position": [
+              -18237,
+              -13112
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              9
+            ]
+          },
+          {
+            "offset": 76,
+            "position": [
+              -18232,
+              -13112
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              30
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1110,
+        -1440
+      ],
+      "biome": "jungle",
+      "trace": {
+        "first": [
+          -17750,
+          -23034,
+          "jungle"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          24,
+          33
+        ],
+        "after_choice": 7,
+        "after_shape": 273,
+        "next_matches": [
+          {
+            "offset": 285,
+            "position": [
+              -17747,
+              -23039
+            ],
+            "feature": "fancy_oak",
+            "leaf_distance": [
+              0,
+              30,
+              89
+            ]
+          },
+          {
+            "offset": 299,
+            "position": [
+              -17756,
+              -23033
+            ],
+            "feature": "jungle",
+            "leaf_distance": [
+              0,
+              21,
+              35
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1080,
+        -630
+      ],
+      "biome": "birch_forest",
+      "trace": {
+        "first": [
+          -17277,
+          -10072,
+          "birch"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          2,
+          53
+        ],
+        "after_choice": 4,
+        "after_shape": 18,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              -17266,
+              -10078
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 53,
+            "position": [
+              -17270,
+              -10079
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              57
+            ]
+          },
+          {
+            "offset": 112,
+            "position": [
+              -17275,
+              -10073
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              2,
+              56
+            ]
+          },
+          {
+            "offset": 353,
+            "position": [
+              -17266,
+              -10078
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              0,
+              52
+            ]
+          },
+          {
+            "offset": 439,
+            "position": [
+              -17275,
+              -10073
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              2,
+              52
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1020,
+        -1300
+      ],
+      "biome": "flower_forest",
+      "trace": {
+        "first": [
+          -16312,
+          -20791,
+          "oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          56
+        ],
+        "after_choice": 6,
+        "after_shape": 19,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              -16313,
+              -20796
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 37,
+            "position": [
+              -16306,
+              -20793
+            ],
+            "feature": "fancy_oak",
+            "leaf_distance": [
+              0,
+              0,
+              49
+            ]
+          },
+          {
+            "offset": 43,
+            "position": [
+              -16312,
+              -20788
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              51
+            ]
+          },
+          {
+            "offset": 61,
+            "position": [
+              -16315,
+              -20792
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              57
+            ]
+          },
+          {
+            "offset": 79,
+            "position": [
+              -16309,
+              -20786
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              52
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -890,
+        -340
+      ],
+      "biome": "taiga",
+      "trace": {
+        "first": [
+          -14232,
+          -5437,
+          "spruce"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          34
+        ],
+        "after_choice": 5,
+        "after_shape": 13,
+        "next_matches": [
+          {
+            "offset": 13,
+            "position": [
+              -14226,
+              -5427
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              33
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -870,
+        -1250
+      ],
+      "biome": "forest",
+      "trace": {
+        "first": [
+          -13906,
+          -19990,
+          "oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          3,
+          53
+        ],
+        "after_choice": 6,
+        "after_shape": 21,
+        "next_matches": []
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -830,
+        1370
+      ],
+      "biome": "jungle",
+      "trace": {
+        "first": [
+          -13273,
+          21925,
+          "mega_jungle"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          3,
+          1,
+          380
+        ],
+        "after_choice": 7,
+        "after_shape": 7,
+        "next_matches": [
+          {
+            "offset": 259,
+            "position": [
+              -13267,
+              21929
+            ],
+            "feature": "jungle",
+            "leaf_distance": [
+              0,
+              0,
+              53
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -750,
+        -450
+      ],
+      "biome": "flower_forest",
+      "trace": {
+        "first": [
+          -11986,
+          -7198,
+          "fancy_oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          329
+        ],
+        "after_choice": 6,
+        "after_shape": 31,
+        "next_matches": [
+          {
+            "offset": 31,
+            "position": [
+              -11995,
+              -7190
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              5,
+              48
+            ]
+          },
+          {
+            "offset": 49,
+            "position": [
+              -11999,
+              -7189
+            ],
+            "feature": "fancy_oak",
+            "leaf_distance": [
+              0,
+              0,
+              70
+            ]
+          },
+          {
+            "offset": 57,
+            "position": [
+              -11986,
+              -7190
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 67,
+            "position": [
+              -11992,
+              -7194
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              2,
+              0,
+              53
+            ]
+          },
+          {
+            "offset": 75,
+            "position": [
+              -11999,
+              -7198
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 93,
+            "position": [
+              -11992,
+              -7194
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 374,
+            "position": [
+              -11999,
+              -7198
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              2,
+              0,
+              52
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -530,
+        -1340
+      ],
+      "biome": "flower_forest",
+      "trace": {
+        "first": [
+          -8477,
+          -21437,
+          "birch"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          58
+        ],
+        "after_choice": 5,
+        "after_shape": 19,
+        "next_matches": [
+          {
+            "offset": 17,
+            "position": [
+              -8470,
+              -21426
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              2,
+              0,
+              51
+            ]
+          },
+          {
+            "offset": 20,
+            "position": [
+              -8471,
+              -21434
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              53
+            ]
+          },
+          {
+            "offset": 74,
+            "position": [
+              -8470,
+              -21438
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 92,
+            "position": [
+              -8470,
+              -21426
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 298,
+            "position": [
+              -8470,
+              -21438
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              0,
+              52
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -530,
+        -640
+      ],
+      "biome": "birch_forest",
+      "trace": {
+        "first": [
+          -8470,
+          -10228,
+          "birch"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          59
+        ],
+        "after_choice": 4,
+        "after_shape": 18,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              -8478,
+              -10235
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 36,
+            "position": [
+              -8472,
+              -10232
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 53,
+            "position": [
+              -8475,
+              -10236
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              2,
+              54
+            ]
+          },
+          {
+            "offset": 78,
+            "position": [
+              -8473,
+              -10237
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              2,
+              55
+            ]
+          },
+          {
+            "offset": 103,
+            "position": [
+              -8476,
+              -10228
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              58
+            ]
+          },
+          {
+            "offset": 259,
+            "position": [
+              -8473,
+              -10237
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              1,
+              2,
+              51
+            ]
+          },
+          {
+            "offset": 454,
+            "position": [
+              -8478,
+              -10235
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              52
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -260,
+        900
+      ],
+      "biome": "birch_forest",
+      "trace": {
+        "first": [
+          -4152,
+          14411,
+          "birch"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          2,
+          55
+        ],
+        "after_choice": 4,
+        "after_shape": 18,
+        "next_matches": [
+          {
+            "offset": 27,
+            "position": [
+              -4151,
+              14409
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              2,
+              52
+            ]
+          },
+          {
+            "offset": 56,
+            "position": [
+              -4146,
+              14409
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 146,
+            "position": [
+              -4151,
+              14409
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              1,
+              2,
+              47
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -190,
+        930
+      ],
+      "biome": "taiga",
+      "trace": {
+        "first": [
+          -3034,
+          14889,
+          "spruce"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          4,
+          99
+        ],
+        "after_choice": 5,
+        "after_shape": 13,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              -3028,
+              14889
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              122
+            ]
+          },
+          {
+            "offset": 30,
+            "position": [
+              -3039,
+              14885
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 41,
+            "position": [
+              -3034,
+              14894
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              50
+            ]
+          },
+          {
+            "offset": 47,
+            "position": [
+              -3034,
+              14883
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              83
+            ]
+          },
+          {
+            "offset": 58,
+            "position": [
+              -3039,
+              14893
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              50
+            ]
+          },
+          {
+            "offset": 64,
+            "position": [
+              -3033,
+              14887
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              4,
+              99
+            ]
+          },
+          {
+            "offset": 82,
+            "position": [
+              -3038,
+              14882
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              30
+            ]
+          },
+          {
+            "offset": 158,
+            "position": [
+              -3033,
+              14887
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              3,
+              74
+            ]
+          },
+          {
+            "offset": 412,
+            "position": [
+              -3038,
+              14882
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              14
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -50,
+        1300
+      ],
+      "biome": "birch_forest",
+      "trace": {
+        "first": [
+          -795,
+          20802,
+          "birch"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          2,
+          55
+        ],
+        "after_choice": 4,
+        "after_shape": 18,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              -795,
+              20813
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 36,
+            "position": [
+              -788,
+              20802
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 57,
+            "position": [
+              -789,
+              20814
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              53
+            ]
+          },
+          {
+            "offset": 74,
+            "position": [
+              -790,
+              20811
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 87,
+            "position": [
+              -789,
+              20814
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 91,
+            "position": [
+              -787,
+              20808
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              57
+            ]
+          },
+          {
+            "offset": 108,
+            "position": [
+              -799,
+              20812
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              51
+            ]
+          },
+          {
+            "offset": 125,
+            "position": [
+              -796,
+              20804
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              1,
+              53
+            ]
+          },
+          {
+            "offset": 136,
+            "position": [
+              -787,
+              20808
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              1,
+              0,
+              53
+            ]
+          },
+          {
+            "offset": 142,
+            "position": [
+              -797,
+              20810
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 510,
+            "position": [
+              -796,
+              20804
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              1,
+              52
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        10,
+        -230
+      ],
+      "biome": "flower_forest",
+      "trace": {
+        "first": [
+          172,
+          -3670,
+          "fancy_oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          8,
+          371
+        ],
+        "after_choice": 6,
+        "after_shape": 31,
+        "next_matches": [
+          {
+            "offset": 31,
+            "position": [
+              163,
+              -3677
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              2,
+              51
+            ]
+          },
+          {
+            "offset": 49,
+            "position": [
+              174,
+              -3676
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 67,
+            "position": [
+              163,
+              -3666
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              57
+            ]
+          },
+          {
+            "offset": 85,
+            "position": [
+              163,
+              -3675
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              2,
+              57
+            ]
+          },
+          {
+            "offset": 103,
+            "position": [
+              167,
+              -3671
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 243,
+            "position": [
+              163,
+              -3677
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              1,
+              2,
+              49
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        20,
+        -650
+      ],
+      "biome": "taiga",
+      "trace": {
+        "first": [
+          328,
+          -10398,
+          "spruce"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          1,
+          121
+        ],
+        "after_choice": 5,
+        "after_shape": 13,
+        "next_matches": [
+          {
+            "offset": 13,
+            "position": [
+              321,
+              -10397
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 24,
+            "position": [
+              323,
+              -10387
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              33
+            ]
+          },
+          {
+            "offset": 35,
+            "position": [
+              333,
+              -10398
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              30
+            ]
+          },
+          {
+            "offset": 41,
+            "position": [
+              331,
+              -10391
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              34
+            ]
+          },
+          {
+            "offset": 59,
+            "position": [
+              327,
+              -10387
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              14
+            ]
+          },
+          {
+            "offset": 69,
+            "position": [
+              325,
+              -10397
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              10
+            ]
+          },
+          {
+            "offset": 80,
+            "position": [
+              327,
+              -10392
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "offset": 383,
+            "position": [
+              327,
+              -10387
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              14
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        20,
+        -470
+      ],
+      "biome": "flower_forest",
+      "trace": {
+        "first": [
+          326,
+          -7517,
+          "oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          5,
+          0,
+          48
+        ],
+        "after_choice": 6,
+        "after_shape": 19,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              324,
+              -7506
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 37,
+            "position": [
+              328,
+              -7508
+            ],
+            "feature": "fancy_oak",
+            "leaf_distance": [
+              0,
+              2,
+              386
+            ]
+          },
+          {
+            "offset": 53,
+            "position": [
+              324,
+              -7506
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              1,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 71,
+            "position": [
+              330,
+              -7516
+            ],
+            "feature": "fancy_oak",
+            "leaf_distance": [
+              0,
+              0,
+              101
+            ]
+          },
+          {
+            "offset": 86,
+            "position": [
+              333,
+              -7510
+            ],
+            "feature": "fancy_oak",
+            "leaf_distance": [
+              0,
+              1,
+              136
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        40,
+        -180
+      ],
+      "biome": "taiga",
+      "trace": {
+        "first": [
+          653,
+          -2877,
+          "spruce"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          4,
+          119
+        ],
+        "after_choice": 5,
+        "after_shape": 13,
+        "next_matches": [
+          {
+            "offset": 13,
+            "position": [
+              648,
+              -2866
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "offset": 30,
+            "position": [
+              653,
+              -2875
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              30
+            ]
+          },
+          {
+            "offset": 48,
+            "position": [
+              644,
+              -2875
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 328,
+            "position": [
+              648,
+              -2866
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              30
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        110,
+        160
+      ],
+      "biome": "flower_forest",
+      "trace": {
+        "first": [
+          1771,
+          2563,
+          "oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          13,
+          42
+        ],
+        "after_choice": 6,
+        "after_shape": 19,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              1767,
+              2564
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              51
+            ]
+          },
+          {
+            "offset": 37,
+            "position": [
+              1762,
+              2571
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              57
+            ]
+          },
+          {
+            "offset": 55,
+            "position": [
+              1772,
+              2571
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              57
+            ]
+          },
+          {
+            "offset": 78,
+            "position": [
+              1774,
+              2562
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        200,
+        1380
+      ],
+      "biome": "forest",
+      "trace": {
+        "first": [
+          3203,
+          22083,
+          "oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          56
+        ],
+        "after_choice": 6,
+        "after_shape": 21,
+        "next_matches": []
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        330,
+        -1240
+      ],
+      "biome": "forest",
+      "trace": {
+        "first": [
+          5284,
+          -19834,
+          "oak"
+        ],
+        "first_wood_match": false,
+        "first_leaf_distance": null,
+        "after_choice": 6,
+        "after_shape": 8,
+        "next_matches": []
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        520,
+        1240
+      ],
+      "biome": "flower_forest",
+      "trace": {
+        "first": [
+          8325,
+          19844,
+          "oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          9,
+          44
+        ],
+        "after_choice": 6,
+        "after_shape": 19,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              8327,
+              19842
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              3,
+              52
+            ]
+          },
+          {
+            "offset": 42,
+            "position": [
+              8332,
+              19843
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              2,
+              54
+            ]
+          },
+          {
+            "offset": 84,
+            "position": [
+              8323,
+              19854
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              49
+            ]
+          },
+          {
+            "offset": 311,
+            "position": [
+              8327,
+              19842
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              1,
+              3,
+              50
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        670,
+        -450
+      ],
+      "biome": "forest",
+      "trace": {
+        "first": [
+          10727,
+          -7199,
+          "oak"
+        ],
+        "first_wood_match": false,
+        "first_leaf_distance": null,
+        "after_choice": 6,
+        "after_shape": 8,
+        "next_matches": []
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        730,
+        -490
+      ],
+      "biome": "birch_forest",
+      "trace": {
+        "first": [
+          11692,
+          -7826,
+          "birch"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          1,
+          54
+        ],
+        "after_choice": 4,
+        "after_shape": 18,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              11690,
+              -7837
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 36,
+            "position": [
+              11683,
+              -7836
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 53,
+            "position": [
+              11684,
+              -7829
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              52
+            ]
+          },
+          {
+            "offset": 70,
+            "position": [
+              11694,
+              -7839
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 87,
+            "position": [
+              11694,
+              -7830
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              53
+            ]
+          },
+          {
+            "offset": 97,
+            "position": [
+              11690,
+              -7828
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              0,
+              50
+            ]
+          },
+          {
+            "offset": 104,
+            "position": [
+              11686,
+              -7839
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              52
+            ]
+          },
+          {
+            "offset": 114,
+            "position": [
+              11694,
+              -7839
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              0,
+              50
+            ]
+          },
+          {
+            "offset": 119,
+            "position": [
+              11694,
+              -7839
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              52
+            ]
+          },
+          {
+            "offset": 121,
+            "position": [
+              11681,
+              -7831
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              52
+            ]
+          },
+          {
+            "offset": 142,
+            "position": [
+              11690,
+              -7828
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 456,
+            "position": [
+              11694,
+              -7839
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              0,
+              55
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        730,
+        1410
+      ],
+      "biome": "jungle",
+      "trace": {
+        "first": [
+          11682,
+          22564,
+          "jungle"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          1,
+          1,
+          52
+        ],
+        "after_choice": 7,
+        "after_shape": 257,
+        "next_matches": [
+          {
+            "offset": 270,
+            "position": [
+              11685,
+              22571
+            ],
+            "feature": "jungle",
+            "leaf_distance": [
+              0,
+              0,
+              57
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        840,
+        180
+      ],
+      "biome": "forest",
+      "trace": {
+        "first": [
+          13441,
+          2888,
+          "oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          6,
+          49
+        ],
+        "after_choice": 6,
+        "after_shape": 21,
+        "next_matches": []
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1020,
+        -510
+      ],
+      "biome": "taiga",
+      "trace": {
+        "first": [
+          16324,
+          -8153,
+          "spruce"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          2,
+          120
+        ],
+        "after_choice": 5,
+        "after_shape": 13,
+        "next_matches": [
+          {
+            "offset": 13,
+            "position": [
+              16325,
+              -8150
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              2,
+              97
+            ]
+          },
+          {
+            "offset": 41,
+            "position": [
+              16334,
+              -8158
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 52,
+            "position": [
+              16326,
+              -8147
+            ],
+            "feature": "pine",
+            "leaf_distance": [
+              0,
+              0,
+              10
+            ]
+          },
+          {
+            "offset": 58,
+            "position": [
+              16324,
+              -8156
+            ],
+            "feature": "spruce",
+            "leaf_distance": [
+              0,
+              0,
+              33
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1020,
+        -20
+      ],
+      "biome": "forest",
+      "trace": {
+        "first": [
+          16333,
+          -311,
+          "fancy_oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          4,
+          0,
+          45
+        ],
+        "after_choice": 6,
+        "after_shape": 7,
+        "next_matches": []
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1040,
+        -1500
+      ],
+      "biome": "birch_forest",
+      "trace": {
+        "first": [
+          16651,
+          -23993,
+          "birch"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          54
+        ],
+        "after_choice": 4,
+        "after_shape": 18,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              16641,
+              -23995
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 36,
+            "position": [
+              16643,
+              -23998
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 51,
+            "position": [
+              16645,
+              -23994
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              1,
+              4,
+              52
+            ]
+          },
+          {
+            "offset": 53,
+            "position": [
+              16645,
+              -23994
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              4,
+              53
+            ]
+          },
+          {
+            "offset": 70,
+            "position": [
+              16647,
+              -23996
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              2,
+              55
+            ]
+          },
+          {
+            "offset": 95,
+            "position": [
+              16653,
+              -23996
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 116,
+            "position": [
+              16644,
+              -23992
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              2,
+              53
+            ]
+          },
+          {
+            "offset": 198,
+            "position": [
+              16653,
+              -23996
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              0,
+              53
+            ]
+          },
+          {
+            "offset": 208,
+            "position": [
+              16641,
+              -23995
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              0,
+              52
+            ]
+          },
+          {
+            "offset": 340,
+            "position": [
+              16641,
+              -23995
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              1,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 391,
+            "position": [
+              16643,
+              -23998
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              52
+            ]
+          },
+          {
+            "offset": 426,
+            "position": [
+              16653,
+              -23996
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              0,
+              53
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1040,
+        -790
+      ],
+      "biome": "forest",
+      "trace": {
+        "first": [
+          16645,
+          -12628,
+          "oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          54
+        ],
+        "after_choice": 6,
+        "after_shape": 21,
+        "next_matches": [
+          {
+            "offset": 21,
+            "position": [
+              16649,
+              -12629
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              1,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 254,
+            "position": [
+              16648,
+              -12633
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              5,
+              50
+            ]
+          },
+          {
+            "offset": 256,
+            "position": [
+              16648,
+              -12633
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              5,
+              49
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1080,
+        -450
+      ],
+      "biome": "flower_forest",
+      "trace": {
+        "first": [
+          17289,
+          -7186,
+          "oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          7,
+          49
+        ],
+        "after_choice": 6,
+        "after_shape": 19,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              17290,
+              -7190
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 42,
+            "position": [
+              17291,
+              -7196
+            ],
+            "feature": "fancy_oak",
+            "leaf_distance": [
+              0,
+              1,
+              529
+            ]
+          },
+          {
+            "offset": 85,
+            "position": [
+              17283,
+              -7190
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              54
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1090,
+        1250
+      ],
+      "biome": "flower_forest",
+      "trace": {
+        "first": [
+          17442,
+          20014,
+          "birch"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          54
+        ],
+        "after_choice": 5,
+        "after_shape": 19,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              17453,
+              20005
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              2,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 20,
+            "position": [
+              17447,
+              20013
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              57
+            ]
+          },
+          {
+            "offset": 38,
+            "position": [
+              17446,
+              20005
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 56,
+            "position": [
+              17453,
+              20005
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 60,
+            "position": [
+              17447,
+              20013
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              2,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 74,
+            "position": [
+              17448,
+              20008
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              0,
+              0,
+              58
+            ]
+          },
+          {
+            "offset": 153,
+            "position": [
+              17447,
+              20013
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              1,
+              0,
+              54
+            ]
+          },
+          {
+            "offset": 404,
+            "position": [
+              17446,
+              20005
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              1,
+              52
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1110,
+        -590
+      ],
+      "biome": "birch_forest",
+      "trace": {
+        "first": [
+          17768,
+          -9435,
+          "birch"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          54
+        ],
+        "after_choice": 4,
+        "after_shape": 18,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              17765,
+              -9429
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              51
+            ]
+          },
+          {
+            "offset": 36,
+            "position": [
+              17762,
+              -9432
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              53
+            ]
+          },
+          {
+            "offset": 53,
+            "position": [
+              17774,
+              -9430
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "offset": 78,
+            "position": [
+              17774,
+              -9436
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              57
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1120,
+        -1050
+      ],
+      "biome": "forest",
+      "trace": {
+        "first": [
+          17921,
+          -16794,
+          "oak"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          3,
+          55
+        ],
+        "after_choice": 6,
+        "after_shape": 21,
+        "next_matches": [
+          {
+            "offset": 193,
+            "position": [
+              17929,
+              -16796
+            ],
+            "feature": "oak",
+            "leaf_distance": [
+              2,
+              0,
+              53
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1440,
+        -960
+      ],
+      "biome": "birch_forest",
+      "trace": {
+        "first": [
+          23051,
+          -15355,
+          "birch"
+        ],
+        "first_wood_match": true,
+        "first_leaf_distance": [
+          0,
+          0,
+          55
+        ],
+        "after_choice": 4,
+        "after_shape": 18,
+        "next_matches": [
+          {
+            "offset": 19,
+            "position": [
+              23045,
+              -15352
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              57
+            ]
+          },
+          {
+            "offset": 36,
+            "position": [
+              23041,
+              -15357
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              53
+            ]
+          },
+          {
+            "offset": 53,
+            "position": [
+              23042,
+              -15351
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 74,
+            "position": [
+              23053,
+              -15347
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              0,
+              0,
+              56
+            ]
+          },
+          {
+            "offset": 474,
+            "position": [
+              23045,
+              -15352
+            ],
+            "feature": "birch",
+            "leaf_distance": [
+              2,
+              0,
+              54
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

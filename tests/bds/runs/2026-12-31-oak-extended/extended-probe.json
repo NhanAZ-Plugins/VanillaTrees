@@ -1,0 +1,35 @@
+{
+  "method": "Straight oak requires a continuous vertical center log. Extended means at least one leaf falls outside the four-layer round crown envelope. Counts describe support and frequency, not full geometry similarity.",
+  "results": {
+    "bds.jsonl.gz": {
+      "meal": {
+        "straight_round": 109,
+        "branched": 14,
+        "straight_extended": 5
+      },
+      "natural": {
+        "straight_round": 111,
+        "branched": 9,
+        "straight_extended": 8
+      }
+    },
+    "before.jsonl.gz": {
+      "runtime": {
+        "straight_round": 125,
+        "branched": 3
+      }
+    },
+    "after.jsonl.gz": {
+      "runtime": {
+        "straight_round": 122,
+        "straight_extended": 3,
+        "branched": 3
+      }
+    },
+    "pure_generator": {
+      "straight_round": 3720,
+      "straight_extended": 99,
+      "branched": 277
+    }
+  }
+}

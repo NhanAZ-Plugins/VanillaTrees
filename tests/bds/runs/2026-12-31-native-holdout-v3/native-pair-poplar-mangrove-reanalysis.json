@@ -1,0 +1,66 @@
+{
+    "scope": "Direct fixed-seed comparison with the eight neighboring predicted features included. Overlapping placement order and other feature types are not simulated. Bounds are clipped to the captured volume.",
+    "offset": "native",
+    "results": {
+        "poplar": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 0.99431,
+                "exact_geometry": 14,
+                "full": 0.99431,
+                "exact_full": 14,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 0.99468,
+                "exact_geometry": 14,
+                "full": 0.99468,
+                "exact_full": 14,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            }
+        },
+        "mangrove": {
+            "development": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 0.99974,
+                "exact_geometry": 31,
+                "full": 0.99974,
+                "exact_full": 31,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            },
+            "holdout": {
+                "n": 32,
+                "presence": {
+                    "both_grow": 32
+                },
+                "geometry": 0.99957,
+                "exact_geometry": 28,
+                "full": 0.99957,
+                "exact_full": 28,
+                "wood": 1,
+                "exact_wood": 32,
+                "canopy": 1,
+                "exact_canopy": 32
+            }
+        }
+    }
+}

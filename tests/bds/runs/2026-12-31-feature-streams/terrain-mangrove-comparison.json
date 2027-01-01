@@ -1,0 +1,249 @@
+{
+  "scope": "Independent RNG samples on controlled terrain. Rates and block counts are diagnostic. These measurements do not establish matching shapes or random streams.",
+  "results": {
+    "mangrove_tree_feature": {
+      "above_water3": {
+        "bds_samples": 24,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "canopy_stone": {
+        "bds_samples": 24,
+        "bds_placed": 13,
+        "plugin_samples": 256,
+        "plugin_placed": 124,
+        "bds_mean_logs": 4.46,
+        "plugin_mean_logs": 4.76,
+        "bds_mean_roots": 15.69,
+        "plugin_mean_roots": 17.99
+      },
+      "clay": {
+        "bds_samples": 24,
+        "bds_placed": 24,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 6.25,
+        "plugin_mean_logs": 7.11,
+        "bds_mean_roots": 19.33,
+        "plugin_mean_roots": 19.8
+      },
+      "dirt": {
+        "bds_samples": 24,
+        "bds_placed": 24,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 7.08,
+        "plugin_mean_logs": 7.11,
+        "bds_mean_roots": 20.46,
+        "plugin_mean_roots": 19.8
+      },
+      "mud": {
+        "bds_samples": 24,
+        "bds_placed": 24,
+        "plugin_samples": 256,
+        "plugin_placed": 255,
+        "bds_mean_logs": 6.12,
+        "plugin_mean_logs": 7.35,
+        "bds_mean_roots": 25,
+        "plugin_mean_roots": 25.42
+      },
+      "neighbor_log": {
+        "bds_samples": 24,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 9,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": 10.89,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": 21.44
+      },
+      "root_stone": {
+        "bds_samples": 24,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "stem_stone": {
+        "bds_samples": 24,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "stone": {
+        "bds_samples": 24,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "water1": {
+        "bds_samples": 24,
+        "bds_placed": 24,
+        "plugin_samples": 256,
+        "plugin_placed": 255,
+        "bds_mean_logs": 5.67,
+        "plugin_mean_logs": 7.35,
+        "bds_mean_roots": 27.58,
+        "plugin_mean_roots": 25.42
+      },
+      "water3": {
+        "bds_samples": 24,
+        "bds_placed": 24,
+        "plugin_samples": 256,
+        "plugin_placed": 255,
+        "bds_mean_logs": 8.12,
+        "plugin_mean_logs": 7.35,
+        "bds_mean_roots": 24.29,
+        "plugin_mean_roots": 25.42
+      },
+      "water5": {
+        "bds_samples": 24,
+        "bds_placed": 24,
+        "plugin_samples": 256,
+        "plugin_placed": 255,
+        "bds_mean_logs": 6.25,
+        "plugin_mean_logs": 7.35,
+        "bds_mean_roots": 23.62,
+        "plugin_mean_roots": 25.42
+      }
+    },
+    "tall_mangrove_tree_feature": {
+      "above_water3": {
+        "bds_samples": 24,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "canopy_stone": {
+        "bds_samples": 24,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "clay": {
+        "bds_samples": 24,
+        "bds_placed": 22,
+        "plugin_samples": 256,
+        "plugin_placed": 219,
+        "bds_mean_logs": 19.55,
+        "plugin_mean_logs": 18.45,
+        "bds_mean_roots": 41.41,
+        "plugin_mean_roots": 40.68
+      },
+      "dirt": {
+        "bds_samples": 24,
+        "bds_placed": 20,
+        "plugin_samples": 256,
+        "plugin_placed": 219,
+        "bds_mean_logs": 17.55,
+        "plugin_mean_logs": 18.45,
+        "bds_mean_roots": 41.3,
+        "plugin_mean_roots": 40.68
+      },
+      "mud": {
+        "bds_samples": 24,
+        "bds_placed": 19,
+        "plugin_samples": 256,
+        "plugin_placed": 164,
+        "bds_mean_logs": 17.42,
+        "plugin_mean_logs": 18.73,
+        "bds_mean_roots": 45.68,
+        "plugin_mean_roots": 44.15
+      },
+      "neighbor_log": {
+        "bds_samples": 24,
+        "bds_placed": 10,
+        "plugin_samples": 256,
+        "plugin_placed": 140,
+        "bds_mean_logs": 15.7,
+        "plugin_mean_logs": 18.72,
+        "bds_mean_roots": 32.8,
+        "plugin_mean_roots": 34.07
+      },
+      "root_stone": {
+        "bds_samples": 24,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "stem_stone": {
+        "bds_samples": 24,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "stone": {
+        "bds_samples": 24,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "water1": {
+        "bds_samples": 24,
+        "bds_placed": 17,
+        "plugin_samples": 256,
+        "plugin_placed": 164,
+        "bds_mean_logs": 19.82,
+        "plugin_mean_logs": 18.73,
+        "bds_mean_roots": 43.94,
+        "plugin_mean_roots": 44.15
+      },
+      "water3": {
+        "bds_samples": 24,
+        "bds_placed": 20,
+        "plugin_samples": 256,
+        "plugin_placed": 164,
+        "bds_mean_logs": 19.5,
+        "plugin_mean_logs": 18.73,
+        "bds_mean_roots": 43.05,
+        "plugin_mean_roots": 44.15
+      },
+      "water5": {
+        "bds_samples": 24,
+        "bds_placed": 20,
+        "plugin_samples": 256,
+        "plugin_placed": 164,
+        "bds_mean_logs": 23,
+        "plugin_mean_logs": 18.73,
+        "bds_mean_roots": 44.2,
+        "plugin_mean_roots": 44.15
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "bds_version": "1.26.71.1",
+  "bds_archive_sha256": "eb4e3845b3d4bb31b4bbb520fa0c102e4106e2f94df3dd9b17dc57273d2d29ed",
+  "suite_commit": "188e442b33a573d79a24f33b0dcbc019900e25cd",
+  "axolotl_pm": "5.53.1",
+  "plugin_version": "2.2.0",
+  "bds_samples_per_variant_mode": 128,
+  "fresh_bds_variants": [
+    "azalea",
+    "flowering_azalea"
+  ],
+  "other_bds_samples": "Reused from 2026-12-31-coherent-structures",
+  "reference_bds_capture": "2026-12-31-suite-audit",
+  "plugin_seeds": "0..127 per variant; actual Axolotl-PM transactions",
+  "additional_seed_audit": "2048 uniformly sampled 32-bit seeds per variant/mode before world clipping",
+  "pairing": "BDS and plugin shapes are not paired by world seed or position",
+  "target_geometry_jaccard": 0.99,
+  "sha256": {
+    "resources/native-coherent-model.json.gz": "3926151272901b647d7b3e710282d38d9c34decfe0222f1d59a183c1a58b182c",
+    "build/VanillaTrees.phar": "8187345a4bc20dbefe0a566b294f2d575c4b1ece67357c6d30e8811aff23d6aa",
+    "tests/bds/runs/2026-12-31-scatter/bds-events.jsonl.gz": "4d7fb854e37eb276903ab672b9bc7c70c58325c5963985c64c4f724357df5721",
+    "tests/bds/runs/2026-12-31-scatter/bds-azalea-events.jsonl.gz": "abe6f0dffbe1f2c31768fe909b6b1bced713e13e031a8c9293dcb2caf79ffa5b",
+    "tests/bds/runs/2026-12-31-scatter/plugin-shapes.jsonl.gz": "db6a28f089ad83cb0096226a6ad442f293f2ab65449a9e1f771a022b466a314d",
+    "tests/bds/runs/2026-12-31-suite-audit/bds-events.jsonl.gz": "79ae1e39396f87072b76083bc875ee0860177c9faf4dede4fe957df4e789542c"
+  }
+}

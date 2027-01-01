@@ -1,0 +1,12 @@
+{
+  "bds_version": "1.26.71.1",
+  "suite_commit": "188e442b33a573d79a24f33b0dcbc019900e25cd",
+  "axolotl_pm": "5.53.1",
+  "bds_samples_per_mode": 128,
+  "runtime_matrix": "PASS",
+  "notes": "Independent BDS run. Pale oak is the current result. Dark oak is a development result using an incorrect per-face vine transition model; superseded by roofed-oak-vines. BDS capture includes dark oak vines, which historical captures omitted. Runtime exporter and matrix passed with the previous vine model.",
+  "sha256": {
+    "tests/bds/runs/2026-12-31-roofed-oak/bds.jsonl.gz": "e7e825d5598cbd316aeec6878488d45fb6da64d1779edb2522ecf040afc3a75e",
+    "tests/bds/runs/2026-12-31-roofed-oak/plugin-shapes.jsonl.gz": "02abdac4e8333a99ab14c2d6fb2cdca3f4566bab381eb27edc70470a7e854ef9"
+  }
+}

@@ -1,0 +1,2879 @@
+{
+  "scope": "Open-ground candidate stream. First candidate must match inferred wood and raw leaves within two missing blocks. Fallen trees, beehives and cocoa are unresolved. Leaf litter draws are consumed without modifying terrain. Missing inferred anchors and collisions can hide matches. This diagnostic does not establish full parity.",
+  "world_seed": "-720048168315924711",
+  "counts": {
+    "birch_forest": {
+      "chunks_with_anchors": 18,
+      "matching_first": 13,
+      "second_attempted": 13,
+      "second_position_species": 13,
+      "second_wood_and_leaf": 13
+    },
+    "flower_forest": {
+      "chunks_with_anchors": 19,
+      "matching_first": 11,
+      "second_attempted": 11,
+      "second_position_species": 9,
+      "second_wood_and_leaf": 8
+    },
+    "forest": {
+      "chunks_with_anchors": 28,
+      "matching_first": 17,
+      "second_attempted": 17,
+      "second_position_species": 15,
+      "second_wood_and_leaf": 14
+    },
+    "jungle": {
+      "chunks_with_anchors": 21,
+      "matching_first": 7,
+      "second_attempted": 7,
+      "second_position_species": 4,
+      "second_wood_and_leaf": 4
+    },
+    "taiga": {
+      "chunks_with_anchors": 24,
+      "matching_first": 19,
+      "second_attempted": 19,
+      "second_position_species": 17,
+      "second_wood_and_leaf": 17
+    }
+  },
+  "details": [
+    {
+      "chunk": [
+        -1500,
+        -340
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -23992,
+            -5427
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            56
+          ],
+          "start": 4,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -23999,
+            -5435
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            54
+          ],
+          "start": 21,
+          "end": 36,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1500,
+        510
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -23997,
+            8161
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            54
+          ],
+          "start": 5,
+          "end": 788,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -23991,
+            8171
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            56
+          ],
+          "start": 792,
+          "end": 1576,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1450,
+        120
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -23195,
+            1921
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            52
+          ],
+          "start": 6,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -23187,
+            1921
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            53
+          ],
+          "start": 23,
+          "end": 37,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1440,
+        -110
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -23027,
+            -1754
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            54
+          ],
+          "start": 5,
+          "end": 788,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -23033,
+            -1756
+          ],
+          "feature": "oak",
+          "resolved": "oak_vines",
+          "comparison": [
+            true,
+            0,
+            1,
+            57
+          ],
+          "start": 792,
+          "end": 1575,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1390,
+        0
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -22234,
+            11
+          ],
+          "feature": "fancy_oak",
+          "resolved": "fancy_oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            103
+          ],
+          "start": 6,
+          "end": 11,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -22230,
+            12
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            53
+          ],
+          "start": 15,
+          "end": 29,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1330,
+        -870
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -21272,
+            -13918
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            54
+          ],
+          "start": 5,
+          "end": 788,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -21266,
+            -13917
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": null,
+          "start": 792,
+          "end": 1576,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1240,
+        800
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -19829,
+            12812
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            54
+          ],
+          "start": 4,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -19827,
+            12806
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            53
+          ],
+          "start": 21,
+          "end": 36,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1200,
+        -390
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -19190,
+            -6228
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            10
+          ],
+          "start": 5,
+          "end": 8,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -19196,
+            -6229
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            0,
+            1,
+            98
+          ],
+          "start": 11,
+          "end": 19,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1190,
+        -520
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -19026,
+            -8316
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            1,
+            0,
+            55
+          ],
+          "start": 6,
+          "end": 790,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -19026,
+            -8311
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            8,
+            0,
+            47
+          ],
+          "start": 794,
+          "end": 1578,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1080,
+        280
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -17274,
+            4493
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            0,
+            2,
+            52
+          ],
+          "start": 5,
+          "end": 13,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -17279,
+            4488
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            2,
+            0,
+            51
+          ],
+          "start": 16,
+          "end": 24,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -1000,
+        -1070
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -15991,
+            -17116
+          ],
+          "feature": "mega_jungle",
+          "resolved": "mega_jungle",
+          "comparison": [
+            true,
+            0,
+            9,
+            253
+          ],
+          "start": 7,
+          "end": 181,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -15992,
+            -17111
+          ],
+          "feature": "jungle_bush",
+          "resolved": "jungle_bush",
+          "comparison": null,
+          "start": 185,
+          "end": 194,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -940,
+        -990
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -15037,
+            -15830
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            1,
+            54
+          ],
+          "start": 5,
+          "end": 20,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -15033,
+            -15826
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            57
+          ],
+          "start": 24,
+          "end": 38,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -890,
+        -340
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -14226,
+            -5439
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            0,
+            2,
+            169
+          ],
+          "start": 5,
+          "end": 13,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -14236,
+            -5432
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            0,
+            0,
+            9
+          ],
+          "start": 16,
+          "end": 24,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -850,
+        -1230
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -13593,
+            -19679
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            56
+          ],
+          "start": 6,
+          "end": 790,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -13597,
+            -19669
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            55
+          ],
+          "start": 794,
+          "end": 1578,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -800,
+        -750
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -12796,
+            -11986
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            54
+          ],
+          "start": 5,
+          "end": 20,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -12790,
+            -11991
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            3,
+            0,
+            51
+          ],
+          "start": 24,
+          "end": 38,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -780,
+        550
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -12470,
+            8804
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            54
+          ],
+          "start": 4,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -12471,
+            8809
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            2,
+            52
+          ],
+          "start": 21,
+          "end": 36,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -770,
+        -160
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            -12306,
+            -2547
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            53
+          ],
+          "start": 6,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -12315,
+            -2557
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": null,
+          "start": 23,
+          "end": 37,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -760,
+        40
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -12155,
+            646
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            0,
+            0,
+            53
+          ],
+          "start": 5,
+          "end": 13,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -12153,
+            641
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            30
+          ],
+          "start": 16,
+          "end": 19,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -670,
+        1310
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -10718,
+            20968
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            54
+          ],
+          "start": 6,
+          "end": 790,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -10719,
+            20971
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            53
+          ],
+          "start": 794,
+          "end": 1578,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -650,
+        -90
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -10399,
+            -1426
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            54
+          ],
+          "start": 4,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -10399,
+            -1426
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            2,
+            0,
+            52
+          ],
+          "start": 21,
+          "end": 36,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -590,
+        100
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -9435,
+            1608
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            53
+          ],
+          "start": 6,
+          "end": 790,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -9428,
+            1609
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            56
+          ],
+          "start": 793,
+          "end": 1576,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -490,
+        -340
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -7829,
+            -5432
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            1,
+            89
+          ],
+          "start": 5,
+          "end": 8,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -7833,
+            -5438
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            50
+          ],
+          "start": 11,
+          "end": 14,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -480,
+        -750
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -7678,
+            -11986
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            55
+          ],
+          "start": 4,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -7675,
+            -11989
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            55
+          ],
+          "start": 21,
+          "end": 36,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -330,
+        -1500
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -5279,
+            -23994
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            30
+          ],
+          "start": 5,
+          "end": 8,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -5269,
+            -23995
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            90
+          ],
+          "start": 11,
+          "end": 14,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -310,
+        1180
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -4958,
+            18890
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            58
+          ],
+          "start": 6,
+          "end": 790,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -4948,
+            18890
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            54
+          ],
+          "start": 794,
+          "end": 1578,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -310,
+        1350
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -4959,
+            21602
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            0,
+            0,
+            55
+          ],
+          "start": 5,
+          "end": 13,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -4949,
+            21601
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            0,
+            0,
+            55
+          ],
+          "start": 16,
+          "end": 24,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -300,
+        -1100
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -4798,
+            -17596
+          ],
+          "feature": "fancy_oak",
+          "resolved": "fancy_oak",
+          "comparison": [
+            true,
+            0,
+            6,
+            322
+          ],
+          "start": 5,
+          "end": 30,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -4791,
+            -17593
+          ],
+          "feature": "jungle",
+          "resolved": "jungle",
+          "comparison": [
+            true,
+            0,
+            10,
+            47
+          ],
+          "start": 35,
+          "end": 294,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -300,
+        -460
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -4790,
+            -7356
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            2,
+            0,
+            101
+          ],
+          "start": 5,
+          "end": 13,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -4799,
+            -7355
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            0,
+            0,
+            54
+          ],
+          "start": 16,
+          "end": 24,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -280,
+        120
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -4477,
+            1930
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            59
+          ],
+          "start": 6,
+          "end": 790,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -4467,
+            1921
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            55
+          ],
+          "start": 794,
+          "end": 1578,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -250,
+        -730
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -3999,
+            -11673
+          ],
+          "feature": "jungle",
+          "resolved": "jungle",
+          "comparison": [
+            true,
+            0,
+            0,
+            55
+          ],
+          "start": 7,
+          "end": 258,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -3988,
+            -11666
+          ],
+          "feature": "jungle_bush",
+          "resolved": "jungle_bush",
+          "comparison": null,
+          "start": 262,
+          "end": 271,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -250,
+        -10
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -3986,
+            -147
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            2,
+            53
+          ],
+          "start": 6,
+          "end": 790,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -3996,
+            -146
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": null,
+          "start": 794,
+          "end": 1578,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -250,
+        0
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -3989,
+            7
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            56
+          ],
+          "start": 5,
+          "end": 788,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -3998,
+            9
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            2,
+            52
+          ],
+          "start": 792,
+          "end": 1576,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -250,
+        960
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -3986,
+            15374
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            1,
+            0,
+            55
+          ],
+          "start": 4,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -3993,
+            15372
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            56
+          ],
+          "start": 21,
+          "end": 36,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -240,
+        660
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -3830,
+            10570
+          ],
+          "feature": "oak",
+          "resolved": "oak_vines",
+          "comparison": [
+            true,
+            0,
+            0,
+            55
+          ],
+          "start": 6,
+          "end": 789,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -3833,
+            10565
+          ],
+          "feature": "oak",
+          "resolved": "oak_vines",
+          "comparison": [
+            true,
+            0,
+            0,
+            53
+          ],
+          "start": 793,
+          "end": 1576,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -140,
+        -910
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            -2233,
+            -14551
+          ],
+          "feature": "jungle",
+          "resolved": "jungle",
+          "comparison": [
+            true,
+            0,
+            15,
+            42
+          ],
+          "start": 7,
+          "end": 266,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -2237,
+            -14551
+          ],
+          "feature": "mega_jungle",
+          "resolved": "mega_jungle",
+          "comparison": [
+            true,
+            0,
+            54,
+            215
+          ],
+          "start": 271,
+          "end": 376,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -100,
+        470
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -1587,
+            7528
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            2,
+            55
+          ],
+          "start": 6,
+          "end": 790,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -1591,
+            7525
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            55
+          ],
+          "start": 794,
+          "end": 1578,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -80,
+        950
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            -1268,
+            15205
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            50
+          ],
+          "start": 5,
+          "end": 8,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -1266,
+            15207
+          ],
+          "feature": "spruce",
+          "resolved": "spruce_vines",
+          "comparison": null,
+          "start": 11,
+          "end": 19,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -70,
+        1240
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            -1113,
+            19850
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            56
+          ],
+          "start": 6,
+          "end": 790,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -1117,
+            19846
+          ],
+          "feature": "fancy_oak",
+          "resolved": "fancy_oak",
+          "comparison": [
+            true,
+            0,
+            1,
+            515
+          ],
+          "start": 794,
+          "end": 1596,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        -20,
+        -1230
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            -307,
+            -19670
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            57
+          ],
+          "start": 4,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            -313,
+            -19666
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            56
+          ],
+          "start": 21,
+          "end": 36,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        0,
+        460
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            2,
+            7374
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            2,
+            48
+          ],
+          "start": 5,
+          "end": 788,
+          "uncertain": false
+        },
+        {
+          "position": [
+            10,
+            7368
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            56
+          ],
+          "start": 791,
+          "end": 1574,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        10,
+        -210
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            169,
+            -3355
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            10
+          ],
+          "start": 5,
+          "end": 8,
+          "uncertain": false
+        },
+        {
+          "position": [
+            174,
+            -3356
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            30
+          ],
+          "start": 11,
+          "end": 14,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        30,
+        -1300
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            481,
+            -20798
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            10
+          ],
+          "start": 5,
+          "end": 8,
+          "uncertain": false
+        },
+        {
+          "position": [
+            490,
+            -20790
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            30
+          ],
+          "start": 11,
+          "end": 14,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        60,
+        -310
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            968,
+            -4948
+          ],
+          "feature": "fancy_oak",
+          "resolved": "fancy_oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            361
+          ],
+          "start": 6,
+          "end": 31,
+          "uncertain": false
+        },
+        {
+          "position": [
+            965,
+            -4946
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            57
+          ],
+          "start": 35,
+          "end": 49,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        70,
+        -1220
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            1131,
+            -19511
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            50
+          ],
+          "start": 5,
+          "end": 8,
+          "uncertain": false
+        },
+        {
+          "position": [
+            1133,
+            -19513
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            30
+          ],
+          "start": 11,
+          "end": 14,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        70,
+        -600
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            1129,
+            -9591
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            2,
+            1,
+            26
+          ],
+          "start": 5,
+          "end": 13,
+          "uncertain": false
+        },
+        {
+          "position": [
+            1133,
+            -9588
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": null,
+          "start": 16,
+          "end": 19,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        80,
+        -1500
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            1283,
+            -23994
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            50
+          ],
+          "start": 5,
+          "end": 8,
+          "uncertain": false
+        },
+        {
+          "position": [
+            1283,
+            -23986
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            0,
+            1,
+            122
+          ],
+          "start": 11,
+          "end": 19,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        100,
+        570
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            1604,
+            9125
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            30
+          ],
+          "start": 5,
+          "end": 8,
+          "uncertain": false
+        },
+        {
+          "position": [
+            1608,
+            9122
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            50
+          ],
+          "start": 11,
+          "end": 14,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        150,
+        630
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            2408,
+            10092
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            57
+          ],
+          "start": 4,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            2411,
+            10094
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            53
+          ],
+          "start": 21,
+          "end": 36,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        150,
+        1320
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            2405,
+            21129
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            55
+          ],
+          "start": 6,
+          "end": 790,
+          "uncertain": false
+        },
+        {
+          "position": [
+            2406,
+            21123
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            5,
+            48
+          ],
+          "start": 794,
+          "end": 1578,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        180,
+        -240
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            2887,
+            -3837
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            0,
+            0,
+            35
+          ],
+          "start": 5,
+          "end": 13,
+          "uncertain": false
+        },
+        {
+          "position": [
+            2881,
+            -3832
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            50
+          ],
+          "start": 16,
+          "end": 19,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        320,
+        390
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            5128,
+            6242
+          ],
+          "feature": "fancy_oak",
+          "resolved": "fancy_oak",
+          "comparison": [
+            true,
+            0,
+            20,
+            437
+          ],
+          "start": 5,
+          "end": 34,
+          "uncertain": false
+        },
+        {
+          "position": [
+            5122,
+            6249
+          ],
+          "feature": "jungle",
+          "resolved": "jungle",
+          "comparison": [
+            true,
+            0,
+            11,
+            46
+          ],
+          "start": 39,
+          "end": 318,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        330,
+        570
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            5292,
+            9129
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            2,
+            53
+          ],
+          "start": 5,
+          "end": 20,
+          "uncertain": false
+        },
+        {
+          "position": [
+            5291,
+            9134
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            2,
+            53
+          ],
+          "start": 24,
+          "end": 38,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        370,
+        -1260
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            5929,
+            -20146
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            53
+          ],
+          "start": 4,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            5926,
+            -20152
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            2,
+            53
+          ],
+          "start": 21,
+          "end": 36,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        550,
+        810
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            8803,
+            12972
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            2,
+            53
+          ],
+          "start": 4,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            8808,
+            12962
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            58
+          ],
+          "start": 21,
+          "end": 36,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        560,
+        1010
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            8963,
+            16169
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            56
+          ],
+          "start": 4,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            8967,
+            16170
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            53
+          ],
+          "start": 21,
+          "end": 36,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        600,
+        280
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            9614,
+            4491
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            56
+          ],
+          "start": 6,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            9613,
+            4481
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            1,
+            52
+          ],
+          "start": 23,
+          "end": 37,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        640,
+        -880
+      ],
+      "biome": "forest",
+      "sequence": [
+        {
+          "position": [
+            10244,
+            -14069
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            57
+          ],
+          "start": 6,
+          "end": 790,
+          "uncertain": false
+        },
+        {
+          "position": [
+            10254,
+            -14069
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            52
+          ],
+          "start": 793,
+          "end": 1576,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        860,
+        490
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            13762,
+            7849
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            56
+          ],
+          "start": 5,
+          "end": 20,
+          "uncertain": false
+        },
+        {
+          "position": [
+            13771,
+            7843
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": null,
+          "start": 24,
+          "end": 38,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        920,
+        1420
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            14728,
+            22725
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            2,
+            0,
+            54
+          ],
+          "start": 6,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            14725,
+            22731
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            52
+          ],
+          "start": 23,
+          "end": 37,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        960,
+        1180
+      ],
+      "biome": "flower_forest",
+      "sequence": [
+        {
+          "position": [
+            15362,
+            18888
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            53
+          ],
+          "start": 5,
+          "end": 20,
+          "uncertain": false
+        },
+        {
+          "position": [
+            15374,
+            18884
+          ],
+          "feature": "oak",
+          "resolved": "oak",
+          "comparison": [
+            true,
+            0,
+            0,
+            58
+          ],
+          "start": 24,
+          "end": 38,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1000,
+        -390
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            16006,
+            -6237
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            10
+          ],
+          "start": 5,
+          "end": 8,
+          "uncertain": false
+        },
+        {
+          "position": [
+            16010,
+            -6239
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            10
+          ],
+          "start": 11,
+          "end": 14,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1020,
+        940
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            16324,
+            15049
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            0,
+            2,
+            101
+          ],
+          "start": 5,
+          "end": 13,
+          "uncertain": false
+        },
+        {
+          "position": [
+            16332,
+            15054
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            30
+          ],
+          "start": 16,
+          "end": 19,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1140,
+        960
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            18247,
+            15361
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            54
+          ],
+          "start": 4,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            18251,
+            15374
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            55
+          ],
+          "start": 21,
+          "end": 36,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1180,
+        110
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            18884,
+            1772
+          ],
+          "feature": "mega_jungle",
+          "resolved": "mega_jungle",
+          "comparison": [
+            true,
+            0,
+            10,
+            244
+          ],
+          "start": 7,
+          "end": 111,
+          "uncertain": false
+        },
+        {
+          "position": [
+            18890,
+            1763
+          ],
+          "feature": "jungle_bush",
+          "resolved": "jungle_bush",
+          "comparison": null,
+          "start": 115,
+          "end": 124,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1210,
+        -1290
+      ],
+      "biome": "taiga",
+      "sequence": [
+        {
+          "position": [
+            19371,
+            -20627
+          ],
+          "feature": "spruce",
+          "resolved": "spruce",
+          "comparison": [
+            true,
+            0,
+            0,
+            79
+          ],
+          "start": 5,
+          "end": 13,
+          "uncertain": false
+        },
+        {
+          "position": [
+            19367,
+            -20637
+          ],
+          "feature": "pine",
+          "resolved": "pine",
+          "comparison": [
+            true,
+            0,
+            0,
+            90
+          ],
+          "start": 16,
+          "end": 19,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1320,
+        120
+      ],
+      "biome": "birch_forest",
+      "sequence": [
+        {
+          "position": [
+            21124,
+            1925
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            57
+          ],
+          "start": 4,
+          "end": 19,
+          "uncertain": false
+        },
+        {
+          "position": [
+            21127,
+            1925
+          ],
+          "feature": "birch",
+          "resolved": "birch",
+          "comparison": [
+            true,
+            0,
+            0,
+            55
+          ],
+          "start": 21,
+          "end": 36,
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "chunk": [
+        1370,
+        270
+      ],
+      "biome": "jungle",
+      "sequence": [
+        {
+          "position": [
+            21923,
+            4324
+          ],
+          "feature": "jungle",
+          "resolved": "jungle",
+          "comparison": [
+            true,
+            0,
+            0,
+            53
+          ],
+          "start": 7,
+          "end": 250,
+          "uncertain": false
+        },
+        {
+          "position": [
+            21924,
+            4330
+          ],
+          "feature": "jungle",
+          "resolved": "jungle",
+          "comparison": [
+            true,
+            0,
+            0,
+            61
+          ],
+          "start": 255,
+          "end": 534,
+          "uncertain": false
+        }
+      ]
+    }
+  ]
+}

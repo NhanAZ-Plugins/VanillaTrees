@@ -1,0 +1,555 @@
+{
+  "definition": "Last quarter compared with the fixed first three quarters. Intervals are approximate simultaneous 95% Wilson intervals over up to 50 endpoints; assumes independent stationary samples.",
+  "jobs": {
+    "acacia:1:meal": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 49,
+        "fraction": 0.23786,
+        "wilsonInterval": [
+          0.15491,
+          0.347
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 49,
+        "fraction": 0.23786,
+        "wilsonInterval": [
+          0.15491,
+          0.347
+        ]
+      }
+    },
+    "acacia:1:natural": {
+      "full": {
+        "discovery": 1265,
+        "heldOut": 422,
+        "outsideDiscovery": 44,
+        "fraction": 0.10427,
+        "wilsonInterval": [
+          0.06483,
+          0.1635
+        ]
+      },
+      "wood": {
+        "discovery": 1265,
+        "heldOut": 422,
+        "outsideDiscovery": 44,
+        "fraction": 0.10427,
+        "wilsonInterval": [
+          0.06483,
+          0.1635
+        ]
+      }
+    },
+    "azalea:1:meal": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 206,
+        "fraction": 1.0,
+        "wilsonInterval": [
+          0.95006,
+          1.0
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 0,
+        "fraction": 0.0,
+        "wilsonInterval": [
+          0,
+          0.04994
+        ]
+      }
+    },
+    "birch:1:meal": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 145,
+        "fraction": 0.70388,
+        "wilsonInterval": [
+          0.59117,
+          0.79623
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 0,
+        "fraction": 0.0,
+        "wilsonInterval": [
+          0,
+          0.04994
+        ]
+      }
+    },
+    "birch:1:natural": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 148,
+        "fraction": 0.71845,
+        "wilsonInterval": [
+          0.60644,
+          0.80863
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 0,
+        "fraction": 0.0,
+        "wilsonInterval": [
+          0,
+          0.04994
+        ]
+      }
+    },
+    "cherry:1:meal": {
+      "full": {
+        "discovery": 1265,
+        "heldOut": 422,
+        "outsideDiscovery": 422,
+        "fraction": 1.0,
+        "wilsonInterval": [
+          0.97498,
+          1.0
+        ]
+      },
+      "wood": {
+        "discovery": 1265,
+        "heldOut": 422,
+        "outsideDiscovery": 259,
+        "fraction": 0.61374,
+        "wilsonInterval": [
+          0.53384,
+          0.68796
+        ]
+      }
+    },
+    "cherry:1:natural": {
+      "full": {
+        "discovery": 1265,
+        "heldOut": 422,
+        "outsideDiscovery": 422,
+        "fraction": 1.0,
+        "wilsonInterval": [
+          0.97498,
+          1.0
+        ]
+      },
+      "wood": {
+        "discovery": 1265,
+        "heldOut": 422,
+        "outsideDiscovery": 287,
+        "fraction": 0.68009,
+        "wilsonInterval": [
+          0.60168,
+          0.7495
+        ]
+      }
+    },
+    "dark_oak:2:meal": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 201,
+        "fraction": 0.97573,
+        "wilsonInterval": [
+          0.91018,
+          0.99377
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 186,
+        "fraction": 0.90291,
+        "wilsonInterval": [
+          0.81364,
+          0.95195
+        ]
+      }
+    },
+    "dark_oak:2:natural": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 202,
+        "fraction": 0.98058,
+        "wilsonInterval": [
+          0.91751,
+          0.99566
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 191,
+        "fraction": 0.92718,
+        "wilsonInterval": [
+          0.84399,
+          0.96771
+        ]
+      }
+    },
+    "jungle:1:meal": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 180,
+        "fraction": 0.87379,
+        "wilsonInterval": [
+          0.7786,
+          0.93164
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 0,
+        "fraction": 0.0,
+        "wilsonInterval": [
+          0,
+          0.04994
+        ]
+      }
+    },
+    "jungle:1:natural": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 184,
+        "fraction": 0.8932,
+        "wilsonInterval": [
+          0.80181,
+          0.94533
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 0,
+        "fraction": 0.0,
+        "wilsonInterval": [
+          0,
+          0.04994
+        ]
+      }
+    },
+    "jungle:2:meal": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 206,
+        "fraction": 1.0,
+        "wilsonInterval": [
+          0.95006,
+          1.0
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 196,
+        "fraction": 0.95146,
+        "wilsonInterval": [
+          0.87586,
+          0.98197
+        ]
+      }
+    },
+    "jungle:2:natural": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 206,
+        "fraction": 1.0,
+        "wilsonInterval": [
+          0.95006,
+          1.0
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 197,
+        "fraction": 0.95631,
+        "wilsonInterval": [
+          0.88248,
+          0.98457
+        ]
+      }
+    },
+    "mangrove:1:meal": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 206,
+        "fraction": 1.0,
+        "wilsonInterval": [
+          0.95006,
+          1.0
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 206,
+        "fraction": 1.0,
+        "wilsonInterval": [
+          0.95006,
+          1.0
+        ]
+      }
+    },
+    "mangrove:1:natural": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 206,
+        "fraction": 1.0,
+        "wilsonInterval": [
+          0.95006,
+          1.0
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 206,
+        "fraction": 1.0,
+        "wilsonInterval": [
+          0.95006,
+          1.0
+        ]
+      }
+    },
+    "oak:1:meal": {
+      "full": {
+        "discovery": 1265,
+        "heldOut": 422,
+        "outsideDiscovery": 232,
+        "fraction": 0.54976,
+        "wilsonInterval": [
+          0.46982,
+          0.62722
+        ]
+      },
+      "wood": {
+        "discovery": 1265,
+        "heldOut": 422,
+        "outsideDiscovery": 22,
+        "fraction": 0.05213,
+        "wilsonInterval": [
+          0.02644,
+          0.10024
+        ]
+      }
+    },
+    "oak:1:natural": {
+      "full": {
+        "discovery": 1265,
+        "heldOut": 422,
+        "outsideDiscovery": 214,
+        "fraction": 0.50711,
+        "wilsonInterval": [
+          0.42786,
+          0.58601
+        ]
+      },
+      "wood": {
+        "discovery": 1265,
+        "heldOut": 422,
+        "outsideDiscovery": 22,
+        "fraction": 0.05213,
+        "wilsonInterval": [
+          0.02644,
+          0.10024
+        ]
+      }
+    },
+    "pale_oak:2:meal": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 201,
+        "fraction": 0.97573,
+        "wilsonInterval": [
+          0.91018,
+          0.99377
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 188,
+        "fraction": 0.91262,
+        "wilsonInterval": [
+          0.82563,
+          0.9584
+        ]
+      }
+    },
+    "pale_oak:2:natural": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 202,
+        "fraction": 0.98058,
+        "wilsonInterval": [
+          0.91751,
+          0.99566
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 191,
+        "fraction": 0.92718,
+        "wilsonInterval": [
+          0.84399,
+          0.96771
+        ]
+      }
+    },
+    "poplar:1:meal": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 206,
+        "fraction": 1.0,
+        "wilsonInterval": [
+          0.95006,
+          1.0
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 9,
+        "fraction": 0.04369,
+        "wilsonInterval": [
+          0.01543,
+          0.11752
+        ]
+      }
+    },
+    "poplar:1:natural": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 206,
+        "fraction": 1.0,
+        "wilsonInterval": [
+          0.95006,
+          1.0
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 17,
+        "fraction": 0.08252,
+        "wilsonInterval": [
+          0.03844,
+          0.1683
+        ]
+      }
+    },
+    "spruce:1:meal": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 1,
+        "fraction": 0.00485,
+        "wilsonInterval": [
+          0.00038,
+          0.05878
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 0,
+        "fraction": 0.0,
+        "wilsonInterval": [
+          0,
+          0.04994
+        ]
+      }
+    },
+    "spruce:1:natural": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 0,
+        "fraction": 0.0,
+        "wilsonInterval": [
+          0,
+          0.04994
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 0,
+        "fraction": 0.0,
+        "wilsonInterval": [
+          0,
+          0.04994
+        ]
+      }
+    },
+    "spruce:2:meal": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 1,
+        "fraction": 0.00485,
+        "wilsonInterval": [
+          0.00038,
+          0.05878
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 0,
+        "fraction": 0.0,
+        "wilsonInterval": [
+          0,
+          0.04994
+        ]
+      }
+    },
+    "spruce:2:natural": {
+      "full": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 3,
+        "fraction": 0.01456,
+        "wilsonInterval": [
+          0.00269,
+          0.07492
+        ]
+      },
+      "wood": {
+        "discovery": 615,
+        "heldOut": 206,
+        "outsideDiscovery": 0,
+        "fraction": 0.0,
+        "wilsonInterval": [
+          0,
+          0.04994
+        ]
+      }
+    }
+  }
+}

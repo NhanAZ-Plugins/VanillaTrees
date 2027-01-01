@@ -1,0 +1,160 @@
+{
+  "scope": "Compare mangrove root, trunk and crown topology across independent draws.\n\nThe archived samples have already been inspected and are exploratory evidence.\n",
+  "bds_v5": {
+    "regular": {
+      "n": 4,
+      "means": {
+        "lift": 2,
+        "trunk": 6,
+        "branch_logs": 5.25,
+        "roots": 21.5,
+        "diagonal_branch_logs": 0,
+        "horizontal_logs": 0,
+        "trunk_gaps": 0,
+        "branch_below_trunk": 0,
+        "roots_below_origin": 0,
+        "root_radius": 4.5,
+        "branch_radius": 2.75,
+        "leaves": 215,
+        "leaf_below_trunk": 0,
+        "vines": 161.75,
+        "propagules": 4.75
+      },
+      "lifts": {
+        "1": 1,
+        "2": 2,
+        "3": 1
+      }
+    },
+    "tall": {
+      "n": 60,
+      "means": {
+        "lift": 5.817,
+        "trunk": 8.383,
+        "branch_logs": 9.3,
+        "roots": 38.7,
+        "diagonal_branch_logs": 0,
+        "horizontal_logs": 0,
+        "trunk_gaps": 0,
+        "branch_below_trunk": 0,
+        "roots_below_origin": 0,
+        "root_radius": 4.55,
+        "branch_radius": 3.717,
+        "leaves": 311.583,
+        "leaf_below_trunk": 0.667,
+        "vines": 230.067,
+        "propagules": 5
+      },
+      "lifts": {
+        "5": 25,
+        "6": 21,
+        "7": 14
+      }
+    }
+  },
+  "bds_reference": {
+    "regular": {
+      "n": 242,
+      "means": {
+        "lift": 2.149,
+        "trunk": 4.632,
+        "branch_logs": 2.595,
+        "roots": 20.401,
+        "diagonal_branch_logs": 0,
+        "horizontal_logs": 0,
+        "trunk_gaps": 0,
+        "branch_below_trunk": 0,
+        "roots_below_origin": 0,
+        "root_radius": 4.124,
+        "branch_radius": 1.645,
+        "leaves": 131.037,
+        "leaf_below_trunk": 1.314,
+        "vines": 0,
+        "propagules": 3.884
+      },
+      "lifts": {
+        "1": 59,
+        "2": 88,
+        "3": 95
+      }
+    },
+    "tall": {
+      "n": 1400,
+      "means": {
+        "lift": 5.916,
+        "trunk": 8.976,
+        "branch_logs": 10.113,
+        "roots": 40.001,
+        "diagonal_branch_logs": 0,
+        "horizontal_logs": 0,
+        "trunk_gaps": 0,
+        "branch_below_trunk": 0,
+        "roots_below_origin": 0,
+        "root_radius": 4.596,
+        "branch_radius": 3.931,
+        "leaves": 338.329,
+        "leaf_below_trunk": 0.662,
+        "vines": 0,
+        "propagules": 5.327
+      },
+      "lifts": {
+        "5": 517,
+        "6": 483,
+        "7": 400
+      }
+    }
+  },
+  "plugin": {
+    "regular": {
+      "n": 148,
+      "means": {
+        "lift": 2.007,
+        "trunk": 4.27,
+        "branch_logs": 2.5,
+        "roots": 19.649,
+        "diagonal_branch_logs": 0,
+        "horizontal_logs": 0,
+        "trunk_gaps": 0,
+        "branch_below_trunk": 0,
+        "roots_below_origin": 0,
+        "root_radius": 3.899,
+        "branch_radius": 1.547,
+        "leaves": 125.554,
+        "leaf_below_trunk": 1.811,
+        "vines": 98.216,
+        "propagules": 3.48
+      },
+      "lifts": {
+        "1": 52,
+        "2": 43,
+        "3": 53
+      }
+    },
+    "tall": {
+      "n": 731,
+      "means": {
+        "lift": 5.867,
+        "trunk": 8.962,
+        "branch_logs": 9.818,
+        "roots": 39.759,
+        "diagonal_branch_logs": 0,
+        "horizontal_logs": 0,
+        "trunk_gaps": 0,
+        "branch_below_trunk": 0,
+        "roots_below_origin": 0,
+        "root_radius": 4.525,
+        "branch_radius": 3.929,
+        "leaves": 330.728,
+        "leaf_below_trunk": 0.774,
+        "vines": 241.211,
+        "propagules": 5.264
+      },
+      "lifts": {
+        "5": 283,
+        "6": 262,
+        "7": 186
+      }
+    }
+  },
+  "plugin_failed": 145
+}

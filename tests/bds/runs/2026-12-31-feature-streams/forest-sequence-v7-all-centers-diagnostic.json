@@ -1,0 +1,3058 @@
+{
+  "world_seed": "-692763804518290177",
+  "scope": "One prediction per preselected center, including centers without an inferred tree. Column biome and surface come from the final BDS save. Counts measure predicted blocks present at the same coordinates, not full-tree equality or false positives. Features requiring separate placement are unresolved. Neighboring trees can contribute hits. Biome mismatches are reported separately.",
+  "counts": {
+    "birch_forest": {
+      "centers": 24,
+      "different_column_biome": 4,
+      "same_column_biome": 20,
+      "shapes_scored": 20,
+      "wood_predicted": 120,
+      "wood_hit": 89,
+      "leaf_predicted": 1091,
+      "leaf_hit": 823,
+      "all_wood_hit": 15,
+      "wood_matched_leaf_predicted": 821,
+      "wood_matched_leaf_hit": 813,
+      "all_predicted_cells_hit": 12
+    },
+    "flower_forest": {
+      "centers": 24,
+      "same_column_biome": 19,
+      "shapes_scored": 19,
+      "wood_predicted": 133,
+      "wood_hit": 107,
+      "leaf_predicted": 1484,
+      "leaf_hit": 1113,
+      "all_wood_hit": 14,
+      "wood_matched_leaf_predicted": 1144,
+      "wood_matched_leaf_hit": 1106,
+      "all_predicted_cells_hit": 7,
+      "different_column_biome": 5
+    },
+    "forest": {
+      "centers": 24,
+      "same_column_biome": 23,
+      "shapes_scored": 23,
+      "wood_predicted": 162,
+      "wood_hit": 156,
+      "leaf_predicted": 2086,
+      "leaf_hit": 1948,
+      "all_wood_hit": 22,
+      "wood_matched_leaf_predicted": 2028,
+      "wood_matched_leaf_hit": 1948,
+      "all_predicted_cells_hit": 10,
+      "different_column_biome": 1
+    },
+    "jungle": {
+      "centers": 24,
+      "same_column_biome": 22,
+      "shapes_scored": 22,
+      "wood_predicted": 434,
+      "wood_hit": 434,
+      "leaf_predicted": 2498,
+      "leaf_hit": 2095,
+      "all_wood_hit": 22,
+      "wood_matched_leaf_predicted": 2498,
+      "wood_matched_leaf_hit": 2095,
+      "different_column_biome": 2,
+      "all_predicted_cells_hit": 4
+    },
+    "taiga": {
+      "centers": 24,
+      "same_column_biome": 22,
+      "shapes_scored": 22,
+      "wood_predicted": 159,
+      "wood_hit": 137,
+      "leaf_predicted": 1307,
+      "leaf_hit": 1151,
+      "all_wood_hit": 18,
+      "wood_matched_leaf_predicted": 1162,
+      "wood_matched_leaf_hit": 1136,
+      "all_predicted_cells_hit": 13,
+      "different_column_biome": 2
+    }
+  },
+  "details": [
+    {
+      "chunk": [
+        -260,
+        -470
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -4147,
+          -7511
+        ],
+        "feature": "oak",
+        "resolved": "oak_vines"
+      },
+      "column_biome": "forest",
+      "surface_y": 63,
+      "surface": "minecraft:sand",
+      "wood": [
+        4,
+        4
+      ],
+      "leaf": [
+        53,
+        55
+      ]
+    },
+    {
+      "chunk": [
+        20,
+        -770
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          332,
+          -12312
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 62,
+      "surface": "minecraft:water",
+      "wood": [
+        0,
+        6
+      ],
+      "leaf": [
+        0,
+        58
+      ]
+    },
+    {
+      "chunk": [
+        -1190,
+        -520
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -19033,
+          -8311
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 67,
+      "surface": "minecraft:dirt",
+      "wood": [
+        4,
+        4
+      ],
+      "leaf": [
+        53,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        1210,
+        290
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          19366,
+          4653
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 74,
+      "surface": "minecraft:dirt",
+      "wood": [
+        4,
+        4
+      ],
+      "leaf": [
+        54,
+        58
+      ]
+    },
+    {
+      "chunk": [
+        460,
+        1290
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          7369,
+          20648
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 68,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        52,
+        55
+      ]
+    },
+    {
+      "chunk": [
+        -550,
+        -720
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -8795,
+          -11507
+        ],
+        "feature": "fancy_oak",
+        "resolved": "fancy_oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 71,
+      "surface": "minecraft:grass_block",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        77,
+        118
+      ]
+    },
+    {
+      "chunk": [
+        830,
+        -870
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          13292,
+          -13909
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "taiga",
+      "surface_y": 68,
+      "surface": "minecraft:grass_block",
+      "wood": [
+        0,
+        7
+      ],
+      "leaf": [
+        13,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        1280,
+        -70
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          20489,
+          -1119
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 100,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        57,
+        57
+      ]
+    },
+    {
+      "chunk": [
+        860,
+        -760
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          13770,
+          -12157
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "forest",
+      "surface_y": 104,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        47,
+        57
+      ]
+    },
+    {
+      "chunk": [
+        -1240,
+        1400
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -19829,
+          22403
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 82,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        51,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        -60,
+        1010
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -955,
+          16161
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 65,
+      "surface": "minecraft:dirt",
+      "wood": [
+        4,
+        4
+      ],
+      "leaf": [
+        52,
+        52
+      ]
+    },
+    {
+      "chunk": [
+        -60,
+        -1480
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -957,
+          -23677
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 69,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        52,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        -1420,
+        -720
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -22709,
+          -11517
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "jungle"
+    },
+    {
+      "chunk": [
+        330,
+        -1240
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          5290,
+          -19832
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 67,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        52,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        -330,
+        -1330
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -5278,
+          -21277
+        ],
+        "feature": "pine",
+        "resolved": "pine"
+      },
+      "column_biome": "taiga",
+      "surface_y": 63,
+      "surface": "minecraft:dirt",
+      "wood": [
+        9,
+        9
+      ],
+      "leaf": [
+        30,
+        30
+      ]
+    },
+    {
+      "chunk": [
+        -340,
+        -1040
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -5429,
+          -16632
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "forest",
+      "surface_y": 72,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        56,
+        56
+      ]
+    },
+    {
+      "chunk": [
+        -250,
+        0
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -3993,
+          2
+        ],
+        "feature": "fancy_oak",
+        "resolved": "fancy_oak"
+      },
+      "column_biome": "jungle",
+      "surface_y": 67,
+      "surface": "minecraft:grass_block",
+      "wood": [
+        4,
+        4
+      ],
+      "leaf": [
+        48,
+        49
+      ]
+    },
+    {
+      "chunk": [
+        -460,
+        -1080
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -7356,
+          -17270
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "forest",
+      "surface_y": 70,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        54,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        60,
+        1340
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          966,
+          21446
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 63,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        54,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        -300,
+        700
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -4786,
+          11210
+        ],
+        "feature": "spruce",
+        "resolved": "spruce_vines"
+      },
+      "column_biome": "taiga",
+      "surface_y": 62,
+      "surface": "minecraft:water",
+      "wood": [
+        0,
+        4
+      ],
+      "leaf": [
+        0,
+        9
+      ]
+    },
+    {
+      "chunk": [
+        700,
+        830
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          11211,
+          13282
+        ],
+        "feature": "fancy_oak",
+        "resolved": "fancy_oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 69,
+      "surface": "minecraft:grass_block",
+      "wood": [
+        35,
+        35
+      ],
+      "leaf": [
+        469,
+        472
+      ]
+    },
+    {
+      "chunk": [
+        910,
+        -160
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          14572,
+          -2546
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 64,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        47,
+        51
+      ]
+    },
+    {
+      "chunk": [
+        170,
+        -780
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          2728,
+          -12478
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 112,
+      "surface": "minecraft:dirt",
+      "wood": [
+        4,
+        4
+      ],
+      "leaf": [
+        53,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        -1380,
+        500
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -22068,
+          8011
+        ],
+        "feature": "fancy_oak",
+        "resolved": "fancy_oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 62,
+      "surface": "minecraft:gravel",
+      "wood": [
+        0,
+        7
+      ],
+      "leaf": [
+        0,
+        125
+      ]
+    },
+    {
+      "chunk": [
+        960,
+        -650
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          15369,
+          -10396
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "taiga",
+      "surface_y": 79,
+      "surface": "minecraft:dirt",
+      "wood": [
+        8,
+        8
+      ],
+      "leaf": [
+        159,
+        167
+      ]
+    },
+    {
+      "chunk": [
+        -1300,
+        1220
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -20794,
+          19534
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 64,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        53,
+        55
+      ]
+    },
+    {
+      "chunk": [
+        -1240,
+        -810
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -19838,
+          -12947
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "forest",
+      "surface_y": 64,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        54,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        -590,
+        700
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -9429,
+          11208
+        ],
+        "feature": "jungle_bush",
+        "resolved": "jungle_bush"
+      },
+      "column_biome": "jungle",
+      "surface_y": 69,
+      "surface": "minecraft:dirt",
+      "wood": [
+        1,
+        1
+      ],
+      "leaf": [
+        30,
+        31
+      ]
+    },
+    {
+      "chunk": [
+        -250,
+        -730
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -3986,
+          -11671
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest_mutated"
+    },
+    {
+      "chunk": [
+        610,
+        -240
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          9768,
+          -3830
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 85,
+      "surface": "minecraft:dirt",
+      "wood": [
+        4,
+        4
+      ],
+      "leaf": [
+        48,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        -1160,
+        1490
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -18554,
+          23854
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 67,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        58,
+        58
+      ]
+    },
+    {
+      "chunk": [
+        -820,
+        890
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -13109,
+          14244
+        ],
+        "feature": "oak",
+        "resolved": "oak_vines"
+      },
+      "column_biome": "forest",
+      "surface_y": 74,
+      "surface": "minecraft:dirt",
+      "wood": [
+        4,
+        4
+      ],
+      "leaf": [
+        56,
+        57
+      ]
+    },
+    {
+      "chunk": [
+        1310,
+        440
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          20965,
+          7054
+        ],
+        "feature": "fancy_oak",
+        "resolved": "fancy_oak"
+      },
+      "column_biome": "forest",
+      "surface_y": 83,
+      "surface": "minecraft:grass_block",
+      "wood": [
+        22,
+        22
+      ],
+      "leaf": [
+        398,
+        398
+      ]
+    },
+    {
+      "chunk": [
+        -1440,
+        900
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -23033,
+          14411
+        ],
+        "feature": "pine",
+        "resolved": "pine"
+      },
+      "column_biome": "taiga",
+      "surface_y": 76,
+      "surface": "minecraft:dirt",
+      "wood": [
+        11,
+        11
+      ],
+      "leaf": [
+        90,
+        90
+      ]
+    },
+    {
+      "chunk": [
+        1390,
+        -1100
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          22252,
+          -17592
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 70,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        56,
+        56
+      ]
+    },
+    {
+      "chunk": [
+        -190,
+        1300
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -3039,
+          20811
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "taiga",
+      "surface_y": 63,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        79,
+        79
+      ]
+    },
+    {
+      "chunk": [
+        -870,
+        110
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -13906,
+          1765
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 67,
+      "surface": "minecraft:grass_block",
+      "wood": [
+        0,
+        6
+      ],
+      "leaf": [
+        0,
+        55
+      ]
+    },
+    {
+      "chunk": [
+        -880,
+        1350
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -14079,
+          21603
+        ],
+        "feature": "pine",
+        "resolved": "pine"
+      },
+      "column_biome": "taiga",
+      "surface_y": 79,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        90,
+        90
+      ]
+    },
+    {
+      "chunk": [
+        950,
+        10
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          15214,
+          173
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "taiga",
+      "surface_y": 66,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        54,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        -860,
+        290
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -13756,
+          4644
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "taiga",
+      "surface_y": 70,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        56,
+        58
+      ]
+    },
+    {
+      "chunk": [
+        730,
+        1410
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          11682,
+          22564
+        ],
+        "feature": "jungle_bush",
+        "resolved": "jungle_bush"
+      },
+      "column_biome": "jungle",
+      "surface_y": 63,
+      "surface": "minecraft:dirt",
+      "wood": [
+        1,
+        1
+      ],
+      "leaf": [
+        29,
+        30
+      ]
+    },
+    {
+      "chunk": [
+        -1140,
+        -820
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -18236,
+          -13112
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 67,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        57,
+        57
+      ]
+    },
+    {
+      "chunk": [
+        100,
+        570
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          1607,
+          9121
+        ],
+        "feature": "jungle",
+        "resolved": "jungle"
+      },
+      "column_biome": "jungle",
+      "surface_y": 85,
+      "surface": "minecraft:dirt",
+      "wood": [
+        8,
+        8
+      ],
+      "leaf": [
+        20,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        440,
+        -290
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          7041,
+          -4634
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 65,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        55,
+        55
+      ]
+    },
+    {
+      "chunk": [
+        970,
+        -1060
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          15524,
+          -16958
+        ],
+        "feature": "jungle",
+        "resolved": "jungle"
+      },
+      "column_biome": "jungle",
+      "surface_y": 68,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        17,
+        52
+      ]
+    },
+    {
+      "chunk": [
+        40,
+        310
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          647,
+          4970
+        ],
+        "feature": "jungle",
+        "resolved": "jungle"
+      },
+      "column_biome": "jungle",
+      "surface_y": 83,
+      "surface": "minecraft:dirt",
+      "wood": [
+        10,
+        10
+      ],
+      "leaf": [
+        34,
+        55
+      ]
+    },
+    {
+      "chunk": [
+        70,
+        1040
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          1121,
+          16641
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "taiga",
+      "surface_y": 92,
+      "surface": "minecraft:dirt",
+      "wood": [
+        4,
+        4
+      ],
+      "leaf": [
+        9,
+        9
+      ]
+    },
+    {
+      "chunk": [
+        -1240,
+        650
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -19832,
+          10403
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "river"
+    },
+    {
+      "chunk": [
+        -1290,
+        -920
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -20636,
+          -14711
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 63,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        49,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        -1470,
+        -1290
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -23512,
+          -20633
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "taiga",
+      "surface_y": 74,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        53,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        -820,
+        680
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -13106,
+          10889
+        ],
+        "feature": "jungle",
+        "resolved": "jungle"
+      },
+      "column_biome": "jungle",
+      "surface_y": 68,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        31,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        640,
+        1260
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          10249,
+          20168
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 63,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        52,
+        52
+      ]
+    },
+    {
+      "chunk": [
+        940,
+        -290
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          15047,
+          -4637
+        ],
+        "feature": "jungle_bush",
+        "resolved": "jungle_bush"
+      },
+      "column_biome": "river"
+    },
+    {
+      "chunk": [
+        -800,
+        -90
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -12799,
+          -1433
+        ],
+        "feature": "pine",
+        "resolved": "pine"
+      },
+      "column_biome": "taiga",
+      "surface_y": 63,
+      "surface": "minecraft:dirt",
+      "wood": [
+        8,
+        8
+      ],
+      "leaf": [
+        89,
+        90
+      ]
+    },
+    {
+      "chunk": [
+        -180,
+        630
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -2877,
+          10089
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "taiga",
+      "surface_y": 77,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        51,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        950,
+        -480
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          15208,
+          -7674
+        ],
+        "feature": "pine",
+        "resolved": "pine"
+      },
+      "column_biome": "taiga",
+      "surface_y": 72,
+      "surface": "minecraft:dirt",
+      "wood": [
+        11,
+        11
+      ],
+      "leaf": [
+        30,
+        30
+      ]
+    },
+    {
+      "chunk": [
+        -480,
+        -1110
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -7678,
+          -17755
+        ],
+        "feature": "pine",
+        "resolved": "pine"
+      },
+      "column_biome": "taiga",
+      "surface_y": 63,
+      "surface": "minecraft:dirt",
+      "wood": [
+        8,
+        8
+      ],
+      "leaf": [
+        30,
+        30
+      ]
+    },
+    {
+      "chunk": [
+        30,
+        -770
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          489,
+          -12319
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "river"
+    },
+    {
+      "chunk": [
+        -80,
+        -1330
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -1274,
+          -21274
+        ],
+        "feature": "jungle",
+        "resolved": "jungle"
+      },
+      "column_biome": "jungle",
+      "surface_y": 76,
+      "surface": "minecraft:dirt",
+      "wood": [
+        10,
+        10
+      ],
+      "leaf": [
+        37,
+        51
+      ]
+    },
+    {
+      "chunk": [
+        -860,
+        590
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -13749,
+          9444
+        ],
+        "feature": "mega_jungle",
+        "resolved": "mega_jungle"
+      },
+      "column_biome": "jungle",
+      "surface_y": 68,
+      "surface": "minecraft:dirt",
+      "wood": [
+        105,
+        105
+      ],
+      "leaf": [
+        316,
+        316
+      ]
+    },
+    {
+      "chunk": [
+        -440,
+        -640
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -7029,
+          -10231
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 72,
+      "surface": "minecraft:dirt",
+      "wood": [
+        4,
+        4
+      ],
+      "leaf": [
+        47,
+        55
+      ]
+    },
+    {
+      "chunk": [
+        -720,
+        -1270
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -11511,
+          -20315
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 62,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        54,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        490,
+        1380
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          7850,
+          22082
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "plains"
+    },
+    {
+      "chunk": [
+        -640,
+        240
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -10236,
+          3848
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "taiga",
+      "surface_y": 62,
+      "surface": "minecraft:water",
+      "wood": [
+        0,
+        5
+      ],
+      "leaf": [
+        0,
+        29
+      ]
+    },
+    {
+      "chunk": [
+        490,
+        370
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          7846,
+          5921
+        ],
+        "feature": "jungle_bush",
+        "resolved": "jungle_bush"
+      },
+      "column_biome": "jungle",
+      "surface_y": 67,
+      "surface": "minecraft:dirt",
+      "wood": [
+        1,
+        1
+      ],
+      "leaf": [
+        24,
+        27
+      ]
+    },
+    {
+      "chunk": [
+        1390,
+        830
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          22243,
+          13288
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "taiga",
+      "surface_y": 77,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        53,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        -820,
+        -520
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -13107,
+          -8311
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "taiga",
+      "surface_y": 80,
+      "surface": "minecraft:dirt",
+      "wood": [
+        8,
+        8
+      ],
+      "leaf": [
+        110,
+        123
+      ]
+    },
+    {
+      "chunk": [
+        490,
+        390
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          7843,
+          6245
+        ],
+        "feature": "fancy_oak",
+        "resolved": "fancy_oak"
+      },
+      "column_biome": "jungle",
+      "surface_y": 84,
+      "surface": "minecraft:grass_block",
+      "wood": [
+        14,
+        14
+      ],
+      "leaf": [
+        197,
+        235
+      ]
+    },
+    {
+      "chunk": [
+        -1480,
+        1490
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -23666,
+          23841
+        ],
+        "feature": "jungle_bush",
+        "resolved": "jungle_bush"
+      },
+      "column_biome": "jungle",
+      "surface_y": 68,
+      "surface": "minecraft:dirt",
+      "wood": [
+        1,
+        1
+      ],
+      "leaf": [
+        32,
+        32
+      ]
+    },
+    {
+      "chunk": [
+        770,
+        500
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          12322,
+          8003
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 94,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        49,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        840,
+        980
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          13448,
+          15694
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "forest"
+    },
+    {
+      "chunk": [
+        -240,
+        -1310
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -3828,
+          -20949
+        ],
+        "feature": "spruce",
+        "resolved": "spruce_vines"
+      },
+      "column_biome": "taiga",
+      "surface_y": 64,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        33,
+        33
+      ]
+    },
+    {
+      "chunk": [
+        780,
+        300
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          12491,
+          4810
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 62,
+      "surface": "minecraft:water",
+      "wood": [
+        0,
+        5
+      ],
+      "leaf": [
+        0,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        -940,
+        910
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -15039,
+          14566
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 62,
+      "surface": "minecraft:water",
+      "wood": [
+        0,
+        6
+      ],
+      "leaf": [
+        0,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        -950,
+        840
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -15199,
+          13443
+        ],
+        "feature": "spruce",
+        "resolved": "spruce"
+      },
+      "column_biome": "taiga",
+      "surface_y": 63,
+      "surface": "minecraft:grass_block",
+      "wood": [
+        0,
+        6
+      ],
+      "leaf": [
+        2,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        1210,
+        -1480
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          19369,
+          -23677
+        ],
+        "feature": "pine",
+        "resolved": "pine"
+      },
+      "column_biome": "taiga",
+      "surface_y": 67,
+      "surface": "minecraft:dirt",
+      "wood": [
+        8,
+        8
+      ],
+      "leaf": [
+        90,
+        90
+      ]
+    },
+    {
+      "chunk": [
+        560,
+        730
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          8961,
+          11692
+        ],
+        "feature": "pine",
+        "resolved": "pine"
+      },
+      "column_biome": "taiga",
+      "surface_y": 79,
+      "surface": "minecraft:dirt",
+      "wood": [
+        8,
+        8
+      ],
+      "leaf": [
+        30,
+        30
+      ]
+    },
+    {
+      "chunk": [
+        -830,
+        660
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -13278,
+          10565
+        ],
+        "feature": "mega_jungle",
+        "resolved": "mega_jungle"
+      },
+      "column_biome": "jungle",
+      "surface_y": 74,
+      "surface": "minecraft:dirt",
+      "wood": [
+        43,
+        43
+      ],
+      "leaf": [
+        111,
+        222
+      ]
+    },
+    {
+      "chunk": [
+        490,
+        520
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          7846,
+          8325
+        ],
+        "feature": "mega_jungle",
+        "resolved": "mega_jungle"
+      },
+      "column_biome": "jungle",
+      "surface_y": 70,
+      "surface": "minecraft:dirt",
+      "wood": [
+        60,
+        60
+      ],
+      "leaf": [
+        190,
+        228
+      ]
+    },
+    {
+      "chunk": [
+        -480,
+        -560
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -7679,
+          -8955
+        ],
+        "feature": "jungle_bush",
+        "resolved": "jungle_bush"
+      },
+      "column_biome": "jungle",
+      "surface_y": 102,
+      "surface": "minecraft:dirt",
+      "wood": [
+        1,
+        1
+      ],
+      "leaf": [
+        27,
+        29
+      ]
+    },
+    {
+      "chunk": [
+        -1300,
+        -810
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -20794,
+          -12953
+        ],
+        "feature": "fancy_oak",
+        "resolved": "fancy_oak"
+      },
+      "column_biome": "jungle",
+      "surface_y": 79,
+      "surface": "minecraft:grass_block",
+      "wood": [
+        30,
+        30
+      ],
+      "leaf": [
+        377,
+        384
+      ]
+    },
+    {
+      "chunk": [
+        -740,
+        -270
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -11832,
+          -4307
+        ],
+        "feature": "mega_jungle",
+        "resolved": "mega_jungle"
+      },
+      "column_biome": "jungle",
+      "surface_y": 69,
+      "surface": "minecraft:dirt",
+      "wood": [
+        57,
+        57
+      ],
+      "leaf": [
+        214,
+        255
+      ]
+    },
+    {
+      "chunk": [
+        -430,
+        -610
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -6879,
+          -9756
+        ],
+        "feature": "jungle_bush",
+        "resolved": "jungle_bush"
+      },
+      "column_biome": "beach"
+    },
+    {
+      "chunk": [
+        -1210,
+        -500
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -19346,
+          -7995
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 65,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        57,
+        57
+      ]
+    },
+    {
+      "chunk": [
+        -730,
+        800
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -11670,
+          12804
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 63,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        55,
+        55
+      ]
+    },
+    {
+      "chunk": [
+        -800,
+        -1270
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -12798,
+          -20315
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 110,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        50,
+        52
+      ]
+    },
+    {
+      "chunk": [
+        750,
+        -1210
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          12003,
+          -19351
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "forest"
+    },
+    {
+      "chunk": [
+        -560,
+        -480
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -8952,
+          -7671
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "forest"
+    },
+    {
+      "chunk": [
+        -890,
+        -910
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -14229,
+          -14549
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 63,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        54,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        -1260,
+        1100
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -20156,
+          17601
+        ],
+        "feature": "jungle",
+        "resolved": "jungle"
+      },
+      "column_biome": "jungle",
+      "surface_y": 68,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        54,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        -1220,
+        1050
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -19519,
+          16807
+        ],
+        "feature": "jungle",
+        "resolved": "jungle"
+      },
+      "column_biome": "jungle",
+      "surface_y": 65,
+      "surface": "minecraft:dirt",
+      "wood": [
+        7,
+        7
+      ],
+      "leaf": [
+        25,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        -380,
+        1230
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -6075,
+          19694
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "river"
+    },
+    {
+      "chunk": [
+        -240,
+        680
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -3828,
+          10890
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "plains"
+    },
+    {
+      "chunk": [
+        -1270,
+        -820
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -20308,
+          -13113
+        ],
+        "feature": "mega_jungle",
+        "resolved": "mega_jungle"
+      },
+      "column_biome": "jungle",
+      "surface_y": 68,
+      "surface": "minecraft:dirt",
+      "wood": [
+        60,
+        60
+      ],
+      "leaf": [
+        228,
+        228
+      ]
+    },
+    {
+      "chunk": [
+        1330,
+        1470
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          21283,
+          23524
+        ],
+        "feature": "jungle_bush",
+        "resolved": "jungle_bush"
+      },
+      "column_biome": "jungle",
+      "surface_y": 95,
+      "surface": "minecraft:dirt",
+      "wood": [
+        1,
+        1
+      ],
+      "leaf": [
+        25,
+        30
+      ]
+    },
+    {
+      "chunk": [
+        -1290,
+        1100
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -20635,
+          17611
+        ],
+        "feature": "jungle_bush",
+        "resolved": "jungle_bush"
+      },
+      "column_biome": "jungle",
+      "surface_y": 68,
+      "surface": "minecraft:dirt",
+      "wood": [
+        1,
+        1
+      ],
+      "leaf": [
+        29,
+        30
+      ]
+    },
+    {
+      "chunk": [
+        -460,
+        -330
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -7346,
+          -5269
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 62,
+      "surface": "minecraft:water",
+      "wood": [
+        0,
+        7
+      ],
+      "leaf": [
+        0,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        -680,
+        -1280
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -10875,
+          -20477
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 67,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        54,
+        56
+      ]
+    },
+    {
+      "chunk": [
+        -650,
+        510
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -10399,
+          8166
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 81,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        54,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        1460,
+        610
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          23371,
+          9761
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 68,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        57,
+        57
+      ]
+    },
+    {
+      "chunk": [
+        1450,
+        930
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          23206,
+          14885
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 98,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        55,
+        55
+      ]
+    },
+    {
+      "chunk": [
+        -570,
+        -190
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -9119,
+          -3028
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 66,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        57,
+        57
+      ]
+    },
+    {
+      "chunk": [
+        -1440,
+        970
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -23036,
+          15533
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 62,
+      "surface": "minecraft:water",
+      "wood": [
+        0,
+        5
+      ],
+      "leaf": [
+        0,
+        56
+      ]
+    },
+    {
+      "chunk": [
+        670,
+        970
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          10727,
+          15521
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 62,
+      "surface": "minecraft:water",
+      "wood": [
+        0,
+        7
+      ],
+      "leaf": [
+        6,
+        54
+      ]
+    },
+    {
+      "chunk": [
+        -1250,
+        -890
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -19994,
+          -14235
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 65,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        53,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        420,
+        850
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          6725,
+          13613
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 74,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        49,
+        56
+      ]
+    },
+    {
+      "chunk": [
+        50,
+        140
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          814,
+          2248
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 64,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        53,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        770,
+        -380
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          12330,
+          -6077
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "birch_forest",
+      "surface_y": 118,
+      "surface": "minecraft:grass_block",
+      "wood": [
+        0,
+        6
+      ],
+      "leaf": [
+        4,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        1240,
+        180
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          19843,
+          2883
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "river"
+    },
+    {
+      "chunk": [
+        -1230,
+        -880
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -19673,
+          -14077
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 63,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        53,
+        53
+      ]
+    },
+    {
+      "chunk": [
+        60,
+        1410
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          973,
+          22567
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 85,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        56,
+        56
+      ]
+    },
+    {
+      "chunk": [
+        1150,
+        -1500
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          18409,
+          -23986
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 107,
+      "surface": "minecraft:grass_block",
+      "wood": [
+        0,
+        4
+      ],
+      "leaf": [
+        7,
+        55
+      ]
+    },
+    {
+      "chunk": [
+        -1400,
+        860
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -22394,
+          13774
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 72,
+      "surface": "minecraft:dirt",
+      "wood": [
+        4,
+        4
+      ],
+      "leaf": [
+        46,
+        55
+      ]
+    },
+    {
+      "chunk": [
+        -530,
+        -1120
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -8467,
+          -17907
+        ],
+        "feature": "fancy_oak",
+        "resolved": "fancy_oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 98,
+      "surface": "minecraft:grass_block",
+      "wood": [
+        37,
+        37
+      ],
+      "leaf": [
+        424,
+        424
+      ]
+    },
+    {
+      "chunk": [
+        -1380,
+        -450
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -22069,
+          -7197
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 71,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        56,
+        56
+      ]
+    },
+    {
+      "chunk": [
+        1010,
+        -1230
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          16166,
+          -19672
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 70,
+      "surface": "minecraft:dirt",
+      "wood": [
+        1,
+        5
+      ],
+      "leaf": [
+        0,
+        51
+      ]
+    },
+    {
+      "chunk": [
+        850,
+        320
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          13610,
+          5127
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 75,
+      "surface": "minecraft:dirt",
+      "wood": [
+        6,
+        6
+      ],
+      "leaf": [
+        51,
+        57
+      ]
+    },
+    {
+      "chunk": [
+        1250,
+        -1260
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          20005,
+          -20155
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "stone_beach"
+    },
+    {
+      "chunk": [
+        -490,
+        970
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -7833,
+          15523
+        ],
+        "feature": "birch",
+        "resolved": "birch"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 99,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        57,
+        58
+      ]
+    },
+    {
+      "chunk": [
+        130,
+        860
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          2090,
+          13769
+        ],
+        "feature": "oak",
+        "resolved": "oak"
+      },
+      "column_biome": "flower_forest",
+      "surface_y": 68,
+      "surface": "minecraft:dirt",
+      "wood": [
+        5,
+        5
+      ],
+      "leaf": [
+        57,
+        57
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "samples": {
+    "super_birch": 770,
+    "swamp_oak": 1585,
+    "jungle_bush": 770,
+    "tall_mangrove": 73324
+  },
+  "uniqueOriented": {
+    "super_birch": 758,
+    "swamp_oak": 1585,
+    "jungle_bush": 391,
+    "tall_mangrove": 73324
+  },
+  "runtimeTemplates": {
+    "super_birch": 256,
+    "swamp_oak": 256,
+    "jungle_bush": 256,
+    "tall_mangrove": 256
+  },
+  "note": "BDS feature placement on flat ground. Shelf orientation is read when available and otherwise inferred from adjacent logs."
+}

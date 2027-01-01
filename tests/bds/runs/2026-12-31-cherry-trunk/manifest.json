@@ -1,0 +1,20 @@
+{
+  "bds_version": "1.26.71.1",
+  "runtime": "Axolotl-PM 5.53.1",
+  "natural": 128,
+  "meal": 128,
+  "failed_meal": 9,
+  "collection_status": "sample_limit; full saturation unresolved",
+  "phar_sha256": "8e10eeaeb13335b85bac6fc882dc0f05ad44031e0359744c83ed09bf86a9cc1d",
+  "files_sha256": {
+    "after-score.json": "162375d9d2e8654281b786a2dd72e5839a304df56944f8f40c440efbfb619b9b",
+    "batch-scores.json": "63465b422893225209454215efe41c8effa3cf51800f1c9fc246f7b530cc8f86",
+    "bds.jsonl.gz": "83b2f490d7b075cab6e6f87ec1f6bb42c3a45414a7da3852b6a57485936b4cd8",
+    "before-score.json": "cb6b8bdef53505f18b5bd9a5d5689013a622c2049620c51a9f1711c29929919e",
+    "generated.jsonl.gz": "0dbdbd8c276aae87c563df766274d01e1bb709aafa4a013f6f813845f66040eb",
+    "readback-report.json": "cb78a43db468d25088a5c3fcd97b94069e1f01d167c2ea554b5b87c9c8083bec",
+    "readback-score.json": "8a00023ac2c5a4f0deabbbc8602c66c124a327381055a75cccf2e1b16f32aa49",
+    "README.md": "239e4afc60f7777a8b679ac7d8ceea0e84e43790a1c68d9db2ffa3fea3efc502",
+    "trunk-audit.json": "edb2beb4a71b01f4a460f0520527a24b53f131e13ff24cd7a765ee92e2161715"
+  }
+}

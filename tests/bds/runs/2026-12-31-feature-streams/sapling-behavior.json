@@ -1,0 +1,1245 @@
+{
+  "source": "BDS bone-meal growth and obstruction probe",
+  "rows": [
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "w": 1,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "w": 1,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "w": 1,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 4,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "w": 1,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 7
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "w": 1,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 7
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "w": 1,
+        "c": "log",
+        "total": 8,
+        "grown": 8,
+        "attempts": 5
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "w": 1,
+        "c": "leaves",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "oak",
+        "w": 1,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 1,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 5
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 1,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 1,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 1,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 9
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 1,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 1,
+        "c": "log",
+        "total": 8,
+        "grown": 8,
+        "attempts": 10
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 1,
+        "c": "leaves",
+        "total": 8,
+        "grown": 7,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 1,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 2,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 9
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 2,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 2,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 2,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 7
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 2,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 2,
+        "c": "log",
+        "total": 8,
+        "grown": 8,
+        "attempts": 9
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 2,
+        "c": "leaves",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "spruce",
+        "w": 2,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 7
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "w": 1,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 11
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "w": 1,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "w": 1,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "w": 1,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 4
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "w": 1,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 9
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "w": 1,
+        "c": "log",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "w": 1,
+        "c": "leaves",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "birch",
+        "w": 1,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 9
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 1,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 5
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 1,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 1,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 1,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 5
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 1,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 1,
+        "c": "log",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 1,
+        "c": "leaves",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 1,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 2,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 2,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 2,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 2,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 5
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 2,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 7
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 2,
+        "c": "log",
+        "total": 8,
+        "grown": 8,
+        "attempts": 7
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 2,
+        "c": "leaves",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "jungle",
+        "w": 2,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "w": 1,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 9
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "w": 1,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "w": 1,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "w": 1,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 7
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "w": 1,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 9
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "w": 1,
+        "c": "log",
+        "total": 8,
+        "grown": 8,
+        "attempts": 12
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "w": 1,
+        "c": "leaves",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "acacia",
+        "w": 1,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 7
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "w": 2,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 5
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "w": 2,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "w": 2,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "w": 2,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "w": 2,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 7
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "w": 2,
+        "c": "log",
+        "total": 8,
+        "grown": 8,
+        "attempts": 9
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "w": 2,
+        "c": "leaves",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "dark_oak",
+        "w": 2,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "w": 1,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 5
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "w": 1,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "w": 1,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "w": 1,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "w": 1,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "w": 1,
+        "c": "log",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "w": 1,
+        "c": "leaves",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "cherry",
+        "w": 1,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 7
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "w": 2,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 7
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "w": 2,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "w": 2,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "w": 2,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "w": 2,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "w": 2,
+        "c": "log",
+        "total": 8,
+        "grown": 7,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "w": 2,
+        "c": "leaves",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "pale_oak",
+        "w": 2,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 5
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "w": 1,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 5
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "w": 1,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "w": 1,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "w": 1,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 4
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "w": 1,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 11
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "w": 1,
+        "c": "log",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "w": 1,
+        "c": "leaves",
+        "total": 8,
+        "grown": 8,
+        "attempts": 8
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "poplar",
+        "w": 1,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "w": 1,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 10
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "w": 1,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "w": 1,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "w": 1,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "w": 1,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "w": 1,
+        "c": "log",
+        "total": 8,
+        "grown": 8,
+        "attempts": 11
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "w": 1,
+        "c": "leaves",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "mangrove",
+        "w": 1,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 4
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "w": 1,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 3
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "w": 1,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "w": 1,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "w": 1,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 3
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "w": 1,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 2
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "w": 1,
+        "c": "log",
+        "total": 8,
+        "grown": 8,
+        "attempts": 3
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "w": 1,
+        "c": "leaves",
+        "total": 8,
+        "grown": 8,
+        "attempts": 5
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "azalea",
+        "w": 1,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 2
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "w": 1,
+        "c": "none",
+        "total": 8,
+        "grown": 8,
+        "attempts": 4
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "w": 1,
+        "c": "center_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "w": 1,
+        "c": "side_stone",
+        "total": 8,
+        "grown": 0,
+        "attempts": 13
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "w": 1,
+        "c": "same",
+        "total": 8,
+        "grown": 8,
+        "attempts": 2
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "w": 1,
+        "c": "other",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "w": 1,
+        "c": "log",
+        "total": 8,
+        "grown": 8,
+        "attempts": 6
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "w": 1,
+        "c": "leaves",
+        "total": 8,
+        "grown": 8,
+        "attempts": 4
+      }
+    ],
+    [
+      "CASE",
+      {
+        "s": "flowering_azalea",
+        "w": 1,
+        "c": "far_stone",
+        "total": 8,
+        "grown": 8,
+        "attempts": 4
+      }
+    ],
+    [
+      "DONE",
+      {
+        "jobs": 112,
+        "repeats": 8
+      }
+    ]
+  ],
+  "script_sha256": "84d5530ef9e471e36ef003a26febadefd5d0fa0ebc683127d8ede6f34be2ebbf"
+}

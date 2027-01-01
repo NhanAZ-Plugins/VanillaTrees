@@ -1,0 +1,550 @@
+{
+  "bds": "1.26.71.1",
+  "notes": [
+    "Each row has 16 plots, with at most 12 dispenser bone-meal attempts.",
+    "Center and side obstacles are stone at offsets (0,2,0) and (1,2,0).",
+    "Dark and pale oak use 2x2 saplings. Blocks were placed by script."
+  ],
+  "growth": [
+    {
+      "s": "acacia",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "acacia",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "acacia",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 66
+    },
+    {
+      "s": "acacia",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "acacia",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 65
+    },
+    {
+      "s": "acacia",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "birch",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "birch",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "birch",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 65
+    },
+    {
+      "s": "birch",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "birch",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 81
+    },
+    {
+      "s": "birch",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "cherry",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "cherry",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "cherry",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 73
+    },
+    {
+      "s": "cherry",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "cherry",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 65
+    },
+    {
+      "s": "cherry",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "dark_oak",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "dark_oak",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "dark_oak",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 15,
+      "consumed": 72
+    },
+    {
+      "s": "dark_oak",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "dark_oak",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 60
+    },
+    {
+      "s": "dark_oak",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "flowering_azalea",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 38
+    },
+    {
+      "s": "flowering_azalea",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "flowering_azalea",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 33
+    },
+    {
+      "s": "flowering_azalea",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "flowering_azalea",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 37
+    },
+    {
+      "s": "flowering_azalea",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "jungle",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "jungle",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "jungle",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 56
+    },
+    {
+      "s": "jungle",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "jungle",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 55
+    },
+    {
+      "s": "jungle",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "pale_oak",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "pale_oak",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "pale_oak",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 83
+    },
+    {
+      "s": "pale_oak",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "pale_oak",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 89
+    },
+    {
+      "s": "pale_oak",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "poplar",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "poplar",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "poplar",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 70
+    },
+    {
+      "s": "poplar",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "poplar",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 87
+    },
+    {
+      "s": "poplar",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "spruce",
+      "soil": "clay",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    },
+    {
+      "s": "spruce",
+      "soil": "grass_block",
+      "obstacle": "center_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "spruce",
+      "soil": "grass_block",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 65
+    },
+    {
+      "s": "spruce",
+      "soil": "grass_block",
+      "obstacle": "side_above",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 192
+    },
+    {
+      "s": "spruce",
+      "soil": "mud",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 16,
+      "consumed": 64
+    },
+    {
+      "s": "spruce",
+      "soil": "stone",
+      "obstacle": "none",
+      "attempts": 12,
+      "total": 16,
+      "valid": 16,
+      "grown": 0,
+      "consumed": 0
+    }
+  ]
+}

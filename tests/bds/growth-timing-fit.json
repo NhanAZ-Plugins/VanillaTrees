@@ -1,0 +1,32 @@
+{
+  "assumptions": [
+    "Random tick speed scales linearly with elapsed time.",
+    "Each sapling has independent exponential stage waits; a 2x2 group has four triggers.",
+    "Axolotl-PM selects three blocks per nonempty subchunk per tick at its default setting.",
+    "Observations are interval censored at 20 ticks. The fit is an approximation, not a BDS implementation."
+  ],
+  "singleSaplings": {
+    "samples": 504,
+    "stages": 2,
+    "group": 1,
+    "ratePerSecond": 0.001766037820686164,
+    "approximatePmProbability": 0.1205615152255088,
+    "negativeLogLikelihood": 1047.0020694126479
+  },
+  "twoByTwoGroups": {
+    "samples": 144,
+    "stages": 2,
+    "group": 4,
+    "ratePerSecond": 0.0018365383433483456,
+    "approximatePmProbability": 0.12537435090591373,
+    "negativeLogLikelihood": 164.54697139749908
+  },
+  "mangrove": {
+    "samples": 72,
+    "stages": 1,
+    "group": 1,
+    "ratePerSecond": 0.001415793779957081,
+    "approximatePmProbability": 0.09665152204507006,
+    "negativeLogLikelihood": 124.93279070931138
+  }
+}

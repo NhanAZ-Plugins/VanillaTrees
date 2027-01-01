@@ -1,0 +1,102 @@
+{
+  "method": "Uses target wood and selects the best of depths 2 and 3 per tip. This measures conditional representability, not independently generated similarity.",
+  "groups": {
+    "meal": {
+      "trees": 128,
+      "exact_crowns": 127,
+      "error_histogram": {
+        "0": 127,
+        "36": 1
+      },
+      "missing_main_blocks": 0,
+      "tip_counts": {
+        "0": 1,
+        "1": 20,
+        "2": 41,
+        "3": 47,
+        "4": 19
+      },
+      "unambiguous_depths_by_tip_height": {
+        "-10,2": 12,
+        "-10,3": 9,
+        "-11,2": 11,
+        "-11,3": 10,
+        "-12,2": 4,
+        "-12,3": 2,
+        "-13,2": 7,
+        "-13,3": 5,
+        "-14,3": 1,
+        "-2,2": 12,
+        "-2,3": 26,
+        "-3,2": 14,
+        "-3,3": 18,
+        "-4,2": 26,
+        "-4,3": 18,
+        "-5,2": 19,
+        "-5,3": 24,
+        "-6,2": 6,
+        "-6,3": 12,
+        "-7,2": 14,
+        "-7,3": 19,
+        "-8,2": 12,
+        "-8,3": 13,
+        "-9,2": 8,
+        "-9,3": 17
+      },
+      "ambiguous_trees": 0
+    },
+    "natural": {
+      "trees": 128,
+      "exact_crowns": 128,
+      "error_histogram": {
+        "0": 128
+      },
+      "missing_main_blocks": 0,
+      "tip_counts": {
+        "0": 1,
+        "1": 30,
+        "2": 38,
+        "3": 41,
+        "4": 14,
+        "5": 4
+      },
+      "unambiguous_depths_by_tip_height": {
+        "-10,2": 11,
+        "-10,3": 7,
+        "-11,2": 8,
+        "-11,3": 7,
+        "-12,2": 6,
+        "-12,3": 3,
+        "-13,2": 3,
+        "-13,3": 2,
+        "-14,2": 3,
+        "-14,3": 3,
+        "-2,2": 15,
+        "-2,3": 17,
+        "-3,2": 15,
+        "-3,3": 16,
+        "-4,2": 16,
+        "-4,3": 20,
+        "-5,2": 17,
+        "-5,3": 35,
+        "-6,2": 9,
+        "-6,3": 13,
+        "-7,2": 11,
+        "-7,3": 19,
+        "-8,2": 12,
+        "-8,3": 11,
+        "-9,2": 9,
+        "-9,3": 17
+      },
+      "ambiguous_trees": 0
+    }
+  },
+  "first_failures": {
+    "meal": [
+      {
+        "identity": 78,
+        "different_leaf_blocks": 36
+      }
+    ]
+  }
+}

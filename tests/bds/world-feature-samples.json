@@ -1,0 +1,36 @@
+{
+  "parts": [
+    {
+      "file": "world-feature-samples-001.jsonl.gz",
+      "samples": 16000,
+      "sha256": "79aa24e95726080f8184b70391408f3b1c073e31e002ae417a05ccf3ee191956"
+    },
+    {
+      "file": "world-feature-samples-002.jsonl.gz",
+      "samples": 16000,
+      "sha256": "ab60903ca4d05bd9d37ed485826c34e88271d5244889a1e245eca785c7786922"
+    },
+    {
+      "file": "world-feature-samples-003.jsonl.gz",
+      "samples": 16000,
+      "sha256": "65a3e41d8acf55f78d78617292b8bb2d66ca76db5d12b24472e7c62fb7361199"
+    },
+    {
+      "file": "world-feature-samples-004.jsonl.gz",
+      "samples": 16000,
+      "sha256": "9fc83930d22db6c911126683ca5f895b5014ac440d429938d9f0ca7f816ab02b"
+    },
+    {
+      "file": "world-feature-samples-005.jsonl.gz",
+      "samples": 12449,
+      "sha256": "c3846827bb9ed5fc9fa6cf18299e61ecafc62d99dcf226b46d3ecb2418a2b85a"
+    }
+  ],
+  "samples": {
+    "super_birch": 770,
+    "swamp_oak": 1585,
+    "jungle_bush": 770,
+    "tall_mangrove": 73324
+  },
+  "uncompressedSha256": "c186d7e6a4ca119805251aefc37e66a216b7a4c59e281a0e6b301d817c0cdc67"
+}

@@ -1,0 +1,40 @@
+{
+  "method": "Compute expected nearest geometry similarity for 128 independent draws from the empirical runtime or development parameter distribution. Acacia crown reconstruction is exact on all 2508 source trees up to horizontal symmetry. This estimate assumes independent candidates and does not replace the runtime gate.",
+  "samples": {
+    "development": 1899,
+    "heldout": 609,
+    "runtime": 4096
+  },
+  "results": {
+    "heldout": {
+      "development": {
+        "expected_mean": 0.84811,
+        "expected_exact_fraction": 0.33578
+      },
+      "runtime": {
+        "expected_mean": 0.85187,
+        "expected_exact_fraction": 0.34157
+      }
+    },
+    "meal": {
+      "development": {
+        "expected_mean": 0.8553,
+        "expected_exact_fraction": 0.35483
+      },
+      "runtime": {
+        "expected_mean": 0.85359,
+        "expected_exact_fraction": 0.35176
+      }
+    },
+    "natural": {
+      "development": {
+        "expected_mean": 0.85119,
+        "expected_exact_fraction": 0.3467
+      },
+      "runtime": {
+        "expected_mean": 0.85247,
+        "expected_exact_fraction": 0.34853
+      }
+    }
+  }
+}

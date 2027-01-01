@@ -1,0 +1,242 @@
+[
+  {
+    "x": -17280,
+    "z": -10080,
+    "biome": "savanna_mutated"
+  },
+  {
+    "x": -4000,
+    "z": 0,
+    "biome": "savanna"
+  },
+  {
+    "x": -4800,
+    "z": -17280,
+    "biome": "savanna"
+  },
+  {
+    "x": -16160,
+    "z": -2240,
+    "biome": "savanna_mutated"
+  },
+  {
+    "x": 2880,
+    "z": -3840,
+    "biome": "savanna"
+  },
+  {
+    "x": -15200,
+    "z": -8800,
+    "biome": "savanna"
+  },
+  {
+    "x": -22240,
+    "z": 0,
+    "biome": "savanna"
+  },
+  {
+    "x": -4160,
+    "z": 14400,
+    "biome": "savanna"
+  },
+  {
+    "x": 13440,
+    "z": 2720,
+    "biome": "savanna"
+  },
+  {
+    "x": -19840,
+    "z": 10400,
+    "biome": "savanna"
+  },
+  {
+    "x": 10880,
+    "z": -5760,
+    "biome": "savanna"
+  },
+  {
+    "x": 5760,
+    "z": -20160,
+    "biome": "savanna"
+  },
+  {
+    "x": 11680,
+    "z": -7840,
+    "biome": "savanna"
+  },
+  {
+    "x": -8000,
+    "z": -9440,
+    "biome": "savanna"
+  },
+  {
+    "x": -16160,
+    "z": -21600,
+    "biome": "savanna_plateau"
+  },
+  {
+    "x": -5440,
+    "z": 6240,
+    "biome": "savanna"
+  },
+  {
+    "x": -21760,
+    "z": 5280,
+    "biome": "savanna"
+  },
+  {
+    "x": 10400,
+    "z": 11840,
+    "biome": "savanna"
+  },
+  {
+    "x": -3840,
+    "z": -10080,
+    "biome": "savanna"
+  },
+  {
+    "x": 23840,
+    "z": -17760,
+    "biome": "savanna"
+  },
+  {
+    "x": -19840,
+    "z": 10560,
+    "biome": "savanna"
+  },
+  {
+    "x": -4320,
+    "z": -6880,
+    "biome": "savanna"
+  },
+  {
+    "x": 5920,
+    "z": -20160,
+    "biome": "savanna"
+  },
+  {
+    "x": 4960,
+    "z": -20960,
+    "biome": "savanna"
+  },
+  {
+    "x": -4800,
+    "z": -17600,
+    "biome": "savanna"
+  },
+  {
+    "x": 11520,
+    "z": -7520,
+    "biome": "savanna"
+  },
+  {
+    "x": -14560,
+    "z": -13920,
+    "biome": "savanna"
+  },
+  {
+    "x": 1600,
+    "z": 8320,
+    "biome": "savanna"
+  },
+  {
+    "x": -8640,
+    "z": 23840,
+    "biome": "savanna"
+  },
+  {
+    "x": -17760,
+    "z": -9920,
+    "biome": "savanna"
+  },
+  {
+    "x": 8800,
+    "z": -14720,
+    "biome": "savanna"
+  },
+  {
+    "x": 19840,
+    "z": -12320,
+    "biome": "savanna"
+  },
+  {
+    "x": 18240,
+    "z": 18400,
+    "biome": "savanna"
+  },
+  {
+    "x": 6240,
+    "z": -20640,
+    "biome": "savanna"
+  },
+  {
+    "x": -800,
+    "z": -7520,
+    "biome": "savanna"
+  },
+  {
+    "x": -8000,
+    "z": 23360,
+    "biome": "savanna_plateau"
+  },
+  {
+    "x": -5600,
+    "z": -960,
+    "biome": "savanna"
+  },
+  {
+    "x": -16000,
+    "z": 3840,
+    "biome": "savanna"
+  },
+  {
+    "x": -8640,
+    "z": 22080,
+    "biome": "savanna"
+  },
+  {
+    "x": -8480,
+    "z": 23040,
+    "biome": "savanna"
+  },
+  {
+    "x": 4320,
+    "z": 10560,
+    "biome": "savanna"
+  },
+  {
+    "x": -15520,
+    "z": -19040,
+    "biome": "savanna"
+  },
+  {
+    "x": -16960,
+    "z": -6720,
+    "biome": "savanna"
+  },
+  {
+    "x": 9760,
+    "z": -15200,
+    "biome": "savanna_plateau"
+  },
+  {
+    "x": -4480,
+    "z": -20480,
+    "biome": "savanna"
+  },
+  {
+    "x": -22080,
+    "z": -640,
+    "biome": "savanna"
+  },
+  {
+    "x": -8480,
+    "z": 3520,
+    "biome": "savanna"
+  },
+  {
+    "x": 23360,
+    "z": -14560,
+    "biome": "savanna_mutated"
+  }
+]

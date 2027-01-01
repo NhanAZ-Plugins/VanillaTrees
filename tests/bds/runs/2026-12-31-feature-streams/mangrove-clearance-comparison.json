@@ -1,0 +1,509 @@
+{
+  "scope": "Independent RNG samples on controlled terrain. Rates and block counts are diagnostic. These measurements do not establish matching shapes or random streams.",
+  "results": {
+    "mangrove_tree_feature": {
+      "x0_y0": {
+        "bds_samples": 8,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "x0_y12": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 9.12,
+        "plugin_mean_logs": 7.11,
+        "bds_mean_roots": 16.12,
+        "plugin_mean_roots": 19.8
+      },
+      "x0_y2": {
+        "bds_samples": 8,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "x0_y5": {
+        "bds_samples": 8,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 6,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": 2.33,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": 14.33
+      },
+      "x0_y8": {
+        "bds_samples": 8,
+        "bds_placed": 3,
+        "plugin_samples": 256,
+        "plugin_placed": 124,
+        "bds_mean_logs": 4.33,
+        "plugin_mean_logs": 4.76,
+        "bds_mean_roots": 14.33,
+        "plugin_mean_roots": 17.99
+      },
+      "x1_y0": {
+        "bds_samples": 8,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "plugin_placed": 208,
+        "bds_mean_logs": 8.83,
+        "plugin_mean_logs": 7.25,
+        "bds_mean_roots": 21.67,
+        "plugin_mean_roots": 21.02
+      },
+      "x1_y12": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 4.25,
+        "plugin_mean_logs": 7.11,
+        "bds_mean_roots": 16.25,
+        "plugin_mean_roots": 19.8
+      },
+      "x1_y2": {
+        "bds_samples": 8,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "x1_y5": {
+        "bds_samples": 8,
+        "bds_placed": 1,
+        "plugin_samples": 256,
+        "plugin_placed": 6,
+        "bds_mean_logs": 2,
+        "plugin_mean_logs": 2.33,
+        "bds_mean_roots": 11,
+        "plugin_mean_roots": 14.33
+      },
+      "x1_y8": {
+        "bds_samples": 8,
+        "bds_placed": 2,
+        "plugin_samples": 256,
+        "plugin_placed": 124,
+        "bds_mean_logs": 4.5,
+        "plugin_mean_logs": 4.76,
+        "bds_mean_roots": 17.5,
+        "plugin_mean_roots": 17.99
+      },
+      "x2_y0": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 7.25,
+        "plugin_mean_logs": 7.11,
+        "bds_mean_roots": 20.5,
+        "plugin_mean_roots": 19.12
+      },
+      "x2_y12": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 7.88,
+        "plugin_mean_logs": 7.11,
+        "bds_mean_roots": 20.12,
+        "plugin_mean_roots": 19.8
+      },
+      "x2_y2": {
+        "bds_samples": 8,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "plugin_placed": 214,
+        "bds_mean_logs": 5.33,
+        "plugin_mean_logs": 7.28,
+        "bds_mean_roots": 19.83,
+        "plugin_mean_roots": 18.99
+      },
+      "x2_y5": {
+        "bds_samples": 8,
+        "bds_placed": 5,
+        "plugin_samples": 256,
+        "plugin_placed": 138,
+        "bds_mean_logs": 7.2,
+        "plugin_mean_logs": 8.99,
+        "bds_mean_roots": 17.6,
+        "plugin_mean_roots": 21.18
+      },
+      "x2_y8": {
+        "bds_samples": 8,
+        "bds_placed": 4,
+        "plugin_samples": 256,
+        "plugin_placed": 137,
+        "bds_mean_logs": 6,
+        "plugin_mean_logs": 5.54,
+        "bds_mean_roots": 14.75,
+        "plugin_mean_roots": 18.7
+      },
+      "x3_y0": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 6.38,
+        "plugin_mean_logs": 7.06,
+        "bds_mean_roots": 21,
+        "plugin_mean_roots": 19.27
+      },
+      "x3_y12": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 8.88,
+        "plugin_mean_logs": 7.11,
+        "bds_mean_roots": 16.38,
+        "plugin_mean_roots": 19.8
+      },
+      "x3_y2": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 7.12,
+        "plugin_mean_logs": 7.0,
+        "bds_mean_roots": 19,
+        "plugin_mean_roots": 19.09
+      },
+      "x3_y5": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 6.38,
+        "plugin_mean_logs": 7.1,
+        "bds_mean_roots": 18.38,
+        "plugin_mean_roots": 19.8
+      },
+      "x3_y8": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 7.12,
+        "plugin_mean_logs": 7.09,
+        "bds_mean_roots": 19,
+        "plugin_mean_roots": 19.8
+      },
+      "x4_y0": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 7.12,
+        "plugin_mean_logs": 7.16,
+        "bds_mean_roots": 16.88,
+        "plugin_mean_roots": 19.52
+      },
+      "x4_y12": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 6.5,
+        "plugin_mean_logs": 7.11,
+        "bds_mean_roots": 18.5,
+        "plugin_mean_roots": 19.8
+      },
+      "x4_y2": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 5.5,
+        "plugin_mean_logs": 7.02,
+        "bds_mean_roots": 20.38,
+        "plugin_mean_roots": 19.46
+      },
+      "x4_y5": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 7,
+        "plugin_mean_logs": 7.11,
+        "bds_mean_roots": 18.38,
+        "plugin_mean_roots": 19.8
+      },
+      "x4_y8": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 256,
+        "bds_mean_logs": 7.38,
+        "plugin_mean_logs": 7.11,
+        "bds_mean_roots": 18.38,
+        "plugin_mean_roots": 19.8
+      }
+    },
+    "tall_mangrove_tree_feature": {
+      "x0_y0": {
+        "bds_samples": 8,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "x0_y12": {
+        "bds_samples": 8,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 13,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": 8.69,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": 37.62
+      },
+      "x0_y2": {
+        "bds_samples": 8,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "x0_y5": {
+        "bds_samples": 8,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "x0_y8": {
+        "bds_samples": 8,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "x1_y0": {
+        "bds_samples": 8,
+        "bds_placed": 7,
+        "plugin_samples": 256,
+        "plugin_placed": 219,
+        "bds_mean_logs": 16.29,
+        "plugin_mean_logs": 18.5,
+        "bds_mean_roots": 42.57,
+        "plugin_mean_roots": 40.73
+      },
+      "x1_y12": {
+        "bds_samples": 8,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 13,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": 8.69,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": 37.62
+      },
+      "x1_y2": {
+        "bds_samples": 8,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "x1_y5": {
+        "bds_samples": 8,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "x1_y8": {
+        "bds_samples": 8,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "plugin_placed": 0,
+        "bds_mean_logs": null,
+        "plugin_mean_logs": null,
+        "bds_mean_roots": null,
+        "plugin_mean_roots": null
+      },
+      "x2_y0": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 218,
+        "bds_mean_logs": 20.25,
+        "plugin_mean_logs": 18.58,
+        "bds_mean_roots": 35.5,
+        "plugin_mean_roots": 40.34
+      },
+      "x2_y12": {
+        "bds_samples": 8,
+        "bds_placed": 5,
+        "plugin_samples": 256,
+        "plugin_placed": 163,
+        "bds_mean_logs": 19.6,
+        "plugin_mean_logs": 20.61,
+        "bds_mean_roots": 36.6,
+        "plugin_mean_roots": 40.94
+      },
+      "x2_y2": {
+        "bds_samples": 8,
+        "bds_placed": 7,
+        "plugin_samples": 256,
+        "plugin_placed": 218,
+        "bds_mean_logs": 16.86,
+        "plugin_mean_logs": 18.71,
+        "bds_mean_roots": 39,
+        "plugin_mean_roots": 39.53
+      },
+      "x2_y5": {
+        "bds_samples": 8,
+        "bds_placed": 7,
+        "plugin_samples": 256,
+        "plugin_placed": 187,
+        "bds_mean_logs": 19.57,
+        "plugin_mean_logs": 18.72,
+        "bds_mean_roots": 34.43,
+        "plugin_mean_roots": 37.99
+      },
+      "x2_y8": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 216,
+        "bds_mean_logs": 12.88,
+        "plugin_mean_logs": 18.53,
+        "bds_mean_roots": 37.88,
+        "plugin_mean_roots": 40.74
+      },
+      "x3_y0": {
+        "bds_samples": 8,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "plugin_placed": 219,
+        "bds_mean_logs": 18.17,
+        "plugin_mean_logs": 18.59,
+        "bds_mean_roots": 40.67,
+        "plugin_mean_roots": 40.24
+      },
+      "x3_y12": {
+        "bds_samples": 8,
+        "bds_placed": 7,
+        "plugin_samples": 256,
+        "plugin_placed": 219,
+        "bds_mean_logs": 22.86,
+        "plugin_mean_logs": 18.4,
+        "bds_mean_roots": 40.43,
+        "plugin_mean_roots": 40.68
+      },
+      "x3_y2": {
+        "bds_samples": 8,
+        "bds_placed": 7,
+        "plugin_samples": 256,
+        "plugin_placed": 220,
+        "bds_mean_logs": 13.57,
+        "plugin_mean_logs": 18.22,
+        "bds_mean_roots": 36.14,
+        "plugin_mean_roots": 39.65
+      },
+      "x3_y5": {
+        "bds_samples": 8,
+        "bds_placed": 7,
+        "plugin_samples": 256,
+        "plugin_placed": 226,
+        "bds_mean_logs": 15,
+        "plugin_mean_logs": 19.09,
+        "bds_mean_roots": 37.29,
+        "plugin_mean_roots": 38.68
+      },
+      "x3_y8": {
+        "bds_samples": 8,
+        "bds_placed": 7,
+        "plugin_samples": 256,
+        "plugin_placed": 219,
+        "bds_mean_logs": 22.14,
+        "plugin_mean_logs": 18.42,
+        "bds_mean_roots": 40.57,
+        "plugin_mean_roots": 40.68
+      },
+      "x4_y0": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 222,
+        "bds_mean_logs": 17.5,
+        "plugin_mean_logs": 18.72,
+        "bds_mean_roots": 42.62,
+        "plugin_mean_roots": 40.41
+      },
+      "x4_y12": {
+        "bds_samples": 8,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "plugin_placed": 219,
+        "bds_mean_logs": 16.5,
+        "plugin_mean_logs": 18.43,
+        "bds_mean_roots": 37.17,
+        "plugin_mean_roots": 40.68
+      },
+      "x4_y2": {
+        "bds_samples": 8,
+        "bds_placed": 8,
+        "plugin_samples": 256,
+        "plugin_placed": 222,
+        "bds_mean_logs": 15.12,
+        "plugin_mean_logs": 18.81,
+        "bds_mean_roots": 38.62,
+        "plugin_mean_roots": 39.88
+      },
+      "x4_y5": {
+        "bds_samples": 8,
+        "bds_placed": 7,
+        "plugin_samples": 256,
+        "plugin_placed": 223,
+        "bds_mean_logs": 19.14,
+        "plugin_mean_logs": 18.72,
+        "bds_mean_roots": 39,
+        "plugin_mean_roots": 39.12
+      },
+      "x4_y8": {
+        "bds_samples": 8,
+        "bds_placed": 7,
+        "plugin_samples": 256,
+        "plugin_placed": 219,
+        "bds_mean_logs": 17.86,
+        "plugin_mean_logs": 18.45,
+        "bds_mean_roots": 43.29,
+        "plugin_mean_roots": 40.68
+      }
+    }
+  }
+}

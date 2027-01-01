@@ -1,0 +1,785 @@
+{
+  "method": "Two disjoint 64-target folds per historical BDS group. Each target is scored against 64 independent BDS shapes and 64 actual plugin readbacks. Eight symmetries and historical vine projection follow the original evaluator. This is a supplemental reference, not the 128-candidate acceptance score. BDS self-similarity is not an upper bound.",
+  "results": {
+    "acacia:1:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.8279,
+            "p05": 0.6316,
+            "exact": 20
+          },
+          "plugin_vs_bds": {
+            "mean": 0.8209,
+            "p05": 0.536,
+            "exact": 19
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.7963,
+            "p05": 0.5203,
+            "exact": 19
+          },
+          "plugin_vs_bds": {
+            "mean": 0.7708,
+            "p05": 0.5478,
+            "exact": 13
+          }
+        }
+      ]
+    },
+    "acacia:1:natural": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.8051,
+            "p05": 0.6186,
+            "exact": 15
+          },
+          "plugin_vs_bds": {
+            "mean": 0.8095,
+            "p05": 0.5397,
+            "exact": 21
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.8062,
+            "p05": 0.5897,
+            "exact": 17
+          },
+          "plugin_vs_bds": {
+            "mean": 0.7683,
+            "p05": 0.5691,
+            "exact": 14
+          }
+        }
+      ]
+    },
+    "azalea:1:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.6455,
+            "p05": 0.6023,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.6426,
+            "p05": 0.6056,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.6452,
+            "p05": 0.6022,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.6458,
+            "p05": 0.6061,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "birch:1:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.969,
+            "p05": 0.9516,
+            "exact": 1
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9715,
+            "p05": 0.9531,
+            "exact": 3
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.971,
+            "p05": 0.9531,
+            "exact": 1
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9725,
+            "p05": 0.9516,
+            "exact": 2
+          }
+        }
+      ]
+    },
+    "birch:1:natural": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.9724,
+            "p05": 0.9531,
+            "exact": 3
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9721,
+            "p05": 0.9516,
+            "exact": 3
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.9728,
+            "p05": 0.9524,
+            "exact": 3
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9729,
+            "p05": 0.9524,
+            "exact": 4
+          }
+        }
+      ]
+    },
+    "cherry:1:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.7692,
+            "p05": 0.6796,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.7612,
+            "p05": 0.6529,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.7554,
+            "p05": 0.6246,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.74,
+            "p05": 0.5978,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "cherry:1:natural": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.7397,
+            "p05": 0.5912,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.761,
+            "p05": 0.642,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.743,
+            "p05": 0.6228,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.7409,
+            "p05": 0.6449,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "dark_oak:2:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.8925,
+            "p05": 0.8218,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.883,
+            "p05": 0.7956,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.8928,
+            "p05": 0.8227,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.8832,
+            "p05": 0.7678,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "dark_oak:2:natural": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.8708,
+            "p05": 0.7753,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.8797,
+            "p05": 0.7699,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.8585,
+            "p05": 0.7179,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.8692,
+            "p05": 0.7548,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "flowering_azalea:1:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.6418,
+            "p05": 0.597,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.6389,
+            "p05": 0.6,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.6464,
+            "p05": 0.5955,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.6429,
+            "p05": 0.597,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "jungle:1:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.9578,
+            "p05": 0.8923,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9589,
+            "p05": 0.9375,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.9576,
+            "p05": 0.9355,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9608,
+            "p05": 0.9403,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "jungle:1:natural": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.9549,
+            "p05": 0.9355,
+            "exact": 1
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9545,
+            "p05": 0.9385,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.9571,
+            "p05": 0.9206,
+            "exact": 1
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9622,
+            "p05": 0.9403,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "jungle:2:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.6549,
+            "p05": 0.3913,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.6785,
+            "p05": 0.5712,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.6926,
+            "p05": 0.5525,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.6926,
+            "p05": 0.5703,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "jungle:2:natural": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.6377,
+            "p05": 0.3785,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.6648,
+            "p05": 0.5609,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.6621,
+            "p05": 0.3873,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.6784,
+            "p05": 0.5721,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "mangrove:1:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.2636,
+            "p05": 0.1938,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.2608,
+            "p05": 0.1825,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.2627,
+            "p05": 0.1959,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.2643,
+            "p05": 0.1697,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "mangrove:1:natural": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.2608,
+            "p05": 0.1619,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.2589,
+            "p05": 0.1929,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.2686,
+            "p05": 0.2117,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.2674,
+            "p05": 0.2155,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "oak:1:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.9173,
+            "p05": 0.0605,
+            "exact": 4
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9306,
+            "p05": 0.4647,
+            "exact": 1
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.9642,
+            "p05": 0.9508,
+            "exact": 4
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9579,
+            "p05": 0.95,
+            "exact": 1
+          }
+        }
+      ]
+    },
+    "oak:1:natural": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.9288,
+            "p05": 0.5176,
+            "exact": 1
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9312,
+            "p05": 0.513,
+            "exact": 1
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.9109,
+            "p05": 0.5043,
+            "exact": 1
+          },
+          "plugin_vs_bds": {
+            "mean": 0.8996,
+            "p05": 0.3463,
+            "exact": 2
+          }
+        }
+      ]
+    },
+    "pale_oak:2:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.8987,
+            "p05": 0.858,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.8958,
+            "p05": 0.8545,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.8979,
+            "p05": 0.8555,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.8899,
+            "p05": 0.85,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "pale_oak:2:natural": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.8969,
+            "p05": 0.8506,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9074,
+            "p05": 0.8611,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.8948,
+            "p05": 0.8529,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9027,
+            "p05": 0.8571,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "poplar:1:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.8988,
+            "p05": 0.7551,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.8978,
+            "p05": 0.8405,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.8901,
+            "p05": 0.7429,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.8869,
+            "p05": 0.7312,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "poplar:1:natural": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.9048,
+            "p05": 0.8636,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.8999,
+            "p05": 0.8654,
+            "exact": 0
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.8838,
+            "p05": 0.6667,
+            "exact": 0
+          },
+          "plugin_vs_bds": {
+            "mean": 0.8979,
+            "p05": 0.8516,
+            "exact": 0
+          }
+        }
+      ]
+    },
+    "spruce:1:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.9159,
+            "p05": 0.4118,
+            "exact": 33
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9712,
+            "p05": 0.8667,
+            "exact": 34
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.9589,
+            "p05": 0.7458,
+            "exact": 32
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9827,
+            "p05": 0.9348,
+            "exact": 33
+          }
+        }
+      ]
+    },
+    "spruce:1:natural": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.9559,
+            "p05": 0.812,
+            "exact": 30
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9625,
+            "p05": 0.8919,
+            "exact": 24
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.9779,
+            "p05": 0.95,
+            "exact": 31
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9828,
+            "p05": 0.9451,
+            "exact": 30
+          }
+        }
+      ]
+    },
+    "spruce:2:meal": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.9435,
+            "p05": 0.7883,
+            "exact": 39
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9564,
+            "p05": 0.81,
+            "exact": 41
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.9422,
+            "p05": 0.7834,
+            "exact": 34
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9328,
+            "p05": 0.7414,
+            "exact": 32
+          }
+        }
+      ]
+    },
+    "spruce:2:natural": {
+      "targets": 128,
+      "candidates_per_fold": 64,
+      "folds": [
+        {
+          "bds_vs_bds": {
+            "mean": 0.9354,
+            "p05": 0.7472,
+            "exact": 36
+          },
+          "plugin_vs_bds": {
+            "mean": 0.9409,
+            "p05": 0.7545,
+            "exact": 38
+          }
+        },
+        {
+          "bds_vs_bds": {
+            "mean": 0.9519,
+            "p05": 0.8544,
+            "exact": 34
+          },
+          "plugin_vs_bds": {
+            "mean": 0.934,
+            "p05": 0.7664,
+            "exact": 33
+          }
+        }
+      ]
+    }
+  }
+}

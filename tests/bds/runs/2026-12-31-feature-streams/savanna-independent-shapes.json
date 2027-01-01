@@ -1,0 +1,649 @@
+{
+  "scope": "Fixed first legacy candidate only. Acacia shape scores compare wood, axes and leaves without rotation. BDS anchors and foliage are inferred. Later attempts, oak, decorations and placement failures are excluded from the shape score.",
+  "counts": {
+    "anchors": 38,
+    "position_hits": 34,
+    "species_hits": 34
+  },
+  "acacia_shape_samples": 29,
+  "mean_jaccard": 0.9911,
+  "exact": 25,
+  "results": [
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -22227,
+        71,
+        11
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -21758,
+        63,
+        5293
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -19835,
+        96,
+        10401
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -19827,
+        75,
+        10573
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -17757,
+        72,
+        -9910
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -17270,
+        63,
+        -10073
+      ],
+      "biome": "savanna",
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -16950,
+        61,
+        -6713
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -16157,
+        110,
+        -21599
+      ],
+      "biome": "savanna_plateau",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -15995,
+        89,
+        3852
+      ],
+      "biome": "savanna_plateau",
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -15512,
+        66,
+        -19034
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -15192,
+        67,
+        -8788
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -8629,
+        75,
+        23842
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 0.9428571428571428,
+      "first_difference": {
+        "position": [
+          -8628,
+          80,
+          23839
+        ],
+        "bds": [
+          "f",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.9344262295081968,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -7999,
+        101,
+        23370
+      ],
+      "biome": "savanna_plateau",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -5589,
+        69,
+        -953
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -5438,
+        93,
+        6242
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -4786,
+        71,
+        -17588
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -4788,
+        67,
+        -17272
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -4307,
+        84,
+        -6871
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 0.9895833333333334,
+      "first_difference": {
+        "position": [
+          -4306,
+          90,
+          -6876
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.9883720930232558,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -4150,
+        68,
+        14411
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -3996,
+        64,
+        5
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -3837,
+        78,
+        -10068
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -3831,
+        78,
+        -10073
+      ],
+      "biome": "savanna",
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -797,
+        87,
+        -7507
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 0.9494949494949495,
+      "first_difference": {
+        "position": [
+          -795,
+          91,
+          -7506
+        ],
+        "bds": [
+          "f",
+          "_"
+        ],
+        "plugin": null
+      },
+      "categories": {
+        "leaves": 0.9438202247191011,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -791,
+        83,
+        -7512
+      ],
+      "biome": "savanna",
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        -789,
+        76,
+        -7516
+      ],
+      "biome": "savanna",
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        2882,
+        64,
+        -3834
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        4963,
+        70,
+        -20949
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        5767,
+        65,
+        -20156
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        6241,
+        64,
+        -20630
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        8808,
+        68,
+        -14706
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        9767,
+        119,
+        -15189
+      ],
+      "biome": "savanna_plateau",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        10404,
+        66,
+        11850
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        10884,
+        66,
+        -5755
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        11526,
+        78,
+        -7514
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        11682,
+        68,
+        -7826
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 0.8604651162790697,
+      "first_difference": {
+        "position": [
+          11680,
+          75,
+          -7830
+        ],
+        "bds": null,
+        "plugin": [
+          "f",
+          "_"
+        ]
+      },
+      "categories": {
+        "leaves": 0.8421052631578947,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        13446,
+        68,
+        2726
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        19842,
+        65,
+        -12313
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    },
+    {
+      "world_seed": "723498102469337255",
+      "plot": [
+        23853,
+        75,
+        -17749
+      ],
+      "biome": "savanna",
+      "position_hit": true,
+      "species_hit": true,
+      "jaccard": 1.0,
+      "first_difference": null,
+      "categories": {
+        "leaves": 1.0,
+        "wood": 1.0
+      }
+    }
+  ]
+}

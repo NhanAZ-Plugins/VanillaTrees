@@ -1,0 +1,21 @@
+{
+  "bds_version": "1.26.71.1",
+  "runtime": "Axolotl-PM 5.53.1",
+  "natural": 128,
+  "meal": 128,
+  "failed_natural": 0,
+  "failed_meal": 19,
+  "collection_status": "sample_limit; full saturation unresolved",
+  "phar_sha256": "e52479a00a8d9afd63530cfff19dcfc3c302a05cb5d7fb2aa947307bfaef0459",
+  "files_sha256": {
+    "batch-scores.json": "6b142af1de87b7e86a74d41cf39c8621e541424ed6f8b16c0e5b71c7ad834bfa",
+    "bds.jsonl.gz": "9d2fc850b8a4a8093b0e9306e00408e3ee4815a131345bad5ee4313401dff6e5",
+    "branch-audit.json": "747dc69e29bd55039cf861e924f67be4c2646799c4bb2ed04633398ccab22d17",
+    "generated.jsonl.gz": "6bb60db2ca55ef344cf8c2d23dca3ce240abd0ea0afad18afa6a67f5464d48b7",
+    "readback-report.json": "c42b9654a61aadb64541b02d9f0e302f5be5973859258772e365950a5ce5ed64",
+    "readback-score.json": "06f1748d32ad6f4a4fb729e0982ba9f81d62ebf420e7978b510f1ac8f2d2e48a",
+    "README.md": "3226c51b6a438e9cb1cbc34d2171f627744b0292ea203133fae7058af266983b",
+    "scores.md": "e6fcc950847fb9a9974009d0f1ed5ebb2ea149b815291fe7f9140fcb454fc76c",
+    "validation-scores.json": "48e10e3b42518ff8d9b22aefcc4631a3012ef6103fabddb1b85ca28132e19ccb"
+  }
+}

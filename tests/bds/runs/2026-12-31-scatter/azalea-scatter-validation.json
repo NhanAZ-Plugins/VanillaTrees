@@ -1,0 +1,49 @@
+{
+  "method": "Predicted marginal occupancy from 50 independent triangular-offset attempts per upper log. Canonical wood groups align BDS trees before comparing voxel probabilities. This tests marginal probabilities, not identical random trees.",
+  "groups": [
+    {
+      "species": "azalea",
+      "samples": 67,
+      "anchors": 2,
+      "observed_leaf_mean": 47.552,
+      "predicted_leaf_mean": 47.882,
+      "observed_leaf_variance": 10.665,
+      "voxel_probability_mae": 0.04015,
+      "observed_flower_fraction": 0.2414,
+      "leaves_outside_predicted_support": 0
+    },
+    {
+      "species": "azalea",
+      "samples": 61,
+      "anchors": 3,
+      "observed_leaf_mean": 66.77,
+      "predicted_leaf_mean": 66.757,
+      "observed_leaf_variance": 12.374,
+      "voxel_probability_mae": 0.04019,
+      "observed_flower_fraction": 0.2423,
+      "leaves_outside_predicted_support": 0
+    },
+    {
+      "species": "flowering_azalea",
+      "samples": 63,
+      "anchors": 2,
+      "observed_leaf_mean": 48.524,
+      "predicted_leaf_mean": 47.882,
+      "observed_leaf_variance": 11.805,
+      "voxel_probability_mae": 0.04168,
+      "observed_flower_fraction": 0.2499,
+      "leaves_outside_predicted_support": 0
+    },
+    {
+      "species": "flowering_azalea",
+      "samples": 65,
+      "anchors": 3,
+      "observed_leaf_mean": 67.108,
+      "predicted_leaf_mean": 66.757,
+      "observed_leaf_variance": 13.696,
+      "voxel_probability_mae": 0.03729,
+      "observed_flower_fraction": 0.2455,
+      "leaves_outside_predicted_support": 0
+    }
+  ]
+}

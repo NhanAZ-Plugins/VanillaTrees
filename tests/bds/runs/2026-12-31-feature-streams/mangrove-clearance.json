@@ -1,0 +1,940 @@
+{
+  "scope": "BDS placeFeature on controlled terrain. RNG is not controlled. A log count indicates observable placement, not exact geometry.",
+  "results": {
+    "mangrove_tree_feature": {
+      "x0_y0": {
+        "samples": 8,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 8
+        },
+        "root_counts": {
+          "0": 8
+        }
+      },
+      "x0_y12": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "4": 1,
+          "7": 2,
+          "8": 1,
+          "9": 2,
+          "14": 1,
+          "15": 1
+        },
+        "root_counts": {
+          "9": 1,
+          "11": 1,
+          "14": 2,
+          "17": 1,
+          "18": 1,
+          "20": 1,
+          "26": 1
+        }
+      },
+      "x0_y2": {
+        "samples": 8,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 8
+        },
+        "root_counts": {
+          "0": 8
+        }
+      },
+      "x0_y5": {
+        "samples": 8,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 8
+        },
+        "root_counts": {
+          "0": 8
+        }
+      },
+      "x0_y8": {
+        "samples": 8,
+        "place_returned_true": 3,
+        "with_log": 3,
+        "log_counts": {
+          "0": 5,
+          "3": 1,
+          "4": 1,
+          "6": 1
+        },
+        "root_counts": {
+          "0": 5,
+          "11": 1,
+          "14": 1,
+          "18": 1
+        }
+      },
+      "x1_y0": {
+        "samples": 8,
+        "place_returned_true": 6,
+        "with_log": 6,
+        "log_counts": {
+          "0": 2,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 2,
+          "14": 1
+        },
+        "root_counts": {
+          "0": 2,
+          "13": 1,
+          "17": 1,
+          "21": 1,
+          "23": 1,
+          "26": 1,
+          "30": 1
+        }
+      },
+      "x1_y12": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "3": 3,
+          "4": 2,
+          "5": 2,
+          "7": 1
+        },
+        "root_counts": {
+          "10": 3,
+          "17": 1,
+          "18": 1,
+          "20": 2,
+          "25": 1
+        }
+      },
+      "x1_y2": {
+        "samples": 8,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 8
+        },
+        "root_counts": {
+          "0": 8
+        }
+      },
+      "x1_y5": {
+        "samples": 8,
+        "place_returned_true": 1,
+        "with_log": 1,
+        "log_counts": {
+          "0": 7,
+          "2": 1
+        },
+        "root_counts": {
+          "0": 7,
+          "11": 1
+        }
+      },
+      "x1_y8": {
+        "samples": 8,
+        "place_returned_true": 2,
+        "with_log": 2,
+        "log_counts": {
+          "0": 6,
+          "4": 1,
+          "5": 1
+        },
+        "root_counts": {
+          "0": 6,
+          "16": 1,
+          "19": 1
+        }
+      },
+      "x2_y0": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "7": 2,
+          "10": 1,
+          "11": 2
+        },
+        "root_counts": {
+          "10": 1,
+          "15": 1,
+          "17": 1,
+          "18": 1,
+          "22": 1,
+          "24": 1,
+          "28": 1,
+          "30": 1
+        }
+      },
+      "x2_y12": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "4": 1,
+          "5": 1,
+          "6": 2,
+          "7": 1,
+          "9": 2,
+          "17": 1
+        },
+        "root_counts": {
+          "14": 1,
+          "15": 1,
+          "17": 1,
+          "19": 2,
+          "24": 2,
+          "29": 1
+        }
+      },
+      "x2_y2": {
+        "samples": 8,
+        "place_returned_true": 6,
+        "with_log": 6,
+        "log_counts": {
+          "0": 2,
+          "2": 2,
+          "5": 1,
+          "6": 1,
+          "8": 1,
+          "9": 1
+        },
+        "root_counts": {
+          "0": 2,
+          "16": 1,
+          "17": 1,
+          "21": 2,
+          "22": 2
+        }
+      },
+      "x2_y5": {
+        "samples": 8,
+        "place_returned_true": 5,
+        "with_log": 5,
+        "log_counts": {
+          "0": 3,
+          "2": 1,
+          "4": 1,
+          "6": 1,
+          "12": 2
+        },
+        "root_counts": {
+          "0": 3,
+          "11": 1,
+          "13": 1,
+          "18": 1,
+          "20": 1,
+          "26": 1
+        }
+      },
+      "x2_y8": {
+        "samples": 8,
+        "place_returned_true": 4,
+        "with_log": 4,
+        "log_counts": {
+          "0": 4,
+          "2": 1,
+          "3": 1,
+          "5": 1,
+          "14": 1
+        },
+        "root_counts": {
+          "0": 4,
+          "12": 1,
+          "14": 1,
+          "16": 1,
+          "17": 1
+        }
+      },
+      "x3_y0": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "3": 2,
+          "5": 2,
+          "6": 1,
+          "8": 2,
+          "13": 1
+        },
+        "root_counts": {
+          "13": 1,
+          "19": 1,
+          "20": 1,
+          "21": 1,
+          "23": 1,
+          "24": 3
+        }
+      },
+      "x3_y12": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "2": 1,
+          "3": 1,
+          "7": 2,
+          "8": 1,
+          "13": 1,
+          "15": 1,
+          "16": 1
+        },
+        "root_counts": {
+          "10": 1,
+          "11": 1,
+          "15": 1,
+          "17": 2,
+          "19": 1,
+          "21": 2
+        }
+      },
+      "x3_y2": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "4": 2,
+          "6": 1,
+          "7": 2,
+          "9": 2,
+          "11": 1
+        },
+        "root_counts": {
+          "16": 3,
+          "19": 2,
+          "20": 1,
+          "21": 1,
+          "25": 1
+        }
+      },
+      "x3_y5": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "2": 1,
+          "5": 1,
+          "6": 4,
+          "7": 1,
+          "13": 1
+        },
+        "root_counts": {
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "17": 1,
+          "19": 1,
+          "22": 1,
+          "24": 1,
+          "26": 1
+        }
+      },
+      "x3_y8": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "3": 1,
+          "4": 1,
+          "5": 2,
+          "7": 1,
+          "10": 1,
+          "11": 1,
+          "12": 1
+        },
+        "root_counts": {
+          "12": 1,
+          "13": 1,
+          "15": 1,
+          "16": 1,
+          "20": 1,
+          "23": 1,
+          "24": 1,
+          "29": 1
+        }
+      },
+      "x4_y0": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "3": 2,
+          "5": 1,
+          "8": 2,
+          "10": 3
+        },
+        "root_counts": {
+          "10": 1,
+          "11": 1,
+          "14": 1,
+          "15": 1,
+          "16": 1,
+          "19": 1,
+          "23": 1,
+          "27": 1
+        }
+      },
+      "x4_y12": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "4": 2,
+          "6": 1,
+          "7": 4,
+          "10": 1
+        },
+        "root_counts": {
+          "10": 1,
+          "13": 1,
+          "15": 1,
+          "17": 1,
+          "19": 1,
+          "21": 1,
+          "24": 1,
+          "29": 1
+        }
+      },
+      "x4_y2": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        },
+        "root_counts": {
+          "13": 1,
+          "16": 1,
+          "18": 1,
+          "20": 2,
+          "24": 1,
+          "26": 2
+        }
+      },
+      "x4_y5": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "3": 1,
+          "5": 2,
+          "6": 1,
+          "7": 1,
+          "9": 2,
+          "12": 1
+        },
+        "root_counts": {
+          "14": 3,
+          "18": 1,
+          "20": 1,
+          "21": 1,
+          "22": 1,
+          "24": 1
+        }
+      },
+      "x4_y8": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "7": 2,
+          "11": 3
+        },
+        "root_counts": {
+          "11": 1,
+          "14": 1,
+          "16": 1,
+          "19": 1,
+          "20": 2,
+          "22": 1,
+          "25": 1
+        }
+      }
+    },
+    "tall_mangrove_tree_feature": {
+      "x0_y0": {
+        "samples": 8,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 8
+        },
+        "root_counts": {
+          "0": 8
+        }
+      },
+      "x0_y12": {
+        "samples": 8,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 8
+        },
+        "root_counts": {
+          "0": 8
+        }
+      },
+      "x0_y2": {
+        "samples": 8,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 8
+        },
+        "root_counts": {
+          "0": 8
+        }
+      },
+      "x0_y5": {
+        "samples": 8,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 8
+        },
+        "root_counts": {
+          "0": 8
+        }
+      },
+      "x0_y8": {
+        "samples": 8,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 8
+        },
+        "root_counts": {
+          "0": 8
+        }
+      },
+      "x1_y0": {
+        "samples": 8,
+        "place_returned_true": 7,
+        "with_log": 7,
+        "log_counts": {
+          "0": 1,
+          "5": 1,
+          "7": 1,
+          "12": 1,
+          "13": 1,
+          "17": 1,
+          "23": 1,
+          "37": 1
+        },
+        "root_counts": {
+          "0": 1,
+          "36": 1,
+          "38": 1,
+          "41": 1,
+          "42": 1,
+          "45": 1,
+          "46": 1,
+          "50": 1
+        }
+      },
+      "x1_y12": {
+        "samples": 8,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 8
+        },
+        "root_counts": {
+          "0": 8
+        }
+      },
+      "x1_y2": {
+        "samples": 8,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 8
+        },
+        "root_counts": {
+          "0": 8
+        }
+      },
+      "x1_y5": {
+        "samples": 8,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 8
+        },
+        "root_counts": {
+          "0": 8
+        }
+      },
+      "x1_y8": {
+        "samples": 8,
+        "place_returned_true": 0,
+        "with_log": 0,
+        "log_counts": {
+          "0": 8
+        },
+        "root_counts": {
+          "0": 8
+        }
+      },
+      "x2_y0": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "8": 1,
+          "12": 1,
+          "13": 1,
+          "18": 1,
+          "22": 1,
+          "28": 1,
+          "30": 1,
+          "31": 1
+        },
+        "root_counts": {
+          "30": 1,
+          "31": 1,
+          "32": 1,
+          "33": 1,
+          "37": 1,
+          "40": 2,
+          "41": 1
+        }
+      },
+      "x2_y12": {
+        "samples": 8,
+        "place_returned_true": 5,
+        "with_log": 5,
+        "log_counts": {
+          "0": 3,
+          "13": 1,
+          "17": 1,
+          "18": 1,
+          "20": 1,
+          "30": 1
+        },
+        "root_counts": {
+          "0": 3,
+          "32": 1,
+          "33": 1,
+          "37": 2,
+          "44": 1
+        }
+      },
+      "x2_y2": {
+        "samples": 8,
+        "place_returned_true": 7,
+        "with_log": 7,
+        "log_counts": {
+          "0": 1,
+          "7": 1,
+          "12": 1,
+          "13": 1,
+          "18": 1,
+          "21": 1,
+          "23": 1,
+          "24": 1
+        },
+        "root_counts": {
+          "0": 1,
+          "34": 1,
+          "36": 1,
+          "39": 1,
+          "40": 1,
+          "41": 2,
+          "42": 1
+        }
+      },
+      "x2_y5": {
+        "samples": 8,
+        "place_returned_true": 7,
+        "with_log": 7,
+        "log_counts": {
+          "0": 1,
+          "12": 2,
+          "20": 1,
+          "22": 2,
+          "23": 1,
+          "26": 1
+        },
+        "root_counts": {
+          "0": 1,
+          "29": 1,
+          "32": 2,
+          "33": 2,
+          "37": 1,
+          "45": 1
+        }
+      },
+      "x2_y8": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "4": 1,
+          "9": 1,
+          "10": 2,
+          "12": 2,
+          "20": 1,
+          "26": 1
+        },
+        "root_counts": {
+          "30": 1,
+          "35": 1,
+          "36": 1,
+          "37": 1,
+          "38": 1,
+          "39": 1,
+          "41": 1,
+          "47": 1
+        }
+      },
+      "x3_y0": {
+        "samples": 8,
+        "place_returned_true": 6,
+        "with_log": 6,
+        "log_counts": {
+          "0": 2,
+          "12": 2,
+          "17": 2,
+          "24": 1,
+          "27": 1
+        },
+        "root_counts": {
+          "0": 2,
+          "34": 1,
+          "37": 1,
+          "39": 1,
+          "40": 1,
+          "44": 1,
+          "50": 1
+        }
+      },
+      "x3_y12": {
+        "samples": 8,
+        "place_returned_true": 7,
+        "with_log": 7,
+        "log_counts": {
+          "0": 1,
+          "16": 2,
+          "24": 3,
+          "28": 2
+        },
+        "root_counts": {
+          "0": 1,
+          "33": 2,
+          "38": 1,
+          "42": 1,
+          "43": 1,
+          "45": 1,
+          "49": 1
+        }
+      },
+      "x3_y2": {
+        "samples": 8,
+        "place_returned_true": 7,
+        "with_log": 7,
+        "log_counts": {
+          "0": 1,
+          "9": 1,
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "16": 1,
+          "18": 1,
+          "19": 1
+        },
+        "root_counts": {
+          "0": 1,
+          "30": 1,
+          "31": 1,
+          "32": 1,
+          "35": 1,
+          "37": 1,
+          "42": 1,
+          "46": 1
+        }
+      },
+      "x3_y5": {
+        "samples": 8,
+        "place_returned_true": 7,
+        "with_log": 7,
+        "log_counts": {
+          "0": 1,
+          "8": 1,
+          "12": 1,
+          "15": 1,
+          "16": 1,
+          "17": 1,
+          "18": 1,
+          "19": 1
+        },
+        "root_counts": {
+          "0": 1,
+          "32": 2,
+          "33": 1,
+          "35": 1,
+          "38": 1,
+          "44": 1,
+          "47": 1
+        }
+      },
+      "x3_y8": {
+        "samples": 8,
+        "place_returned_true": 7,
+        "with_log": 7,
+        "log_counts": {
+          "0": 1,
+          "9": 1,
+          "13": 1,
+          "22": 1,
+          "25": 1,
+          "26": 1,
+          "29": 1,
+          "31": 1
+        },
+        "root_counts": {
+          "0": 1,
+          "33": 1,
+          "35": 1,
+          "39": 1,
+          "40": 1,
+          "42": 1,
+          "43": 1,
+          "52": 1
+        }
+      },
+      "x4_y0": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "10": 2,
+          "11": 1,
+          "12": 1,
+          "20": 1,
+          "22": 1,
+          "26": 1,
+          "29": 1
+        },
+        "root_counts": {
+          "36": 1,
+          "38": 2,
+          "41": 1,
+          "44": 1,
+          "46": 1,
+          "47": 1,
+          "51": 1
+        }
+      },
+      "x4_y12": {
+        "samples": 8,
+        "place_returned_true": 6,
+        "with_log": 6,
+        "log_counts": {
+          "0": 2,
+          "7": 1,
+          "11": 1,
+          "16": 1,
+          "21": 1,
+          "22": 2
+        },
+        "root_counts": {
+          "0": 2,
+          "32": 2,
+          "36": 1,
+          "38": 1,
+          "40": 1,
+          "45": 1
+        }
+      },
+      "x4_y2": {
+        "samples": 8,
+        "place_returned_true": 8,
+        "with_log": 8,
+        "log_counts": {
+          "8": 2,
+          "9": 1,
+          "12": 3,
+          "28": 1,
+          "32": 1
+        },
+        "root_counts": {
+          "31": 1,
+          "34": 1,
+          "38": 2,
+          "39": 1,
+          "42": 1,
+          "43": 1,
+          "44": 1
+        }
+      },
+      "x4_y5": {
+        "samples": 8,
+        "place_returned_true": 7,
+        "with_log": 7,
+        "log_counts": {
+          "0": 1,
+          "9": 1,
+          "15": 1,
+          "17": 1,
+          "18": 1,
+          "21": 1,
+          "26": 1,
+          "28": 1
+        },
+        "root_counts": {
+          "0": 1,
+          "29": 1,
+          "34": 1,
+          "35": 1,
+          "36": 1,
+          "46": 2,
+          "47": 1
+        }
+      },
+      "x4_y8": {
+        "samples": 8,
+        "place_returned_true": 7,
+        "with_log": 7,
+        "log_counts": {
+          "0": 1,
+          "6": 1,
+          "13": 1,
+          "14": 1,
+          "16": 1,
+          "21": 1,
+          "26": 1,
+          "29": 1
+        },
+        "root_counts": {
+          "0": 1,
+          "37": 2,
+          "40": 1,
+          "42": 1,
+          "47": 2,
+          "53": 1
+        }
+      }
+    }
+  }
+}

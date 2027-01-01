@@ -1,0 +1,563 @@
+{
+  "scope": "BDS RNG is uncontrolled. Plugin counts cover the clearance check and soil only. Other placement failures may still occur. These are independent samples.",
+  "results": {
+    "birch_tree_feature": {
+      "center12": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "center2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "clay_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "flat": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "neighbor_log": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side1_2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side2_5": {
+        "bds_samples": 6,
+        "bds_placed": 3,
+        "plugin_samples": 256,
+        "clearance_allowed": 89
+      },
+      "side2_8": {
+        "bds_samples": 6,
+        "bds_placed": 5,
+        "plugin_samples": 256,
+        "clearance_allowed": 167
+      },
+      "stone_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "water3": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      }
+    },
+    "cherry_tree_feature": {
+      "center12": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "center2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "clay_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "flat": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "neighbor_log": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side1_2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side2_5": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "side2_8": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "stone_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "water3": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      }
+    },
+    "jungle_tree_feature": {
+      "center12": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "center2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "clay_soil": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "flat": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "neighbor_log": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 34
+      },
+      "side1_2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side2_5": {
+        "bds_samples": 6,
+        "bds_placed": 3,
+        "plugin_samples": 256,
+        "clearance_allowed": 146
+      },
+      "side2_8": {
+        "bds_samples": 6,
+        "bds_placed": 3,
+        "plugin_samples": 256,
+        "clearance_allowed": 144
+      },
+      "stone_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "water3": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      }
+    },
+    "mega_jungle_tree_feature": {
+      "center12": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 6
+      },
+      "center2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "clay_soil": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "flat": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "neighbor_log": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side1_2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side2_5": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side2_8": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "stone_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "water3": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      }
+    },
+    "mega_pine_tree_feature": {
+      "center12": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "center2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "clay_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "flat": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "neighbor_log": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side1_2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side2_5": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side2_8": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "stone_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "water3": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      }
+    },
+    "mega_spruce_tree_feature": {
+      "center12": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "center2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "clay_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "flat": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "neighbor_log": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side1_2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side2_5": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side2_8": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "stone_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "water3": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      }
+    },
+    "oak_tree_feature": {
+      "center12": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "center2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "clay_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "flat": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "neighbor_log": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side1_2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side2_5": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side2_8": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "stone_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "water3": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      }
+    },
+    "pale_oak_tree_feature": {
+      "center12": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "center2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "clay_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "flat": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "neighbor_log": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side1_2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side2_5": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 210
+      },
+      "side2_8": {
+        "bds_samples": 6,
+        "bds_placed": 1,
+        "plugin_samples": 256,
+        "clearance_allowed": 46
+      },
+      "stone_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "water3": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      }
+    },
+    "spruce_tree_feature": {
+      "center12": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "center2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "clay_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "flat": {
+        "bds_samples": 6,
+        "bds_placed": 6,
+        "plugin_samples": 256,
+        "clearance_allowed": 256
+      },
+      "neighbor_log": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side1_2": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "side2_5": {
+        "bds_samples": 6,
+        "bds_placed": 4,
+        "plugin_samples": 256,
+        "clearance_allowed": 133
+      },
+      "side2_8": {
+        "bds_samples": 6,
+        "bds_placed": 2,
+        "plugin_samples": 256,
+        "clearance_allowed": 123
+      },
+      "stone_soil": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      },
+      "water3": {
+        "bds_samples": 6,
+        "bds_placed": 0,
+        "plugin_samples": 256,
+        "clearance_allowed": 0
+      }
+    }
+  }
+}

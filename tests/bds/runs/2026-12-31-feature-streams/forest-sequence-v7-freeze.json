@@ -1,0 +1,25 @@
+{
+  "world_seed": "-692763804518290177",
+  "selection": "120 separated Helix-predicted regions, 24 per biome; no BDS results inspected",
+  "scope": "Two consecutive candidates conditional on first matching wood and raw leaves. Open ground, no hive/cocoa/fallen resolution. First flower forest oak uses zero bee chance before first scatter.",
+  "frozen_utc": "2026-12-31T22:02:43.329859+00:00",
+  "files": {
+    "src/VanillaTrees/FeatureRandom.php": "7ed522a3b3cfe78a2b0d82691312d15f919972b65169ea76dfced42eada41f48",
+    "src/VanillaTrees/FeatureSeeds.php": "3bcf1a009bd211d74384749245efe28f3c95a4846b604516d05c4e77beedbc23",
+    "src/VanillaTrees/LegacyForestRule.php": "d3094853aba9445548c874a1352003446d60cce2cb54d727362e3891df0228e4",
+    "src/VanillaTrees/LegacyForestFeatures.php": "50710c4c8316bcc2697a2016abf011e02991dbea72d172dc51c3f1beb37acbbd",
+    "src/VanillaTrees/SimpleTreeFeatureGenerator.php": "61d844b2f9c3bd2e0f6c5f1e6f57a7b68556c6defc5c16b792ca7253c200f66a",
+    "src/VanillaTrees/FancyOakFeatureGenerator.php": "f1b37f6008851e2109cbe0a6b2927422439c462bda60b73cc35b7cdea8939c2e",
+    "src/VanillaTrees/PineTreeFeatureGenerator.php": "b80f94ca3b1123630ff407756657b2fa81ed209050f232a47194ed7ce9311785",
+    "src/VanillaTrees/MegaTreeFeatureGenerator.php": "ebae5721ad17c2d019d9797ec55faaba6e173156687a6922507e54647fa535f9",
+    "src/VanillaTrees/TreeFeatureClearance.php": "800fd9f9f09a77dee1d522f81bb889941d640189466a37a4176436dc737bb842",
+    "tests/bds/legacy-sequence-probe.php": "94c3deab0a8ce366c04252a465ca22275719ddfbe410064cd1c98cfd147a8be6",
+    "tests/bds/evaluate-legacy-sequence.py": "6a267d10065ca77bc523127e20d5236c572e441bf42ab1c9f29cce825f649ef9",
+    "tests/bds/extract_legacy_forest.py": "be62e557be0663d59c3cb058e4e9ad9dfe7cb5ee33a6748d146d29222717d805",
+    "tests/bds/natural_diff.py": "8bd211942a5a8c345b38224b931e7ad255097051f71aa5a5f4b6ab0e2fd5cbdc",
+    "tests/bds/process-forest-sequence.py": "f6d5794d1116f4ed01cea767a9b1d3a5dd3dae3f2ff3350fe6605539def841e8",
+    "tests/bds/collect_natural_windows.py": "931a7655da93fee1620af2f3458f174a8387d0b8fb69afc1b14d323fd0242dd3",
+    "tests/bds/runs/2026-12-31-feature-streams/forest-sequence-v7-targets.json": "75c6c20056c8900b7866425f68de4fa03541b364a027ae4c1d1a632dc1c330ff",
+    "resources/helix-sine-table.bin": "a597475ce6f6ea8b4e1d7c37443373407f273da8422ee62ed0b9509f233ed7a8"
+  }
+}

@@ -1,0 +1,1099 @@
+{
+  "scope": "One fixed first candidate per chunk with at least one inferred BDS anchor. Species are merged for this diagnostic; later attempts and failed placements are excluded.",
+  "results": {
+    "birch_forest": {
+      "chunks": 13,
+      "anchors": 75,
+      "position_hits": 9,
+      "species_hits": 9
+    },
+    "flower_forest": {
+      "chunks": 11,
+      "anchors": 53,
+      "position_hits": 10,
+      "species_hits": 10
+    },
+    "jungle": {
+      "chunks": 9,
+      "anchors": 55,
+      "position_hits": 4,
+      "species_hits": 3
+    },
+    "taiga": {
+      "chunks": 11,
+      "anchors": 65,
+      "position_hits": 8,
+      "species_hits": 8
+    },
+    "forest": {
+      "chunks": 15,
+      "anchors": 79,
+      "position_hits": 10,
+      "species_hits": 10
+    }
+  },
+  "chunks": [
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1470,
+        -1290
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -23506,
+          -20631
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1420,
+        610
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -22708,
+          9763
+        ],
+        "species": "oak",
+        "count": 4
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1410,
+        1340
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -22555,
+          21445
+        ],
+        "species": "jungle",
+        "count": 51
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1330,
+        -740
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -21279,
+          -11832
+        ],
+        "species": "spruce",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1310,
+        -730
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -20950,
+          -11672
+        ],
+        "species": "pine",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1220,
+        180
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -19518,
+          2886
+        ],
+        "species": "oak",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1170,
+        -20
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -18706,
+          -306
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1140,
+        -820
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -18230,
+          -13116
+        ],
+        "species": "spruce",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1110,
+        -1440
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -17750,
+          -23034
+        ],
+        "species": "jungle",
+        "count": 50
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1110,
+        -620
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -17746,
+          -9908
+        ],
+        "species": "jungle_bush",
+        "count": 29
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1080,
+        -630
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -17277,
+          -10072
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1080,
+        -630
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -17270,
+          -10076
+        ],
+        "species": "oak",
+        "count": 10
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -1020,
+        -1300
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -16312,
+          -20791
+        ],
+        "species": "oak",
+        "count": 6
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -890,
+        -340
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -14232,
+          -5437
+        ],
+        "species": "spruce",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -870,
+        -1250
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -13906,
+          -19990
+        ],
+        "species": "oak",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -830,
+        1370
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -13273,
+          21925
+        ],
+        "species": "mega_jungle",
+        "count": 52
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -750,
+        -450
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -11986,
+          -7198
+        ],
+        "species": "fancy_oak",
+        "count": 6
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -720,
+        -1060
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -11513,
+          -16950
+        ],
+        "species": "oak",
+        "count": 6
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -530,
+        -1340
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          -8477,
+          -21437
+        ],
+        "species": "birch",
+        "count": 6
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -530,
+        -640
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -8470,
+          -10228
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -420,
+        -770
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -6709,
+          -12314
+        ],
+        "species": "spruce",
+        "count": 10
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -300,
+        -1080
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -4789,
+          -17271
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -270,
+        -20
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -4312,
+          -315
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -270,
+        -20
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -4310,
+          -309
+        ],
+        "species": "oak",
+        "count": 10
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -260,
+        900
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -4152,
+          14411
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -250,
+        0
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          -3995,
+          12
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -250,
+        0
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          -3989,
+          1
+        ],
+        "species": "jungle_bush",
+        "count": 50
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -240,
+        470
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -3833,
+          7532
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -190,
+        930
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          -3034,
+          14889
+        ],
+        "species": "spruce",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        -50,
+        1300
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          -795,
+          20802
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        10,
+        -230
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          172,
+          -3670
+        ],
+        "species": "fancy_oak",
+        "count": 6
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        20,
+        -650
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          328,
+          -10398
+        ],
+        "species": "spruce",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        20,
+        -470
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          326,
+          -7517
+        ],
+        "species": "oak",
+        "count": 6
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        40,
+        -180
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          653,
+          -2877
+        ],
+        "species": "spruce",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        110,
+        160
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          1771,
+          2563
+        ],
+        "species": "oak",
+        "count": 6
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        200,
+        1380
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          3203,
+          22083
+        ],
+        "species": "oak",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        210,
+        -850
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          3368,
+          -13589
+        ],
+        "species": "spruce",
+        "count": 12
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        280,
+        200
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          4489,
+          3207
+        ],
+        "species": "pine",
+        "count": 10
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        330,
+        -1240
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          5284,
+          -19834
+        ],
+        "species": "oak",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        520,
+        1240
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          8325,
+          19844
+        ],
+        "species": "oak",
+        "count": 6
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        650,
+        1400
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          10409,
+          22413
+        ],
+        "species": "jungle_bush",
+        "count": 50
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        670,
+        -450
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          10727,
+          -7199
+        ],
+        "species": "oak",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        710,
+        -1100
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          11362,
+          -17599
+        ],
+        "species": "oak",
+        "count": 10
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        730,
+        -490
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          11692,
+          -7826
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        730,
+        1410
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          11682,
+          22564
+        ],
+        "species": "jungle",
+        "count": 50
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        840,
+        180
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          13441,
+          2888
+        ],
+        "species": "oak",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        960,
+        650
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          15368,
+          10401
+        ],
+        "species": "jungle_bush",
+        "count": 50
+      },
+      "position_hit": true,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1020,
+        -510
+      ],
+      "biome": "taiga",
+      "prediction": {
+        "position": [
+          16324,
+          -8153
+        ],
+        "species": "spruce",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1020,
+        -20
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          16333,
+          -311
+        ],
+        "species": "fancy_oak",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1040,
+        -1500
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          16651,
+          -23993
+        ],
+        "species": "birch",
+        "count": 11
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1040,
+        -790
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          16645,
+          -12628
+        ],
+        "species": "oak",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1080,
+        -450
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          17289,
+          -7186
+        ],
+        "species": "oak",
+        "count": 6
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1090,
+        1250
+      ],
+      "biome": "flower_forest",
+      "prediction": {
+        "position": [
+          17442,
+          20014
+        ],
+        "species": "birch",
+        "count": 6
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1110,
+        -590
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          17768,
+          -9435
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1120,
+        -1050
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          17921,
+          -16794
+        ],
+        "species": "oak",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1440,
+        -960
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          23051,
+          -15355
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": true,
+      "species_hit": true
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1460,
+        1090
+      ],
+      "biome": "jungle",
+      "prediction": {
+        "position": [
+          23372,
+          17443
+        ],
+        "species": "jungle",
+        "count": 50
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1490,
+        -10
+      ],
+      "biome": "birch_forest",
+      "prediction": {
+        "position": [
+          23845,
+          -150
+        ],
+        "species": "birch",
+        "count": 10
+      },
+      "position_hit": false,
+      "species_hit": false
+    },
+    {
+      "world_seed": "916275410187423901",
+      "chunk": [
+        1490,
+        -10
+      ],
+      "biome": "forest",
+      "prediction": {
+        "position": [
+          23841,
+          -149
+        ],
+        "species": "fancy_oak",
+        "count": 10
+      },
+      "position_hit": false,
+      "species_hit": false
+    }
+  ]
+}
