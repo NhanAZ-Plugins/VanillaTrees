@@ -1,0 +1,13 @@
+# Captured reports are hashed as stored, including their line endings.
+tests/bds/runs/2026-12-31-poplar-jungle-rules/** -text
+tests/bds/runs/2026-12-31-mega-jungle-audit/** -text
+tests/bds/runs/2026-12-31-bds-reference/** -text
+tests/bds/runs/2026-12-31-candidate-counts/** -text
+tests/bds/runs/2026-12-31-oak-extended/** -text
+tests/bds/runs/2026-12-31-poplar-layers/** -text
+tests/bds/runs/2026-12-31-structural-diagnostics/** -text
+tests/bds/runs/2026-12-31-conditional-audits/** -text
+tests/bds/runs/2026-12-31-cherry-trunk/** -text
+tests/bds/runs/2026-12-31-mangrove-procedural/** -text
+tests/bds/runs/2026-12-31-mega-jungle-procedural/** -text
+tests/bds/runs/2026-12-31-shared-pool-bounds/** -text

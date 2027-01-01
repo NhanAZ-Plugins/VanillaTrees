@@ -1,0 +1,7 @@
+name: VanillaTrees
+main: VanillaTrees\Main
+version: 2.2.0
+api: 5.53.0
+load: STARTUP
+author: NhanAZ
+description: Grow trees with an independent generator learned from BDS samples.
